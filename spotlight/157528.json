@@ -1,0 +1,153 @@
+{
+ "slate_id": 157528,
+ "updated_at": "2026-12-01T07:11:12.371193+00:00",
+ "kind": "classic",
+ "games": 1,
+ "cards": [
+  {
+   "type": "surprise_start",
+   "player": "Bennett Stirtz",
+   "team": "OKC",
+   "salary": 4400,
+   "proj": 20.6,
+   "own": 13.6,
+   "headline": "Bennett Stirtz is starting (2 starts in his last 10)",
+   "detail": "Projected 25 minutes now. Historically 6.7% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.2
+   },
+   "strength": 1.5,
+   "strong": true
+  },
+  {
+   "type": "winning_profile",
+   "player": "Joshua Jefferson",
+   "team": "BKN",
+   "salary": 3000,
+   "proj": 1.1,
+   "own": 0.4,
+   "headline": "Joshua Jefferson fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 16% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 15.66,
+    "own": 0.4
+   },
+   "strength": 1.913,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Brooks Barnhizer",
+   "team": "OKC",
+   "salary": 3000,
+   "proj": 1.4,
+   "own": 0.4,
+   "headline": "Brooks Barnhizer fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 16% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 15.66,
+    "own": 0.4
+   },
+   "strength": 1.911,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Josh Minott",
+   "team": "BKN",
+   "salary": 3000,
+   "proj": 1.5,
+   "own": 0.4,
+   "headline": "Josh Minott fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 16% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 15.66,
+    "own": 0.4
+   },
+   "strength": 1.91,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Keon Ellis",
+   "team": "BKN",
+   "salary": 3400,
+   "proj": 3.0,
+   "own": 0.5,
+   "headline": "Keon Ellis fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 16% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 15.66,
+    "own": 0.5
+   },
+   "strength": 1.898,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Ben Saraf",
+   "team": "BKN",
+   "salary": 3000,
+   "proj": 2.7,
+   "own": 0.5,
+   "headline": "Ben Saraf fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 16% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 15.66,
+    "own": 0.5
+   },
+   "strength": 1.898,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Oscar Tshiebwe",
+   "team": "HOU",
+   "salary": 3000,
+   "proj": 4.0,
+   "own": 0.6,
+   "headline": "Oscar Tshiebwe fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 26\u201340 in projected value appeared in 15% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 15.07,
+    "own": 0.6
+   },
+   "strength": 1.806,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Quadir Copeland",
+   "team": "HOU",
+   "salary": 3000,
+   "proj": 5.1,
+   "own": 0.8,
+   "headline": "Quadir Copeland fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 26\u201340 in projected value appeared in 15% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 15.07,
+    "own": 0.8
+   },
+   "strength": 1.783,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Marcus Smart",
+   "team": "HOU",
+   "salary": 3800,
+   "proj": 7.8,
+   "own": 1.1,
+   "headline": "Marcus Smart fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 26\u201340 in projected value appeared in 15% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 15.07,
+    "own": 1.1
+   },
+   "strength": 1.74,
+   "strong": false
+  }
+ ],
+ "size_bucket": "small",
+ "history_slates": 6
+}

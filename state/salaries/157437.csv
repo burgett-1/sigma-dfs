@@ -1,0 +1,69 @@
+﻿Position,Name + ID,Name,ID,Roster Position,Salary,Game Info,TeamAbbrev,AvgPointsPerGame,Status,Starting
+C,Victor Wembanyama (45145122) (LOCKED),Victor Wembanyama,45145122,CPT,19500,Final,SAS,63,,Starter
+SF/PF,Jayson Tatum (45145123) (LOCKED),Jayson Tatum,45145123,CPT,16800,Final,BOS,48.5,,Starter
+PF,Paul George (45145124) (LOCKED),Paul George,45145124,CPT,14100,Final,BOS,36.7,,Starter
+SG,Stephon Castle (45145125) (LOCKED),Stephon Castle,45145125,CPT,13800,Final,SAS,36.3,,Starter
+C,Victor Wembanyama (45145088) (LOCKED),Victor Wembanyama,45145088,UTIL,13000,Final,SAS,63,,Starter
+PG/SG,Dylan Harper (45145126) (LOCKED),Dylan Harper,45145126,CPT,12300,Final,SAS,33.6,,
+SF/PF,Jayson Tatum (45145089) (LOCKED),Jayson Tatum,45145089,UTIL,11200,Final,BOS,48.5,,Starter
+PG,De'Aaron Fox (45145127) (LOCKED),De'Aaron Fox,45145127,CPT,11100,Final,SAS,26.6,,Starter
+PG/SG,Derrick White (45145128) (LOCKED),Derrick White,45145128,CPT,10500,Final,BOS,27.3,,Starter
+C,Neemias Queta (45145129) (LOCKED),Neemias Queta,45145129,CPT,9900,Final,BOS,25.7,,Starter
+SF,Devin Vassell (45145130) (LOCKED),Devin Vassell,45145130,CPT,9600,Final,SAS,24.8,,Starter
+PF,Paul George (45145090) (LOCKED),Paul George,45145090,UTIL,9400,Final,BOS,36.7,,Starter
+SG,Stephon Castle (45145091) (LOCKED),Stephon Castle,45145091,UTIL,9200,Final,SAS,36.3,,Starter
+PG,Payton Pritchard (45145131) (LOCKED),Payton Pritchard,45145131,CPT,9000,Final,BOS,24.9,,
+PF,Julian Champagnie (45145132) (LOCKED),Julian Champagnie,45145132,CPT,8400,Final,SAS,22.6,,Starter
+PG/SG,Dylan Harper (45145092) (LOCKED),Dylan Harper,45145092,UTIL,8200,Final,SAS,33.6,,
+SG/SF,Keldon Johnson (45145133) (LOCKED),Keldon Johnson,45145133,CPT,7800,Final,SAS,19.9,,
+PG,De'Aaron Fox (45145093) (LOCKED),De'Aaron Fox,45145093,UTIL,7400,Final,SAS,26.6,,Starter
+PG/SG,Derrick White (45145094) (LOCKED),Derrick White,45145094,UTIL,7000,Final,BOS,27.3,,Starter
+PF,Tobias Harris (45145153) (LOCKED),Tobias Harris,45145153,CPT,6900,Final,SAS,0,,
+C,Neemias Queta (45145095) (LOCKED),Neemias Queta,45145095,UTIL,6600,Final,BOS,25.7,,Starter
+SF,Devin Vassell (45145096) (LOCKED),Devin Vassell,45145096,UTIL,6400,Final,SAS,24.8,,Starter
+PG,Payton Pritchard (45145097) (LOCKED),Payton Pritchard,45145097,UTIL,6000,Final,BOS,24.9,,
+SF/PF,Harrison Barnes (45145134) (LOCKED),Harrison Barnes,45145134,CPT,5700,Final,SAS,8.4,,
+PF,Julian Champagnie (45145098) (LOCKED),Julian Champagnie,45145098,UTIL,5600,Final,SAS,22.6,,Starter
+C,Mitchell Robinson (45145154) (LOCKED),Mitchell Robinson,45145154,CPT,5400,Final,BOS,15.7,,
+SG/SF,Keldon Johnson (45145099) (LOCKED),Keldon Johnson,45145099,UTIL,5200,Final,SAS,19.9,,
+SF/PF,Sam Hauser (45145135) (LOCKED),Sam Hauser,45145135,CPT,5100,Final,BOS,16.1,,
+PF,Tobias Harris (45145119) (LOCKED),Tobias Harris,45145119,UTIL,4600,Final,SAS,0,,
+C,Luke Kornet (45145136) (LOCKED),Luke Kornet,45145136,CPT,4500,Final,SAS,12,,
+C,Luka Garza (45145137) (LOCKED),Luka Garza,45145137,CPT,4200,Final,BOS,12.7,,
+SG/SF,Baylor Scheierman (45145138) (LOCKED),Baylor Scheierman,45145138,CPT,3900,Final,BOS,14.1,,
+SF/PF,Harrison Barnes (45145100) (LOCKED),Harrison Barnes,45145100,UTIL,3800,Final,SAS,8.4,,
+C,Mitchell Robinson (45145120) (LOCKED),Mitchell Robinson,45145120,UTIL,3600,Final,BOS,15.7,,
+SF/PF,Sam Hauser (45145101) (LOCKED),Sam Hauser,45145101,UTIL,3400,Final,BOS,16.1,,
+PF,Carter Bryant (45145139) (LOCKED),Carter Bryant,45145139,CPT,3300,Final,SAS,8.4,,
+C,Luke Kornet (45145102) (LOCKED),Luke Kornet,45145102,UTIL,3000,Final,SAS,12,,
+C,Luka Garza (45145103) (LOCKED),Luka Garza,45145103,UTIL,2800,Final,BOS,12.7,,
+SG,Hugo Gonzalez (45145140) (LOCKED),Hugo Gonzalez,45145140,CPT,2700,Final,BOS,9.7,,Starter
+SG/SF,Baylor Scheierman (45145104) (LOCKED),Baylor Scheierman,45145104,UTIL,2600,Final,BOS,14.1,,
+PG/SG,Jordan McLaughlin (45145141) (LOCKED),Jordan McLaughlin,45145141,CPT,2400,Final,SAS,9.1,,
+PF,Carter Bryant (45145105) (LOCKED),Carter Bryant,45145105,UTIL,2200,Final,SAS,8.4,,
+C,Tarris Reed Jr. (45145142) (LOCKED),Tarris Reed Jr.,45145142,CPT,2100,Final,SAS,7.2,,
+SG,Hugo Gonzalez (45145106) (LOCKED),Hugo Gonzalez,45145106,UTIL,1800,Final,BOS,9.7,,Starter
+SG/SF,Jordan Walsh (45145143) (LOCKED),Jordan Walsh,45145143,CPT,1800,Final,BOS,9.9,,
+PG/SG,Jordan McLaughlin (45145107) (LOCKED),Jordan McLaughlin,45145107,UTIL,1600,Final,SAS,9.1,,
+PG,Mike Conley (45145144) (LOCKED),Mike Conley,45145144,CPT,1500,Final,BOS,12.6,,
+C,Amari Williams (45145145) (LOCKED),Amari Williams,45145145,CPT,1500,Final,BOS,0,,
+C,Chris Cenac Jr. (45145146) (LOCKED),Chris Cenac Jr.,45145146,CPT,1500,Final,BOS,6.8,,
+SG,Ron Harper Jr. (45145147) (LOCKED),Ron Harper Jr.,45145147,CPT,1500,Final,BOS,4.6,,
+PG,Devin Carter (45145148) (LOCKED),Devin Carter,45145148,CPT,1500,Final,BOS,2.5,,
+PG/SG,David Jones-Garcia (45145149) (LOCKED),David Jones-Garcia,45145149,CPT,1500,Final,SAS,1.8,,
+PG,Ja'Kobi Gillespie (45145150) (LOCKED),Ja'Kobi Gillespie,45145150,CPT,1500,Final,SAS,5.2,,
+SF,Dillon Mitchell (45145151) (LOCKED),Dillon Mitchell,45145151,CPT,1500,Final,BOS,0,,
+PF,Maliq Brown (45145152) (LOCKED),Maliq Brown,45145152,CPT,1500,Final,SAS,0.8,,
+C,Jayden Quaintance (45145155) (LOCKED),Jayden Quaintance,45145155,CPT,1500,Final,SAS,0,,
+C,Tarris Reed Jr. (45145108) (LOCKED),Tarris Reed Jr.,45145108,UTIL,1400,Final,SAS,7.2,,
+SG/SF,Jordan Walsh (45145109) (LOCKED),Jordan Walsh,45145109,UTIL,1200,Final,BOS,9.9,,
+PG,Mike Conley (45145110) (LOCKED),Mike Conley,45145110,UTIL,1000,Final,BOS,12.6,,
+C,Amari Williams (45145111) (LOCKED),Amari Williams,45145111,UTIL,1000,Final,BOS,0,,
+C,Chris Cenac Jr. (45145112) (LOCKED),Chris Cenac Jr.,45145112,UTIL,1000,Final,BOS,6.8,,
+SG,Ron Harper Jr. (45145113) (LOCKED),Ron Harper Jr.,45145113,UTIL,1000,Final,BOS,4.6,,
+PG,Devin Carter (45145114) (LOCKED),Devin Carter,45145114,UTIL,1000,Final,BOS,2.5,,
+PG/SG,David Jones-Garcia (45145115) (LOCKED),David Jones-Garcia,45145115,UTIL,1000,Final,SAS,1.8,,
+PG,Ja'Kobi Gillespie (45145116) (LOCKED),Ja'Kobi Gillespie,45145116,UTIL,1000,Final,SAS,5.2,,
+SF,Dillon Mitchell (45145117) (LOCKED),Dillon Mitchell,45145117,UTIL,1000,Final,BOS,0,,
+PF,Maliq Brown (45145118) (LOCKED),Maliq Brown,45145118,UTIL,1000,Final,SAS,0.8,,
+C,Jayden Quaintance (45145121) (LOCKED),Jayden Quaintance,45145121,UTIL,1000,Final,SAS,0,,

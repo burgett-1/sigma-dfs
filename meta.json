@@ -1,0 +1,100 @@
+{
+ "updated_at": "2026-12-05T05:02:00.449342+00:00",
+ "date": "2026-12-04",
+ "slates": [],
+ "message": "No NBA slate open on DraftKings",
+ "dk_groups_seen": [
+  {
+   "DraftGroupId": 157835,
+   "ContestTypeId": 73,
+   "GameTypeId": 73,
+   "GameCount": 2,
+   "DraftGroupTag": "Featured",
+   "ContestStartTimeSuffix": " (NBA Tiers)",
+   "StartDate": "2026-12-06T00:30:00.0000000Z"
+  },
+  {
+   "DraftGroupId": 157836,
+   "ContestTypeId": 188,
+   "GameTypeId": 188,
+   "GameCount": 2,
+   "DraftGroupTag": "Featured",
+   "ContestStartTimeSuffix": null,
+   "StartDate": "2026-12-06T00:30:00.0000000Z"
+  },
+  {
+   "DraftGroupId": 157837,
+   "ContestTypeId": 343,
+   "GameTypeId": 343,
+   "GameCount": 2,
+   "DraftGroupTag": "Featured",
+   "ContestStartTimeSuffix": " (Points)",
+   "StartDate": "2026-12-06T00:30:00.0000000Z"
+  },
+  {
+   "DraftGroupId": 157838,
+   "ContestTypeId": 81,
+   "GameTypeId": 81,
+   "GameCount": 1,
+   "DraftGroupTag": "Featured",
+   "ContestStartTimeSuffix": " (BOS @ DET)",
+   "StartDate": "2026-12-06T00:30:00.0000000Z"
+  },
+  {
+   "DraftGroupId": 157839,
+   "ContestTypeId": 81,
+   "GameTypeId": 81,
+   "GameCount": 1,
+   "DraftGroupTag": "Featured",
+   "ContestStartTimeSuffix": " (MEM @ POR)",
+   "StartDate": "2026-12-06T03:00:00.0000000Z"
+  },
+  {
+   "DraftGroupId": 157840,
+   "ContestTypeId": 193,
+   "GameTypeId": 193,
+   "GameCount": 1,
+   "DraftGroupTag": "Featured",
+   "ContestStartTimeSuffix": " (MEM @ POR)",
+   "StartDate": "2026-12-06T03:00:00.0000000Z"
+  },
+  {
+   "DraftGroupId": 157841,
+   "ContestTypeId": 112,
+   "GameTypeId": 112,
+   "GameCount": 1,
+   "DraftGroupTag": "",
+   "ContestStartTimeSuffix": " (2H MEM @ POR)",
+   "StartDate": "2026-12-06T04:00:00.0000000Z"
+  },
+  {
+   "DraftGroupId": 156305,
+   "ContestTypeId": 70,
+   "GameTypeId": 70,
+   "GameCount": 2,
+   "DraftGroupTag": "Featured",
+   "ContestStartTimeSuffix": null,
+   "StartDate": "2026-12-06T00:30:00.0000000Z"
+  }
+ ],
+ "history_games": 1642,
+ "factors": {
+  "used": true,
+  "backtest": {
+   "test_games": 5928,
+   "mae_baseline": 7.856,
+   "mae_with_factors": 7.854
+  },
+  "note": null
+ },
+ "control": {
+  "auth": "hmac-v1"
+ },
+ "sources": {
+  "DraftKings lobby": {
+   "ok": true,
+   "detail": "",
+   "at": "2026-12-05T05:02:01.157620+00:00"
+  }
+ }
+}

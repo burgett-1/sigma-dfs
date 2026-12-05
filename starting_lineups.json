@@ -1,0 +1,770 @@
+{
+ "date": "2026-12-01",
+ "updated_at": "2026-12-01T13:15:54.080365+00:00",
+ "source": "NBA.com Today's Lineups (confirmed/expected); otherwise Sigma projection",
+ "feed_ok_at": "2026-12-01T13:15:54.080365+00:00",
+ "teams": [
+  {
+   "team": "CLE",
+   "opp": "IND",
+   "home": true,
+   "start_utc": "2026-12-02T00:00:00+00:00",
+   "status": "expected",
+   "starters": [
+    {
+     "name": "Donovan Mitchell",
+     "position": "SG",
+     "proj": 50.4,
+     "unexpected": ""
+    },
+    {
+     "name": "James Harden",
+     "position": "PG",
+     "proj": 44.2,
+     "unexpected": ""
+    },
+    {
+     "name": "Jarrett Allen",
+     "position": "C",
+     "proj": 33.5,
+     "unexpected": ""
+    },
+    {
+     "name": "Peyton Watson",
+     "position": "SF/PF",
+     "proj": 27.1,
+     "unexpected": ""
+    },
+    {
+     "name": "Jaylon Tyson",
+     "position": "SF/PF",
+     "proj": 21.9,
+     "unexpected": ""
+    }
+   ],
+   "out": [
+    "Evan Mobley",
+    "Nae'Qwan Tomlin"
+   ],
+   "questionable": [],
+   "referees": []
+  },
+  {
+   "team": "IND",
+   "opp": "CLE",
+   "home": false,
+   "start_utc": "2026-12-02T00:00:00+00:00",
+   "status": "expected",
+   "starters": [
+    {
+     "name": "Tyrese Haliburton",
+     "position": "PG",
+     "proj": 0.0,
+     "unexpected": ""
+    },
+    {
+     "name": "Pascal Siakam",
+     "position": "PF",
+     "proj": 37.6,
+     "unexpected": ""
+    },
+    {
+     "name": "Andrew Nembhard",
+     "position": "PG/SG",
+     "proj": 31.8,
+     "unexpected": ""
+    },
+    {
+     "name": "Ivica Zubac",
+     "position": "C",
+     "proj": 27.9,
+     "unexpected": ""
+    },
+    {
+     "name": "Aaron Nesmith",
+     "position": "SF",
+     "proj": 19.2,
+     "unexpected": ""
+    }
+   ],
+   "out": [
+    "Tyrese Haliburton",
+    "Ben Sheppard",
+    "Johnny Furphy"
+   ],
+   "questionable": [
+    "T.J. McConnell"
+   ],
+   "referees": [],
+   "benched": [
+    "Kelly Oubre Jr."
+   ]
+  },
+  {
+   "team": "MEM",
+   "opp": "PHI",
+   "home": false,
+   "start_utc": "2026-12-02T00:00:00+00:00",
+   "status": "expected",
+   "starters": [
+    {
+     "name": "Ty Jerome",
+     "position": "PG/SG",
+     "proj": 38.8,
+     "unexpected": ""
+    },
+    {
+     "name": "Cedric Coward",
+     "position": "SG",
+     "proj": 35.0,
+     "unexpected": ""
+    },
+    {
+     "name": "Kris Murray",
+     "position": "PF",
+     "proj": 16.0,
+     "unexpected": ""
+    },
+    {
+     "name": "Jaylen Wells",
+     "position": "SF",
+     "proj": 17.5,
+     "unexpected": ""
+    },
+    {
+     "name": "Lawson Lovering",
+     "position": "C",
+     "proj": 19.4,
+     "unexpected": "starting"
+    }
+   ],
+   "out": [
+    "Cameron Boozer",
+    "Scotty Pippen Jr.",
+    "Zach Edey",
+    "Jerami Grant",
+    "Richie Saunders"
+   ],
+   "questionable": [
+    "Isaiah Stewart"
+   ],
+   "referees": []
+  },
+  {
+   "team": "PHI",
+   "opp": "MEM",
+   "home": true,
+   "start_utc": "2026-12-02T00:00:00+00:00",
+   "status": "expected",
+   "starters": [
+    {
+     "name": "Tyrese Maxey",
+     "position": "PG",
+     "proj": 42.4,
+     "unexpected": ""
+    },
+    {
+     "name": "Joel Embiid",
+     "position": "C",
+     "proj": 50.7,
+     "unexpected": ""
+    },
+    {
+     "name": "LeBron James",
+     "position": "PF",
+     "proj": 44.4,
+     "unexpected": ""
+    },
+    {
+     "name": "VJ Edgecombe",
+     "position": "PG/SG",
+     "proj": 33.5,
+     "unexpected": ""
+    },
+    {
+     "name": "Kentavious Caldwell-Pope",
+     "position": "SG/SF",
+     "proj": 16.5,
+     "unexpected": ""
+    }
+   ],
+   "out": [
+    "Jaylen Brown",
+    "Dean Wade",
+    "Ariel Hukporti"
+   ],
+   "questionable": [],
+   "referees": []
+  },
+  {
+   "team": "ATL",
+   "opp": "MIA",
+   "home": false,
+   "start_utc": "2026-12-02T00:30:00+00:00",
+   "status": "expected",
+   "starters": [
+    {
+     "name": "Jalen Johnson",
+     "position": "PF",
+     "proj": 52.4,
+     "unexpected": ""
+    },
+    {
+     "name": "Dyson Daniels",
+     "position": "SG/SF",
+     "proj": 39.1,
+     "unexpected": ""
+    },
+    {
+     "name": "Nickeil Alexander-Walker",
+     "position": "PG/SG",
+     "proj": 37.5,
+     "unexpected": ""
+    },
+    {
+     "name": "Onyeka Okongwu",
+     "position": "C",
+     "proj": 33.9,
+     "unexpected": ""
+    },
+    {
+     "name": "Kingston Flemings",
+     "position": "PG",
+     "proj": 22.4,
+     "unexpected": ""
+    }
+   ],
+   "out": [
+    "CJ McCollum",
+    "Jock Landale",
+    "Asa Newell",
+    "Mouhamed Gueye",
+    "Henri Veesaar"
+   ],
+   "questionable": [],
+   "referees": []
+  },
+  {
+   "team": "MIA",
+   "opp": "ATL",
+   "home": true,
+   "start_utc": "2026-12-02T00:30:00+00:00",
+   "status": "expected",
+   "starters": [
+    {
+     "name": "Giannis Antetokounmpo",
+     "position": "PF",
+     "proj": 64.9,
+     "unexpected": ""
+    },
+    {
+     "name": "Bam Adebayo",
+     "position": "C",
+     "proj": 48.6,
+     "unexpected": ""
+    },
+    {
+     "name": "Davion Mitchell",
+     "position": "PG",
+     "proj": 32.1,
+     "unexpected": ""
+    },
+    {
+     "name": "Klay Thompson",
+     "position": "SG/SF",
+     "proj": 22.6,
+     "unexpected": ""
+    },
+    {
+     "name": "Pelle Larsson",
+     "position": "SG/SF",
+     "proj": 21.0,
+     "unexpected": ""
+    }
+   ],
+   "out": [],
+   "questionable": [
+    "Giannis Antetokounmpo",
+    "Pelle Larsson"
+   ],
+   "referees": []
+  },
+  {
+   "team": "CHI",
+   "opp": "NYK",
+   "home": true,
+   "start_utc": "2026-12-02T01:00:00+00:00",
+   "status": "expected",
+   "starters": [
+    {
+     "name": "Josh Giddey",
+     "position": "PG",
+     "proj": 42.7,
+     "unexpected": ""
+    },
+    {
+     "name": "Matas Buzelis",
+     "position": "PF",
+     "proj": 28.3,
+     "unexpected": ""
+    },
+    {
+     "name": "Jalen Smith",
+     "position": "PF/C",
+     "proj": 30.3,
+     "unexpected": ""
+    },
+    {
+     "name": "Buddy Hield",
+     "position": "SG",
+     "proj": 27.0,
+     "unexpected": ""
+    },
+    {
+     "name": "Isaac Okoro",
+     "position": "SG/SF",
+     "proj": 13.3,
+     "unexpected": ""
+    }
+   ],
+   "out": [
+    "Norman Powell",
+    "Caleb Wilson"
+   ],
+   "questionable": [
+    "Leonard Miller"
+   ],
+   "referees": []
+  },
+  {
+   "team": "NYK",
+   "opp": "CHI",
+   "home": false,
+   "start_utc": "2026-12-02T01:00:00+00:00",
+   "status": "expected",
+   "starters": [
+    {
+     "name": "Karl-Anthony Towns",
+     "position": "PF/C",
+     "proj": 51.6,
+     "unexpected": ""
+    },
+    {
+     "name": "Jalen Brunson",
+     "position": "PG",
+     "proj": 44.1,
+     "unexpected": ""
+    },
+    {
+     "name": "Josh Hart",
+     "position": "SG/SF",
+     "proj": 29.2,
+     "unexpected": ""
+    },
+    {
+     "name": "OG Anunoby",
+     "position": "PF",
+     "proj": 30.4,
+     "unexpected": ""
+    },
+    {
+     "name": "Mikal Bridges",
+     "position": "SF",
+     "proj": 19.1,
+     "unexpected": ""
+    }
+   ],
+   "out": [
+    "Andre Drummond"
+   ],
+   "questionable": [
+    "Josh Hart",
+    "Jordan Clarkson"
+   ],
+   "referees": []
+  },
+  {
+   "team": "HOU",
+   "opp": "TOR",
+   "home": true,
+   "start_utc": "2026-12-02T01:30:00+00:00",
+   "status": "expected",
+   "starters": [
+    {
+     "name": "Alperen Sengun",
+     "position": "PF/C",
+     "proj": 52.1,
+     "unexpected": ""
+    },
+    {
+     "name": "Kevin Durant",
+     "position": "SF",
+     "proj": 39.2,
+     "unexpected": ""
+    },
+    {
+     "name": "Amen Thompson",
+     "position": "PG/SG",
+     "proj": 39.2,
+     "unexpected": ""
+    },
+    {
+     "name": "Jabari Smith Jr.",
+     "position": "SF/PF",
+     "proj": 29.9,
+     "unexpected": ""
+    },
+    {
+     "name": "Fred VanVleet",
+     "position": "PG",
+     "proj": 28.4,
+     "unexpected": ""
+    }
+   ],
+   "out": [],
+   "questionable": [
+    "Isaiah Crawford"
+   ],
+   "referees": []
+  },
+  {
+   "team": "TOR",
+   "opp": "HOU",
+   "home": false,
+   "start_utc": "2026-12-02T01:30:00+00:00",
+   "status": "expected",
+   "starters": [
+    {
+     "name": "Scottie Barnes",
+     "position": "PG/SF",
+     "proj": 48.4,
+     "unexpected": ""
+    },
+    {
+     "name": "Immanuel Quickley",
+     "position": "PG",
+     "proj": 35.7,
+     "unexpected": ""
+    },
+    {
+     "name": "Jakob Poeltl",
+     "position": "C",
+     "proj": 25.9,
+     "unexpected": ""
+    },
+    {
+     "name": "Ja'Kobe Walter",
+     "position": "SG/SF",
+     "proj": 19.2,
+     "unexpected": ""
+    },
+    {
+     "name": "Allen Graves",
+     "position": "SF/PF",
+     "proj": 19.2,
+     "unexpected": ""
+    }
+   ],
+   "out": [
+    "RJ Barrett",
+    "Kawhi Leonard"
+   ],
+   "questionable": [
+    "Allen Graves"
+   ],
+   "referees": [],
+   "benched": [
+    "Collin Murray-Boyles"
+   ]
+  },
+  {
+   "team": "LAC",
+   "opp": "PHX",
+   "home": false,
+   "start_utc": "2026-12-02T02:00:00+00:00",
+   "status": "expected",
+   "starters": [
+    {
+     "name": "Darius Garland",
+     "position": "PG",
+     "proj": 32.7,
+     "unexpected": ""
+    },
+    {
+     "name": "Brandon Ingram",
+     "position": "SG",
+     "proj": 27.8,
+     "unexpected": ""
+    },
+    {
+     "name": "Rui Hachimura",
+     "position": "PF",
+     "proj": 23.1,
+     "unexpected": ""
+    },
+    {
+     "name": "Brook Lopez",
+     "position": "C",
+     "proj": 24.7,
+     "unexpected": ""
+    },
+    {
+     "name": "Derrick Jones Jr.",
+     "position": "SF",
+     "proj": 14.6,
+     "unexpected": ""
+    }
+   ],
+   "out": [
+    "Bradley Beal",
+    "Jordan Miller"
+   ],
+   "questionable": [
+    "Yanic Konan Niederhauser"
+   ],
+   "referees": []
+  },
+  {
+   "team": "PHX",
+   "opp": "LAC",
+   "home": true,
+   "start_utc": "2026-12-02T02:00:00+00:00",
+   "status": "expected",
+   "starters": [
+    {
+     "name": "Devin Booker",
+     "position": "PG/SG",
+     "proj": 43.9,
+     "unexpected": ""
+    },
+    {
+     "name": "Miles Bridges",
+     "position": "PF",
+     "proj": 28.5,
+     "unexpected": ""
+    },
+    {
+     "name": "Jalen Green",
+     "position": "SG/SF",
+     "proj": 29.3,
+     "unexpected": ""
+    },
+    {
+     "name": "Dillon Brooks",
+     "position": "SF/PF",
+     "proj": 25.2,
+     "unexpected": ""
+    },
+    {
+     "name": "Oso Ighodaro",
+     "position": "C",
+     "proj": 20.9,
+     "unexpected": ""
+    }
+   ],
+   "out": [
+    "Mark Williams"
+   ],
+   "questionable": [],
+   "referees": []
+  },
+  {
+   "team": "GSW",
+   "opp": "UTA",
+   "home": true,
+   "start_utc": "2026-12-02T03:00:00+00:00",
+   "status": "expected",
+   "starters": [
+    {
+     "name": "Yaxel Lendeborg",
+     "position": "SF/PF",
+     "proj": 34.0,
+     "unexpected": ""
+    },
+    {
+     "name": "Brandin Podziemski",
+     "position": "PG/SG",
+     "proj": 30.6,
+     "unexpected": ""
+    },
+    {
+     "name": "De'Anthony Melton",
+     "position": "PG/SG",
+     "proj": 26.2,
+     "unexpected": ""
+    },
+    {
+     "name": "Charles Bassey",
+     "position": "C",
+     "proj": 29.6,
+     "unexpected": ""
+    },
+    {
+     "name": "Draymond Green",
+     "position": "PF/C",
+     "proj": 19.2,
+     "unexpected": ""
+    }
+   ],
+   "out": [
+    "Stephen Curry",
+    "Jimmy Butler",
+    "Kristaps Porzingis",
+    "Moses Moody"
+   ],
+   "questionable": [
+    "Brandin Podziemski",
+    "De'Anthony Melton",
+    "Gui Santos"
+   ],
+   "referees": []
+  },
+  {
+   "team": "UTA",
+   "opp": "GSW",
+   "home": false,
+   "start_utc": "2026-12-02T03:00:00+00:00",
+   "status": "expected",
+   "starters": [
+    {
+     "name": "Keyonte George",
+     "position": "PG",
+     "proj": 39.6,
+     "unexpected": ""
+    },
+    {
+     "name": "Darryn Peterson",
+     "position": "PG/SG",
+     "proj": 31.2,
+     "unexpected": ""
+    },
+    {
+     "name": "Ace Bailey",
+     "position": "PF",
+     "proj": 26.5,
+     "unexpected": ""
+    },
+    {
+     "name": "Jusuf Nurkic",
+     "position": "C",
+     "proj": 40.3,
+     "unexpected": ""
+    },
+    {
+     "name": "Josh Green",
+     "position": "SF",
+     "proj": 9.3,
+     "unexpected": ""
+    }
+   ],
+   "out": [
+    "Lauri Markkanen",
+    "Jaren Jackson Jr.",
+    "Svi Mykhailiuk"
+   ],
+   "questionable": [],
+   "referees": [],
+   "benched": [
+    "Jaxson Hayes"
+   ]
+  },
+  {
+   "team": "MIN",
+   "opp": "POR",
+   "home": false,
+   "start_utc": "2026-12-02T04:00:00+00:00",
+   "status": "expected",
+   "starters": [
+    {
+     "name": "Jaden McDaniels",
+     "position": "SF/PF",
+     "proj": 33.7,
+     "unexpected": ""
+    },
+    {
+     "name": "Ayo Dosunmu",
+     "position": "PG/SG",
+     "proj": 39.9,
+     "unexpected": ""
+    },
+    {
+     "name": "Jonathan Kuminga",
+     "position": "SF/PF",
+     "proj": 28.3,
+     "unexpected": ""
+    },
+    {
+     "name": "Rudy Gobert",
+     "position": "C",
+     "proj": 34.1,
+     "unexpected": ""
+    },
+    {
+     "name": "Terrence Shannon Jr.",
+     "position": "SG/SF",
+     "proj": 26.7,
+     "unexpected": "starting"
+    }
+   ],
+   "out": [
+    "Anthony Edwards",
+    "LaMelo Ball",
+    "Jaylen Clark",
+    "Donte DiVincenzo"
+   ],
+   "questionable": [],
+   "referees": []
+  },
+  {
+   "team": "POR",
+   "opp": "MIN",
+   "home": true,
+   "start_utc": "2026-12-02T04:00:00+00:00",
+   "status": "expected",
+   "starters": [
+    {
+     "name": "Deni Avdija",
+     "position": "SF/PF",
+     "proj": 49.4,
+     "unexpected": ""
+    },
+    {
+     "name": "Donovan Clingan",
+     "position": "C",
+     "proj": 41.2,
+     "unexpected": ""
+    },
+    {
+     "name": "Ja Morant",
+     "position": "PG",
+     "proj": 40.3,
+     "unexpected": ""
+    },
+    {
+     "name": "Toumani Camara",
+     "position": "SF",
+     "proj": 20.6,
+     "unexpected": ""
+    },
+    {
+     "name": "Sidy Cissoko",
+     "position": "SG",
+     "proj": 16.6,
+     "unexpected": ""
+    }
+   ],
+   "out": [
+    "Damian Lillard",
+    "Yang Hansen",
+    "Vit Krejci",
+    "Chris Youngblood",
+    "Shaedon Sharpe"
+   ],
+   "questionable": [
+    "Deni Avdija",
+    "Robert Williams"
+   ],
+   "referees": []
+  }
+ ]
+}

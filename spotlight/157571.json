@@ -1,0 +1,138 @@
+{
+ "slate_id": 157571,
+ "updated_at": "2026-12-01T13:15:54.080365+00:00",
+ "kind": "showdown",
+ "games": 1,
+ "cards": [
+  {
+   "type": "winning_profile",
+   "player": "Koa Peat",
+   "team": "PHX",
+   "salary": 1000,
+   "proj": 0.1,
+   "own": 0.4,
+   "headline": "Koa Peat fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 26\u201340 in projected value appeared in 15% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 15.07,
+    "own": 0.4
+   },
+   "strength": 1.839,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Duop Reath",
+   "team": "PHX",
+   "salary": 1000,
+   "proj": 0.1,
+   "own": 0.4,
+   "headline": "Duop Reath fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 26\u201340 in projected value appeared in 15% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 15.07,
+    "own": 0.4
+   },
+   "strength": 1.838,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Nick Martinelli",
+   "team": "LAC",
+   "salary": 1000,
+   "proj": 0.1,
+   "own": 0.4,
+   "headline": "Nick Martinelli fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 26\u201340 in projected value appeared in 15% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 15.07,
+    "own": 0.4
+   },
+   "strength": 1.838,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Jamaree Bouyea",
+   "team": "PHX",
+   "salary": 1000,
+   "proj": 0.1,
+   "own": 0.4,
+   "headline": "Jamaree Bouyea fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 16\u201325 in projected value appeared in 13% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 12.73,
+    "own": 0.4
+   },
+   "strength": 1.545,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Gradey Dick",
+   "team": "LAC",
+   "salary": 1000,
+   "proj": 0.4,
+   "own": 0.4,
+   "headline": "Gradey Dick fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 16\u201325 in projected value appeared in 13% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 12.73,
+    "own": 0.4
+   },
+   "strength": 1.537,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Baba Miller",
+   "team": "LAC",
+   "salary": 1400,
+   "proj": 0.8,
+   "own": 0.5,
+   "headline": "Baba Miller fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 16\u201325 in projected value appeared in 13% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 12.73,
+    "own": 0.5
+   },
+   "strength": 1.528,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Kobe Sanders",
+   "team": "LAC",
+   "salary": 2000,
+   "proj": 3.1,
+   "own": 1.3,
+   "headline": "Kobe Sanders fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 16\u201325 in projected value appeared in 13% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 12.73,
+    "own": 1.3
+   },
+   "strength": 1.423,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Pat Spencer",
+   "team": "PHX",
+   "salary": 1000,
+   "proj": 2.0,
+   "own": 2.0,
+   "headline": "Pat Spencer fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 16\u201325 in projected value appeared in 13% of the winning lineups. His projected ownership: 2%.",
+   "evidence": {
+    "suggested_exposure": 12.73,
+    "own": 2.0
+   },
+   "strength": 1.345,
+   "strong": false
+  }
+ ],
+ "size_bucket": "small",
+ "history_slates": 6
+}

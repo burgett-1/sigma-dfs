@@ -1,0 +1,309 @@
+{
+ "date": "2026-12-01",
+ "teams": {
+  "CLE": {
+   "status": "expected",
+   "starters": [
+    "Donovan Mitchell",
+    "Jaylon Tyson",
+    "James Harden",
+    "Peyton Watson",
+    "Jarrett Allen"
+   ],
+   "positions": [
+    "SG",
+    "SF",
+    "PG",
+    "PF",
+    "C"
+   ],
+   "game_id": "0022600319",
+   "source": "NBA.com"
+  },
+  "IND": {
+   "status": "expected",
+   "starters": [
+    "Andrew Nembhard",
+    "Aaron Nesmith",
+    "Tyrese Haliburton",
+    "Pascal Siakam",
+    "Ivica Zubac"
+   ],
+   "positions": [
+    "SG",
+    "SF",
+    "PG",
+    "PF",
+    "C"
+   ],
+   "game_id": "0022600319",
+   "source": "NBA.com"
+  },
+  "PHI": {
+   "status": "expected",
+   "starters": [
+    "VJ Edgecombe",
+    "Kentavious Caldwell-Pope",
+    "Tyrese Maxey",
+    "LeBron James",
+    "Joel Embiid"
+   ],
+   "positions": [
+    "SG",
+    "SF",
+    "PG",
+    "PF",
+    "C"
+   ],
+   "game_id": "0022600320",
+   "source": "NBA.com"
+  },
+  "MEM": {
+   "status": "expected",
+   "starters": [
+    "Cedric Coward",
+    "Jaylen Wells",
+    "Ty Jerome",
+    "Kris Murray",
+    "Lawson Lovering"
+   ],
+   "positions": [
+    "SG",
+    "SF",
+    "PG",
+    "PF",
+    "C"
+   ],
+   "game_id": "0022600320",
+   "source": "NBA.com"
+  },
+  "MIA": {
+   "status": "expected",
+   "starters": [
+    "Klay Thompson",
+    "Pelle Larsson",
+    "Davion Mitchell",
+    "Giannis Antetokounmpo",
+    "Bam Adebayo"
+   ],
+   "positions": [
+    "SG",
+    "SF",
+    "PG",
+    "PF",
+    "C"
+   ],
+   "game_id": "0022600321",
+   "source": "NBA.com"
+  },
+  "ATL": {
+   "status": "expected",
+   "starters": [
+    "Nickeil Alexander-Walker",
+    "Dyson Daniels",
+    "Kingston Flemings",
+    "Jalen Johnson",
+    "Onyeka Okongwu"
+   ],
+   "positions": [
+    "SG",
+    "SF",
+    "PG",
+    "PF",
+    "C"
+   ],
+   "game_id": "0022600321",
+   "source": "NBA.com"
+  },
+  "CHI": {
+   "status": "expected",
+   "starters": [
+    "Buddy Hield",
+    "Isaac Okoro",
+    "Josh Giddey",
+    "Matas Buzelis",
+    "Jalen Smith"
+   ],
+   "positions": [
+    "SG",
+    "SF",
+    "PG",
+    "PF",
+    "C"
+   ],
+   "game_id": "0022600322",
+   "source": "NBA.com"
+  },
+  "NYK": {
+   "status": "expected",
+   "starters": [
+    "Josh Hart",
+    "Mikal Bridges",
+    "Jalen Brunson",
+    "OG Anunoby",
+    "Karl-Anthony Towns"
+   ],
+   "positions": [
+    "SG",
+    "SF",
+    "PG",
+    "PF",
+    "C"
+   ],
+   "game_id": "0022600322",
+   "source": "NBA.com"
+  },
+  "HOU": {
+   "status": "expected",
+   "starters": [
+    "Amen Thompson",
+    "Kevin Durant",
+    "Fred VanVleet",
+    "Jabari Smith Jr.",
+    "Alperen Sengun"
+   ],
+   "positions": [
+    "SG",
+    "SF",
+    "PG",
+    "PF",
+    "C"
+   ],
+   "game_id": "0022600323",
+   "source": "NBA.com"
+  },
+  "TOR": {
+   "status": "expected",
+   "starters": [
+    "Ja'Kobe Walter",
+    "Allen Graves",
+    "Immanuel Quickley",
+    "Scottie Barnes",
+    "Jakob Poeltl"
+   ],
+   "positions": [
+    "SG",
+    "SF",
+    "PG",
+    "PF",
+    "C"
+   ],
+   "game_id": "0022600323",
+   "source": "NBA.com"
+  },
+  "PHX": {
+   "status": "expected",
+   "starters": [
+    "Jalen Green",
+    "Dillon Brooks",
+    "Devin Booker",
+    "Miles Bridges",
+    "Oso Ighodaro"
+   ],
+   "positions": [
+    "SG",
+    "SF",
+    "PG",
+    "PF",
+    "C"
+   ],
+   "game_id": "0022600324",
+   "source": "NBA.com"
+  },
+  "LAC": {
+   "status": "expected",
+   "starters": [
+    "Brandon Ingram",
+    "Derrick Jones Jr.",
+    "Darius Garland",
+    "Rui Hachimura",
+    "Brook Lopez"
+   ],
+   "positions": [
+    "SG",
+    "SF",
+    "PG",
+    "PF",
+    "C"
+   ],
+   "game_id": "0022600324",
+   "source": "NBA.com"
+  },
+  "GSW": {
+   "status": "expected",
+   "starters": [
+    "Brandin Podziemski",
+    "Yaxel Lendeborg",
+    "De'Anthony Melton",
+    "Draymond Green",
+    "Charles Bassey"
+   ],
+   "positions": [
+    "SG",
+    "SF",
+    "PG",
+    "PF",
+    "C"
+   ],
+   "game_id": "0022600326",
+   "source": "NBA.com"
+  },
+  "UTA": {
+   "status": "expected",
+   "starters": [
+    "Darryn Peterson",
+    "Josh Green",
+    "Keyonte George",
+    "Ace Bailey",
+    "Jusuf Nurki\u0107"
+   ],
+   "positions": [
+    "SG",
+    "SF",
+    "PG",
+    "PF",
+    "C"
+   ],
+   "game_id": "0022600326",
+   "source": "NBA.com"
+  },
+  "POR": {
+   "status": "expected",
+   "starters": [
+    "Sidy Cissoko",
+    "Toumani Camara",
+    "Ja Morant",
+    "Deni Avdija",
+    "Donovan Clingan"
+   ],
+   "positions": [
+    "SG",
+    "SF",
+    "PG",
+    "PF",
+    "C"
+   ],
+   "game_id": "0022600325",
+   "source": "NBA.com"
+  },
+  "MIN": {
+   "status": "expected",
+   "starters": [
+    "Ayo Dosunmu",
+    "Jonathan Kuminga",
+    "Terrence Shannon Jr",
+    "Jaden McDaniels",
+    "Rudy Gobert"
+   ],
+   "positions": [
+    "SG",
+    "SF",
+    "PG",
+    "PF",
+    "C"
+   ],
+   "game_id": "0022600325",
+   "source": "NBA.com"
+  }
+ }
+}
