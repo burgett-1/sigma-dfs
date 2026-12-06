@@ -1,0 +1,2682 @@
+{
+ "backfilled": 2025,
+ "backfill_v": 2,
+ "dk_groups": {
+  "2026-12-05": []
+ },
+ "live": {},
+ "live_day": "2026-12-05",
+ "published_at": "2026-12-06T04:25:22.708470+00:00",
+ "history_at": "2026-12-06T04:25:22.708470+00:00",
+ "injury_sources": {
+  "nba_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_08_15AM.pdf",
+  "nba_rows": [
+   {
+    "name": "Johnny 07:00(ET) IND@CLE IndianaPacers Furphy",
+    "team": "",
+    "status": "OUT",
+    "reason": "Surgery",
+    "matchup": "",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "Tyrese Haliburton",
+    "team": "",
+    "status": "PROBABLE",
+    "reason": "Injury/Illness-LeftHamstringStrain Injury/Illness-LeftHamstringInjury",
+    "matchup": "",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "T.J. McConnell",
+    "team": "",
+    "status": "QUESTIONABLE",
+    "reason": "Management",
+    "matchup": "",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "Ben Sheppard",
+    "team": "",
+    "status": "OUT",
+    "reason": "Injury/Illness-RightMeniscusTear",
+    "matchup": "",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "Zack ClevelandCavaliers Austin",
+    "team": "",
+    "status": "OUT",
+    "reason": "GLeague-Two-Way",
+    "matchup": "",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "Evan Mobley",
+    "team": "",
+    "status": "OUT",
+    "reason": "Injury/Illness-LeftGreatToeSprain",
+    "matchup": "",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "Norchad Omier",
+    "team": "",
+    "status": "OUT",
+    "reason": "GLeague-Two-Way Injury/Illness-LowBackStress",
+    "matchup": "",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "Nae'Qwan Tomlin",
+    "team": "",
+    "status": "OUT",
+    "reason": "Reaction",
+    "matchup": "",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "Ernest UdehJr.",
+    "team": "",
+    "status": "OUT",
+    "reason": "GLeague-Two-Way Injury/Illness-RightMedialAnkle",
+    "matchup": "",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "Cameron MemphisGrizzlies Boozer",
+    "team": "",
+    "status": "OUT",
+    "reason": "Sprain Injury/Illness-LeftAnkleInjury",
+    "matchup": "MEM@PHI",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "Zach Edey",
+    "team": "",
+    "status": "OUT",
+    "reason": "Management",
+    "matchup": "MEM@PHI",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "Jerami Grant",
+    "team": "",
+    "status": "OUT",
+    "reason": "Injury/Illness-LeftCalfStrain Injury/Illness-Left5thMetatarsal",
+    "matchup": "MEM@PHI",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "GG Jackson",
+    "team": "",
+    "status": "OUT",
+    "reason": "Fracture",
+    "matchup": "MEM@PHI",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "Karim Lopez",
+    "team": "",
+    "status": "OUT",
+    "reason": "GLeague-OnAssignment Page1of7 Injury/Illness-LumbarDisc",
+    "matchup": "MEM@PHI",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "Scotty PippenJr.",
+    "team": "",
+    "status": "OUT",
+    "reason": "Herniation",
+    "matchup": "MEM@PHI",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "Richie Saunders",
+    "team": "",
+    "status": "OUT",
+    "reason": "Injury/Illness-RightKneeSurgery Injury/Illness-RightHip",
+    "matchup": "MEM@PHI",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "Isaiah Stewart",
+    "team": "",
+    "status": "QUESTIONABLE",
+    "reason": "Impingement Injury/Illness-LowBackInjury",
+    "matchup": "MEM@PHI",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "Dominick Philadelphia76ers Barlow",
+    "team": "",
+    "status": "PROBABLE",
+    "reason": "Management Injury/Illness-LeftHamstringInjury",
+    "matchup": "MEM@PHI",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "Jaylen Brown",
+    "team": "",
+    "status": "OUT",
+    "reason": "Management",
+    "matchup": "MEM@PHI",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "Justin Edwards",
+    "team": "",
+    "status": "OUT",
+    "reason": "GLeague-OnAssignment Injury/Illness-RightAchillesTendon",
+    "matchup": "MEM@PHI",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "Ariel Hukporti",
+    "team": "",
+    "status": "OUT",
+    "reason": "Rupture/Tear Injury/Illness-LeftHamstringInjury",
+    "matchup": "MEM@PHI",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "Dean Wade",
+    "team": "",
+    "status": "OUT",
+    "reason": "Management",
+    "matchup": "MEM@PHI",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "Rafael 07:30(ET) ATL@MIA AtlantaHawks Castro",
+    "team": "",
+    "status": "DOUBTFUL",
+    "reason": "GLeague-Two-Way",
+    "matchup": "MEM@PHI",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "Mouhamed Gueye",
+    "team": "",
+    "status": "OUT",
+    "reason": "Injury/Illness-LeftFootFracture",
+    "matchup": "MEM@PHI",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "Jock Landale",
+    "team": "",
+    "status": "OUT",
+    "reason": "Injury/Illness-RightGreatToeSprain",
+    "matchup": "MEM@PHI",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "CJ McCollum",
+    "team": "",
+    "status": "OUT",
+    "reason": "Injury/Illness-LeftCalfStrain",
+    "matchup": "MEM@PHI",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "Asa Newell",
+    "team": "",
+    "status": "OUT",
+    "reason": "Injury/Illness-LeftGreatToeSurgery Injury/Illness-RightACLRepair/",
+    "matchup": "MEM@PHI",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "Henri Veesaar",
+    "team": "",
+    "status": "OUT",
+    "reason": "Surgery",
+    "matchup": "MEM@PHI",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "Jalen Wilson",
+    "team": "",
+    "status": "DOUBTFUL",
+    "reason": "GLeague-Two-Way Page2of7 Injury/Illness-LeftPosteriorTibialis",
+    "matchup": "MEM@PHI",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "Giannis MiamiHeat Antetokounmpo",
+    "team": "",
+    "status": "QUESTIONABLE",
+    "reason": "Tightness",
+    "matchup": "MEM@PHI",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "Tre Donaldson",
+    "team": "",
+    "status": "OUT",
+    "reason": "GLeague-Two-Way Injury/Illness-BilateralFoot",
+    "matchup": "MEM@PHI",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "Simone Fontecchio",
+    "team": "",
+    "status": "AVAILABLE",
+    "reason": "Inflammation/Soreness",
+    "matchup": "MEM@PHI",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "Vladislav Goldin",
+    "team": "",
+    "status": "OUT",
+    "reason": "GLeague-Two-Way",
+    "matchup": "MEM@PHI",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "Pelle Larsson",
+    "team": "",
+    "status": "QUESTIONABLE",
+    "reason": "Injury/Illness-LeftHipInflammation Injury/Illness-RightAnkle",
+    "matchup": "MEM@PHI",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "Andrew Wiggins",
+    "team": "",
+    "status": "AVAILABLE",
+    "reason": "Impingement",
+    "matchup": "MEM@PHI",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "Jordan 08:00(ET) NYK@CHI NewYorkKnicks Clarkson",
+    "team": "",
+    "status": "QUESTIONABLE",
+    "reason": "Injury/Illness-RightPlantarFasciitis",
+    "matchup": "MEM@PHI",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "Andre Drummond",
+    "team": "",
+    "status": "OUT",
+    "reason": "Injury/Illness-Concussion",
+    "matchup": "MEM@PHI",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "Josh Hart",
+    "team": "",
+    "status": "QUESTIONABLE",
+    "reason": "Injury/Illness-LeftCalfTightness",
+    "matchup": "MEM@PHI",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "Tobe ChicagoBulls Awaka",
+    "team": "",
+    "status": "OUT",
+    "reason": "GLeague-Two-Way",
+    "matchup": "MEM@PHI",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "Josh Giddey",
+    "team": "",
+    "status": "PROBABLE",
+    "reason": "Injury/Illness-RightAnkleSoreness Injury/Illness-RightHamstring",
+    "matchup": "MEM@PHI",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "Leonard Miller",
+    "team": "",
+    "status": "QUESTIONABLE",
+    "reason": "Tightness/Soreness",
+    "matchup": "MEM@PHI",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "Norman Powell",
+    "team": "",
+    "status": "OUT",
+    "reason": "Injury/Illness-RightHamstringStrain",
+    "matchup": "MEM@PHI",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "Jaylin Sellers",
+    "team": "",
+    "status": "OUT",
+    "reason": "GLeague-Two-Way Injury/Illness-RightMetacarpal",
+    "matchup": "MEM@PHI",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "Caleb Wilson",
+    "team": "",
+    "status": "OUT",
+    "reason": "Fracture",
+    "matchup": "MEM@PHI",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "RJ 08:30(ET) TOR@HOU TorontoRaptors Barrett",
+    "team": "",
+    "status": "OUT",
+    "reason": "Injury/Illness-RightHamstringStrain Page3of7",
+    "matchup": "MEM@PHI",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "Allen Graves",
+    "team": "",
+    "status": "QUESTIONABLE",
+    "reason": "Injury/Illness-LeftHipPointer Injury/Illness-LeftKneeInjury",
+    "matchup": "MEM@PHI",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "Kawhi Leonard",
+    "team": "",
+    "status": "OUT",
+    "reason": "Management HoustonRockets NOTYETSUBMITTED Injury/Illness-RightKneeInjury",
+    "matchup": "MEM@PHI",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "Bradley 09:00(ET) LAC@PHX LAClippers Beal",
+    "team": "",
+    "status": "OUT",
+    "reason": "Management",
+    "matchup": "MEM@PHI",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "Cam Christie",
+    "team": "",
+    "status": "OUT",
+    "reason": "GLeague-Two-Way",
+    "matchup": "MEM@PHI",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "Nick Martinelli",
+    "team": "",
+    "status": "OUT",
+    "reason": "GLeague-Two-Way Injury/Illness-LeftRotatorCuff",
+    "matchup": "MEM@PHI",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "Jordan Miller",
+    "team": "",
+    "status": "OUT",
+    "reason": "Surgery",
+    "matchup": "MEM@PHI",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "YanicKonan Niederhauser",
+    "team": "",
+    "status": "QUESTIONABLE",
+    "reason": "Injury/Illness-RightToeSoreness",
+    "matchup": "MEM@PHI",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "Mark PhoenixSuns Williams",
+    "team": "",
+    "status": "OUT",
+    "reason": "Injury/Illness-LeftShoulderSurgery",
+    "matchup": "MEM@PHI",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "Jonas 10:00(ET) UTA@GSW UtahJazz Aidoo",
+    "team": "",
+    "status": "OUT",
+    "reason": "GLeague-Two-Way",
+    "matchup": "MEM@PHI",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "Kobe Bufkin",
+    "team": "",
+    "status": "OUT",
+    "reason": "GLeague-Two-Way",
+    "matchup": "MEM@PHI",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "Harrison Ingram",
+    "team": "",
+    "status": "OUT",
+    "reason": "GLeague-Two-Way",
+    "matchup": "MEM@PHI",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "Jaren JacksonJr.",
+    "team": "",
+    "status": "OUT",
+    "reason": "Injury/Illness-RightMCLTear",
+    "matchup": "MEM@PHI",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "Lauri Markkanen",
+    "team": "",
+    "status": "OUT",
+    "reason": "Injury/Illness-RightHandFracture",
+    "matchup": "MEM@PHI",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "Svi Mykhailiuk",
+    "team": "",
+    "status": "OUT",
+    "reason": "Injury/Illness-LeftCalfStrain Injury/Illness-RightACLRepair/",
+    "matchup": "MEM@PHI",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "Jimmy GoldenStateWarriors ButlerIII",
+    "team": "",
+    "status": "OUT",
+    "reason": "Surgery",
+    "matchup": "MEM@PHI",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "Stephen Curry",
+    "team": "",
+    "status": "OUT",
+    "reason": "Injury/Illness-RightObliqueTear Page4of7",
+    "matchup": "MEM@PHI",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "De'Anthony Melton",
+    "team": "",
+    "status": "QUESTIONABLE",
+    "reason": "Injury/Illness-RightAnkleSoreness Injury/Illness-LeftPatellarTendon",
+    "matchup": "MEM@PHI",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "Moses Moody",
+    "team": "",
+    "status": "OUT",
+    "reason": "Repair/Surgery Injury/Illness-LeftKneeContusion/",
+    "matchup": "MEM@PHI",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "Brandin Podziemski",
+    "team": "",
+    "status": "QUESTIONABLE",
+    "reason": "BoneBruise",
+    "matchup": "MEM@PHI",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "Kristaps Porzingis",
+    "team": "",
+    "status": "OUT",
+    "reason": "NotWithTeam",
+    "matchup": "MEM@PHI",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "Gui Santos",
+    "team": "",
+    "status": "QUESTIONABLE",
+    "reason": "Injury/Illness-LeftKneeSoreness",
+    "matchup": "MEM@PHI",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "LaMelo 11:00(ET) MIN@POR MinnesotaTimberwolves Ball",
+    "team": "",
+    "status": "OUT",
+    "reason": "Injury/Illness-LeftAnkleSprain",
+    "matchup": "MEM@PHI",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "Joan Beringer",
+    "team": "",
+    "status": "AVAILABLE",
+    "reason": "Injury/Illness-FaceMask",
+    "matchup": "MEM@PHI",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "Jaylen Clark",
+    "team": "",
+    "status": "OUT",
+    "reason": "Injury/Illness-RightHamstringStrain Injury/Illness-RightAchillesTendon",
+    "matchup": "MEM@PHI",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "Donte DiVincenzo",
+    "team": "",
+    "status": "OUT",
+    "reason": "Repair/Surgery Injury/Illness-RightKnee",
+    "matchup": "MEM@PHI",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "Anthony Edwards",
+    "team": "",
+    "status": "OUT",
+    "reason": "Arthroscopy Injury/Illness-RightQuadriceps",
+    "matchup": "MEM@PHI",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "Deni PortlandTrailBlazers Avdija",
+    "team": "",
+    "status": "QUESTIONABLE",
+    "reason": "Contusion",
+    "matchup": "MEM@PHI",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "Vit Krejci",
+    "team": "",
+    "status": "OUT",
+    "reason": "Injury/Illness-LeftAnkleFracture Injury/Illness-RightCalfTightness/",
+    "matchup": "MEM@PHI",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "Damian Lillard",
+    "team": "",
+    "status": "OUT",
+    "reason": "Soreness Injury/Illness-RightMeniscus",
+    "matchup": "MEM@PHI",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "Shaedon Sharpe",
+    "team": "",
+    "status": "OUT",
+    "reason": "Surgery",
+    "matchup": "MEM@PHI",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "Robert WilliamsIII",
+    "team": "",
+    "status": "QUESTIONABLE",
+    "reason": "Injury/Illness-GastrointestinalIllness Page5of7",
+    "matchup": "MEM@PHI",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "Hansen Yang",
+    "team": "",
+    "status": "OUT",
+    "reason": "Injury/Illness-LeftAnkleSprain Injury/Illness-RightHeelContusion/",
+    "matchup": "MEM@PHI",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   },
+   {
+    "name": "Chris Youngblood",
+    "team": "",
+    "status": "QUESTIONABLE",
+    "reason": "BoneBruise 07:00(ET) DEN@PHI DenverNuggets NOTYETSUBMITTED Philadelphia76ers NOTYETSUBMITTED MemphisGrizzlies NOTYETSUBMITTED DetroitPistons NOTYETSUBMITTED 07:30(ET) CHA@BOS CharlotteHornets NOTYETSUBMITTED BostonCeltics NOTYETSUBMITTED 08:00(ET) BKN@OKC BrooklynNets NOTYETSUBMITTED OklahomaCityThunder NOTYETSUBMITTED IndianaPacers NOTYETSUBMITTED AtlantaHawks NOTYETSUBMITTED LosAngelesLakers NOTYETSUBMITTED NewOrleansPelicans NOTYETSUBMITTED NewYorkKnicks NOTYETSUBMITTED MilwaukeeBucks NOTYETSUBMITTED OrlandoMagic NOTYETSUBMITTED DallasMavericks NOTYETSUBMITTED Page6of7 TorontoRaptors NOTYETSUBMITTED SanAntonioSpurs NOTYETSUBMITTED 09:00(ET) SAC@PHX SacramentoKings NOTYETSUBMITTED PhoenixSuns NOTYETSUBMITTED 10:30(ET) MIN@LAC MinnesotaTimberwolves NOTYETSUBMITTED LAClippers NOTYETSUBMITTED Page7of7",
+    "matchup": "MEM@PHI",
+    "game_date": "12/01/2026",
+    "game_time": "",
+    "source": "NBA"
+   }
+  ],
+  "nba_fetched": "2026-12-01T13:15:54.080365+00:00",
+  "espn_rows": [
+   {
+    "name": "Jock Landale",
+    "team": "ATL",
+    "status": "OUT",
+    "reason": "Landale (toe) is out for Tuesday's game against Miami.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Asa Newell",
+    "team": "ATL",
+    "status": "OUT",
+    "reason": "Newell underwent surgery Tuesday for a plantar plate tear in his left great toe, and he will be re-evaluated in approximately four months, Brad Rowland of the Locked On Podcast Network reports.",
+    "source": "ESPN"
+   },
+   {
+    "name": "CJ McCollum",
+    "team": "ATL",
+    "status": "OUT",
+    "reason": "McCollum (calf) will miss at least four weeks, per Brad Rowland of the Locked On Podcast Network.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Mouhamed Gueye",
+    "team": "ATL",
+    "status": "OUT",
+    "reason": "Gueye (foot) is ready to begin on-court activities and will be re-evaluated in four weeks, Brad Rowland of the Locked On Podcast Network reports.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Henri Veesaar",
+    "team": "ATL",
+    "status": "OUT",
+    "reason": "Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Paul George",
+    "team": "BOS",
+    "status": "QUESTIONABLE",
+    "reason": "George (rest) has been ruled out for Monday's game against the Mavericks, Justin Turpin of WEEI.com reports.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Moritz Wagner",
+    "team": "BKN",
+    "status": "OUT",
+    "reason": "Wagner (knee) has been ruled out for Wednesday's game against the Thunder, Erik Slater of ClutchPoints.com reports.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Nolan Traore",
+    "team": "BKN",
+    "status": "OUT",
+    "reason": "Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Dennis Schroder",
+    "team": "CHA",
+    "status": "OUT",
+    "reason": "Schroder (hamstring) is out for Wednesday's game the Bulls.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Kon Knueppel",
+    "team": "CHA",
+    "status": "OUT",
+    "reason": "Knueppel (hamstring) was diagnosed with a left hamstring strain Sunday and will be re-evaluated in four weeks.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Leonard Miller",
+    "team": "CHI",
+    "status": "QUESTIONABLE",
+    "reason": "Miller (hamstring) is listed as questionable for Tuesday's game against New York.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Norman Powell",
+    "team": "CHI",
+    "status": "OUT",
+    "reason": "Powell (hamstring) has been ruled out for Tuesday's game against the Knicks.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Josh Giddey",
+    "team": "CHI",
+    "status": "PROBABLE",
+    "reason": "Giddey (ankle) is listed as probable for Tuesday's game against New York.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Caleb Wilson",
+    "team": "CHI",
+    "status": "OUT",
+    "reason": "Wilson (hand) is expected to miss four to six weeks, Shams Charania of ESPN reports.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Nae'Qwan Tomlin",
+    "team": "CLE",
+    "status": "OUT",
+    "reason": "Tomlin was recently re-evaluated, with imaging revealing no significant improvement in the back injury.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Evan Mobley",
+    "team": "CLE",
+    "status": "OUT",
+    "reason": "Mobley (toe) has been cleared for full basketball activities and is expected to progress toward a return to play over the next 1-2 weeks.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Caleb Martin",
+    "team": "DAL",
+    "status": "QUESTIONABLE",
+    "reason": "Martin (ankle) won't play Monday against the Celtics.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Tobi Lawal",
+    "team": "DAL",
+    "status": "OUT",
+    "reason": "Lawal (groin) has been ruled out for Monday's game against the Celtics.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Dereck Lively II",
+    "team": "DAL",
+    "status": "OUT",
+    "reason": "Lively (foot) has been ruled out for Monday's game against Boston.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Sergio de Larrea",
+    "team": "DAL",
+    "status": "OUT",
+    "reason": "De Larrea (knee) is out for Friday's game against the Suns.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Tarik Biberovic",
+    "team": "DAL",
+    "status": "OUT",
+    "reason": "Biberovic (heel) is out for Friday's game against the Suns.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Jamal Murray",
+    "team": "DEN",
+    "status": "QUESTIONABLE",
+    "reason": "Murray (knee) is out for Monday's game against Detroit, Bennett Durando of The Denver Post reports.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Aaron Gordon",
+    "team": "DEN",
+    "status": "QUESTIONABLE",
+    "reason": "Gordon (knee/rest) has been ruled out for Monday's game against the Pistons, Bennett Durando of The Denver Post reports.",
+    "source": "ESPN"
+   },
+   {
+    "name": "DeMar DeRozan",
+    "team": "DEN",
+    "status": "QUESTIONABLE",
+    "reason": "DeRozan (back) has been ruled out for Monday's game against Detroit, Bennett Durando of The Denver Post reports.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Christian Braun",
+    "team": "DEN",
+    "status": "QUESTIONABLE",
+    "reason": "Braun (illness) has been ruled out for Monday's game against the Pistons, Bennett Durando of The Denver Post reports.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Spencer Jones",
+    "team": "DEN",
+    "status": "OUT",
+    "reason": "Jones (thumb) has been ruled out for Monday's game at Detroit.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Paul Reed",
+    "team": "DET",
+    "status": "QUESTIONABLE",
+    "reason": "Reed (wrist) has been ruled out for Monday's game against the Nuggets.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Kevin Huerter",
+    "team": "DET",
+    "status": "QUESTIONABLE",
+    "reason": "Huerter (calf) is out for Monday's meeting with the Nuggets.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Jalen Duren",
+    "team": "DET",
+    "status": "OUT",
+    "reason": "Duren (hamstring) has been ruled out for Monday's game against the Nuggets.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Cade Cunningham",
+    "team": "DET",
+    "status": "OUT",
+    "reason": "Cunningham (knee) has been ruled out for Monday's game against Denver.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Ebuka Okorie",
+    "team": "DET",
+    "status": "OUT",
+    "reason": "The Pistons announced Tuesday that Okorie (oblique) will miss at least two weeks, per Eric Vincent of ClutchPoints.com.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Taurean Prince",
+    "team": "DET",
+    "status": "OUT",
+    "reason": "Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Gui Santos",
+    "team": "GSW",
+    "status": "QUESTIONABLE",
+    "reason": "Santos (knee) is questionable for Tuesday's game against the Jazz.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Brandin Podziemski",
+    "team": "GSW",
+    "status": "QUESTIONABLE",
+    "reason": "Podziemski (knee) is questionable for Tuesday's game against the Jazz.",
+    "source": "ESPN"
+   },
+   {
+    "name": "De'Anthony Melton",
+    "team": "GSW",
+    "status": "QUESTIONABLE",
+    "reason": "Melton is questionable for Tuesday's game against the Jazz due to right ankle soreness.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Stephen Curry",
+    "team": "GSW",
+    "status": "OUT",
+    "reason": "Curry is expected to join the Warriors in full practices at the end of the week and could return as soon as next Monday against the Pelicans, Nick Friedell of The Athletic reports.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Kristaps Porzingis",
+    "team": "GSW",
+    "status": "OUT",
+    "reason": "Porzingis announced on his social media that he's stepping away from basketball.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Moses Moody",
+    "team": "GSW",
+    "status": "OUT",
+    "reason": "Moody (knee) is progressing toward a potential return between December and January after rupturing his left patellar tendon in March, Anthony Slater of ESPN reports.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Jimmy Butler III",
+    "team": "GSW",
+    "status": "OUT",
+    "reason": "Butler (knee) could return sometime between January and February as he continues recovering from a torn right ACL, Anthony Slater of ESPN reports.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Isaiah Crawford",
+    "team": "HOU",
+    "status": "QUESTIONABLE",
+    "reason": "Crawford (knee) has been ruled out for Monday's game against the Lakers due to a left knee hyperextension.",
+    "source": "ESPN"
+   },
+   {
+    "name": "T.J. McConnell",
+    "team": "IND",
+    "status": "QUESTIONABLE",
+    "reason": "McConnell (hamstring) is questionable for Tuesday's game against Cleveland.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Tyrese Haliburton",
+    "team": "IND",
+    "status": "OUT",
+    "reason": "Haliburton (hamstring) is probable for Tuesday's game against the Cavaliers.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Johnny Furphy",
+    "team": "IND",
+    "status": "OUT",
+    "reason": "The Pacers assigned Furphy (knee) to the Noblesville Boom for the second time in four days, Scott Agness of FieldhouseFiles.com reports.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Ben Sheppard",
+    "team": "IND",
+    "status": "OUT",
+    "reason": "Head coach Rick Carlise confirmed Sheppard will miss \"months\" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Yanic Konan Niederhauser",
+    "team": "LAC",
+    "status": "QUESTIONABLE",
+    "reason": "NBA writer Justin RussoNiederhauser (toe) is questionable for Tuesday's game against the Suns, Justin Russo reports.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Bradley Beal",
+    "team": "LAC",
+    "status": "OUT",
+    "reason": "Beal (knee) will not be ready for the start of the regular season, NBA writer Justin Russo reports.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Jordan Miller",
+    "team": "LAC",
+    "status": "OUT",
+    "reason": "Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Zach Edey",
+    "team": "MEM",
+    "status": "OUT",
+    "reason": "Edey (ankle) has been ruled out for Tuesday's game against the 76ers.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Isaiah Stewart",
+    "team": "MEM",
+    "status": "QUESTIONABLE",
+    "reason": "Stewart (hip) is questionable for Tuesday's game against the 76ers.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Scotty Pippen Jr.",
+    "team": "MEM",
+    "status": "OUT",
+    "reason": "Pippen (back) is out for Wednesday's game against the Clippers.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Cameron Boozer",
+    "team": "MEM",
+    "status": "OUT",
+    "reason": "Boozer (ankle) will be re-evaluated in four weeks, Brett Siegel of ClutchPoints.com reports.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Jerami Grant",
+    "team": "MEM",
+    "status": "OUT",
+    "reason": "Grant was diagnosed with a grade 1 left calf strain and will be re-evaluated in two weeks.",
+    "source": "ESPN"
+   },
+   {
+    "name": "GG Jackson",
+    "team": "MEM",
+    "status": "OUT",
+    "reason": "Jackson underwent a procedure Wednesday to repair a broken fifth metatarsal in his left foot. He is expected to recover fully and will be re-evaluated in approximately three months.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Richie Saunders",
+    "team": "MEM",
+    "status": "OUT",
+    "reason": "Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Pelle Larsson",
+    "team": "MIA",
+    "status": "QUESTIONABLE",
+    "reason": "Larsson (hip) is listed as questionable for Tuesday's game against the Hawks.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Giannis Antetokounmpo",
+    "team": "MIA",
+    "status": "QUESTIONABLE",
+    "reason": "Antetokounmpo (lower leg) is listed as questionable for Tuesday's game against Atlanta.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Jaime Jaquez Jr.",
+    "team": "MIL",
+    "status": "QUESTIONABLE",
+    "reason": "Jaquez (ankle) won't play Monday against San Antonio.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Kasparas Jakucionis",
+    "team": "MIL",
+    "status": "OUT",
+    "reason": "Jakucionis (ankle) has been ruled out for Monday's game against the Spurs.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Myles Turner",
+    "team": "MIL",
+    "status": "OUT",
+    "reason": "The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks.",
+    "source": "ESPN"
+   },
+   {
+    "name": "LaMelo Ball",
+    "team": "MIN",
+    "status": "OUT",
+    "reason": "Ball (ankle) is out for Tuesday's game against Portland.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Jaylen Clark",
+    "team": "MIN",
+    "status": "OUT",
+    "reason": "Clark (hamstring) has begun individual on-court workouts and will be re-evaluated in 10 days.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Donte DiVincenzo",
+    "team": "MIN",
+    "status": "OUT",
+    "reason": "DiVincenzo (Achilles) has been cleared for team basketball activities and is targeting a return to game action in January, Jon Krawczynski of The Athletic reports.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Anthony Edwards",
+    "team": "MIN",
+    "status": "OUT",
+    "reason": "Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Yves Missi",
+    "team": "NOP",
+    "status": "QUESTIONABLE",
+    "reason": "Missi has been ruled out for Monday's game against the Kings due to left knee soreness.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Trey Murphy III",
+    "team": "NOP",
+    "status": "QUESTIONABLE",
+    "reason": "Murphy (knees) has been ruled out for Monday's game against the Kings.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Herbert Jones",
+    "team": "NOP",
+    "status": "QUESTIONABLE",
+    "reason": "Jones (knee) has been ruled out for Monday's game against the Kings.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Julian Reese",
+    "team": "NOP",
+    "status": "QUESTIONABLE",
+    "reason": "The Pelicans transferred Reese from the G League's Laketown Squadron, and he will be available for New Orleans' game against the Warriors on Monday.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Dejounte Murray",
+    "team": "NOP",
+    "status": "OUT",
+    "reason": "Murray (ankle) is out for Friday's game against Memphis.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Jordan Clarkson",
+    "team": "NYK",
+    "status": "QUESTIONABLE",
+    "reason": "Clarkson (foot) is questionable for Tuesday's game in Chicago.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Andre Drummond",
+    "team": "NYK",
+    "status": "OUT",
+    "reason": "Drummond (concussion) has been ruled out for Tuesday's game against Chicago.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Josh Hart",
+    "team": "NYK",
+    "status": "QUESTIONABLE",
+    "reason": "Hart (calf) is questionable for Tuesday's game against the Bulls.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Jaylin Williams",
+    "team": "OKC",
+    "status": "OUT",
+    "reason": "Williams (back) has been ruled out for Monday's game against the Nets.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Aday Mara",
+    "team": "OKC",
+    "status": "OUT",
+    "reason": "Mara (shin) has been ruled out for Monday's game against the Nets.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Nikola Topic",
+    "team": "OKC",
+    "status": "OUT",
+    "reason": "Topic (hip) is out for Saturday's game against the Bucks, Brandon Rahbar of DailyThunder.com reports.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Jalen Williams",
+    "team": "OKC",
+    "status": "OUT",
+    "reason": "Williams (ankle) has been ruled out for Monday's game against the Pacers, according to the NBA's official injury report.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Thomas Sorber",
+    "team": "OKC",
+    "status": "OUT",
+    "reason": "Sorber underwent an arthroscopic knee procedure Tuesday to address inflammation at the patellofemoral joint in his right knee, and he's expected to return to on-court activities in 6-8 weeks, Steve McGehee of News 9 Oklahoma City reports.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Cason Wallace",
+    "team": "OKC",
+    "status": "OUT",
+    "reason": "Wallace underwent surgery Friday to repair a torn labrum in his left shoulder and will be re-evaluated before the end of the regular season, Clemente Almanza of USA Today reports.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Chet Holmgren",
+    "team": "OKC",
+    "status": "OUT",
+    "reason": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Kevin Porter Jr.",
+    "team": "ORL",
+    "status": "QUESTIONABLE",
+    "reason": "Porter won't play Sunday against the Pistons as he continues his return to competition conditioning.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Paolo Banchero",
+    "team": "ORL",
+    "status": "OUT",
+    "reason": "Banchero (ankle) has been participating in on-court work and remains \"right on schedule,\" Jason Beede of the Orlando Sentinel reports.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Izaiyah Nelson",
+    "team": "ORL",
+    "status": "OUT",
+    "reason": "Nelson (ankle) remains on the inactive list for Sunday's game against the Pistons.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Jonathan Isaac",
+    "team": "ORL",
+    "status": "OUT",
+    "reason": "Isaac (knee) has been ruled out for Sunday's game against the Pistons.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Noah Penda",
+    "team": "ORL",
+    "status": "OUT",
+    "reason": "Penda (hamstring) has been ruled out for Sunday's game against the Pistons.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Dean Wade",
+    "team": "PHI",
+    "status": "OUT",
+    "reason": "Wade (hamstring) won't play in Tuesday's game against the Grizzlies.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Dominick Barlow",
+    "team": "PHI",
+    "status": "PROBABLE",
+    "reason": "Barlow (back) is listed as probable for Tuesday's game against Memphis.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Jaylen Brown",
+    "team": "PHI",
+    "status": "OUT",
+    "reason": "Brown (hamstring) won't play Tuesday against Memphis.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Ariel Hukporti",
+    "team": "PHI",
+    "status": "OUT",
+    "reason": "Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Mark Williams",
+    "team": "PHX",
+    "status": "OUT",
+    "reason": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Chris Youngblood",
+    "team": "POR",
+    "status": "OUT",
+    "reason": "Youngblood (heel) is listed as questionable for Tuesday's game against the Timberwolves.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Robert Williams III",
+    "team": "POR",
+    "status": "QUESTIONABLE",
+    "reason": "Williams (illness) is questionable for Tuesday's game against the Timberwolves.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Yang Hansen",
+    "team": "POR",
+    "status": "OUT",
+    "reason": "Hansen (ankle) is out for Tuesday's game versus the Timberwolves.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Damian Lillard",
+    "team": "POR",
+    "status": "OUT",
+    "reason": "Lillard (calf) won't play in Tuesday's game against the Timberwolves.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Deni Avdija",
+    "team": "POR",
+    "status": "QUESTIONABLE",
+    "reason": "Avdija (quad) is questionable for Tuesday's game against the Timberwolves.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Vit Krejci",
+    "team": "POR",
+    "status": "OUT",
+    "reason": "Krejci underwent surgery on his fractured left ankle Wednesday and will be re-evaluated in eight weeks, Brett Siegel of ClutchPoints.com reports.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Shaedon Sharpe",
+    "team": "POR",
+    "status": "OUT",
+    "reason": "Sharpe suffered a torn meniscus in his knee and is expected to miss six months, per Shams Charania of ESPN.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Maxime Raynaud",
+    "team": "SAC",
+    "status": "OUT",
+    "reason": "Raynaud (knee) was recalled from the G League's Stockton Kings on Monday, James Ham of ESPN 1320 Sacramento reports.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Zach LaVine",
+    "team": "SAC",
+    "status": "OUT",
+    "reason": "LaVine (knee) has been ruled out for Monday's game against the Pelicans.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Ben Simmons",
+    "team": "SAC",
+    "status": "OUT",
+    "reason": "Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Victor Wembanyama",
+    "team": "SAS",
+    "status": "QUESTIONABLE",
+    "reason": "Wembanyama (back) has been ruled out for Monday's game against Milwaukee.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Dylan Harper",
+    "team": "SAS",
+    "status": "QUESTIONABLE",
+    "reason": "Harper (hip) has been ruled out for Monday's game against Milwaukee due to left hip external rotator management.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Tobias Harris",
+    "team": "SAS",
+    "status": "OUT",
+    "reason": "Head coach Mitch Johnson said Sunday that Harris (calf) has been ramping up with live reps, and the coach expects him to return to game action \"soon,\" NBA reporter Matthew Tynan reports.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Jayden Quaintance",
+    "team": "SAS",
+    "status": "OUT",
+    "reason": "Quaintance has been around the team but has not yet been cleared for basketball activities, Matt Guzman of SI.com reports.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Allen Graves",
+    "team": "TOR",
+    "status": "QUESTIONABLE",
+    "reason": "Graves is questionable for Tuesday's game at Houston due to a left hip pointer, Vivek Jacob of the Raptors' official site reports.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Kawhi Leonard",
+    "team": "TOR",
+    "status": "OUT",
+    "reason": "Leonard has begun individual on-court workouts following treatment to address swelling in his left knee, and he will be re-evaluated in one week, Marc J. Spears of ESPN.com reports.",
+    "source": "ESPN"
+   },
+   {
+    "name": "RJ Barrett",
+    "team": "TOR",
+    "status": "OUT",
+    "reason": "Barrett has been diagnosed with a right hamstring strain and will be re-evaluated in two weeks, Brett Siegel of ClutchPoints.com reports.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Svi Mykhailiuk",
+    "team": "UTA",
+    "status": "OUT",
+    "reason": "Mykhailiuk (calf) has been ruled out for Tuesday's game against Golden State.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Lauri Markkanen",
+    "team": "UTA",
+    "status": "OUT",
+    "reason": "Markkanen has been diagnosed with a non-displaced fracture in his right hand and will be sidelined for at least one month, Shams Charania of ESPN reports.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Jaren Jackson Jr.",
+    "team": "UTA",
+    "status": "OUT",
+    "reason": "Jackson has been diagnosed with a torn MCL in his right knee and will be sidelined for 6-to-8 weeks, per Shams Charania of ESPN.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Felix Okpara",
+    "team": "WAS",
+    "status": "OUT",
+    "reason": "Okpara (illness) is available for Friday's game against Toronto.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Tristan Vukcevic",
+    "team": "WAS",
+    "status": "OUT",
+    "reason": "Vukcevic (hip) has been ruled out for Tuesday's game against Boston.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Justin Champagnie",
+    "team": "WAS",
+    "status": "OUT",
+    "reason": "Champagnie (foot) is expected to miss several months, per Josh Robbins of The Athletic.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Jamir Watkins",
+    "team": "WAS",
+    "status": "OUT",
+    "reason": "The Wizards announced Thursday that Watkins has undergone surgery for a torn ACL.",
+    "source": "ESPN"
+   }
+  ],
+  "espn_fetched": "2026-12-01T13:15:54.080365+00:00"
+ },
+ "odds_at": "2026-12-01T13:15:54.080365+00:00",
+ "odds": {
+  "2026-12-01": {
+   "CLE": {
+    "total": 237.5,
+    "spread": -3.5,
+    "implied": 120.5,
+    "opp": "IND"
+   },
+   "IND": {
+    "total": 237.5,
+    "spread": 3.5,
+    "implied": 117.0,
+    "opp": "CLE"
+   },
+   "PHI": {
+    "total": 226.5,
+    "spread": -5.5,
+    "implied": 116.0,
+    "opp": "MEM"
+   },
+   "MEM": {
+    "total": 226.5,
+    "spread": 5.5,
+    "implied": 110.5,
+    "opp": "PHI"
+   },
+   "MIA": {
+    "total": 235.5,
+    "spread": -1.5,
+    "implied": 118.5,
+    "opp": "ATL"
+   },
+   "ATL": {
+    "total": 235.5,
+    "spread": 1.5,
+    "implied": 117.0,
+    "opp": "MIA"
+   },
+   "CHI": {
+    "total": 221.5,
+    "spread": 8.5,
+    "implied": 106.5,
+    "opp": "NYK"
+   },
+   "NYK": {
+    "total": 221.5,
+    "spread": -8.5,
+    "implied": 115.0,
+    "opp": "CHI"
+   },
+   "HOU": {
+    "total": 216.5,
+    "spread": -6.5,
+    "implied": 111.5,
+    "opp": "TOR"
+   },
+   "TOR": {
+    "total": 216.5,
+    "spread": 6.5,
+    "implied": 105.0,
+    "opp": "HOU"
+   },
+   "PHX": {
+    "total": 222.5,
+    "spread": -6.5,
+    "implied": 114.5,
+    "opp": "LAC"
+   },
+   "LAC": {
+    "total": 222.5,
+    "spread": 6.5,
+    "implied": 108.0,
+    "opp": "PHX"
+   },
+   "GSW": {
+    "total": 215.5,
+    "spread": -4.5,
+    "implied": 110.0,
+    "opp": "UTA"
+   },
+   "UTA": {
+    "total": 215.5,
+    "spread": 4.5,
+    "implied": 105.5,
+    "opp": "GSW"
+   },
+   "POR": {
+    "total": 218.5,
+    "spread": -2.5,
+    "implied": 110.5,
+    "opp": "MIN"
+   },
+   "MIN": {
+    "total": 218.5,
+    "spread": 2.5,
+    "implied": 108.0,
+    "opp": "POR"
+   }
+  }
+ },
+ "lineups_ok_at": "2026-12-01T13:15:54.080365+00:00",
+ "nba_lineups": {
+  "2026-12-01": {
+   "CLE": {
+    "status": "expected",
+    "starters": [
+     "Donovan Mitchell",
+     "Jaylon Tyson",
+     "James Harden",
+     "Peyton Watson",
+     "Jarrett Allen"
+    ],
+    "positions": [
+     "SG",
+     "SF",
+     "PG",
+     "PF",
+     "C"
+    ],
+    "game_id": "0022600319",
+    "source": "NBA.com"
+   },
+   "IND": {
+    "status": "expected",
+    "starters": [
+     "Andrew Nembhard",
+     "Aaron Nesmith",
+     "Tyrese Haliburton",
+     "Pascal Siakam",
+     "Ivica Zubac"
+    ],
+    "positions": [
+     "SG",
+     "SF",
+     "PG",
+     "PF",
+     "C"
+    ],
+    "game_id": "0022600319",
+    "source": "NBA.com"
+   },
+   "PHI": {
+    "status": "expected",
+    "starters": [
+     "VJ Edgecombe",
+     "Kentavious Caldwell-Pope",
+     "Tyrese Maxey",
+     "LeBron James",
+     "Joel Embiid"
+    ],
+    "positions": [
+     "SG",
+     "SF",
+     "PG",
+     "PF",
+     "C"
+    ],
+    "game_id": "0022600320",
+    "source": "NBA.com"
+   },
+   "MEM": {
+    "status": "expected",
+    "starters": [
+     "Cedric Coward",
+     "Jaylen Wells",
+     "Ty Jerome",
+     "Kris Murray",
+     "Lawson Lovering"
+    ],
+    "positions": [
+     "SG",
+     "SF",
+     "PG",
+     "PF",
+     "C"
+    ],
+    "game_id": "0022600320",
+    "source": "NBA.com"
+   },
+   "MIA": {
+    "status": "expected",
+    "starters": [
+     "Klay Thompson",
+     "Pelle Larsson",
+     "Davion Mitchell",
+     "Giannis Antetokounmpo",
+     "Bam Adebayo"
+    ],
+    "positions": [
+     "SG",
+     "SF",
+     "PG",
+     "PF",
+     "C"
+    ],
+    "game_id": "0022600321",
+    "source": "NBA.com"
+   },
+   "ATL": {
+    "status": "expected",
+    "starters": [
+     "Nickeil Alexander-Walker",
+     "Dyson Daniels",
+     "Kingston Flemings",
+     "Jalen Johnson",
+     "Onyeka Okongwu"
+    ],
+    "positions": [
+     "SG",
+     "SF",
+     "PG",
+     "PF",
+     "C"
+    ],
+    "game_id": "0022600321",
+    "source": "NBA.com"
+   },
+   "CHI": {
+    "status": "expected",
+    "starters": [
+     "Buddy Hield",
+     "Isaac Okoro",
+     "Josh Giddey",
+     "Matas Buzelis",
+     "Jalen Smith"
+    ],
+    "positions": [
+     "SG",
+     "SF",
+     "PG",
+     "PF",
+     "C"
+    ],
+    "game_id": "0022600322",
+    "source": "NBA.com"
+   },
+   "NYK": {
+    "status": "expected",
+    "starters": [
+     "Josh Hart",
+     "Mikal Bridges",
+     "Jalen Brunson",
+     "OG Anunoby",
+     "Karl-Anthony Towns"
+    ],
+    "positions": [
+     "SG",
+     "SF",
+     "PG",
+     "PF",
+     "C"
+    ],
+    "game_id": "0022600322",
+    "source": "NBA.com"
+   },
+   "HOU": {
+    "status": "expected",
+    "starters": [
+     "Amen Thompson",
+     "Kevin Durant",
+     "Fred VanVleet",
+     "Jabari Smith Jr.",
+     "Alperen Sengun"
+    ],
+    "positions": [
+     "SG",
+     "SF",
+     "PG",
+     "PF",
+     "C"
+    ],
+    "game_id": "0022600323",
+    "source": "NBA.com"
+   },
+   "TOR": {
+    "status": "expected",
+    "starters": [
+     "Ja'Kobe Walter",
+     "Allen Graves",
+     "Immanuel Quickley",
+     "Scottie Barnes",
+     "Jakob Poeltl"
+    ],
+    "positions": [
+     "SG",
+     "SF",
+     "PG",
+     "PF",
+     "C"
+    ],
+    "game_id": "0022600323",
+    "source": "NBA.com"
+   },
+   "PHX": {
+    "status": "expected",
+    "starters": [
+     "Jalen Green",
+     "Dillon Brooks",
+     "Devin Booker",
+     "Miles Bridges",
+     "Oso Ighodaro"
+    ],
+    "positions": [
+     "SG",
+     "SF",
+     "PG",
+     "PF",
+     "C"
+    ],
+    "game_id": "0022600324",
+    "source": "NBA.com"
+   },
+   "LAC": {
+    "status": "expected",
+    "starters": [
+     "Brandon Ingram",
+     "Derrick Jones Jr.",
+     "Darius Garland",
+     "Rui Hachimura",
+     "Brook Lopez"
+    ],
+    "positions": [
+     "SG",
+     "SF",
+     "PG",
+     "PF",
+     "C"
+    ],
+    "game_id": "0022600324",
+    "source": "NBA.com"
+   },
+   "GSW": {
+    "status": "expected",
+    "starters": [
+     "Brandin Podziemski",
+     "Yaxel Lendeborg",
+     "De'Anthony Melton",
+     "Draymond Green",
+     "Charles Bassey"
+    ],
+    "positions": [
+     "SG",
+     "SF",
+     "PG",
+     "PF",
+     "C"
+    ],
+    "game_id": "0022600326",
+    "source": "NBA.com"
+   },
+   "UTA": {
+    "status": "expected",
+    "starters": [
+     "Darryn Peterson",
+     "Josh Green",
+     "Keyonte George",
+     "Ace Bailey",
+     "Jusuf Nurki\u0107"
+    ],
+    "positions": [
+     "SG",
+     "SF",
+     "PG",
+     "PF",
+     "C"
+    ],
+    "game_id": "0022600326",
+    "source": "NBA.com"
+   },
+   "POR": {
+    "status": "expected",
+    "starters": [
+     "Sidy Cissoko",
+     "Toumani Camara",
+     "Ja Morant",
+     "Deni Avdija",
+     "Donovan Clingan"
+    ],
+    "positions": [
+     "SG",
+     "SF",
+     "PG",
+     "PF",
+     "C"
+    ],
+    "game_id": "0022600325",
+    "source": "NBA.com"
+   },
+   "MIN": {
+    "status": "expected",
+    "starters": [
+     "Ayo Dosunmu",
+     "Jonathan Kuminga",
+     "Terrence Shannon Jr",
+     "Jaden McDaniels",
+     "Rudy Gobert"
+    ],
+    "positions": [
+     "SG",
+     "SF",
+     "PG",
+     "PF",
+     "C"
+    ],
+    "game_id": "0022600325",
+    "source": "NBA.com"
+   }
+  }
+ },
+ "refs_at": "2026-12-01T13:15:54.080365+00:00",
+ "refs": {
+  "2026-12-01": {}
+ },
+ "sims": {
+  "156751": {
+   "hash": "cdfb8b8835c1f3c1",
+   "phase": "exact",
+   "at": "2026-11-17T00:42:50.509794+00:00"
+  },
+  "156750": {
+   "hash": "350e764867eaa4ed",
+   "phase": "exact",
+   "at": "2026-11-17T00:44:18.801481+00:00"
+  },
+  "156753": {
+   "hash": "51c3a511d0005075",
+   "phase": "exact",
+   "at": "2026-11-17T00:35:53.214022+00:00"
+  },
+  "156850": {
+   "hash": "f4ceb0790774352c",
+   "phase": "exact",
+   "at": "2026-11-18T00:43:52.679920+00:00"
+  },
+  "156831": {
+   "hash": "4f08e8c07d5ce7d1",
+   "phase": "exact",
+   "at": "2026-11-18T23:49:02.896771+00:00"
+  },
+  "156300": {
+   "hash": "c79a731192b16ac8",
+   "phase": "exact",
+   "at": "2026-11-20T23:45:38.853981+00:00"
+  },
+  "157174": {
+   "hash": "efbe9b8707b3d863",
+   "phase": "exact",
+   "at": "2026-11-22T00:20:27.169679+00:00"
+  },
+  "157216": {
+   "hash": "eacf8b331f854834",
+   "phase": "exact",
+   "at": "2026-11-23T23:55:32.091606+00:00"
+  },
+  "156302": {
+   "hash": "66ba78827d85ad86",
+   "phase": "exact",
+   "at": "2026-11-25T23:54:45.613106+00:00"
+  }
+ },
+ "content": "02830d7cfbd3716f[[\"ATL\", {\"status\": \"expected\", \"starters\": [\"Nickeil Alexander-Walker\", \"Dyson Daniels\", \"Kingston Flemings\", \"Jalen Johnson\", \"Onyeka Okongwu\"], \"positions\": [\"SG\", \"SF\", \"PG\", \"PF\", \"C\"], \"game_id\": \"0022600321\", \"source\": \"NBA.com\"}], [\"CHI\", {\"status\": \"expected\", \"starters\": [\"Buddy Hield\", \"Isaac Okoro\", \"Josh Giddey\", \"Matas Buzelis\", \"Jalen Smith\"], \"positions\": [\"SG\", \"SF\", \"PG\", \"PF\", \"C\"], \"game_id\": \"0022600322\", \"source\": \"NBA.com\"}], [\"CLE\", {\"status\": \"expected\", \"starters\": [\"Donovan Mitchell\", \"Jaylon Tyson\", \"James Harden\", \"Peyton Watson\", \"Jarrett Allen\"], \"positions\": [\"SG\", \"SF\", \"PG\", \"PF\", \"C\"], \"game_id\": \"0022600319\", \"source\": \"NBA.com\"}], [\"GSW\", {\"status\": \"expected\", \"starters\": [\"Brandin Podziemski\", \"Yaxel Lendeborg\", \"De'Anthony Melton\", \"Draymond Green\", \"Charles Bassey\"], \"positions\": [\"SG\", \"SF\", \"PG\", \"PF\", \"C\"], \"game_id\": \"0022600326\", \"source\": \"NBA.com\"}], [\"HOU\", {\"status\": \"expected\", \"starters\": [\"Amen Thompson\", \"Kevin Durant\", \"Fred VanVleet\", \"Jabari Smith Jr.\", \"Alperen Sengun\"], \"positions\": [\"SG\", \"SF\", \"PG\", \"PF\", \"C\"], \"game_id\": \"0022600323\", \"source\": \"NBA.com\"}], [\"IND\", {\"status\": \"expected\", \"starters\": [\"Andrew Nembhard\", \"Aaron Nesmith\", \"Tyrese Haliburton\", \"Pascal Siakam\", \"Ivica Zubac\"], \"positions\": [\"SG\", \"SF\", \"PG\", \"PF\", \"C\"], \"game_id\": \"0022600319\", \"source\": \"NBA.com\"}], [\"LAC\", {\"status\": \"expected\", \"starters\": [\"Brandon Ingram\", \"Derrick Jones Jr.\", \"Darius Garland\", \"Rui Hachimura\", \"Brook Lopez\"], \"positions\": [\"SG\", \"SF\", \"PG\", \"PF\", \"C\"], \"game_id\": \"0022600324\", \"source\": \"NBA.com\"}], [\"MEM\", {\"status\": \"expected\", \"starters\": [\"Cedric Coward\", \"Jaylen Wells\", \"Ty Jerome\", \"Kris Murray\", \"Lawson Lovering\"], \"positions\": [\"SG\", \"SF\", \"PG\", \"PF\", \"C\"], \"game_id\": \"0022600320\", \"source\": \"NBA.com\"}], [\"MIA\", {\"status\": \"expected\", \"starters\": [\"Klay Thompson\", \"Pelle Larsson\", \"Davion Mitchell\", \"Giannis Antetokounmpo\", \"Bam Adebayo\"], \"positions\": [\"SG\", \"SF\", \"PG\", \"PF\", \"C\"], \"game_id\": \"0022600321\", \"source\": \"NBA.com\"}], [\"MIN\", {\"status\": \"expected\", \"starters\": [\"Ayo Dosunmu\", \"Jonathan Kuminga\", \"Terrence Shannon Jr\", \"Jaden McDaniels\", \"Rudy Gobert\"], \"positions\": [\"SG\", \"SF\", \"PG\", \"PF\", \"C\"], \"game_id\": \"0022600325\", \"source\": \"NBA.com\"}], [\"NYK\", {\"status\": \"expected\", \"starters\": [\"Josh Hart\", \"Mikal Bridges\", \"Jalen Brunson\", \"OG Anunoby\", \"Karl-Anthony Towns\"], \"positions\": [\"SG\", \"SF\", \"PG\", \"PF\", \"C\"], \"game_id\": \"0022600322\", \"source\": \"NBA.com\"}], [\"PHI\", {\"status\": \"expected\", \"starters\": [\"VJ Edgecombe\", \"Kentavious Caldwell-Pope\", \"Tyrese Maxey\", \"LeBron James\", \"Joel Embiid\"], \"positions\": [\"SG\", \"SF\", \"PG\", \"PF\", \"C\"], \"game_id\": \"0022600320\", \"source\": \"NBA.com\"}], [\"PHX\", {\"status\": \"expected\", \"starters\": [\"Jalen Green\", \"Dillon Brooks\", \"Devin Booker\", \"Miles Bridges\", \"Oso Ighodaro\"], \"positions\": [\"SG\", \"SF\", \"PG\", \"PF\", \"C\"], \"game_id\": \"0022600324\", \"source\": \"NBA.com\"}], [\"POR\", {\"status\": \"expected\", \"starters\": [\"Sidy Cissoko\", \"Toumani Camara\", \"Ja Morant\", \"Deni Avdija\", \"Donovan Clingan\"], \"positions\": [\"SG\", \"SF\", \"PG\", \"PF\", \"C\"], \"game_id\": \"0022600325\", \"source\": \"NBA.com\"}], [\"TOR\", {\"status\": \"expected\", \"starters\": [\"Ja'Kobe Walter\", \"Allen Graves\", \"Immanuel Quickley\", \"Scottie Barnes\", \"Jakob Poeltl\"], \"positions\": [\"SG\", \"SF\", \"PG\", \"PF\", \"C\"], \"game_id\": \"0022600323\", \"source\": \"NBA.com\"}], [\"UTA\", {\"status\": \"expected\", \"starters\": [\"Darryn Peterson\", \"Josh Green\", \"Keyonte George\", \"Ace Bailey\", \"Jusuf Nurki\\u0107\"], \"positions\": [\"SG\", \"SF\", \"PG\", \"PF\", \"C\"], \"game_id\": \"0022600326\", \"source\": \"NBA.com\"}]]",
+ "last_run": "2026-12-01T13:15:54.080365+00:00",
+ "live_at": "2026-12-01T03:00:48.398024+00:00",
+ "markets": {
+  "day": "2026-12-01"
+ },
+ "final_run_for": "2026-11-30",
+ "base_status": {
+  "shai gilgeousalexander|OKC": "",
+  "karlanthony towns|NYK": "",
+  "alperen sengun|HOU": "",
+  "anthony edwards|MIN": "OUT",
+  "jalen brunson|NYK": "",
+  "donovan mitchell|CLE": "",
+  "ty jerome|MEM": "",
+  "lamelo ball|MIN": "OUT",
+  "cameron boozer|MEM": "OUT",
+  "devin booker|PHX": "",
+  "naz reid|CHA": "",
+  "tyler herro|MIL": "",
+  "james harden|CLE": "",
+  "josh giddey|CHI": "PROBABLE",
+  "kevin durant|HOU": "",
+  "jaden mcdaniels|MIN": "",
+  "darius garland|LAC": "",
+  "julius randle|BKN": "",
+  "cedric coward|MEM": "",
+  "brandon miller|CHA": "",
+  "evan mobley|CLE": "OUT",
+  "michael porter|BKN": "",
+  "ayo dosunmu|MIN": "",
+  "amen thompson|HOU": "",
+  "ajay mitchell|OKC": "",
+  "kon knueppel|CHA": "OUT",
+  "isaiah hartenstein|OKC": "",
+  "jarrett allen|CLE": "",
+  "norman powell|CHI": "OUT",
+  "jabari smith|HOU": "",
+  "jared mccain|OKC": "",
+  "caleb wilson|CHI": "OUT",
+  "cam spencer|MEM": "",
+  "miles bridges|PHX": "",
+  "og anunoby|NYK": "",
+  "chet holmgren|OKC": "OUT",
+  "matas buzelis|CHI": "",
+  "grayson allen|CHA": "",
+  "jonathan kuminga|MIN": "",
+  "aday mara|OKC": "OUT",
+  "jalen smith|CHI": "",
+  "fred vanvleet|HOU": "",
+  "rudy gobert|MIN": "",
+  "moussa diabate|CHA": "",
+  "brandon ingram|LAC": "",
+  "coby white|CHA": "",
+  "jaime jaquez|MIL": "QUESTIONABLE",
+  "brayden burries|MIL": "",
+  "dayron sharpe|BKN": "",
+  "josh hart|NYK": "QUESTIONABLE",
+  "brook lopez|LAC": "",
+  "peyton watson|CLE": "",
+  "myles turner|MIL": "OUT",
+  "jalen green|PHX": "",
+  "rui hachimura|LAC": "",
+  "kenrich williams|OKC": "",
+  "kyle kuzma|MIL": "",
+  "dillon brooks|PHX": "",
+  "zach edey|MEM": "OUT",
+  "ryan rollins|MIL": "",
+  "dennis schroder|CHA": "OUT",
+  "kelel ware|MIL": "",
+  "tyrese proctor|CLE": "",
+  "collin gillespie|PHX": "",
+  "buddy hield|CHI": "",
+  "tari eason|HOU": "",
+  "mikal bridges|NYK": "",
+  "alex caruso|OKC": "",
+  "tre jones|CHI": "",
+  "landry shamet|NYK": "",
+  "mikel brown|BKN": "",
+  "javon small|MEM": "",
+  "nic claxton|CHI": "",
+  "terrence shannon|MIN": "",
+  "nolan traore|BKN": "OUT",
+  "max strus|LAC": "",
+  "scotty pippen|MEM": "OUT",
+  "oso ighodaro|PHX": "",
+  "derrick jones|LAC": "",
+  "reed sheppard|HOU": "",
+  "kris murray|MEM": "",
+  "jordan goodwin|PHX": "",
+  "danny wolf|BKN": "",
+  "egor demin|BKN": "",
+  "jaylin williams|OKC": "OUT",
+  "mario hezonja|CLE": "",
+  "isaac okoro|CHI": "",
+  "jaylon tyson|CLE": "",
+  "mark williams|PHX": "OUT",
+  "bennett stirtz|OKC": "",
+  "jaylen wells|MEM": "",
+  "andre drummond|NYK": "OUT",
+  "kris dunn|LAC": "",
+  "meleek thomas|CLE": "",
+  "taylor hendricks|MEM": "",
+  "joan beringer|MIN": "",
+  "sion james|CHA": "",
+  "keaton wagler|LAC": "",
+  "isaiah stewart|MEM": "QUESTIONABLE",
+  "bones hyland|MIN": "",
+  "moritz wagner|BKN": "OUT",
+  "nate ament|MIL": "",
+  "jerami grant|MEM": "OUT",
+  "zach collins|CHI": "",
+  "bradley beal|LAC": "OUT",
+  "sam merrill|CLE": "",
+  "micah peavy|OKC": "",
+  "oliviermaxence prosper|MEM": "",
+  "khaman maluach|PHX": "",
+  "noah clowney|BKN": "",
+  "christian anderson|CHA": "",
+  "marcus smart|HOU": "",
+  "kasparas jakucionis|MIL": "OUT",
+  "ryan kalkbrenner|CHA": "",
+  "thomas bryant|CLE": "",
+  "patrick williams|CHI": "",
+  "clint capela|HOU": "",
+  "grant williams|CHA": "",
+  "royce oneale|CHA": "",
+  "tyler kolek|NYK": "",
+  "jordan hawkins|CHI": "",
+  "trey lyles|MIN": "",
+  "nique clifford|OKC": "",
+  "jaylin sellers|CHI": "",
+  "steven adams|HOU": "",
+  "isaiah jackson|LAC": "",
+  "jose alvarado|NYK": "",
+  "josh dix|OKC": "",
+  "gary trent|MIL": "",
+  "aj green|MIL": "",
+  "kobe sanders|LAC": "",
+  "luke kennard|PHX": "",
+  "craig porter|CLE": "",
+  "noa essengue|CHI": "",
+  "jaylen clark|MIN": "OUT",
+  "pacome dadiet|NYK": "",
+  "ryan dunn|PHX": "",
+  "tidjane salaun|CHA": "",
+  "brooks barnhizer|OKC": "",
+  "yanic konan niederhauser|LAC": "QUESTIONABLE",
+  "bogdan bogdanovic|HOU": "",
+  "miles mcbride|NYK": "",
+  "gradey dick|LAC": "",
+  "keon ellis|BKN": "",
+  "baba miller|LAC": "",
+  "chaney johnson|BKN": "",
+  "jordan clarkson|NYK": "QUESTIONABLE",
+  "gregory jackson|MEM": "",
+  "quinten post|MEM": "",
+  "leonard miller|CHI": "QUESTIONABLE",
+  "jericho sims|MIL": "",
+  "isaiah crawford|HOU": "QUESTIONABLE",
+  "bruce thornton|HOU": "",
+  "oscar tshiebwe|HOU": "",
+  "cody williams|MIN": "",
+  "josh minott|BKN": "",
+  "ousmane dieng|MIL": "",
+  "liam mcneeley|CHA": "",
+  "jaesean tate|HOU": "",
+  "koa peat|PHX": "",
+  "cam christie|LAC": "",
+  "terance mann|BKN": "",
+  "jahmai mashack|MEM": "",
+  "isaiah evans|MIN": "",
+  "james wiseman|NYK": "",
+  "mohamed diawara|NYK": "",
+  "norchad omier|CLE": "",
+  "jamaree bouyea|PHX": "",
+  "hannes steinbach|CHA": "",
+  "karim lopez|MEM": "",
+  "jalen pickett|LAC": "",
+  "nick martinelli|LAC": "",
+  "duop reath|PHX": "",
+  "drake powell|BKN": "",
+  "rasheer fleming|PHX": "",
+  "tobe awaka|CHI": "",
+  "dalton knecht|NYK": "",
+  "caris levert|MIL": "",
+  "bogoljub markovic|MIL": "",
+  "dailyn swain|CHI": "",
+  "zyon pullin|MIN": "",
+  "pat spencer|PHX": "",
+  "nikola topic|OKC": "OUT",
+  "jalen williams|OKC": "OUT",
+  "cason wallace|OKC": "OUT",
+  "pj hall|CHA": "",
+  "jaden akins|NYK": "",
+  "pete nance|MIL": "",
+  "blake wesley|LAC": "",
+  "johni broome|MIN": "",
+  "rocco zikarsky|MIN": "",
+  "joshua jefferson|BKN": "",
+  "ben saraf|BKN": "",
+  "grant nelson|BKN": "",
+  "cormac ryan|MIL": "",
+  "kam jones|MIL": "",
+  "kylan boswell|CHA": "",
+  "michael ajayi|CHA": "",
+  "thomas sorber|OKC": "OUT",
+  "tyler nickel|NYK": "",
+  "richie saunders|MEM": "OUT",
+  "quadir copeland|HOU": "",
+  "julian phillips|HOU": "",
+  "orlando robinson|CHI": "",
+  "donte divincenzo|MIN": "OUT",
+  "naeqwan tomlin|CLE": "OUT",
+  "khalifa diop|CLE": "",
+  "ernest udeh|CLE": "",
+  "zack austin|CLE": "",
+  "jordan miller|LAC": "OUT",
+  "tyler bilodeau|BKN": "",
+  "drew timme|PHX": "",
+  "victor wembanyama|SAS": "QUESTIONABLE",
+  "darius acuff|SAC": "",
+  "deni avdija|POR": "QUESTIONABLE",
+  "domantas sabonis|SAC": "",
+  "yaxel lendeborg|GSW": "",
+  "stephen curry|GSW": "OUT",
+  "stephon castle|SAS": "",
+  "dylan harper|SAS": "QUESTIONABLE",
+  "damian lillard|POR": "OUT",
+  "donovan clingan|POR": "",
+  "brandin podziemski|GSW": "QUESTIONABLE",
+  "deaaron fox|SAS": "",
+  "zach lavine|SAC": "OUT",
+  "deandre hunter|SAC": "",
+  "jrue holiday|POR": "",
+  "ja morant|POR": "",
+  "jimmy butler|GSW": "OUT",
+  "devin vassell|SAS": "",
+  "keegan murray|SAC": "",
+  "toumani camara|POR": "",
+  "maxime raynaud|SAC": "OUT",
+  "deanthony melton|GSW": "QUESTIONABLE",
+  "julian champagnie|SAS": "",
+  "keldon johnson|SAS": "",
+  "draymond green|GSW": "",
+  "charles bassey|GSW": "",
+  "precious achiuwa|SAC": "",
+  "tobias harris|SAS": "OUT",
+  "brandon williams|GSW": "",
+  "scoot henderson|POR": "",
+  "gui santos|GSW": "QUESTIONABLE",
+  "harrison barnes|SAS": "",
+  "luke kornet|SAS": "",
+  "robert williams|POR": "QUESTIONABLE",
+  "sidy cissoko|POR": "",
+  "malik monk|SAC": "",
+  "dylan cardwell|SAC": "",
+  "will richard|GSW": "",
+  "lj cryer|GSW": "",
+  "jakobi gillespie|SAS": "",
+  "jayson kent|POR": "",
+  "tarris reed|SAS": "",
+  "emanuel sharp|SAC": "",
+  "al horford|GSW": "",
+  "carter bryant|SAS": "",
+  "leaky black|SAC": "",
+  "jordan mclaughlin|SAS": "",
+  "georges niang|GSW": "",
+  "gary payton|GSW": "",
+  "john tonje|POR": "",
+  "yang hansen|POR": "OUT",
+  "micah potter|POR": "",
+  "branden carlson|POR": "",
+  "chris youngblood|POR": "OUT",
+  "vit krejci|POR": "OUT",
+  "shaedon sharpe|POR": "OUT",
+  "malevy leons|GSW": "",
+  "graham ike|GSW": "",
+  "kristaps porzingis|GSW": "OUT",
+  "moses moody|GSW": "OUT",
+  "david jonesgarcia|SAS": "",
+  "maliq brown|SAS": "",
+  "jayden quaintance|SAS": "OUT",
+  "mason plumlee|SAC": "",
+  "alex karaban|SAC": "",
+  "jonathan mogbo|SAC": "",
+  "sean pedulla|SAC": "",
+  "daeqwon plowden|SAC": "",
+  "gabe vincent|SAC": "",
+  "ben simmons|SAC": "OUT",
+  "giannis antetokounmpo|MIA": "QUESTIONABLE",
+  "joel embiid|PHI": "",
+  "tyrese maxey|PHI": "",
+  "jaylen brown|PHI": "OUT",
+  "bam adebayo|MIA": "",
+  "lebron james|PHI": "",
+  "davion mitchell|MIA": "",
+  "vj edgecombe|PHI": "",
+  "pelle larsson|MIA": "QUESTIONABLE",
+  "klay thompson|MIA": "",
+  "bobby portis|MIA": "",
+  "anfernee simons|PHI": "",
+  "andrew wiggins|MIA": "",
+  "kentavious caldwellpope|PHI": "",
+  "jabari walker|PHI": "",
+  "ryan conwell|MIA": "",
+  "dean wade|PHI": "OUT",
+  "nikola jovic|MIA": "",
+  "dominick barlow|PHI": "PROBABLE",
+  "myron gardner|MIA": "",
+  "adem bona|PHI": "",
+  "tacko fall|PHI": "",
+  "simone fontecchio|MIA": "",
+  "tim hardaway|MIA": "",
+  "justin edwards|PHI": "",
+  "caleb love|PHI": "",
+  "vladislav goldin|MIA": "",
+  "dru smith|MIA": "",
+  "tre donaldson|MIA": "",
+  "nick richards|MIA": "",
+  "labaron philon|PHI": "",
+  "rayan rupert|PHI": "",
+  "keshad johnson|MIA": "",
+  "ariel hukporti|PHI": "OUT",
+  "jayson tatum|BOS": "",
+  "cooper flagg|DAL": "",
+  "cade cunningham|DET": "OUT",
+  "jalen johnson|ATL": "",
+  "scottie barnes|TOR": "",
+  "tyrese haliburton|IND": "OUT",
+  "rj barrett|TOR": "OUT",
+  "kyrie irving|DAL": "",
+  "paul george|BOS": "QUESTIONABLE",
+  "pascal siakam|IND": "",
+  "kawhi leonard|TOR": "OUT",
+  "immanuel quickley|TOR": "",
+  "dyson daniels|ATL": "",
+  "ausar thompson|DET": "",
+  "nickeil alexanderwalker|ATL": "",
+  "onyeka okongwu|ATL": "",
+  "andrew nembhard|IND": "",
+  "daniss jenkins|DET": "",
+  "derrick white|BOS": "",
+  "jalen duren|DET": "OUT",
+  "ivica zubac|IND": "",
+  "collin murrayboyles|TOR": "",
+  "jakobe walter|TOR": "",
+  "payton pritchard|BOS": "",
+  "kevin huerter|DET": "QUESTIONABLE",
+  "paul reed|DET": "QUESTIONABLE",
+  "jakob poeltl|TOR": "",
+  "cj mccollum|ATL": "OUT",
+  "neemias queta|BOS": "",
+  "pj washington|DAL": "",
+  "aaron wiggins|ATL": "",
+  "john collins|DET": "",
+  "jamal shead|TOR": "",
+  "aaron nesmith|IND": "",
+  "daniel gafford|DAL": "",
+  "kelly oubre|IND": "",
+  "duncan robinson|DET": "",
+  "naji marshall|DAL": "",
+  "kingston flemings|ATL": "",
+  "isaiah joe|DET": "",
+  "allen graves|TOR": "QUESTIONABLE",
+  "caleb martin|DAL": "QUESTIONABLE",
+  "obi toppin|IND": "",
+  "quenton jackson|IND": "",
+  "tj mcconnell|IND": "QUESTIONABLE",
+  "zaccharie risacher|DAL": "",
+  "javonte green|DET": "",
+  "jamison battle|TOR": "",
+  "luguentz dort|ATL": "",
+  "sergio de larrea|DAL": "OUT",
+  "sam hauser|BOS": "",
+  "walter clayton|DAL": "",
+  "jalen slawson|IND": "",
+  "jock landale|ATL": "OUT",
+  "mitchell robinson|BOS": "",
+  "dereck lively|DAL": "OUT",
+  "baylor scheierman|BOS": "",
+  "morez johnson|DAL": "",
+  "jarace walker|IND": "",
+  "santi aldama|DAL": "",
+  "luka garza|BOS": "",
+  "ronald holland|DET": "",
+  "trayce jacksondavis|TOR": "",
+  "braden smith|IND": "",
+  "hugo gonzalez|BOS": "",
+  "alijah martin|TOR": "",
+  "ej harkless|DET": "",
+  "corey kispert|ATL": "",
+  "jordan walsh|BOS": "",
+  "max christie|DAL": "",
+  "zuby ejiofor|ATL": "",
+  "larry nance|IND": "",
+  "mike conley|BOS": "",
+  "jay huff|IND": "",
+  "marcus sasser|DAL": "",
+  "moussa cisse|DAL": "",
+  "kyle anderson|TOR": "",
+  "ron harper|BOS": "",
+  "tolu smith|DET": "",
+  "kobe brown|IND": "",
+  "jaden bradley|TOR": "",
+  "chris cenac|BOS": "",
+  "chaz lanier|DET": "",
+  "tobi lawal|DAL": "OUT",
+  "jett howard|DAL": "",
+  "isaac jones|DET": "",
+  "ebuka okorie|DET": "OUT",
+  "dorian finneysmith|ATL": "",
+  "asa newell|ATL": "OUT",
+  "malachi smith|TOR": "",
+  "rayj dennis|ATL": "",
+  "taurean prince|DET": "OUT",
+  "devin carter|BOS": "",
+  "ben sheppard|IND": "OUT",
+  "dillon mitchell|BOS": "",
+  "jalen wilson|ATL": "",
+  "ugonna onyenso|DET": "",
+  "johnny furphy|IND": "OUT",
+  "kevin mccullar|TOR": "",
+  "nate bittle|TOR": "",
+  "amari williams|BOS": "",
+  "rafael castro|ATL": "",
+  "mouhamed gueye|ATL": "OUT",
+  "henri veesaar|ATL": "OUT",
+  "tarik biberovic|DAL": "OUT",
+  "luka doncic|LAL": "",
+  "nikola jokic|DEN": "",
+  "jamal murray|DEN": "QUESTIONABLE",
+  "keyonte george|UTA": "",
+  "austin reaves|LAL": "",
+  "darryn peterson|UTA": "",
+  "jeremiah fears|NOP": "",
+  "walker kessler|LAL": "",
+  "lauri markkanen|UTA": "OUT",
+  "zion williamson|NOP": "",
+  "ace bailey|UTA": "",
+  "trey murphy|NOP": "QUESTIONABLE",
+  "quentin grimes|LAL": "",
+  "jaren jackson|UTA": "OUT",
+  "dejounte murray|NOP": "OUT",
+  "saddiq bey|NOP": "",
+  "jusuf nurkic|UTA": "",
+  "christian braun|DEN": "QUESTIONABLE",
+  "mo bamba|UTA": "",
+  "yves missi|NOP": "QUESTIONABLE",
+  "aaron gordon|DEN": "QUESTIONABLE",
+  "derik queen|NOP": "",
+  "brice sensabaugh|UTA": "",
+  "jaxson hayes|UTA": "",
+  "cameron johnson|DEN": "",
+  "sandro mamukelashvili|LAL": "",
+  "jake laravia|LAL": "",
+  "jordan poole|NOP": "",
+  "collin sexton|LAL": "",
+  "matisse thybulle|LAL": "",
+  "ziaire williams|LAL": "",
+  "herbert jones|NOP": "QUESTIONABLE",
+  "isaiah collier|UTA": "",
+  "demar derozan|DEN": "QUESTIONABLE",
+  "svi mykhailiuk|UTA": "OUT",
+  "josh green|UTA": "",
+  "bennedict mathurin|NOP": "",
+  "bryce mcgowens|NOP": "",
+  "josh okogie|UTA": "",
+  "spencer jones|DEN": "OUT",
+  "karlo matkovic|NOP": "",
+  "kyle filipowski|UTA": "",
+  "trevon brazile|DEN": "",
+  "trendon watford|NOP": "",
+  "marvin bagley|DEN": "",
+  "jarred vanderbilt|LAL": "",
+  "jaron pierre|NOP": "",
+  "tyus jones|DEN": "",
+  "tony bradley|UTA": "",
+  "jaden hardy|LAL": "",
+  "cameron carr|LAL": "",
+  "bryce hopkins|DEN": "",
+  "bronny james|LAL": "",
+  "kevon looney|LAL": "",
+  "aj johnson|NOP": "",
+  "adou thiero|LAL": "",
+  "julian reese|NOP": "QUESTIONABLE",
+  "daron holmes|DEN": "",
+  "alpha diallo|DEN": "",
+  "deandre jordan|NOP": "",
+  "carson cooper|LAL": "",
+  "zeke nnaji|DEN": "",
+  "ryan nembhard|DEN": "",
+  "chris manon|LAL": "",
+  "cam whitmore|DEN": "",
+  "malik dia|NOP": "",
+  "jonas aidoo|UTA": "",
+  "harrison ingram|UTA": "",
+  "kobe bufkin|UTA": "",
+  "arthur kaluma|LAL": "",
+  "julian strawther|DEN": "",
+  "franz wagner|ORL": "",
+  "anthony davis|WAS": "",
+  "paolo banchero|ORL": "OUT",
+  "trae young|WAS": "",
+  "aj dybantsa|WAS": "",
+  "anthony black|ORL": "",
+  "kyshawn george|WAS": "",
+  "desmond bane|ORL": "",
+  "wendell carter|ORL": "",
+  "jalen suggs|ORL": "",
+  "alexandre sarr|WAS": "",
+  "tristan da silva|ORL": "",
+  "tristan vukcevic|WAS": "OUT",
+  "bilal coulibaly|WAS": "",
+  "jevon carter|ORL": "",
+  "tre johnson|WAS": "",
+  "goga bitadze|ORL": "",
+  "nikola vucevic|ORL": "",
+  "jamal cain|ORL": "",
+  "khris middleton|WAS": "",
+  "deandre ayton|WAS": "",
+  "bub carrington|WAS": "",
+  "will riley|WAS": "",
+  "jase richardson|ORL": "",
+  "alex morales|ORL": "",
+  "tre mann|WAS": "",
+  "anthony gill|WAS": "",
+  "justin champagnie|WAS": "OUT",
+  "colin castleton|ORL": "",
+  "felix okpara|WAS": "OUT",
+  "reece beekman|WAS": "",
+  "jamir watkins|WAS": "OUT",
+  "kevin porter|ORL": "OUT",
+  "noah penda|ORL": "OUT",
+  "izaiyah nelson|ORL": "OUT",
+  "jonathan isaac|ORL": "OUT",
+  "lawson lovering|MEM": ""
+ },
+ "base_changed_at": {
+  "josh hart|NYK": "2026-12-01T13:15:54.080365+00:00",
+  "joel embiid|PHI": "2026-12-01T13:15:54.080365+00:00",
+  "giannis antetokounmpo|MIA": "2026-12-01T13:15:54.080365+00:00",
+  "zach lavine|SAC": "2026-11-30T22:18:19.375945+00:00",
+  "jalen brunson|NYK": "2026-11-25T23:29:30.318946+00:00",
+  "karlanthony towns|NYK": "2026-11-27T23:27:18.011122+00:00",
+  "jalen smith|CHI": "2026-11-29T00:10:57.308997+00:00",
+  "sion james|CHA": "2026-11-25T23:29:30.318946+00:00",
+  "jaylen brown|PHI": "2026-12-01T13:15:54.080365+00:00",
+  "lamelo ball|MIN": "2026-11-27T18:51:11.227396+00:00",
+  "andre drummond|NYK": "2026-11-27T15:40:35.653982+00:00",
+  "zach edey|MEM": "2026-11-29T17:12:11.335682+00:00",
+  "andrew wiggins|MIA": "2026-11-27T17:00:47.180293+00:00",
+  "moritz wagner|BKN": "2026-11-28T18:12:29.914992+00:00",
+  "isaiah stewart|MEM": "2026-12-01T13:15:54.080365+00:00",
+  "miles mcbride|NYK": "2026-11-29T22:14:05.726951+00:00",
+  "victor wembanyama|SAS": "2026-12-01T04:35:51.555171+00:00",
+  "yaxel lendeborg|GSW": "2026-11-27T13:01:56.706628+00:00",
+  "brandon williams|GSW": "2026-11-27T13:01:56.706628+00:00",
+  "mo bamba|UTA": "2026-11-29T22:14:05.726951+00:00",
+  "kasparas jakucionis|MIL": "2026-11-30T20:04:05.431000+00:00",
+  "larry nance|IND": "2026-11-28T00:02:43.031016+00:00",
+  "damian lillard|POR": "2026-11-27T18:48:34.283706+00:00",
+  "kyrie irving|DAL": "2026-11-30T13:04:43.503729+00:00",
+  "austin reaves|LAL": "2026-11-27T19:25:51.292109+00:00",
+  "tj mcconnell|IND": "2026-12-01T13:15:54.080365+00:00",
+  "alijah martin|TOR": "2026-11-27T23:12:33.153539+00:00",
+  "kelly oubre|IND": "2026-11-27T23:15:49.978501+00:00",
+  "dean wade|PHI": "2026-12-01T13:15:54.080365+00:00",
+  "jusuf nurkic|UTA": "2026-11-28T01:54:37.838734+00:00",
+  "jaxson hayes|UTA": "2026-11-28T01:54:37.838734+00:00",
+  "trendon watford|NOP": "2026-11-28T01:54:37.838734+00:00",
+  "dylan harper|SAS": "2026-12-01T04:35:51.555171+00:00",
+  "deaaron fox|SAS": "2026-11-28T03:05:55.506296+00:00",
+  "jakobe walter|TOR": "2026-11-29T22:14:05.726951+00:00",
+  "gui santos|GSW": "2026-12-01T13:15:54.080365+00:00",
+  "yanic konan niederhauser|LAC": "2026-12-01T13:15:54.080365+00:00",
+  "lebron james|PHI": "2026-12-01T13:15:54.080365+00:00",
+  "ryan kalkbrenner|CHA": "2026-11-28T18:22:58.261016+00:00",
+  "steven adams|HOU": "2026-11-30T19:13:05.611300+00:00",
+  "noa essengue|CHI": "2026-11-29T00:10:57.308997+00:00",
+  "colin castleton|ORL": "2026-11-28T17:28:35.517130+00:00",
+  "michael ajayi|CHA": "2026-11-30T13:04:43.503729+00:00",
+  "anthony davis|WAS": "2026-11-30T13:04:43.503729+00:00",
+  "tyler herro|MIL": "2026-11-30T13:04:43.503729+00:00",
+  "josh giddey|CHI": "2026-12-01T13:15:54.080365+00:00",
+  "anthony black|ORL": "2026-11-29T22:14:05.726951+00:00",
+  "jaime jaquez|MIL": "2026-12-01T04:29:59.326044+00:00",
+  "kyle kuzma|MIL": "2026-11-30T13:04:43.503729+00:00",
+  "quenton jackson|IND": "2026-12-01T13:15:54.080365+00:00",
+  "kentavious caldwellpope|PHI": "2026-11-29T00:59:08.740087+00:00",
+  "dominick barlow|PHI": "2026-12-01T13:15:54.080365+00:00",
+  "grayson allen|CHA": "2026-11-28T22:15:44.830757+00:00",
+  "johnny furphy|IND": "2026-11-28T22:48:40.860901+00:00",
+  "moussa diabate|CHA": "2026-11-30T13:04:43.503729+00:00",
+  "kevin porter|ORL": "2026-11-29T18:00:36.603582+00:00",
+  "myles turner|MIL": "2026-11-30T13:04:43.503729+00:00",
+  "immanuel quickley|TOR": "2026-11-29T22:14:05.726951+00:00",
+  "collin murrayboyles|TOR": "2026-11-29T22:14:05.726951+00:00",
+  "yang hansen|POR": "2026-11-29T17:12:11.335682+00:00",
+  "nate bittle|TOR": "2026-11-29T17:12:11.335682+00:00",
+  "keldon johnson|SAS": "2026-12-01T00:06:25.907479+00:00",
+  "rudy gobert|MIN": "2026-11-30T01:04:51.763339+00:00",
+  "rocco zikarsky|MIN": "2026-12-01T13:15:54.080365+00:00",
+  "svi mykhailiuk|UTA": "2026-11-29T22:14:05.726951+00:00",
+  "zion williamson|NOP": "2026-11-30T22:18:19.375945+00:00",
+  "og anunoby|NYK": "2026-11-29T22:14:05.726951+00:00",
+  "ja morant|POR": "2026-11-29T22:14:05.726951+00:00",
+  "robert williams|POR": "2026-12-01T13:15:54.080365+00:00",
+  "jordan clarkson|NYK": "2026-12-01T13:15:54.080365+00:00",
+  "deni avdija|POR": "2026-11-30T00:58:55.046593+00:00",
+  "spencer jones|DEN": "2026-11-30T18:34:48.910309+00:00",
+  "daniel gafford|DAL": "2026-11-30T23:25:34.684462+00:00",
+  "caleb martin|DAL": "2026-12-01T04:29:59.326044+00:00",
+  "felix okpara|WAS": "2026-11-30T13:04:43.503729+00:00",
+  "reece beekman|WAS": "2026-11-30T16:57:55.563445+00:00",
+  "jamal murray|DEN": "2026-12-01T04:16:42.340649+00:00",
+  "paul reed|DET": "2026-12-01T04:29:59.326044+00:00",
+  "christian braun|DEN": "2026-12-01T04:16:42.340649+00:00",
+  "kevin huerter|DET": "2026-12-01T04:29:59.326044+00:00",
+  "aaron gordon|DEN": "2026-12-01T04:16:42.340649+00:00",
+  "demar derozan|DEN": "2026-12-01T04:16:42.340649+00:00",
+  "isaiah crawford|HOU": "2026-12-01T06:15:39.592829+00:00",
+  "maxime raynaud|SAC": "2026-11-30T22:18:19.375945+00:00",
+  "paul george|BOS": "2026-12-01T04:38:37.478748+00:00",
+  "trey murphy|NOP": "2026-12-01T04:38:37.478748+00:00",
+  "yves missi|NOP": "2026-12-01T04:38:37.478748+00:00",
+  "herbert jones|NOP": "2026-12-01T04:38:37.478748+00:00",
+  "duncan robinson|DET": "2026-11-30T23:55:38.134663+00:00",
+  "mitchell robinson|BOS": "2026-12-01T00:22:13.789051+00:00",
+  "bennedict mathurin|NOP": "2026-12-01T02:07:33.529225+00:00",
+  "allen graves|TOR": "2026-12-01T13:15:54.080365+00:00",
+  "pelle larsson|MIA": "2026-12-01T13:15:54.080365+00:00",
+  "leonard miller|CHI": "2026-12-01T13:15:54.080365+00:00",
+  "brandin podziemski|GSW": "2026-12-01T13:15:54.080365+00:00",
+  "deanthony melton|GSW": "2026-12-01T13:15:54.080365+00:00"
+ },
+ "speed_logged": []
+}

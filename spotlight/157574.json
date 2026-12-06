@@ -1,0 +1,193 @@
+{
+ "slate_id": 157574,
+ "updated_at": "2026-12-01T13:15:54.080365+00:00",
+ "kind": "showdown",
+ "games": 1,
+ "cards": [
+  {
+   "type": "same_situation",
+   "player": "Scoot Henderson",
+   "team": "POR",
+   "salary": 5800,
+   "proj": 22.4,
+   "own": 17.1,
+   "headline": "Scoot Henderson without Damian Lillard",
+   "detail": "Averaged 25.4 DK pts in 37 games without them (vs 16.1 with). Hit 6x tonight's salary (35+ pts) in 7 of 37.",
+   "evidence": {
+    "games_without": 37,
+    "avg_without": 25.4,
+    "z": 3.37,
+    "avg_with": 16.1,
+    "hits_6x": 7,
+    "last_without": "2026-11-29"
+   },
+   "strength": 3.375,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Micah Potter",
+   "team": "POR",
+   "salary": 2800,
+   "proj": 5.7,
+   "own": 1.7,
+   "headline": "Micah Potter without Damian Lillard",
+   "detail": "Averaged 18.6 DK pts in 2 games without them (vs 5.2 with). Hit 6x tonight's salary (17+ pts) in 1 of 2.",
+   "evidence": {
+    "games_without": 2,
+    "avg_without": 18.6,
+    "z": 4.54,
+    "avg_with": 5.2,
+    "hits_6x": 1,
+    "last_without": "2026-11-29"
+   },
+   "strength": 4.544,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Isaiah Evans",
+   "team": "MIN",
+   "salary": 1000,
+   "proj": 0.1,
+   "own": 0.4,
+   "headline": "Isaiah Evans fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 18.69,
+    "own": 0.4
+   },
+   "strength": 2.281,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Johni Broome",
+   "team": "MIN",
+   "salary": 1000,
+   "proj": 0.2,
+   "own": 0.5,
+   "headline": "Johni Broome fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 18.69,
+    "own": 0.5
+   },
+   "strength": 2.277,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "John Tonje",
+   "team": "POR",
+   "salary": 1000,
+   "proj": 0.2,
+   "own": 0.5,
+   "headline": "John Tonje fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 18.69,
+    "own": 0.5
+   },
+   "strength": 2.277,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Rocco Zikarsky",
+   "team": "MIN",
+   "salary": 1000,
+   "proj": 0.3,
+   "own": 0.5,
+   "headline": "Rocco Zikarsky fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 18.69,
+    "own": 0.5
+   },
+   "strength": 2.273,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Jayson Kent",
+   "team": "POR",
+   "salary": 2200,
+   "proj": 1.2,
+   "own": 0.5,
+   "headline": "Jayson Kent fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 18.69,
+    "own": 0.5
+   },
+   "strength": 2.268,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Zyon Pullin",
+   "team": "MIN",
+   "salary": 3000,
+   "proj": 2.5,
+   "own": 0.7,
+   "headline": "Zyon Pullin fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 18.69,
+    "own": 0.7
+   },
+   "strength": 2.247,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Branden Carlson",
+   "team": "POR",
+   "salary": 1000,
+   "proj": 2.7,
+   "own": 2.4,
+   "headline": "Branden Carlson fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 2%.",
+   "evidence": {
+    "suggested_exposure": 18.69,
+    "own": 2.4
+   },
+   "strength": 2.037,
+   "strong": false
+  },
+  {
+   "type": "surprise_start",
+   "player": "Terrence Shannon Jr.",
+   "team": "MIN",
+   "salary": 5600,
+   "proj": 26.7,
+   "own": 30.4,
+   "headline": "Terrence Shannon Jr. is starting (2 starts in his last 10)",
+   "detail": "Projected 33 minutes now. Historically 6.7% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.2
+   },
+   "strength": 1.5,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Sidy Cissoko",
+   "team": "POR",
+   "salary": 4600,
+   "proj": 16.6,
+   "own": 8.7,
+   "headline": "Sidy Cissoko fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 11\u201315 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 9%.",
+   "evidence": {
+    "suggested_exposure": 19.37,
+    "own": 8.7
+   },
+   "strength": 1.329,
+   "strong": false
+  }
+ ],
+ "size_bucket": "small",
+ "history_slates": 6
+}
