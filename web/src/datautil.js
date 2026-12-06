@@ -1,4 +1,5 @@
 // Pure data helpers for the Sigma HUD tools. No React, no DOM: testable under Node.
+import { sportsIndex } from "./sports.js";
 
 // The 25 percentiles each player's outcome curve is published at (same order as
 // engine.js U_SAMPLE / pipeline distribution.U_SAMPLE).
@@ -90,8 +91,9 @@ export function rowsToObjects(columns, rows) {
 }
 
 // A slate object (same shape as slates.json entries) for a slate that is no longer
-// listed, built from its projection rows (parsed players).
-export function synthSlate(id, players) {
+// listed, built from its projection rows (parsed players). Paths stay relative to
+// the sport's data base ("" for NBA, "nfl/" ...); only NBA publishes spotlight files.
+export function synthSlate(id, players, base) {
   const nid = Number(id);
   const ps = players || [];
   const games = {}, order = [];
@@ -114,7 +116,8 @@ export function synthSlate(id, players) {
   return {
     id: nid, name: "Slate " + nid + " (archived)", main: false,
     kind: showdown ? "showdown" : "classic",
-    file: "slates/" + nid + ".csv", lineups_file: "lineups/" + nid + ".json", spotlight_file: "spotlight/" + nid + ".json",
+    file: "slates/" + nid + ".csv", lineups_file: "lineups/" + nid + ".json",
+    spotlight_file: base ? null : "spotlight/" + nid + ".json",
     games: gl, game_count: gl.length, start_utc: first,
     size_bucket: gl.length <= 3 ? "small" : gl.length <= 6 ? "medium" : "large",
     contest_locked: true, locked: true, archived: true,
@@ -138,4 +141,33 @@ export function fmtCompact(n) {
   const k = Math.round(a / 1e3);
   if (k < 1000) return sign + k + "k";
   return sign + (a / 1e6).toFixed(1) + "M";
+}
+
+// data/sports.json -> the sport switcher's list; absent/empty/malformed -> NBA only
+export function parseSportsIndex(doc, reg) {
+  return sportsIndex(doc, reg);
+}
+
+// N2: what a sports.json response means for the sport switcher.
+//   {kind: "ok", doc}  -> a usable index
+//   {kind: "absent"}   -> HTTP 404, or a body that isn't valid JSON / the schema: NBA only
+//   {kind: "keep"}     -> network error, timeout or 5xx: keep the current sport and last index
+// status: the HTTP status (0 or null for a network error / timeout); body: response text.
+export function sportsIndexOutcome(status, body) {
+  if (!status || status >= 500 || status === 408 || status === 429) return { kind: "keep" };
+  if (status === 404) return { kind: "absent" };
+  if (status < 200 || status >= 300) return { kind: "keep" };
+  let doc;
+  try { doc = JSON.parse(body); } catch (e) { return { kind: "absent" }; }
+  if (!doc || typeof doc !== "object" || Array.isArray(doc) || !Array.isArray(doc.sports)) return { kind: "absent" };
+  return { kind: "ok", doc };
+}
+
+// R7: trailing debounce (the last call within `ms` wins). Timers injectable for tests.
+export function debounce(fn, ms, setT, clearT) {
+  const st = setT || setTimeout, ct = clearT || clearTimeout;
+  let h = null;
+  const d = (...args) => { if (h !== null) ct(h); h = st(() => { h = null; fn(...args); }, ms); };
+  d.cancel = () => { if (h !== null) ct(h); h = null; };
+  return d;
 }
