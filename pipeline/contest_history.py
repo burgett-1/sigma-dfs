@@ -347,7 +347,85 @@ def build(contests: list[dict], snapshots_dir: Path | None, nba_names: set[str] 
     }
     if sport == "NFL":
         doc["structure"] = nfl_structure([(t[2], t[4], d) for t, d in zip(staged, docs)], context or {})
+    elif sport in ("NHL", "CFB"):
+        doc["structure"] = roster_structure([(t[2], t[4], d) for t, d in zip(staged, docs)], context or {}, sport)
     return doc
+
+
+# ── NHL / CFB structure blocks (aggregates only) ───────────────────────────
+GROUPS = {"NHL": ("C", "W", "D", "G"), "CFB": ("QB", "RB", "WR")}
+
+
+def roster_context(hist, sport: str) -> dict:
+    """name key -> position / last team, and {(date or week key, team): opp}."""
+    pos, team, opp = {}, {}, {}
+    if hist is not None and len(hist):
+        order = ["date"] if "date" in hist else ["season", "week"]
+        last = hist.sort_values(order).drop_duplicates("player_id", keep="last")
+        for n, p, t in zip(last["name"], last["position"], last["team"]):
+            pos[norm_name(str(n))] = p
+            team[norm_name(str(n))] = t
+        if "date" in hist:
+            for d, t, o in hist[["date", "team", "opp"]].drop_duplicates().itertuples(index=False):
+                opp[(str(d), t)] = o
+    return {"pos": pos, "team": team, "opp": opp, "sport": sport}
+
+
+def roster_structure(items: list, ctx: dict, sport: str) -> dict:
+    """Ownership concentration by position, plus team-stack rates (NHL: 3+ skaters
+    of one team, goalie facing his own lineup's skaters; CFB: QB with a same-team
+    WR/RB). Means across contests."""
+    pos, team, opp = ctx.get("pos", {}), ctx.get("team", {}), ctx.get("opp", {})
+    groups = GROUPS[sport]
+    conc = {p: {"top1": [], "top3": [], "hhi": []} for p in groups}
+    buckets: dict[str, int] = {}
+    win, rates = [], {"team_stack": [], "goalie_vs_skaters": [], "qb_stack": []}
+    for c, scored, d in items:
+        buckets[d["size_bucket"]] = buckets.get(d["size_bucket"], 0) + 1
+        pts = sorted((e["points"] for e in scored), reverse=True)
+        if pts:
+            win.append(pts[0])
+        own = c.get("own") or {}
+        for p in groups:
+            v = np.sort(np.array([o for k, o in own.items() if pos.get(k) == p and o > 0]))[::-1]
+            if len(v):
+                sh = v / v.sum()
+                conc[p]["top1"].append(sh[:1].sum())
+                conc[p]["top3"].append(sh[:3].sum())
+                conc[p]["hhi"].append((sh ** 2).sum())
+        if c.get("kind", "classic") != "classic":
+            continue
+        day = c.get("file_date")
+        n = stack = gvs = qbs = 0
+        for e in scored:
+            ks = [norm_name(nm) for _, nm in e["players"]]
+            if not ks:
+                continue
+            n += 1
+            if sport == "NHL":
+                sk = [team.get(k) for k in ks if pos.get(k) in ("C", "W", "D") and team.get(k)]
+                stack += bool(sk) and max(sk.count(t) for t in set(sk)) >= 3
+                g = [team.get(k) for k in ks if pos.get(k) == "G"]
+                if g and day:
+                    o = opp.get((day, g[0])) or opp.get((str(date.fromisoformat(day) - timedelta(days=1)), g[0]))
+                    gvs += bool(o) and o in sk
+            else:
+                q = [k for k in ks if pos.get(k) == "QB"]
+                qbs += any(any(pos.get(k) in ("WR", "RB") and team.get(k) == team.get(x) for k in ks if k != x) for x in q)
+        if n:
+            rates["team_stack" if sport == "NHL" else "qb_stack"].append((stack if sport == "NHL" else qbs) / n)
+            if sport == "NHL":
+                rates["goalie_vs_skaters"].append(gvs / n)
+    out = {"entries_buckets": buckets, "winning_score": _r(np.mean(win)) if win else None,
+           "ownership_concentration": {p: {k: _r(np.mean(v), 4) if v else None for k, v in dd.items()}
+                                       for p, dd in conc.items()}}
+    if sport == "NHL":
+        out.update(team_stack_rate=_r(np.mean(rates["team_stack"]), 4) if rates["team_stack"] else None,
+                   goalie_vs_skaters_rate=_r(np.mean(rates["goalie_vs_skaters"]), 4) if rates["goalie_vs_skaters"] else None,
+                   line_stack_rate=None, line_stack_note="needs historical line assignments")
+    else:
+        out["qb_stack_rate"] = _r(np.mean(rates["qb_stack"]), 4) if rates["qb_stack"] else None
+    return out
 
 
 # ── NFL structure block (aggregates only) ───────────────────────────────────

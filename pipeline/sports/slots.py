@@ -32,6 +32,7 @@ class SlotSpec:
     min_proj: float = 0.0
     stack_rules: dict = field(default_factory=dict, compare=False, hash=False)
     play_prob: dict = field(default_factory=dict, compare=False, hash=False)
+    aliases: dict = field(default_factory=dict, compare=False, hash=False)   # e.g. NHL LW/RW -> W
 
     @property
     def size(self) -> int:
@@ -101,6 +102,7 @@ def _spec_cached(sport: str, kind: str, reg_id: int) -> SlotSpec:
         late_swap=k.get("late_swap", "per_game"), enforce_rules=bool(k.get("enforce_rules", True)),
         min_proj=float(proj.get("min_proj", 0.0)),
         stack_rules=dict(k.get("stack_rules") or {}), play_prob=dict(s.get("play_prob") or {}),
+        aliases=dict(s.get("position_aliases") or {}),
     )
 
 
@@ -133,7 +135,8 @@ def eligibility(roster_position: str, position: str, sp: SlotSpec) -> dict | Non
     showdown: the code comes from the Position column; every slot accepts all."""
     rp = [t.strip().upper() for t in (roster_position or "").split("/") if t.strip()]
     if sp.showdown:
-        code = pos_code(position, sp)
+        toks = [sp.aliases.get(t, t) for t in str(position or "").upper().split("/")]
+        code = pos_code(toks, sp)
         if not code:
             return None
         return {"code": code, "base": [p for p in sp.positions if code & sp.bit(p)],
@@ -230,15 +233,36 @@ def lineup_legal(players: list[dict], sp: SlotSpec, stack: bool = True) -> bool:
         for d in (p for p in players if p["code"] & dst):
             if any(q["opp"] == d["team"] for q in qbs):
                 return False
+    g = sp.bit("G")
+    goalies = [p for p in players if g and p["code"] & g]
+    skaters = [p for p in players if not (g and p["code"] & g)]
+    if sr.get("no_goalie_vs_skaters"):
+        for k in goalies:
+            if any(p["team"] == k["opp"] for p in skaters):
+                return False
     if not stack:
         return True
+    ts, ls, ss = (int(sr.get(k, 0)) for k in ("team_stack_min", "line_stack_min", "secondary_stack_min"))
+    if ts or ss:
+        counts = sorted((sum(1 for p in skaters if p["team"] == t) for t in {p["team"] for p in skaters}),
+                        reverse=True) + [0, 0]
+        if counts[0] < ts or (ss and counts[1] < ss):
+            return False
+    if ls:
+        lines = [(p["team"], p.get("line")) for p in skaters if p.get("line")]
+        if not lines or max(lines.count(x) for x in set(lines)) < ls:
+            return False
     m, b = int(sr.get("qb_stack_min", 0)), int(sr.get("bring_back_min", 0))
-    for q in qbs:
+
+    def qb_ok(q):
         if m and sum(1 for p in players if p is not q and p["code"] & catch and p["team"] == q["team"]) < m:
             return False
         if b and sum(1 for p in players if p["code"] & skill and p["team"] == q["opp"]) < b:
             return False
-    return True
+        return True
+    if not sr.get("qb_stack_each", True):
+        return not qbs or any(qb_ok(q) for q in qbs)
+    return all(qb_ok(q) for q in qbs)
 
 
 def slot_columns_match(cells: list[str], sp: SlotSpec) -> bool:

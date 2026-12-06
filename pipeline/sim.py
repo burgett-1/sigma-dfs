@@ -91,6 +91,8 @@ class SlatePool:
     load: np.ndarray | None = None      # P x K factor loadings (factor correlation model)
     idio: np.ndarray | None = None      # P idiosyncratic scale, sqrt(1 - sum load^2)
     opp: np.ndarray | None = None       # opponent team index (-1 unknown), for stack rules
+    line: np.ndarray | None = None      # (team, line) group index, -1 none (NHL line stacks)
+    cpt_own: np.ndarray | None = None   # showdown captain ownership % (field v2)
 
     def __post_init__(self):
         if self.spec is None:
@@ -119,7 +121,8 @@ def build_pool(rows: list[dict], kind: str = "classic", spec: SlotSpec | None = 
     p_play = []
     for r in live:
         st = r.get("status", "")
-        p_play.append(play_prob.get(st, 1.0))
+        # registry sports may carry their own play probability (NHL goalies: P(start))
+        p_play.append(float(r["p_play"]) if not legacy and r.get("p_play") is not None else play_prob.get(st, 1.0))
     start = []
     for r in live:
         s = r.get("start_utc")
@@ -128,8 +131,14 @@ def build_pool(rows: list[dict], kind: str = "classic", spec: SlotSpec | None = 
     if not legacy and _corr_model(spec.sport) == "factor":
         from .sports import corr as C
         _, load, idio = C.instances([{"position": r.get("position", ""), "team": r["team_dk"],
-                                      "opp": r.get("opp_dk", ""), "game": _game_key(r)} for r in live],
-                                    spec.sport, loadings=loadings)
+                                      "opp": r.get("opp_dk", ""), "game": _game_key(r),
+                                      "line": r.get("line") or "", "pp_unit": r.get("pp_unit") or ""}
+                                     for r in live], spec.sport, loadings=loadings)
+    line = None
+    if not legacy and any(r.get("line") for r in live):
+        keys: dict[tuple, int] = {}
+        line = np.array([keys.setdefault((r["team_dk"], r["line"]), len(keys)) if r.get("line") else -1
+                         for r in live], dtype=np.int64)
     cm = spec.cpt_mult if spec.showdown else 1.5
     return SlatePool(
         ids=np.array([r.get("draftable_id") or 0 for r in live], dtype=np.int64),
@@ -150,7 +159,9 @@ def build_pool(rows: list[dict], kind: str = "classic", spec: SlotSpec | None = 
         cpt_sal=np.array([r.get("cpt_salary") or int(r["salary"] * cm) for r in live], dtype=np.int64),
         cpt_ids=np.array([r.get("cpt_id") or 0 for r in live], dtype=np.int64),
         spec=spec, load=load, idio=idio,
-        opp=np.array([t_idx.get(r.get("opp_dk", ""), -1) for r in live], dtype=np.int64),
+        opp=np.array([t_idx.get(r.get("opp_dk", ""), -1) for r in live], dtype=np.int64), line=line,
+        cpt_own=(np.array([float(r.get("cpt_own") or 0.0) for r in live], dtype=np.float64)
+                 if not legacy and live and any(r.get("cpt_own") is not None for r in live) else None),
     )
 
 
@@ -257,14 +268,52 @@ def rules_ok(lu, pool: SlatePool, stack: bool = True, partial: bool = False) -> 
         for d in (i for i in lu if pool.code[i] & dst):
             if any(int(pool.opp[q]) == int(pool.team[d]) for q in qbs):
                 return False
+    if HOCKEY_RULES & sr.keys() and not _skater_rules_ok(lu, pool, sr, stack):
+        return False
     if not stack:
         return True
     m, b = int(sr.get("qb_stack_min", 0)), int(sr.get("bring_back_min", 0))
+    if (m or b) and not sr.get("qb_stack_each", True):
+        # at least one QB stacked (CFB S-FLEX two-QB builds)
+        return not qbs or any(_qb_ok(q, lu, pool, m, b, catch, skill) for q in qbs)
     for q in qbs:
-        if m and sum(1 for j in lu if j != q and pool.code[j] & catch and pool.team[j] == pool.team[q]) < m:
+        if not _qb_ok(q, lu, pool, m, b, catch, skill):
             return False
-        if b and pool.opp is not None and \
-                sum(1 for j in lu if pool.code[j] & skill and pool.team[j] == pool.opp[q]) < b:
+    return True
+
+
+def _qb_ok(q, lu, pool, m, b, catch, skill) -> bool:
+    if m and sum(1 for j in lu if j != q and pool.code[j] & catch and pool.team[j] == pool.team[q]) < m:
+        return False
+    if b and pool.opp is not None and \
+            sum(1 for j in lu if pool.code[j] & skill and pool.team[j] == pool.opp[q]) < b:
+        return False
+    return True
+
+
+HOCKEY_RULES = {"no_goalie_vs_skaters", "team_stack_min", "line_stack_min", "secondary_stack_min"}
+
+
+def _skater_rules_ok(lu: list[int], pool: SlatePool, sr: dict, stack: bool) -> bool:
+    """Generic skater/goalie rules (NHL): no skater facing his lineup's goalie, and
+    team / line / secondary stacks of skaters (stack=False: only the first)."""
+    g = pool.spec.bit("G")
+    goalies = [i for i in lu if pool.code[i] & g]
+    skaters = [i for i in lu if not (pool.code[i] & g)]
+    if sr.get("no_goalie_vs_skaters") and pool.opp is not None:
+        for k in goalies:
+            if any(int(pool.team[j]) == int(pool.opp[k]) for j in skaters):
+                return False
+    if not stack:
+        return True
+    ts, ls, ss = (int(sr.get(k, 0)) for k in ("team_stack_min", "line_stack_min", "secondary_stack_min"))
+    if ts or ss:
+        counts = sorted(np.bincount(pool.team[skaters], minlength=1).tolist(), reverse=True) + [0]
+        if counts[0] < ts or (ss and counts[1] < ss):
+            return False
+    if ls:
+        lines = [int(pool.line[j]) for j in skaters if pool.line is not None and pool.line[j] >= 0]
+        if not lines or max(np.bincount(lines)) < ls:
             return False
     return True
 
@@ -280,11 +329,54 @@ def best_lineup(score: np.ndarray, pool: SlatePool, rules: dict) -> tuple | None
     if lu is not None:
         return lu
     best, best_v = None, -np.inf
-    for seed in _stack_seeds(score, pool):
+    sr = pool.spec.stack_rules or {}
+    seeds = _stack_seeds(score, pool)
+    for seed in seeds:
         cand = _best_lineup(score, pool, rules, seed=seed, rule_ok=ok)
         if cand is not None and score[list(cand)].sum() > best_v:
             best, best_v = cand, float(score[list(cand)].sum())
+    if best is None and HOCKEY_RULES & sr.keys() and rules.get("min_salary"):
+        # R1: the draw's best legal lineup spends too little (zeroed players end the
+        # greedy fill early): build it without the floor, then buy up to the floor
+        free = {**rules, "min_salary": 0}
+        for seed in [None] + seeds:                    # first success wins (keeps opt% fast)
+            lu = _best_lineup(score, pool, free, seed=seed, rule_ok=ok)
+            best = _raise_salary(lu, score, pool, rules, ok) if lu is not None else None
+            if best is not None:
+                break
     return best
+
+
+def _raise_salary(lu: tuple, score: np.ndarray, pool: SlatePool, rules: dict, rule_ok) -> tuple | None:
+    """Single swaps that raise salary at the least score cost until the lineup
+    spends rules["min_salary"] (cap, slots and rules kept). None if it can't."""
+    lu, sal, cap, masks = list(lu), pool.sal, pool.spec.cap, pool.spec.masks
+    floor = int(rules.get("min_salary", 0))
+    for _ in range(pool.spec.size * 2):
+        spent = int(sal[lu].sum())
+        if spent >= floor:
+            return tuple(sorted(lu))
+        best = None
+        for k, a in enumerate(lu):
+            rest = [int(pool.code[j]) for i, j in enumerate(lu) if i != k]
+            room = cap - spent + int(sal[a])
+            cand = np.nonzero((sal > sal[a]) & (sal <= room))[0]
+            for b in cand[np.argsort(-score[cand])][:40]:
+                b = int(b)
+                if b in lu or not can_fill(tuple(sorted(rest + [int(pool.code[b])])), masks):
+                    continue
+                new = lu[:k] + [b] + lu[k + 1:]
+                if not rule_ok(new):
+                    continue
+                reach = spent - int(sal[a]) + int(sal[b]) >= floor
+                # reaching the floor: the cheapest score loss; not yet: the biggest raise
+                key = (reach, float(score[b] - score[a]) if reach else float(sal[b] - sal[a]))
+                if best is None or key > best[0]:
+                    best = (key, k, b)
+        if best is None:
+            return None
+        lu[best[1]] = best[2]
+    return tuple(sorted(lu)) if int(sal[lu].sum()) >= floor else None
 
 
 def _completion_floor(pool: SlatePool, codes: tuple) -> int:
@@ -330,6 +422,8 @@ def _stack_seeds(score: np.ndarray, pool: SlatePool, n_qb: int = 4) -> list[list
     """Starting players for rule-satisfying greedy fills: each of the top QBs with
     his best same-team pass catchers (and bring-backs when required)."""
     spec, sr = pool.spec, pool.spec.stack_rules or {}
+    if HOCKEY_RULES & sr.keys():
+        return _group_seeds(score, pool, sr)
     qb = spec.bit("QB")
     if not qb:
         return [[]]
@@ -350,6 +444,32 @@ def _stack_seeds(score: np.ndarray, pool: SlatePool, n_qb: int = 4) -> list[list
         seeds.append([q] + mates[:m] + back[:b])
         if m and len(mates) > m:      # also try the stack with the next pass catcher
             seeds.append([q] + mates[1:m + 1] + back[:b])
+    return seeds or [[]]
+
+
+def _group_seeds(score: np.ndarray, pool: SlatePool, sr: dict, n_groups: int = 4) -> list[list[int]]:
+    """Seeds for team / line stacks: the best m skaters of each of the top groups."""
+    g = pool.spec.bit("G")
+    sk = np.nonzero((pool.code & g) == 0)[0] if g else np.arange(len(score))
+    ls, ts = int(sr.get("line_stack_min", 0)), int(sr.get("team_stack_min", 0))
+    key, m = (pool.line, ls) if ls and pool.line is not None else (pool.team, ts)
+    if not m:
+        return [[]]
+    groups: dict[int, list[int]] = {}
+    for j in sk:
+        if key[j] >= 0:
+            groups.setdefault(int(key[j]), []).append(int(j))
+    ranked = []
+    for gid, members in groups.items():
+        members.sort(key=lambda j: -score[j])
+        if len(members) >= m:
+            ranked.append((-float(score[members[:m]].sum()), gid, members))
+    ranked.sort()
+    seeds = []
+    for _, _, members in ranked[:n_groups]:
+        seeds.append(members[:m])
+        if len(members) > m:
+            seeds.append(members[:m - 1] + [members[m]])
     return seeds or [[]]
 
 
@@ -572,11 +692,12 @@ def exact_lineup(score: np.ndarray, pool: SlatePool, rules: dict, start: tuple |
                 row(idx, np.ones(len(idx)), 0, size - 1)
     if spec.enforce_rules and spec.stack_rules:
         _stack_rows(row, cand, pool, highspy.kHighsInf)
+    extra = _group_rows(h, row, cand, pool, highspy) if spec.enforce_rules else 0
     h.changeColsCost(n, np.arange(n, dtype=np.int32), score[cand].astype(float))
     h.changeObjectiveSense(highspy.ObjSense.kMaximize)
     if start:
         sol = highspy.HighsSolution()
-        sol.col_value = [1.0 if c in start else 0.0 for c in cand]
+        sol.col_value = [1.0 if c in start else 0.0 for c in cand] + [0.0] * extra
         sol.value_valid = True
         h.setSolution(sol)
     h.run()
@@ -585,6 +706,61 @@ def exact_lineup(score: np.ndarray, pool: SlatePool, rules: dict, start: tuple |
     x = np.asarray(h.getSolution().col_value)
     lu = tuple(sorted(int(c) for c, v in zip(cand, x) if v > 0.5))
     return lu if len(lu) == size else start
+
+
+def _group_rows(h, row, cand: np.ndarray, pool: SlatePool, highspy) -> int:
+    """Rules that need binary indicator columns (added after the player columns):
+    a 3+ team minimum (z_t <= players of t, sum z >= min_teams), team / line /
+    secondary skater stacks (sum skaters of group - m y_g >= 0, sum y >= 1 or 2),
+    and "at least one QB stacked" (qb_stack_each false). Returns the column count."""
+    spec, sr = pool.spec, pool.spec.stack_rules or {}
+    inf = highspy.kHighsInf
+    n = len(cand)
+    team = pool.team[cand]
+    groups = []          # (members (local idx), coefficient m, kind)
+    if spec.min_teams >= 3:
+        for t in sorted(set(team.tolist())):
+            groups.append((np.nonzero(team == t)[0], 1, "teams"))
+    g = spec.bit("G")
+    skater = (pool.code[cand] & g) == 0 if g else np.ones(n, dtype=bool)
+    for keyname, kind, key in (("team_stack_min", "stack", team), ("secondary_stack_min", "second", team),
+                               ("line_stack_min", "line", pool.line[cand] if pool.line is not None else None)):
+        m = int(sr.get(keyname, 0))
+        if not m or key is None:
+            continue
+        for v in sorted(set(key[skater].tolist())):
+            if v < 0:
+                continue
+            groups.append((np.nonzero(skater & (key == v))[0], m, kind))
+    qb_any = []
+    m_qb = int(sr.get("qb_stack_min", 0))
+    if m_qb and not sr.get("qb_stack_each", True) and spec.bit("QB"):
+        code = pool.code[cand]
+        catch = spec.bit("WR") | spec.bit("TE")
+        for i in np.nonzero(code & spec.bit("QB"))[0]:
+            qb_any.append((i, np.nonzero(((code & catch) > 0) & (team == team[i]))[0]))
+    k = len(groups) + len(qb_any)
+    if not k:
+        return 0
+    h.addVars(k, np.zeros(k), np.ones(k))
+    h.changeColsIntegrality(k, np.arange(n, n + k, dtype=np.int32), np.array([highspy.HighsVarType.kInteger] * k))
+    need = {"teams": spec.min_teams, "stack": 1, "second": 2, "line": 1}
+    by_kind: dict[str, list[int]] = {}
+    for j, (members, m, kind) in enumerate(groups):
+        y = n + j
+        row(np.concatenate([members, [y]]), np.concatenate([np.ones(len(members)), [-float(m)]]), 0, inf)
+        by_kind.setdefault(kind, []).append(y)
+    for kind, ys in by_kind.items():
+        row(ys, np.ones(len(ys)), need[kind], inf)
+    if qb_any:
+        ys = []
+        for j, (i, mates) in enumerate(qb_any):
+            y = n + len(groups) + j
+            row(np.concatenate([mates, [y]]), np.concatenate([np.ones(len(mates)), [-float(m_qb)]]), 0, inf)
+            row([y, i], [1.0, -1.0], -inf, 0)
+            ys.append(y)
+        row(ys, np.ones(len(ys)), 1, inf)
+    return k
 
 
 def _stack_rows(row, cand: np.ndarray, pool: SlatePool, inf: float) -> None:
@@ -599,7 +775,14 @@ def _stack_rows(row, cand: np.ndarray, pool: SlatePool, inf: float) -> None:
     code, team = pool.code[cand], pool.team[cand]
     opp = pool.opp[cand] if pool.opp is not None else np.full(len(cand), -1)
     m, b = int(sr.get("qb_stack_min", 0)), int(sr.get("bring_back_min", 0))
-    for i in np.nonzero(code & qb)[0]:
+    if sr.get("no_goalie_vs_skaters") and spec.bit("G"):
+        g = spec.bit("G")
+        for k in np.nonzero(code & g)[0]:
+            for j in np.nonzero(((code & g) == 0) & (team == opp[k]))[0]:
+                row([k, j], [1.0, 1.0], 0, 1)
+    if not sr.get("qb_stack_each", True):
+        m = 0                   # "at least one QB stacked": binary rows in _group_rows
+    for i in np.nonzero(code & qb)[0] if qb else []:
         if m:
             mates = np.nonzero(((code & catch) > 0) & (team == team[i]))[0]
             row(np.concatenate([mates, [i]]), np.concatenate([np.ones(len(mates)), [-float(m)]]), 0, inf)
@@ -767,6 +950,11 @@ def _sample_field_showdown(pool: SlatePool, n: int, rng: np.random.Generator) ->
     return out
 
 
+def _field_version(sport: str) -> int:
+    from . import sports
+    return int(sports.get(sport).get("field_version", 1))
+
+
 def _sample_field_showdown_targeted(pool: SlatePool, n: int, rng: np.random.Generator) -> list[tuple]:
     """Ownership-weighted showdown field (registry sports) that spends like the
     public: each lineup draws a spend target (cap - |N(0,1)| x FIELD_SPEND_SD, at
@@ -790,12 +978,26 @@ def _sample_field_showdown_targeted(pool: SlatePool, n: int, rng: np.random.Gene
                 k += 1
         return tot if k == r else None
 
+    v2 = _field_version(spec.sport) >= 2 and pool.cpt_own is not None and pool.cpt_own.sum() > 0
+    if v2:
+        # field v2 (N3/R4): the captain is drawn by captain ownership, the FLEX order by
+        # Gumbel-perturbed FLEX ownership (own - cpt_own), so lineups don't all share
+        # the single most-owned captain
+        p_cpt = pool.cpt_own / pool.cpt_own.sum()
+        w = np.log(np.maximum(pool.own - pool.cpt_own, 0.05) / 100.0 + 1e-6)
     out, tries = [], 0
     while len(out) < n and tries < n * 30:
         tries += 1
-        keys = w + rng.gumbel(size=len(w))
+        if v2:
+            cpt = int(rng.choice(len(w), p=p_cpt))
+            keys = w + rng.gumbel(size=len(w))
+            keys[cpt] = -np.inf
+        else:
+            keys = w + rng.gumbel(size=len(w))
         target = max(field_min, cap - abs(float(rng.standard_normal())) * FIELD_SPEND_SD)
         order = [int(i) for i in np.argsort(-keys)]
+        if v2:
+            order = [cpt] + [i for i in order if i != cpt]
         cpt = order[0]
         spent = int(pool.cpt_sal[cpt])
         if spent > cap:
@@ -929,7 +1131,9 @@ def subpool(pool: SlatePool, idx: list[int]) -> SlatePool:
                      q=pool.q[ix] if pool.q is not None else None,
                      med=pool.med[ix] if pool.med is not None else None, spec=pool.spec,
                      load=_sub_load(pool.load, ix), idio=pool.idio[ix] if pool.idio is not None else None,
-                     opp=pool.opp[ix] if pool.opp is not None else None)
+                     opp=pool.opp[ix] if pool.opp is not None else None,
+                     line=pool.line[ix] if pool.line is not None else None,
+                     cpt_own=pool.cpt_own[ix] if pool.cpt_own is not None else None)
 
 
 def _sub_load(load: np.ndarray | None, ix: np.ndarray) -> np.ndarray | None:
@@ -967,10 +1171,14 @@ def build_slate_lineups(rows: list[dict], rules: dict, corr: dict, n_lineups: in
                                time_limit=SIM["generate_time_limit"] if kind == "classic" else 90, exact=exact)
     t1 = time.time()
     field = sample_field(pool, field_size, np.random.default_rng(seed + 5), rules)
-    if len(field) < 0.5 * field_size:
+    if spec.sport != "NBA":            # N1: registry sports only (NBA keeps main's code path)
         from . import health
-        log.warning("simulated field has only %d of %d lineups", len(field), field_size)
-        health.fail("Simulation field", f"{len(field)} of {field_size} field lineups ({spec.sport} {kind})")
+        with health.default_scope(spec.sport):     # never the NBA table, even when called outside a runner
+            if len(field) < 0.5 * field_size:
+                log.warning("simulated field has only %d of %d lineups", len(field), field_size)
+                health.fail("Simulation field", f"{len(field)} of {field_size} field lineups ({spec.sport} {kind})")
+            else:
+                health.ok("Simulation field", f"{len(field)} of {field_size} field lineups ({spec.sport} {kind})")
     res = run_contest(pool, lineups, field, sims, corr, seed=seed + 9)
     t2 = time.time()
     order = np.argsort(-res["win"], kind="stable")

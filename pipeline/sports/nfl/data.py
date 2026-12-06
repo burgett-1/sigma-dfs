@@ -179,6 +179,19 @@ def _fumbles_lost(p: pd.DataFrame) -> pd.Series:
     return tot.where(tot.notna(), parts)
 
 
+def _points_allowed(t: pd.DataFrame) -> pd.Series:
+    """DST points allowed. nfl-v1: the opponent's final score. nfl-v2 (R6): minus 7
+    for each defensive / special-teams TD the opponent scored (6 + an assumed XP,
+    flagged), since DK excludes points the defence didn't allow."""
+    from .. import get
+    pa = t["opp_points"]
+    if get("NFL")["scoring"].get("id") != "nfl-v2" or "def_st_td" not in t:
+        return pa
+    tds = t.groupby(["game_id", "team"])["def_st_td"].sum().to_dict()
+    adj = 7.0 * pd.Series([float(tds.get((g, o), 0.0) or 0.0) for g, o in zip(t["game_id"], t["opp"])], index=t.index)
+    return (pa - adj).clip(lower=0)
+
+
 def build_history(pw: pd.DataFrame, tw: pd.DataFrame, gm: pd.DataFrame) -> pd.DataFrame:
     """nflverse player-week + team-week + games -> the history frame
     (HISTORY_COLUMNS): QB/RB/WR/TE/K rows plus one DST row per team-game."""
@@ -225,7 +238,7 @@ def build_history(pw: pd.DataFrame, tw: pd.DataFrame, gm: pd.DataFrame) -> pd.Da
         "home": t["home"], "player_id": "DST-" + t["team"], "name": t["team"].map(T.nickname), "position": "DST",
         "sack": t["sack"], "int": t["int_def"], "fum_rec": t["fum_rec"], "safety": t["safety"],
         "blocked_kick": t["blocked_kick"], "def_st_td": t["def_st_td"], "xp_return": 0.0,
-        "points_allowed": t["opp_points"], "team_pass_att": t["team_pass_att"], "team_rush_att": t["team_rush_att"],
+        "points_allowed": _points_allowed(t), "team_pass_att": t["team_pass_att"], "team_rush_att": t["team_rush_att"],
         "team_targets": t["team_targets"], "team_points": t["team_points"], "opp_points": t["opp_points"],
         "spread": t["spread"], "total": t["total"], "roof": t["roof"], "wind": t["wind"],
         "sacks_taken": t["sacks_taken"], "fum_lost_team": t["fum_lost_team"],

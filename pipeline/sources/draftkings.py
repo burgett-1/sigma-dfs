@@ -285,6 +285,10 @@ def load_salary_csv(slate: Slate, text: str, sport: str = "NBA") -> Slate:
     return slate
 
 
+# registry sports: team codes up to 6 characters (CFB "APPST", "TA&M"); NBA keeps _GAME_INFO
+_GAME_INFO_WIDE = re.compile(r"(?<![A-Z&])([A-Z&]{2,6})@([A-Z&]{2,6})\s+(\d{2}/\d{2}/\d{4})\s+(\d{1,2}:\d{2}\s*[AP]M)", re.I)
+
+
 def _load_salary_csv_roster(slate: Slate, text: str, sport: str) -> Slate:
     """Registry sports: slot eligibility from Roster Position (fail closed),
     Status through the sport's status_map, AvgPointsPerGame as dk_avg. Players
@@ -298,7 +302,7 @@ def _load_salary_csv_roster(slate: Slate, text: str, sport: str) -> Slate:
         raise ValueError("salary file has no header row")
     h = [c.strip() for c in rows[head]]
     col = {k: h.index(k) for k in ("Position", "Name", "ID", "Roster Position", "Salary", "Game Info", "TeamAbbrev",
-                                   "AvgPointsPerGame", "Status") if k in h}
+                                   "AvgPointsPerGame", "Status", "Starting") if k in h}
     need = [col[k] for k in ("Position", "Name", "ID", "Roster Position", "Salary", "TeamAbbrev") if k in col]
     status_map = {k.upper(): v for k, v in (cfg.get("status_map") or {}).items()}
     games: dict[str, dict] = {}
@@ -308,7 +312,7 @@ def _load_salary_csv_roster(slate: Slate, text: str, sport: str) -> Slate:
         if len(r) <= max(need) or not r[col["ID"]].strip().isdigit():
             continue
         name, team = r[col["Name"]].strip(), r[col["TeamAbbrev"]].strip().upper()
-        m = _GAME_INFO.search(r[col["Game Info"]]) if "Game Info" in col and len(r) > col["Game Info"] else None
+        m = _GAME_INFO_WIDE.search(r[col["Game Info"]]) if "Game Info" in col and len(r) > col["Game Info"] else None
         if not m and cfg.get("team_sport", True):
             excluded["game_info"] = excluded.get("game_info", 0) + 1
             continue
@@ -326,7 +330,8 @@ def _load_salary_csv_roster(slate: Slate, text: str, sport: str) -> Slate:
         def cell(k):
             return r[col[k]].strip() if k in col and len(r) > col[k] else ""
         p = by_player.setdefault((name, team), {"position": cell("Position").upper(), "game": g, "entries": [],
-                                                "status": cell("Status").upper(), "avg": cell("AvgPointsPerGame")})
+                                                "status": cell("Status").upper(), "avg": cell("AvgPointsPerGame"),
+                                                "starting": cell("Starting").upper()})
         p["entries"].append({"id": int(r[col["ID"]]), "salary": int(float(cell("Salary") or 0)),
                              "roster": cell("Roster Position").upper()})
     csv_kind = "showdown" if any(e["roster"] == "CPT" for p in by_player.values() for e in p["entries"]) else "classic"
@@ -362,6 +367,7 @@ def _load_salary_csv_roster(slate: Slate, text: str, sport: str) -> Slate:
             "start_utc": g.get("start_utc"),
             "dk_status": status_map.get(p["status"], "") if cfg.get("use_csv_status") else "",
             "disabled": False, "eligible": el["slots"], "pos_code": el["code"], "dk_avg": avg,
+            **({"start_flag": _start_flag(p["starting"])} if "Starting" in col else {}),
         })
     slate.players = [p for p in players if p["salary"] > 0]
     slate.games = sorted(games.values(), key=lambda g: g["start_utc"])
@@ -371,6 +377,16 @@ def _load_salary_csv_roster(slate: Slate, text: str, sport: str) -> Slate:
         health.fail("DraftKings player eligibility",
                     f"group {slate.draft_group_id}: excluded " + ", ".join(f"{v} ({k})" for k, v in sorted(excluded.items())))
     return slate
+
+
+# DK "Starting" column (NHL goalies): values seen are blank and "P"; treated as a
+# start flag when it is P / Y / C / YES / CONFIRMED / STARTER, unknown when blank.
+_START_YES = {"P", "Y", "C", "YES", "CONFIRMED", "STARTER", "PROBABLE"}
+
+
+def _start_flag(raw: str):
+    v = (raw or "").strip().upper()
+    return True if v in _START_YES else (False if v in {"N", "NO"} else None)
 
 
 def load_draftables_json(slate: Slate, data: dict) -> Slate:

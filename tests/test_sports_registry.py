@@ -14,7 +14,7 @@ from tests import synthetic as syn
 def test_registry_validates_and_has_every_dk_sport():
     assert sports.validate(sports.REGISTRY) == []
     assert set(sports.codes()) == {"NBA", "NFL", "NHL", "CFB", "MLB", "GOLF", "MMA", "NAS"}
-    assert [c for c in sports.codes() if sports.get(c)["enabled"]] == ["NBA", "NFL"]
+    assert [c for c in sports.codes() if sports.get(c)["enabled"]] == ["NBA", "NFL", "NHL"]
 
 
 def test_nba_entry_equals_config_constants():
@@ -51,7 +51,7 @@ def test_registry_scorer_equals_history_dk_points():
 
 
 def test_enabled_honours_kill_switch():
-    assert sports.enabled(env="") == ["NBA", "NFL"]
+    assert sports.enabled(env="") == ["NBA", "NFL", "NHL"]
     assert sports.enabled(env="NBA") == ["NBA"]
     assert sports.enabled(env="nba, nfl ,XYZ") == ["NBA", "NFL"]
 

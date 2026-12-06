@@ -311,6 +311,8 @@ class NFLRunner:
             _write_json(P.root / "slates.json", slate_meta)
             main_rows = {r["dk_player_id"]: r for r in self.rows.get(main_id, [])}
             from ...run import public
+            cpt_map = {r["dk_player_id"]: r["cpt_own"] for rs in self.rows.values() for r in rs if "cpt_own" in r}
+            cpt_pub = (lambda r: {"cpt_own": cpt_map.get(r["dk_player_id"])}) if cpt_map else (lambda r: {})
             _write_json(P.root / "projections.json", {
                 "date": now.astimezone(ET).date().isoformat(), "updated_at": _iso(now), "sport": SPORT,
                 "players": [public(r) | {"own": (main_rows.get(r["dk_player_id"]) or {}).get("own"),
@@ -319,7 +321,7 @@ class NFLRunner:
                                          "spread": r.get("spread"), "wind": r.get("wind"),
                                          "targets_share": r.get("targets_share"),
                                          "carries_share": r.get("carries_share"), "dk_avg": r.get("dk_avg")}
-                            for r in all_rows]})
+                            | cpt_pub(r) for r in all_rows]})
             unlocked = [g["start_utc"] for s in slates for g in s.games if g.get("start_utc") and g["start_utc"] > now]
             excluded = {}
             for h in (st.get("groups") or {}).values():
@@ -604,10 +606,15 @@ def _write_csv(path, rows: list[dict]) -> None:
     tmp = path.with_suffix(".tmp")
     with tmp.open("w", newline="") as f:
         w = csv.writer(f)
-        w.writerow(CSV_HEADER)
+        # F2: showdown captain ownership as a trailing column (only when the split is on,
+        # so classic CSVs and the legacy overlay keep the Wave 1 header)
+        cpt = any("cpt_own" in r for r in rows)
+        w.writerow(CSV_HEADER + (["CptOwn"] if cpt else []))
         for r in sorted(rows, key=lambda r: -r["proj"]):
             row = csv_row({**r, "proj_minutes": 0.0, "fpts_min": 0.0})
             for i in blank:
                 row[i] = ""
+            if cpt:
+                row.append(f"{float(r.get('cpt_own') or 0.0):.2f}")
             w.writerow(row)
     tmp.replace(path)

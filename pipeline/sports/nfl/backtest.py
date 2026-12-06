@@ -131,13 +131,13 @@ def _coverage(df: pd.DataFrame) -> dict:
     return {"pinball": round(float(np.mean(pin)), 4), "share_below": shares, "n": int(len(df))}
 
 
-def _bonus_calibration(df: pd.DataFrame) -> dict:
+def _bonus_calibration(df: pd.DataFrame, sigma: dict | None = None) -> dict:
     out = {}
     for stat, thr, pos in (("pass_yds", 300, ("QB",)), ("rush_yds", 100, ("RB", "QB")), ("rec_yds", 100, ("WR", "TE", "RB"))):
         g = df[df["position"].isin(pos) & df[f"{stat}_mu"].notna()]
         if g.empty:
             continue
-        p = g[f"{stat}_mu"].map(lambda m: M.bonus_expectation(float(m), stat, thr, 1.0))
+        p = g[f"{stat}_mu"].map(lambda m: M.bonus_expectation(float(m), stat, thr, 1.0, sigma))
         hit = (g[stat] >= thr).astype(float)
         dec = pd.qcut(p.rank(method="first"), 10, labels=False) if len(g) >= 20 else pd.Series(0, index=g.index)
         out[stat] = [{"decile": int(d), "pred": round(float(p[dec == d].mean()), 4),
@@ -146,7 +146,7 @@ def _bonus_calibration(df: pd.DataFrame) -> dict:
     return out
 
 
-def report(df: pd.DataFrame, held_out: pd.DataFrame | None = None) -> dict:
+def report(df: pd.DataFrame, held_out: pd.DataFrame | None = None, sigma: dict | None = None) -> dict:
     sc = get("NFL")["scoring"]
     res = {"version": 1, "sport": "NFL", "generated_at": datetime.now(timezone.utc).isoformat(),
            "method": "walk-forward, data before each week only; nflverse closing lines; availability oracle "
@@ -166,7 +166,9 @@ def report(df: pd.DataFrame, held_out: pd.DataFrame | None = None) -> dict:
                                     "season_mean": _err(off["std_mean"], off["actual"]),
                                     "last3": _err(off["last3"], off["actual"])},
                         "by_position": by}
-    res["bonus_calibration"] = _bonus_calibration(df)
+    res["bonus_calibration"] = _bonus_calibration(df, sigma)
+    if sigma:
+        res["sigma_refit"] = sigma
     res["distribution"] = {"held_out": _coverage(held_out if held_out is not None else df),
                            "held_out_def": "curves fitted on the other season, applied to this one"
                            if held_out is not None else "in-sample"}
@@ -186,6 +188,34 @@ def _bucket(v) -> int:
     return 6
 
 
+SIGMA_STATS = {"pass_yds": ("QB",), "rush_yds": ("RB", "QB"), "rec_yds": ("WR", "TE", "RB")}
+SIGMA_SHRINK = 0.5
+
+
+def fit_sigma(df: pd.DataFrame) -> dict:
+    """R8a: sigma = a + b mu per yardage stat, by maximum likelihood (normal
+    residuals) on a grid, with b shrunk 50% toward the initial prior and a refit."""
+    out = {}
+    for stat, pos in SIGMA_STATS.items():
+        g = df[df["position"].isin(pos) & df[f"{stat}_mu"].notna()]
+        mu = g[f"{stat}_mu"].to_numpy(float)
+        ok = mu > 1
+        if ok.sum() < 200:
+            continue
+        mu, r = mu[ok], g[stat].to_numpy(float)[ok] - mu[ok]
+
+        def nll(a, b):
+            sd = np.maximum(a + b * mu, 1.0)
+            return float(np.sum(np.log(sd) + r * r / (2 * sd * sd)))
+        grid_a, grid_b = np.arange(2.0, 80.0, 1.0), np.arange(0.0, 1.01, 0.01)
+        a0, b0 = min(((a, b) for a in grid_a for b in grid_b), key=lambda ab: nll(*ab))
+        prior_b = M.SIGMA[stat][1]
+        b1 = round(prior_b + SIGMA_SHRINK * (b0 - prior_b), 4)
+        a1 = float(min(grid_a, key=lambda a: nll(a, b1)))
+        out[stat] = [a1, b1]
+    return out
+
+
 def run_all(hist: pd.DataFrame, seasons: list[int], write: bool = True) -> dict:
     """Backtest, fit curves on one season and test on the other (both ways), refit
     on everything for live use, fit correlation loadings, and write the outputs."""
@@ -198,7 +228,9 @@ def run_all(hist: pd.DataFrame, seasons: list[int], write: bool = True) -> dict:
             held.append(part)
     held_df = pd.concat(held, ignore_index=True) if held else None
     dist = fit_dist(base)
-    rep = report(base, held_df)
+    if (get("NFL").get("projection") or {}).get("sigma_refit"):
+        dist["sigma"] = fit_sigma(base)
+    rep = report(base, held_df, dist.get("sigma"))
     fit = C.fit_loadings(hist[hist["season"].isin(seasons)], "NFL")
     rep["correlation_fit"] = {"used": fit["used"], "n": fit["n"], "reason": fit["reason"]}
     if write:

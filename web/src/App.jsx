@@ -8,7 +8,7 @@ import REGISTRY from "./sports/registry.json";
 import { specFor, sportBase, sportsIndex, validateRegistry, detectEntriesSport, pickInitialSport, listedSport } from "./sports.js";
 import { LeverageRadar, PoolInsights, OwnershipLab, ModelAccuracy, PlayerOutcome } from "./insights.jsx";
 import { QuantileBox, DivergingBar, BarList } from "./charts.jsx";
-import { quantileBox, realityCheck, synthSlate, freshness, validateContestHistory } from "./datautil.js";
+import { quantileBox, realityCheck, synthSlate, freshness, validateContestHistory, sportsIndexOutcome } from "./datautil.js";
 import { useBrowserRun, BrowserRunPanel, RunSourceSwitch, OwnerPanel, OwnerChip } from "./runs.jsx";
 import { loadOwner, buildRunBody, runUrl } from "./owner.js";
 const SALARY_CAP_NBA=50000;
@@ -117,7 +117,16 @@ function starterBadge(p){
   var benched=p.unexpected==="benched"?<span title="Usual starter, not starting tonight" style={{marginLeft:5,fontSize:9,color:RE,fontWeight:800}}>{"NOT STARTING"}</span>:null;
   var surprise=p.unexpected==="starting"?<span title="Unexpected start" style={{marginLeft:2,fontSize:10}}>{"⚡"}</span>:null;
   var locked=p.gameStart&&Date.now()>=Date.parse(p.gameStart)?<LockIcon/>:null;
-  return <span><StarterIcon p={p}/>{surprise}{benched}{locked}</span>;
+  return <span><StarterIcon p={p}/>{surprise}{benched}{locked}{unitChips(p)}</span>;
+}
+// NHL: inferred line / power-play unit ("L1 · PP1") and a goalie's start probability
+function unitChips(p){
+  var parts=[];
+  if(p.line)parts.push(p.line.charAt(0)==="F"?"L"+p.line.slice(1):p.line);
+  if(p.pp_unit)parts.push("PP"+p.pp_unit);
+  var unit=parts.length?<span title="Inferred from recent shift charts" style={{marginLeft:5,fontSize:9,color:MU,fontWeight:700}}>{parts.join(" · ")}</span>:null;
+  var st=p.pStart!=null&&!isNaN(p.pStart)?<span title="Chance this goalie starts" style={{marginLeft:5,fontSize:9,color:p.pStart>=0.9?GR:p.pStart>=0.5?YE:RE,fontWeight:700}}>{"start "+Math.round(p.pStart*100)+"%"}</span>:null;
+  return parts.length||st?<span>{unit}{st}</span>:null;
 }
 function prettyStatus(s){return{OUT:"Out",DOUBTFUL:"Doubtful",QUESTIONABLE:"Questionable",PROBABLE:"Probable","":"Available"}[s]||s;}
 function splitLine(line){
@@ -132,7 +141,9 @@ function simScore(p){return gauss(p.proj,getSd(p));}
 function parseProjections(text,sport){
   var lines=text.replace(/\r/g,"").split("\n").filter(function(l){return l.trim();});
   if(!lines.length)return[];
-  // always skip row 0 (header)
+  // always skip row 0 (header); trailing extras (registry csv_extra, CptOwn) are found by name
+  var hdr=splitLine(lines[0]),xi=function(k){var j=hdr.indexOf(k);return j<34?-1:j;};
+  var iLine=xi("Line"),iPP=xi("PP"),iPS=xi("PStart"),iCpt=xi("CptOwn");
   var players=[];
   for(var i=1;i<lines.length;i++){
     var c=splitLine(lines[i]);
@@ -159,7 +170,11 @@ function parseProjections(text,sport){
         optExp:safeStr(c[29]).trim()===""?null:toFloat(c[29]),corrGame:safeStr(c[30]).trim(),
         // proj is the median; mean and the outcome percentiles feed the simulator
         mean:safeStr(c[31]).trim()===""?null:toFloat(c[31]),
-        q:safeStr(c[32]).trim()===""?null:safeStr(c[32]).split(";").map(Number)
+        q:safeStr(c[32]).trim()===""?null:safeStr(c[32]).split(";").map(Number),
+        // csv_extra (registry; NHL: Line, PP, PStart) after ProjBase (33); empty for NBA/NFL/CFB
+        line:iLine<0?"":safeStr(c[iLine]).trim(),pp_unit:iPP<0?"":safeStr(c[iPP]).trim(),
+        pStart:iPS<0||safeStr(c[iPS]).trim()===""?null:toFloat(c[iPS]),
+        cptOwn:iCpt<0||safeStr(c[iCpt]).trim()===""?null:toFloat(c[iCpt])
       });
     }
   }
@@ -1142,7 +1157,10 @@ export default function App(){
       if(!initial&&sha&&sha===shaRef.current)return;   // nothing new on the data branch
       shaRef.current=sha;
       // the sport switcher's index (root); absent or malformed -> NBA only, as before
-      fetchJson("sports.json").then(function(d){if(live())applySportsIndex(REG_OK?sportsIndex(d,REGISTRY):null);}).catch(function(){if(live())applySportsIndex(null);});
+      // N2: only a 404 or an unusable body means "absent"; a network error / 5xx keeps the current sport
+      fetch(dataUrl("sports.json"),{cache:GH&&DATA_SHA?"default":"no-store"})
+        .then(function(r){return r.text().then(function(t){return sportsIndexOutcome(r.status,t);});},function(){return sportsIndexOutcome(0,"");})
+        .then(function(o){if(!live()||o.kind==="keep")return;applySportsIndex(o.kind==="ok"&&REG_OK?sportsIndex(o.doc,REGISTRY):null);});
       var nba=SPORT.code==="NBA";
       return sportJson("meta.json").then(function(m){
       if(!live())return;
@@ -1720,6 +1738,8 @@ export default function App(){
           {showSwitch?<span style={{alignSelf:"center",marginLeft:4,minWidth:0,maxWidth:"60vw"}}><SportSwitcher sports={sportsList} current={spCode} onPick={switchSport}/></span>
             :<span className="chip" style={{background:alpha(ACC,12),color:ACC,alignSelf:"center",marginLeft:4}}>{sportLabel}</span>}
           <ScoringBadge verified={scoringVerified}/>
+          {!isNBA?((sportCfg.ui&&sportCfg.ui.badges)||[]).map(function(b){return <span key={b} className="chip" style={{background:alpha(YE,14),color:YE,alignSelf:"center"}}>{b}</span>;}):null}
+          {!isNBA&&meta&&meta.lines&&meta.lines.source?<span className="chip" title="Forward lines, defence pairs and power-play units are inferred, not confirmed" style={{background:alpha(MU,14),color:MU,alignSelf:"center"}}>{"Lines inferred: "+meta.lines.source.map(function(x){return x==="shift_charts"?"shift charts":x==="toi_rank"?"ice time (fallback)":x;}).join(", ")}</span>:null}
           {ownerCfg?<span style={{alignSelf:"center"}}><OwnerChip/></span>:null}
         </div>
         <div style={{marginLeft:"auto",display:"flex",gap:8,alignItems:"center",flexWrap:"wrap"}}>

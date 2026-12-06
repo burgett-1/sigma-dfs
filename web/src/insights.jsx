@@ -306,6 +306,20 @@ export function ModelAccuracy({ audit, meta }) {
   );
 }
 
+// NHL (R2, Wave 2 Round 1): skater RMSE and correlation beside the season average,
+// stated plainly: the edge over the season average is small.
+function SkaterEdge({ sk }) {
+  if (!sk || !sk.model || !sk.season_mean) return null;
+  const m = sk.model, b = sk.season_mean;
+  const better = fin(m.rmse) && fin(b.rmse) && m.rmse <= b.rmse && fin(m.corr) && fin(b.corr) && m.corr >= b.corr;
+  return (
+    <div className="muted" style={{ fontSize: 12, marginTop: 8 }}>
+      {"Skaters: RMSE " + fmtNum(m.rmse, 2) + " vs season average " + fmtNum(b.rmse, 2) + " · correlation " + fmtNum(m.corr, 3) + " vs " + fmtNum(b.corr, 3) + ". "}
+      <b>{better ? "Edge over season average: small." : "No edge over season average."}</b>
+    </div>
+  );
+}
+
 // Accuracy for registry sports (nfl/audit.json): the keys that are present only;
 // NBA-only sections (minutes, factors) don't apply.
 function SportAccuracy({ audit }) {
@@ -331,6 +345,7 @@ function SportAccuracy({ audit }) {
           <Kpi label="Correlation" value={fin(m.corr) ? m.corr.toFixed(3) : "—"} sub="projection vs actual" />
           {audit.dst ? <Kpi label="DST MAE" value={fin(audit.dst.mae) ? audit.dst.mae.toFixed(2) : "—"} sub={(audit.dst.n || 0) + " team-games"} /> : null}
         </div>
+        <SkaterEdge sk={audit.dk_points.skaters} />
       </div>
       <div className="grid-2">
         <div className="panel anim-in" style={{ "--i": 1 }}>

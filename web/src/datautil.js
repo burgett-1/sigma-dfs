@@ -147,3 +147,27 @@ export function fmtCompact(n) {
 export function parseSportsIndex(doc, reg) {
   return sportsIndex(doc, reg);
 }
+
+// N2: what a sports.json response means for the sport switcher.
+//   {kind: "ok", doc}  -> a usable index
+//   {kind: "absent"}   -> HTTP 404, or a body that isn't valid JSON / the schema: NBA only
+//   {kind: "keep"}     -> network error, timeout or 5xx: keep the current sport and last index
+// status: the HTTP status (0 or null for a network error / timeout); body: response text.
+export function sportsIndexOutcome(status, body) {
+  if (!status || status >= 500 || status === 408 || status === 429) return { kind: "keep" };
+  if (status === 404) return { kind: "absent" };
+  if (status < 200 || status >= 300) return { kind: "keep" };
+  let doc;
+  try { doc = JSON.parse(body); } catch (e) { return { kind: "absent" }; }
+  if (!doc || typeof doc !== "object" || Array.isArray(doc) || !Array.isArray(doc.sports)) return { kind: "absent" };
+  return { kind: "ok", doc };
+}
+
+// R7: trailing debounce (the last call within `ms` wins). Timers injectable for tests.
+export function debounce(fn, ms, setT, clearT) {
+  const st = setT || setTimeout, ct = clearT || clearTimeout;
+  let h = null;
+  const d = (...args) => { if (h !== null) ct(h); h = st(() => { h = null; fn(...args); }, ms); };
+  d.cancel = () => { if (h !== null) ct(h); h = null; };
+  return d;
+}

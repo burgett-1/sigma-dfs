@@ -1,0 +1,125 @@
+{
+"_note": "Trimmed public DraftKings lobby (sport=NHL, fetched 2026-11-26): DraftGroup rows only, no user data.",
+"DraftGroups": [
+{
+"DraftGroupId": 157482,
+"ContestTypeId": 125,
+"GameTypeId": 125,
+"StartDate": "2026-11-27T18:00:00.0000000Z",
+"StartDateEst": "2026-11-27T13:00:00.0000000",
+"DraftGroupTag": "",
+"GameType": null,
+"GameCount": 8,
+"ContestStartTimeSuffix": " (Early)",
+"Sport": "NHL"
+},
+{
+"DraftGroupId": 157483,
+"ContestTypeId": 127,
+"GameTypeId": 127,
+"StartDate": "2026-11-27T19:00:00.0000000Z",
+"StartDateEst": "2026-11-27T14:00:00.0000000",
+"DraftGroupTag": "Featured",
+"GameType": null,
+"GameCount": 1,
+"ContestStartTimeSuffix": " (DAL @ STL)",
+"Sport": "NHL"
+},
+{
+"DraftGroupId": 157484,
+"ContestTypeId": 176,
+"GameTypeId": 176,
+"StartDate": "2026-11-27T21:00:00.0000000Z",
+"StartDateEst": "2026-11-27T16:00:00.0000000",
+"DraftGroupTag": "Featured",
+"GameType": null,
+"GameCount": 7,
+"ContestStartTimeSuffix": " (NHL Snake)",
+"Sport": "NHL"
+},
+{
+"DraftGroupId": 157485,
+"ContestTypeId": 126,
+"GameTypeId": 126,
+"StartDate": "2026-11-27T21:00:00.0000000Z",
+"StartDateEst": "2026-11-27T16:00:00.0000000",
+"DraftGroupTag": "Featured",
+"GameType": null,
+"GameCount": 7,
+"ContestStartTimeSuffix": " (NHL Tiers)",
+"Sport": "NHL"
+},
+{
+"DraftGroupId": 157486,
+"ContestTypeId": 359,
+"GameTypeId": 359,
+"StartDate": "2026-11-27T21:00:00.0000000Z",
+"StartDateEst": "2026-11-27T16:00:00.0000000",
+"DraftGroupTag": "Featured",
+"GameType": null,
+"GameCount": 7,
+"ContestStartTimeSuffix": " (Points)",
+"Sport": "NHL"
+},
+{
+"DraftGroupId": 157487,
+"ContestTypeId": 125,
+"GameTypeId": 125,
+"StartDate": "2026-11-27T21:00:00.0000000Z",
+"StartDateEst": "2026-11-27T16:00:00.0000000",
+"DraftGroupTag": "Featured",
+"GameType": null,
+"GameCount": 7,
+"ContestStartTimeSuffix": null,
+"Sport": "NHL"
+},
+{
+"DraftGroupId": 157488,
+"ContestTypeId": 127,
+"GameTypeId": 127,
+"StartDate": "2026-11-27T22:30:00.0000000Z",
+"StartDateEst": "2026-11-27T17:30:00.0000000",
+"DraftGroupTag": "Featured",
+"GameType": null,
+"GameCount": 1,
+"ContestStartTimeSuffix": " (NYR @ CHI)",
+"Sport": "NHL"
+},
+{
+"DraftGroupId": 157489,
+"ContestTypeId": 125,
+"GameTypeId": 125,
+"StartDate": "2026-11-28T00:30:00.0000000Z",
+"StartDateEst": "2026-11-27T19:30:00.0000000",
+"DraftGroupTag": "",
+"GameType": null,
+"GameCount": 3,
+"ContestStartTimeSuffix": " (Late)",
+"Sport": "NHL"
+},
+{
+"DraftGroupId": 157490,
+"ContestTypeId": 127,
+"GameTypeId": 127,
+"StartDate": "2026-11-28T01:00:00.0000000Z",
+"StartDateEst": "2026-11-27T20:00:00.0000000",
+"DraftGroupTag": "Featured",
+"GameType": null,
+"GameCount": 1,
+"ContestStartTimeSuffix": " (PIT @ BUF)",
+"Sport": "NHL"
+},
+{
+"DraftGroupId": 157491,
+"ContestTypeId": 175,
+"GameTypeId": 175,
+"StartDate": "2026-11-28T01:00:00.0000000Z",
+"StartDateEst": "2026-11-27T20:00:00.0000000",
+"DraftGroupTag": "Featured",
+"GameType": null,
+"GameCount": 1,
+"ContestStartTimeSuffix": " (PIT @ BUF Snake)",
+"Sport": "NHL"
+}
+]
+}

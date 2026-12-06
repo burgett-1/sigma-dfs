@@ -50,7 +50,9 @@ LOW_OWN = 10.0          # "low owned" means under 10% drafted
 SHRINK_N = 600          # player observations needed before the correction gets half its weight
 
 # NFL lineups are re-split with their own slot tokens once detected (NBA parsing is untouched)
-SPORT_SLOT_RE = {"NFL": re.compile(r"(?:^|\s)(CPT|QB|RB|WR|TE|FLEX|DST)\s+")}
+SPORT_SLOT_RE = {"NFL": re.compile(r"(?:^|\s)(CPT|QB|RB|WR|TE|FLEX|DST)\s+"),
+                 "NHL": re.compile(r"(?:^|\s)(CPT|C|W|D|G|UTIL|FLEX)\s+"),
+                 "CFB": re.compile(r"(?:^|\s)(CPT|QB|RB|WR|S-FLEX|FLEX|UTIL)\s+")}
 NBA_SLOTS = {"PG", "SG", "SF", "PF", "C", "G", "F", "UTIL"}
 NBA_CORE = {"PG", "SG", "SF", "PF", "G", "F"}
 NFL_SLOTS = {"QB", "RB", "WR", "TE", "FLEX", "DST"}
@@ -72,20 +74,23 @@ ENTRY_HISTORY_RE = re.compile(r"entry-history", re.I)
 def accepted() -> set[str]:
     """Sports whose contest exports are imported: enabled sports with a pipeline."""
     from . import sports
-    return set(sports.enabled()) & {"NBA", "NFL"}
+    return set(sports.enabled()) & {"NBA", "NFL", "NHL", "CFB"}
 
 
 def sport_rosters() -> dict[str, set[str]]:
-    """Name keys per sport used to resolve {CPT, FLEX} showdowns: the NFL private
-    snapshots plus the nflverse history names."""
-    out = {"NFL": snapshot_names(SNAPSHOTS / "nfl")}
-    try:
-        from .sports.nfl import data as nfl_data
-        from .sports.paths import paths
-        h = nfl_data.load_history(paths("NFL", DATA_DIR).history)
-        out["NFL"] |= {norm_name(str(n)) for n in h.get("name", [])}
-    except Exception:  # noqa: BLE001
-        pass
+    """Name keys per sport used to resolve shared showdown slots ({CPT, FLEX}: NFL
+    or NHL; {CPT, UTIL}: NBA or CFB): each sport's private snapshots plus its
+    history names."""
+    from .sports.paths import paths
+    out = {}
+    for sport, mod in (("NFL", "nfl"), ("NHL", "nhl"), ("CFB", "cfb")):
+        out[sport] = snapshot_names(SNAPSHOTS / mod)
+        try:
+            data = __import__(f"pipeline.sports.{mod}.data", fromlist=["load_history"])
+            h = data.load_history(paths(sport, DATA_DIR).history)
+            out[sport] |= {norm_name(str(n)) for n in h.get("name", [])}
+        except Exception:  # noqa: BLE001
+            pass
     return out
 
 
@@ -330,21 +335,31 @@ def detect_sport(slots_seen, lineup_tokens=(), names=None, nba_names=None, roste
     if s & MLB_SLOTS:
         return "MLB"
     if "CPT" in s and s <= {"CPT", "FLEX"}:
-        keys = {norm_name(n) for n in names or ()}
-        for sport in ("NFL", "NHL"):
-            known = set((rosters or {}).get(sport) or ())
-            if keys and known and len(keys & known) >= 0.5 * len(keys):
-                return sport
-        return "UNKNOWN"
+        return _best_roster(names, rosters, ("NFL", "NHL"))
     if "CPT" in s and s <= {"CPT", "UTIL"}:
         if names and nba_names:
             keys = {norm_name(n) for n in names}
             if keys and len(keys & set(nba_names)) >= 0.5 * len(keys):
                 return "NBA"
-        return "UNKNOWN"
+        return _best_roster(names, rosters, ("CFB",))
     if s <= NBA_SLOTS and len(s & NBA_CORE) >= 3:
         return "NBA"
     return "OTHER"
+
+
+def _best_roster(names, rosters, candidates) -> str:
+    """The sport whose roster names cover the larger share (>= 0.5) of the contest's
+    players, else UNKNOWN."""
+    keys = {norm_name(n) for n in names or ()}
+    best, share = "UNKNOWN", 0.0
+    for sport in candidates:
+        known = set((rosters or {}).get(sport) or ())
+        if keys and known:
+            sh = len(keys & known) / len(keys)
+            if sh >= 0.5 and sh > share:
+                best, share = sport, sh
+    return best
+
 
 
 def is_nba(c: dict) -> bool:
@@ -558,7 +573,24 @@ def refresh() -> dict:
             refresh_nfl(contests)
         except Exception as e:  # noqa: BLE001 - never break the live loop
             log.warning("NFL contest history: %s", e)
+    for sport in ("NHL", "CFB"):
+        if sport in accepted():
+            try:
+                refresh_sport(contests, sport)
+            except Exception as e:  # noqa: BLE001
+                log.warning("%s contest history: %s", sport, e)
     return {"contests": len(contests), "new": new}
+
+
+def refresh_sport(contests: list[dict], sport: str) -> dict:
+    """NHL / CFB: the public aggregate data/<sport>/contest_history.json."""
+    from . import contest_history
+    from .sports.paths import paths
+    mod = sport.lower()
+    data = __import__(f"pipeline.sports.{mod}.data", fromlist=["load_history"])
+    hist = data.load_history(paths(sport, PUBLIC_OUT.parent).history)
+    return contest_history.write_public(contests, SNAPSHOTS / mod, PUBLIC_OUT.parent / mod / "contest_history.json",
+                                        sport=sport, context=contest_history.roster_context(hist, sport))
 
 
 def refresh_nfl(contests: list[dict]) -> dict:

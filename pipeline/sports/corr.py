@@ -30,13 +30,17 @@ def instances(players: list[dict], sport: str, reg: dict | None = None, loadings
     (any hashable game key). Unknown positions get no loadings (independent)."""
     m = _model(sport, reg)
     scope = {f["name"]: f["scope"] for f in m.get("factors") or []}
+    folds = {f["name"]: f.get("fold_into") for f in m.get("factors") or [] if str(f.get("scope", "")).startswith("attr:")}
     lds = loadings or m.get("loadings") or {}
     keys: dict[str, int] = {}
     entries: list[list[tuple[int, float]]] = []
     for p in players:
         pos = str(p.get("position") or "").split("/")[0].upper()
         row = []
-        for name, val in (lds.get(pos) or {}).items():
+        ld = lds.get(pos) or {}
+        if folds:
+            ld = _attr_loadings(ld, p, scope, folds)
+        for name, val in ld.items():
             opp = name.startswith("opp:")
             f = name[4:] if opp else name
             sc = scope.get(f)
@@ -44,6 +48,8 @@ def instances(players: list[dict], sport: str, reg: dict | None = None, loadings
                 continue
             if sc == "game":
                 key = f"game:{p.get('game')}"
+            elif sc.startswith("attr:"):
+                key = f"attr:{f}:{p.get('opp') if opp else p.get('team')}:{p.get(sc[5:])}"
             else:
                 team = p.get("opp") if opp else p.get("team")
                 key = f"team:{f}:{team}"
@@ -58,6 +64,23 @@ def instances(players: list[dict], sport: str, reg: dict | None = None, loadings
     ss = (L ** 2).sum(axis=1)
     idio = np.sqrt(np.maximum(1.0 - ss, 1e-6))
     return list(keys), L, idio
+
+
+def _attr_loadings(ld: dict, p: dict, scope: dict, folds: dict) -> dict:
+    """Loadings on attribute-scoped factors (scope "attr:<field>": one instance per
+    team x value) apply only when the player has the attribute. Without it the
+    loading is dropped, or with fold_into moved into that factor so the sum of
+    squares (the player's total shared variance) is unchanged."""
+    out = dict(ld)
+    for f, target in folds.items():
+        field = scope[f][5:]
+        if f not in out or str(p.get(field) or "").strip():
+            continue
+        lv = out.pop(f)
+        if target:
+            t = out.get(target, 0.0)
+            out[target] = math.copysign(math.sqrt(t * t + lv * lv), t if t else lv)
+    return out
 
 
 def implied_corr(players: list[dict], sport: str, reg: dict | None = None, loadings: dict | None = None) -> np.ndarray:

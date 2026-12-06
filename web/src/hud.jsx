@@ -1,9 +1,9 @@
 // HUD primitives: KPI strip, lock countdown, live dot, source health, theme toggle,
 // empty / stale / offline states.
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { ACC, ACC2, GR, RE, YE, MU, alpha, getTheme, setTheme } from "./theme.js";
 import { CountUp } from "./charts.jsx";
-import { freshness, fmtCompact } from "./datautil.js";
+import { freshness, fmtCompact, debounce } from "./datautil.js";
 
 // one shared 1-second clock for every countdown on the page
 const subs = new Set();
@@ -199,13 +199,21 @@ export function SlateOffline({ meta, lastSlateId, onReplay, onGo, err, sport, se
 // index is absent or lists only NBA, so a single-sport site looks as before.
 const STATUS_DOT = { live: "var(--pos)", no_slate: "var(--warn)", off_season: "var(--text-muted)" };
 const STATUS_TEXT = { live: "slate open", no_slate: "no slate right now", off_season: "off-season" };
+export const SWITCH_DEBOUNCE_MS = 250;
 export function SportSwitcher({ sports, current, onPick }) {
+  // R7: arrow keys move focus at once, but the sport switch (a refetch) fires once
+  // after the presses stop
+  const pick = useRef(null);
+  pick.current = onPick;
+  const debounced = useRef(null);
+  if (!debounced.current) debounced.current = debounce((code) => pick.current && pick.current(code), SWITCH_DEBOUNCE_MS);
+  useEffect(() => () => debounced.current && debounced.current.cancel(), []);
   if (!sports || sports.length < 2) return null;
   function onKey(e, i) {
     if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
     e.preventDefault();
     const n = sports.length, j = (i + (e.key === "ArrowRight" ? 1 : n - 1)) % n;
-    onPick(sports[j].code);
+    debounced.current(sports[j].code);
     const el = e.currentTarget.parentNode && e.currentTarget.parentNode.children[j];
     if (el) el.focus();
   }

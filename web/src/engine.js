@@ -78,6 +78,7 @@ export function buildSim(players, now, spec) {
     } else {
       mu[i] = Math.max(0, mean); sd[i] = Math.max(s, 0.15 * mean);
       pplay[i] = started ? 1 : (playProb[p.injury] || 1);
+      if (!started && p.pStart != null && !Number.isNaN(p.pStart)) pplay[i] *= Math.max(0, Math.min(1, p.pStart));   // NHL goalies
       if (Array.isArray(p.q) && p.q.length === U_SAMPLE.length && p.q.every((v) => !isNaN(v))) Q[i] = p.q;
     }
   });
@@ -91,8 +92,13 @@ export function buildSim(players, now, spec) {
       const f = factorLoadings(players.map((p) => ({
         position: (p.positions || [])[0] || "", team: (p.team || "").toUpperCase(), opp: (p.opp || "").toUpperCase(),
         game: p.corrGame || [(p.team || "").toUpperCase(), (p.opp || "").toUpperCase()].sort().join("@"),
+        line: p.line || "", pp_unit: p.pp_unit || "",
       })), spec.corr);
       sim.load = f.rows; sim.idio = f.idio; sim.nFactor = f.keys.length;
+    }
+    if (players.some((p) => p.line)) {     // (team, line) groups for NHL line stacks
+      const keys = {};
+      sim.line = Int32Array.from(players.map((p) => (p.line ? (keys[(p.team || "").toUpperCase() + "|" + p.line] ??= Object.keys(keys).length) : -1)));
     }
   }
   return sim;
@@ -184,12 +190,27 @@ export function rulesOk(lu, sim, opts) {
   if (sr.no_dst_vs_qb && dst && sim.opp) {
     for (const d of lu.filter((p) => sim.code[p] & dst)) if (qbs.some((q) => sim.opp[q] === sim.team[d])) return false;
   }
-  if (opts && opts.stack === false) return true;
-  const m = sr.qb_stack_min || 0, b = sr.bring_back_min || 0;
-  for (const q of qbs) {
-    if (m && lu.filter((p) => p !== q && (sim.code[p] & catcher) && sim.team[p] === sim.team[q]).length < m) return false;
-    if (b && lu.filter((p) => (sim.code[p] & skill) && sim.team[p] === sim.opp[q]).length < b) return false;
+  const g = bit("G");
+  const skaters = lu.filter((p) => !(g && (sim.code[p] & g)));
+  if (sr.no_goalie_vs_skaters && g && sim.opp) {
+    for (const k of lu.filter((p) => sim.code[p] & g)) if (skaters.some((p) => sim.team[p] === sim.opp[k])) return false;
   }
+  if (opts && opts.stack === false) return true;
+  const ts = sr.team_stack_min || 0, ls = sr.line_stack_min || 0, ss = sr.secondary_stack_min || 0;
+  if (ts || ss) {
+    const c = {}; skaters.forEach((p) => { c[sim.team[p]] = (c[sim.team[p]] || 0) + 1; });
+    const counts = Object.values(c).sort((x, y) => y - x).concat([0, 0]);
+    if (counts[0] < ts || (ss && counts[1] < ss)) return false;
+  }
+  if (ls) {
+    const c = {}; skaters.filter((p) => sim.line && sim.line[p] >= 0).forEach((p) => { c[sim.line[p]] = (c[sim.line[p]] || 0) + 1; });
+    if (!Object.keys(c).length || Math.max(...Object.values(c)) < ls) return false;
+  }
+  const m = sr.qb_stack_min || 0, b = sr.bring_back_min || 0;
+  const qbOk = (q) => !(m && lu.filter((p) => p !== q && (sim.code[p] & catcher) && sim.team[p] === sim.team[q]).length < m) &&
+    !(b && lu.filter((p) => (sim.code[p] & skill) && sim.team[p] === sim.opp[q]).length < b);
+  if (sr.qb_stack_each === false) return !qbs.length || qbs.some(qbOk);
+  for (const q of qbs) if (!qbOk(q)) return false;
   return true;
 }
 
@@ -304,6 +325,7 @@ export function bestFill(score, sim, players, fixed, open, opts = {}) {
 // catchers (and bring-backs when the spec requires them)
 function stackSeeds(score, sim, avail) {
   const spec = sim.spec, sr = spec.stackRules;
+  if (sr && (sr.team_stack_min || sr.line_stack_min)) return groupSeeds(score, sim, avail, sr);
   if (!sr || !spec.positions.includes("QB")) return null;
   const bit = (pos) => (spec.positions.includes(pos) ? 1 << spec.positions.indexOf(pos) : 0);
   const qb = bit("QB"), catcher = bit("WR") | bit("TE"), skill = catcher | bit("RB");
@@ -316,6 +338,32 @@ function stackSeeds(score, sim, avail) {
     if (mates.length < m || backs.length < b) continue;
     seeds.push([q, ...mates.slice(0, m), ...backs.slice(0, b)]);
     if (m && mates.length > m) seeds.push([q, ...mates.slice(1, m + 1), ...backs.slice(0, b)]);
+  }
+  return seeds;
+}
+
+// team / line stack seeds: the best m skaters of each of the top groups (as sim.py)
+function groupSeeds(score, sim, avail, sr) {
+  const spec = sim.spec, gb = spec.positions.includes("G") ? 1 << spec.positions.indexOf("G") : 0;
+  const useLine = sr.line_stack_min && sim.line, m = useLine ? sr.line_stack_min : sr.team_stack_min;
+  const groups = new Map();
+  for (const p of avail) {
+    if (gb && (sim.code[p] & gb)) continue;
+    const k = useLine ? sim.line[p] : sim.team[p];
+    if (k < 0) continue;
+    if (!groups.has(k)) groups.set(k, []);
+    groups.get(k).push(p);
+  }
+  const ranked = [];
+  for (const members of groups.values()) {
+    members.sort((x, y) => score[y] - score[x]);
+    if (members.length >= m) ranked.push([members.slice(0, m).reduce((a, p) => a + score[p], 0), members]);
+  }
+  ranked.sort((x, y) => y[0] - x[0]);
+  const seeds = [];
+  for (const [, members] of ranked.slice(0, 4)) {
+    seeds.push(members.slice(0, m));
+    if (members.length > m) seeds.push(members.slice(0, m - 1).concat([members[m]]));
   }
   return seeds;
 }
@@ -428,7 +476,18 @@ export function sampleField(sim, players, kind, n, rng, spec) {
     const keys = w.map((x) => x + rng.gumbel());
     const order = keys.map((_, i) => i).filter((i) => sim.mu[i] > 0).sort((x, y) => keys[y] - keys[x]);
     if (kind === "showdown" && spec && spec.sport !== "NBA") {
-      const lu = targetedShowdown(order, players, sim, slots, cap, spec.fieldMinSalary, rng);
+      let ord = order;
+      if ((spec.fieldVersion || 1) >= 2) {
+        // field v2 (N3/R4): captain drawn by captain ownership (cptOwn, else own), FLEX
+        // order by Gumbel-perturbed FLEX ownership
+        const cw = order.map((i) => Math.max(players[i].cptOwn != null ? players[i].cptOwn : (players[i].own || 0.05), 0.0001));
+        let u = rng() * cw.reduce((a, b) => a + b, 0), k = 0;
+        while (k < cw.length - 1 && (u -= cw[k]) > 0) k++;
+        const cpt = order[k];
+        const fk = order.map((i) => [i, Math.log(Math.max((players[i].own || 0.05) - (players[i].cptOwn || 0), 0.05) / 100) + rng.gumbel()]);
+        ord = [cpt].concat(fk.filter(([i]) => i !== cpt).sort((a, b) => b[1] - a[1]).map(([i]) => i));
+      }
+      const lu = targetedShowdown(ord, players, sim, slots, cap, spec.fieldMinSalary, rng);
       if (lu) out.push(lu);
       continue;
     }
@@ -532,7 +591,7 @@ export function simulateContest(sim, players, lineups, opts, onProgress) {
     return {
       mean, sd: Math.sqrt(Math.max(sum2[l] / sims - mean * mean, 0)),
       win: (win[l] / sims) * 100, top1: (top1[l] / sims) * 100, cash: (cash[l] / sims) * 100,
-      ev, roi: fee > 0 ? ((ev - fee) / fee) * 100 : 0,
+      ev: fee > 0 ? ev : 0, roi: fee > 0 ? ((ev - fee) / fee) * 100 : 0,   // N4: no NaN when there is no fee
     };
   });
 }

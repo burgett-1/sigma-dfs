@@ -40,6 +40,10 @@ EWMA_ALPHA = 0.3
 OVERDUE_FACTOR = 3.0
 NBA_LOCK_GUARD = timedelta(minutes=20)
 SPORT_LOCK_GUARD = timedelta(hours=3)
+OTHER_SPORT_LOCK_GUARD = timedelta(minutes=10)   # overdue jobs never this close to another sport's lock
+BACKFILL_LOCK_GUARD = timedelta(hours=3)         # history backfill chunks never this close to any lock
+HISTORY_CALL_MARGIN_S = 3.0                       # chunked history: ~1 call per second of t_left, minus this
+HISTORY_MAX_CALLS = 5                             # AC31: a history chunk makes at most 5 calls
 AUDIT_RETRY = timedelta(hours=1)           # backoff after a failed / skipped audit      # background audit: never this close to the sport's own lock
 RECENT_GROUP = timedelta(days=7)
 EMPTY_POLLS_BACKOFF = 3
@@ -78,6 +82,12 @@ def make_runner(code: str, data_dir=None):
     if code == "NFL":
         from .sports.nfl.runner import NFLRunner
         return NFLRunner(data_dir)
+    if code == "NHL":
+        from .sports.nhl.runner import NHLRunner
+        return NHLRunner(data_dir)
+    if code == "CFB":
+        from .sports.cfb.runner import CFBRunner
+        return CFBRunner(data_dir)
     return None
 
 
@@ -197,8 +207,10 @@ class Scheduler:
         if age <= timedelta(days=6):
             return False
         local = now.astimezone(ET)
-        window = local.weekday() == int(cfg.get("weekday", 1)) and local.hour >= int(cfg.get("hour_et", 10))
-        return window or age > timedelta(days=8)
+        after_hour = local.hour >= int(cfg.get("hour_et", 10))
+        window = local.weekday() == int(cfg.get("weekday", 1)) and after_hour
+        # R3: the missed-window fallback also waits for the hour (not 00:00 ET)
+        return window or (age > timedelta(days=8) and after_hour)
 
     def run_background(self, now: datetime, nba_next_lock: datetime | None = None) -> dict:
         """Long, rare jobs (the weekly backtest audit), called from live.py's 600 s
@@ -239,6 +251,7 @@ class Scheduler:
                 rec.pop("retry_after", None)
             ran.append(key)
             changed = changed or bool(res.get("changed"))
+            break                                      # at most one audit per background block
         if ran:
             _write(self._state_path(), st)
         return {"changed": changed, "ran": ran}
@@ -262,15 +275,27 @@ class Scheduler:
         st = self.state()
         ran, changed = [], False
         nba_soon = nba_next_lock is not None and nba_next_lock - now <= NBA_LOCK_GUARD
+        locks = {c: self.runners[c].status(now).get("next_lock") for c in self.codes}
+        any_lock_soon = (nba_next_lock is not None and nba_next_lock - now <= BACKFILL_LOCK_GUARD) or \
+            any(x is not None and x - now <= BACKFILL_LOCK_GUARD for x in locks.values())
         skipped: set[str] = set()
+        opt_ran = False
         while True:
             # re-plan after every job: a lobby poll can make salaries/context/opt due
             job = None
             for cand in self.plan(now, st):
                 if cand.key in skipped or cand.key in ran:
                     continue
+                if cand.name == "opt" and opt_ran:            # at most one opt% job per loop, all sports
+                    continue
+                if cand.name == "history" and self._backfilling(cand.sport) and any_lock_soon:
+                    continue
                 exp = self.expected(st, cand)
-                if exp <= t_left - (self.clock() - t0) or (self.overdue(st, cand, now) and not nba_soon):
+                left = t_left - (self.clock() - t0)
+                if cand.name == "history" and self._chunked(cand.sport):
+                    exp = min(exp, max(left, 0.0))            # a chunk sizes itself to the time left
+                if exp <= left and (cand.name != "history" or not self._chunked(cand.sport) or left > HISTORY_CALL_MARGIN_S) \
+                        or (self.overdue(st, cand, now) and not nba_soon and not self._other_lock_soon(cand.sport, locks, now)):
                     job = cand
                     break
                 skipped.add(cand.key)
@@ -279,7 +304,8 @@ class Scheduler:
             exp = self.expected(st, job)
             start = self.clock()
             try:
-                res = self._call(job, now)
+                left = t_left - (self.clock() - t0)
+                res = self._call(job, now, left)
             except Exception as e:  # noqa: BLE001 - one sport's failure must not stop the loop
                 log.warning("%s failed: %s", job.key, e)
                 res = {"changed": False, "error": str(e)}
@@ -295,17 +321,32 @@ class Scheduler:
             else:
                 rec.pop("error", None)
             changed = changed or bool(res.get("changed"))
+            opt_ran = opt_ran or job.name == "opt"
             ran.append(job.key)
         _write(self._state_path(), st)
         changed = self.write_index(now) or changed
         return {"changed": changed, "ran": ran}
 
-    def _call(self, job: Job, now: datetime) -> dict:
+    def _chunked(self, code: str) -> bool:
+        return bool(getattr(self.runners[code], "chunked_history", False))
+
+    def _backfilling(self, code: str) -> bool:
+        r = self.runners[code]
+        return self._chunked(code) and bool(getattr(r, "backfill_pending", lambda: False)())
+
+    def _other_lock_soon(self, code: str, locks: dict, now: datetime) -> bool:
+        return any(c != code and x is not None and x - now <= OTHER_SPORT_LOCK_GUARD for c, x in locks.items())
+
+    def _call(self, job: Job, now: datetime, t_left: float = 60.0) -> dict:
         r = self.runners[job.sport]
         if job.name == "opt":
             return r.opt(now, job.arg)
         if job.name == "salaries":
             return r.salaries(now, ttl_s=(job.cadence_min or 15) * 60.0)
+        if job.name == "history" and self._chunked(job.sport):
+            # F3: <= 5 paced calls (1 request/s) that, with the rebuild, end inside t_left
+            return r.history(now, max_calls=min(HISTORY_MAX_CALLS, max(1, int(t_left - HISTORY_CALL_MARGIN_S))),
+                             t_left=t_left)
         return getattr(r, job.name)(now)
 
     # ── owner requests ───────────────────────────────────────────────────────

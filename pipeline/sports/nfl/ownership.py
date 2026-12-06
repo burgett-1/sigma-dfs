@@ -55,6 +55,9 @@ def estimate(rows: list[dict], kind: str = "classic", calibration: dict | None =
     if not live:
         return
     if kind == "showdown":
+        if cfg.get("showdown_split"):
+            _showdown_split(live, coef, cap)
+            return
         w = np.exp(_logit(live, coef))
         own = cap_spread(w / w.sum() * 600.0, cap)
         for r, o in zip(live, own):
@@ -70,6 +73,77 @@ def estimate(rows: list[dict], kind: str = "classic", calibration: dict | None =
         own = cap_spread(w / w.sum() * totals[pos], cap)
         for r, o in zip(grp, own):
             r["own"] = float(o)
+
+
+# N3/R4 showdown split: a CPT leg (total 100) and a FLEX leg (total 500)
+CPT_PROJ_COEF, CPT_QB_BUMP, FLEX_QB_BUMP = 1.6, 0.8, 0.5
+
+
+def starting_qbs(rows: list[dict]) -> set:
+    """The highest-projected QB of each team."""
+    best: dict[str, dict] = {}
+    for r in rows:
+        if str(r.get("position", "")).split("/")[0] == "QB" and \
+                (r.get("team") not in best or r.get("proj", 0) > best[r.get("team")].get("proj", 0)):
+            best[r.get("team")] = r
+    return {id(r) for r in best.values()}
+
+
+VALUE_SALARY_FLOOR = 1000     # F2: $200-$2,000 showdown prices must not dominate the value term
+
+
+def _floored(rows: list[dict]) -> list[dict]:
+    """Rows whose value is recomputed with salary floored at VALUE_SALARY_FLOOR."""
+    out = []
+    for r in rows:
+        sal = r.get("salary")
+        if sal:
+            out.append({**r, "value": float(r.get("proj") or 0.0) / max(float(sal), VALUE_SALARY_FLOOR) * 1000.0})
+        else:
+            out.append(r)
+    return out
+
+
+def joint_cap(cpt: np.ndarray, flex: np.ndarray, cap: float) -> tuple[np.ndarray, np.ndarray]:
+    """F2: a player is CPT or FLEX in a lineup, never both, so cpt + flex <= cap.
+    The excess comes off FLEX first, then CPT, and is re-spread inside each leg over
+    the players with room (pro rata), so the legs keep their totals."""
+    cpt, flex = cpt.astype(float).copy(), flex.astype(float).copy()
+    for _ in range(100):
+        tot = cpt + flex
+        over = tot > cap + 1e-9
+        if not over.any():
+            break
+        excess = tot[over] - cap
+        take_f = np.minimum(excess, flex[over])
+        take_c = excess - take_f
+        flex[over] -= take_f
+        cpt[over] -= take_c
+        room = (cpt + flex) < cap - 1e-9
+        room &= ~over
+        if not room.any():
+            break
+        for leg, taken in ((flex, take_f.sum()), (cpt, take_c.sum())):
+            if taken <= 0:
+                continue
+            base = leg[room]
+            wts = base / base.sum() if base.sum() > 0 else np.full(room.sum(), 1.0 / room.sum())
+            leg[room] += taken * wts
+    return cpt, flex
+
+
+def _showdown_split(live: list[dict], coef: dict, cap: float) -> None:
+    sq = starting_qbs(live)
+    qb = np.array([1.0 if id(r) in sq else 0.0 for r in live])
+    rows = _floored(live)
+    cpt_w = np.exp(_logit(rows, {**coef, "proj": CPT_PROJ_COEF}) + CPT_QB_BUMP * qb)
+    flex_w = np.exp(_logit(rows, coef) + FLEX_QB_BUMP * qb)
+    cpt = cap_spread(cpt_w / cpt_w.sum() * 100.0, cap)
+    flex = cap_spread(flex_w / flex_w.sum() * 500.0, cap)
+    cpt, flex = joint_cap(cpt, flex, cap)
+    for r, c, f in zip(live, cpt, flex):
+        r["cpt_own"] = float(c)
+        r["own"] = float(c + f)
 
 
 # ── shape calibration (private input, private output; aggregates only) ──────
