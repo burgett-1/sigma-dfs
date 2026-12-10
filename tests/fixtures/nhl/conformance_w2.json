@@ -1,0 +1,2354 @@
+{
+ "_note": "Wave 2 conformance cases (NHL/CFB) shared by tests/test_wave2_framework.py and web/tests/wave2.test.mjs. Eligibility/legality expectations hand-written; implied matrices are L L^T of the registry defaults.",
+ "eligibility": [
+  {
+   "sport": "NHL",
+   "kind": "classic",
+   "roster_position": "C/UTIL",
+   "position": "C",
+   "slots": [
+    "C",
+    "UTIL"
+   ]
+  },
+  {
+   "sport": "NHL",
+   "kind": "classic",
+   "roster_position": "W/UTIL",
+   "position": "LW",
+   "slots": [
+    "W",
+    "UTIL"
+   ]
+  },
+  {
+   "sport": "NHL",
+   "kind": "classic",
+   "roster_position": "W/UTIL",
+   "position": "RW",
+   "slots": [
+    "W",
+    "UTIL"
+   ]
+  },
+  {
+   "sport": "NHL",
+   "kind": "classic",
+   "roster_position": "W/UTIL",
+   "position": "W",
+   "slots": [
+    "W",
+    "UTIL"
+   ]
+  },
+  {
+   "sport": "NHL",
+   "kind": "classic",
+   "roster_position": "D/UTIL",
+   "position": "D",
+   "slots": [
+    "D",
+    "UTIL"
+   ]
+  },
+  {
+   "sport": "NHL",
+   "kind": "classic",
+   "roster_position": "G",
+   "position": "G",
+   "slots": [
+    "G"
+   ]
+  },
+  {
+   "sport": "NHL",
+   "kind": "classic",
+   "roster_position": "G/UTIL",
+   "position": "G",
+   "slots": null
+  },
+  {
+   "sport": "NHL",
+   "kind": "classic",
+   "roster_position": "X/UTIL",
+   "position": "X",
+   "slots": null
+  },
+  {
+   "sport": "NHL",
+   "kind": "classic",
+   "roster_position": "",
+   "position": "C",
+   "slots": null
+  },
+  {
+   "sport": "NHL",
+   "kind": "classic",
+   "roster_position": "C",
+   "position": "C",
+   "slots": null
+  },
+  {
+   "sport": "NHL",
+   "kind": "classic",
+   "roster_position": "LW/UTIL",
+   "position": "LW",
+   "slots": null
+  },
+  {
+   "sport": "NHL",
+   "kind": "classic",
+   "roster_position": "UTIL",
+   "position": "C",
+   "slots": null
+  },
+  {
+   "sport": "NHL",
+   "kind": "showdown",
+   "roster_position": "CPT",
+   "position": "LW",
+   "slots": [
+    "CPT",
+    "FLEX"
+   ]
+  },
+  {
+   "sport": "NHL",
+   "kind": "showdown",
+   "roster_position": "FLEX",
+   "position": "G",
+   "slots": [
+    "CPT",
+    "FLEX"
+   ]
+  },
+  {
+   "sport": "NHL",
+   "kind": "showdown",
+   "roster_position": "FLEX",
+   "position": "D",
+   "slots": [
+    "CPT",
+    "FLEX"
+   ]
+  },
+  {
+   "sport": "CFB",
+   "kind": "classic",
+   "roster_position": "QB/S-FLEX",
+   "position": "QB",
+   "slots": [
+    "QB",
+    "S-FLEX"
+   ]
+  },
+  {
+   "sport": "CFB",
+   "kind": "classic",
+   "roster_position": "RB/FLEX/S-FLEX",
+   "position": "RB",
+   "slots": [
+    "RB",
+    "FLEX",
+    "S-FLEX"
+   ]
+  },
+  {
+   "sport": "CFB",
+   "kind": "classic",
+   "roster_position": "WR/FLEX/S-FLEX",
+   "position": "WR",
+   "slots": [
+    "WR",
+    "FLEX",
+    "S-FLEX"
+   ]
+  },
+  {
+   "sport": "CFB",
+   "kind": "classic",
+   "roster_position": "QB",
+   "position": "QB",
+   "slots": null
+  },
+  {
+   "sport": "CFB",
+   "kind": "classic",
+   "roster_position": "TE/FLEX/S-FLEX",
+   "position": "TE",
+   "slots": null
+  },
+  {
+   "sport": "CFB",
+   "kind": "classic",
+   "roster_position": "K",
+   "position": "K",
+   "slots": null
+  },
+  {
+   "sport": "CFB",
+   "kind": "classic",
+   "roster_position": "RB/FLEX",
+   "position": "RB",
+   "slots": null
+  },
+  {
+   "sport": "CFB",
+   "kind": "classic",
+   "roster_position": "S-FLEX",
+   "position": "QB",
+   "slots": null
+  },
+  {
+   "sport": "CFB",
+   "kind": "showdown",
+   "roster_position": "CPT",
+   "position": "K",
+   "slots": [
+    "CPT",
+    "UTIL"
+   ]
+  },
+  {
+   "sport": "CFB",
+   "kind": "showdown",
+   "roster_position": "UTIL",
+   "position": "QB",
+   "slots": [
+    "CPT",
+    "UTIL"
+   ]
+  }
+ ],
+ "legality": [
+  {
+   "sport": "NHL",
+   "kind": "classic",
+   "label": "legal: 3 teams, BOS 3-stack, G not facing skaters",
+   "players": [
+    {
+     "id": 1,
+     "pos": "C",
+     "salary": 6000,
+     "team": "BOS",
+     "opp": "TOR",
+     "game": "TOR@BOS",
+     "line": "F1"
+    },
+    {
+     "id": 2,
+     "pos": "C",
+     "salary": 5000,
+     "team": "EDM",
+     "opp": "SEA",
+     "game": "SEA@EDM",
+     "line": "F1"
+    },
+    {
+     "id": 3,
+     "pos": "W",
+     "salary": 6000,
+     "team": "BOS",
+     "opp": "TOR",
+     "game": "TOR@BOS",
+     "line": "F1"
+    },
+    {
+     "id": 4,
+     "pos": "W",
+     "salary": 5000,
+     "team": "BOS",
+     "opp": "TOR",
+     "game": "TOR@BOS",
+     "line": "F2"
+    },
+    {
+     "id": 5,
+     "pos": "W",
+     "salary": 4000,
+     "team": "PIT",
+     "opp": "NYR",
+     "game": "NYR@PIT",
+     "line": "F1"
+    },
+    {
+     "id": 6,
+     "pos": "D",
+     "salary": 5000,
+     "team": "EDM",
+     "opp": "SEA",
+     "game": "SEA@EDM",
+     "line": "D1"
+    },
+    {
+     "id": 7,
+     "pos": "D",
+     "salary": 4000,
+     "team": "PIT",
+     "opp": "NYR",
+     "game": "NYR@PIT",
+     "line": "D1"
+    },
+    {
+     "id": 8,
+     "pos": "G",
+     "salary": 8000,
+     "team": "BOS",
+     "opp": "TOR",
+     "game": "TOR@BOS"
+    },
+    {
+     "id": 9,
+     "pos": "C",
+     "salary": 4000,
+     "team": "EDM",
+     "opp": "SEA",
+     "game": "SEA@EDM",
+     "line": "F2"
+    }
+   ],
+   "legal": true
+  },
+  {
+   "sport": "NHL",
+   "kind": "classic",
+   "label": "two teams only (DK 3-team rule)",
+   "players": [
+    {
+     "id": 1,
+     "pos": "C",
+     "salary": 6000,
+     "team": "BOS",
+     "opp": "TOR",
+     "game": "TOR@BOS",
+     "line": "F1"
+    },
+    {
+     "id": 2,
+     "pos": "C",
+     "salary": 5000,
+     "team": "EDM",
+     "opp": "SEA",
+     "game": "SEA@EDM",
+     "line": "F1"
+    },
+    {
+     "id": 3,
+     "pos": "W",
+     "salary": 6000,
+     "team": "BOS",
+     "opp": "TOR",
+     "game": "TOR@BOS",
+     "line": "F1"
+    },
+    {
+     "id": 4,
+     "pos": "W",
+     "salary": 5000,
+     "team": "BOS",
+     "opp": "TOR",
+     "game": "TOR@BOS",
+     "line": "F2"
+    },
+    {
+     "id": 5,
+     "pos": "W",
+     "salary": 4000,
+     "team": "BOS",
+     "opp": "TOR",
+     "game": "TOR@BOS",
+     "line": "F1"
+    },
+    {
+     "id": 6,
+     "pos": "D",
+     "salary": 5000,
+     "team": "EDM",
+     "opp": "SEA",
+     "game": "SEA@EDM",
+     "line": "D1"
+    },
+    {
+     "id": 7,
+     "pos": "D",
+     "salary": 4000,
+     "team": "EDM",
+     "opp": "SEA",
+     "game": "SEA@EDM",
+     "line": "D1"
+    },
+    {
+     "id": 8,
+     "pos": "G",
+     "salary": 8000,
+     "team": "BOS",
+     "opp": "TOR",
+     "game": "TOR@BOS"
+    },
+    {
+     "id": 9,
+     "pos": "C",
+     "salary": 4000,
+     "team": "EDM",
+     "opp": "SEA",
+     "game": "SEA@EDM",
+     "line": "F2"
+    }
+   ],
+   "legal": false
+  },
+  {
+   "sport": "NHL",
+   "kind": "classic",
+   "label": "goalie in UTIL",
+   "players": [
+    {
+     "id": 1,
+     "pos": "C",
+     "salary": 6000,
+     "team": "BOS",
+     "opp": "TOR",
+     "game": "TOR@BOS",
+     "line": "F1"
+    },
+    {
+     "id": 2,
+     "pos": "C",
+     "salary": 5000,
+     "team": "EDM",
+     "opp": "SEA",
+     "game": "SEA@EDM",
+     "line": "F1"
+    },
+    {
+     "id": 3,
+     "pos": "W",
+     "salary": 6000,
+     "team": "BOS",
+     "opp": "TOR",
+     "game": "TOR@BOS",
+     "line": "F1"
+    },
+    {
+     "id": 4,
+     "pos": "W",
+     "salary": 5000,
+     "team": "BOS",
+     "opp": "TOR",
+     "game": "TOR@BOS",
+     "line": "F2"
+    },
+    {
+     "id": 5,
+     "pos": "W",
+     "salary": 4000,
+     "team": "PIT",
+     "opp": "NYR",
+     "game": "NYR@PIT",
+     "line": "F1"
+    },
+    {
+     "id": 6,
+     "pos": "D",
+     "salary": 5000,
+     "team": "EDM",
+     "opp": "SEA",
+     "game": "SEA@EDM",
+     "line": "D1"
+    },
+    {
+     "id": 7,
+     "pos": "D",
+     "salary": 4000,
+     "team": "PIT",
+     "opp": "NYR",
+     "game": "NYR@PIT",
+     "line": "D1"
+    },
+    {
+     "id": 8,
+     "pos": "G",
+     "salary": 8000,
+     "team": "BOS",
+     "opp": "TOR",
+     "game": "TOR@BOS"
+    },
+    {
+     "id": 10,
+     "pos": "G",
+     "salary": 4000,
+     "team": "EDM",
+     "opp": "SEA",
+     "game": "SEA@EDM",
+     "line": "F2"
+    }
+   ],
+   "legal": false
+  },
+  {
+   "sport": "NHL",
+   "kind": "classic",
+   "label": "no goalie in G slot",
+   "players": [
+    {
+     "id": 1,
+     "pos": "C",
+     "salary": 6000,
+     "team": "BOS",
+     "opp": "TOR",
+     "game": "TOR@BOS",
+     "line": "F1"
+    },
+    {
+     "id": 2,
+     "pos": "C",
+     "salary": 5000,
+     "team": "EDM",
+     "opp": "SEA",
+     "game": "SEA@EDM",
+     "line": "F1"
+    },
+    {
+     "id": 3,
+     "pos": "W",
+     "salary": 6000,
+     "team": "BOS",
+     "opp": "TOR",
+     "game": "TOR@BOS",
+     "line": "F1"
+    },
+    {
+     "id": 4,
+     "pos": "W",
+     "salary": 5000,
+     "team": "BOS",
+     "opp": "TOR",
+     "game": "TOR@BOS",
+     "line": "F2"
+    },
+    {
+     "id": 5,
+     "pos": "W",
+     "salary": 4000,
+     "team": "PIT",
+     "opp": "NYR",
+     "game": "NYR@PIT",
+     "line": "F1"
+    },
+    {
+     "id": 6,
+     "pos": "D",
+     "salary": 5000,
+     "team": "EDM",
+     "opp": "SEA",
+     "game": "SEA@EDM",
+     "line": "D1"
+    },
+    {
+     "id": 7,
+     "pos": "D",
+     "salary": 4000,
+     "team": "PIT",
+     "opp": "NYR",
+     "game": "NYR@PIT",
+     "line": "D1"
+    },
+    {
+     "id": 8,
+     "pos": "D",
+     "salary": 8000,
+     "team": "BOS",
+     "opp": "TOR",
+     "game": "TOR@BOS"
+    },
+    {
+     "id": 9,
+     "pos": "C",
+     "salary": 4000,
+     "team": "EDM",
+     "opp": "SEA",
+     "game": "SEA@EDM",
+     "line": "F2"
+    }
+   ],
+   "legal": false
+  },
+  {
+   "sport": "NHL",
+   "kind": "classic",
+   "label": "over the cap",
+   "players": [
+    {
+     "id": 1,
+     "pos": "C",
+     "salary": 14000,
+     "team": "BOS",
+     "opp": "TOR",
+     "game": "TOR@BOS",
+     "line": "F1"
+    },
+    {
+     "id": 2,
+     "pos": "C",
+     "salary": 5000,
+     "team": "EDM",
+     "opp": "SEA",
+     "game": "SEA@EDM",
+     "line": "F1"
+    },
+    {
+     "id": 3,
+     "pos": "W",
+     "salary": 6000,
+     "team": "BOS",
+     "opp": "TOR",
+     "game": "TOR@BOS",
+     "line": "F1"
+    },
+    {
+     "id": 4,
+     "pos": "W",
+     "salary": 5000,
+     "team": "BOS",
+     "opp": "TOR",
+     "game": "TOR@BOS",
+     "line": "F2"
+    },
+    {
+     "id": 5,
+     "pos": "W",
+     "salary": 4000,
+     "team": "PIT",
+     "opp": "NYR",
+     "game": "NYR@PIT",
+     "line": "F1"
+    },
+    {
+     "id": 6,
+     "pos": "D",
+     "salary": 5000,
+     "team": "EDM",
+     "opp": "SEA",
+     "game": "SEA@EDM",
+     "line": "D1"
+    },
+    {
+     "id": 7,
+     "pos": "D",
+     "salary": 4000,
+     "team": "PIT",
+     "opp": "NYR",
+     "game": "NYR@PIT",
+     "line": "D1"
+    },
+    {
+     "id": 8,
+     "pos": "G",
+     "salary": 8000,
+     "team": "BOS",
+     "opp": "TOR",
+     "game": "TOR@BOS"
+    },
+    {
+     "id": 9,
+     "pos": "C",
+     "salary": 4000,
+     "team": "EDM",
+     "opp": "SEA",
+     "game": "SEA@EDM",
+     "line": "F2"
+    }
+   ],
+   "legal": false
+  },
+  {
+   "sport": "NHL",
+   "kind": "classic",
+   "label": "duplicate id",
+   "players": [
+    {
+     "id": 1,
+     "pos": "C",
+     "salary": 6000,
+     "team": "BOS",
+     "opp": "TOR",
+     "game": "TOR@BOS",
+     "line": "F1"
+    },
+    {
+     "id": 2,
+     "pos": "C",
+     "salary": 5000,
+     "team": "EDM",
+     "opp": "SEA",
+     "game": "SEA@EDM",
+     "line": "F1"
+    },
+    {
+     "id": 3,
+     "pos": "W",
+     "salary": 6000,
+     "team": "BOS",
+     "opp": "TOR",
+     "game": "TOR@BOS",
+     "line": "F1"
+    },
+    {
+     "id": 4,
+     "pos": "W",
+     "salary": 5000,
+     "team": "BOS",
+     "opp": "TOR",
+     "game": "TOR@BOS",
+     "line": "F2"
+    },
+    {
+     "id": 5,
+     "pos": "W",
+     "salary": 4000,
+     "team": "PIT",
+     "opp": "NYR",
+     "game": "NYR@PIT",
+     "line": "F1"
+    },
+    {
+     "id": 6,
+     "pos": "D",
+     "salary": 5000,
+     "team": "EDM",
+     "opp": "SEA",
+     "game": "SEA@EDM",
+     "line": "D1"
+    },
+    {
+     "id": 7,
+     "pos": "D",
+     "salary": 4000,
+     "team": "PIT",
+     "opp": "NYR",
+     "game": "NYR@PIT",
+     "line": "D1"
+    },
+    {
+     "id": 8,
+     "pos": "G",
+     "salary": 8000,
+     "team": "BOS",
+     "opp": "TOR",
+     "game": "TOR@BOS"
+    },
+    {
+     "id": 1,
+     "pos": "C",
+     "salary": 4000,
+     "team": "EDM",
+     "opp": "SEA",
+     "game": "SEA@EDM",
+     "line": "F2"
+    }
+   ],
+   "legal": false
+  },
+  {
+   "sport": "NHL",
+   "kind": "classic",
+   "label": "goalie faces a skater in the lineup",
+   "players": [
+    {
+     "id": 1,
+     "pos": "C",
+     "salary": 6000,
+     "team": "BOS",
+     "opp": "TOR",
+     "game": "TOR@BOS",
+     "line": "F1"
+    },
+    {
+     "id": 2,
+     "pos": "C",
+     "salary": 5000,
+     "team": "EDM",
+     "opp": "SEA",
+     "game": "SEA@EDM",
+     "line": "F1"
+    },
+    {
+     "id": 3,
+     "pos": "W",
+     "salary": 6000,
+     "team": "BOS",
+     "opp": "TOR",
+     "game": "TOR@BOS",
+     "line": "F1"
+    },
+    {
+     "id": 4,
+     "pos": "W",
+     "salary": 5000,
+     "team": "BOS",
+     "opp": "TOR",
+     "game": "TOR@BOS",
+     "line": "F2"
+    },
+    {
+     "id": 5,
+     "pos": "W",
+     "salary": 4000,
+     "team": "PIT",
+     "opp": "NYR",
+     "game": "NYR@PIT",
+     "line": "F1"
+    },
+    {
+     "id": 6,
+     "pos": "D",
+     "salary": 5000,
+     "team": "EDM",
+     "opp": "SEA",
+     "game": "SEA@EDM",
+     "line": "D1"
+    },
+    {
+     "id": 7,
+     "pos": "D",
+     "salary": 4000,
+     "team": "PIT",
+     "opp": "NYR",
+     "game": "NYR@PIT",
+     "line": "D1"
+    },
+    {
+     "id": 8,
+     "pos": "G",
+     "salary": 8000,
+     "team": "SEA",
+     "opp": "EDM",
+     "game": "SEA@EDM"
+    },
+    {
+     "id": 9,
+     "pos": "C",
+     "salary": 4000,
+     "team": "EDM",
+     "opp": "SEA",
+     "game": "SEA@EDM",
+     "line": "F2"
+    }
+   ],
+   "legal": false
+  },
+  {
+   "sport": "NHL",
+   "kind": "classic",
+   "label": "one game only",
+   "players": [
+    {
+     "id": 1,
+     "pos": "C",
+     "salary": 6000,
+     "team": "BOS",
+     "opp": "TOR",
+     "game": "TOR@BOS",
+     "line": "F1"
+    },
+    {
+     "id": 2,
+     "pos": "C",
+     "salary": 5000,
+     "team": "EDM",
+     "opp": "SEA",
+     "game": "TOR@BOS",
+     "line": "F1"
+    },
+    {
+     "id": 3,
+     "pos": "W",
+     "salary": 6000,
+     "team": "BOS",
+     "opp": "TOR",
+     "game": "TOR@BOS",
+     "line": "F1"
+    },
+    {
+     "id": 4,
+     "pos": "W",
+     "salary": 5000,
+     "team": "BOS",
+     "opp": "TOR",
+     "game": "TOR@BOS",
+     "line": "F2"
+    },
+    {
+     "id": 5,
+     "pos": "W",
+     "salary": 4000,
+     "team": "PIT",
+     "opp": "NYR",
+     "game": "TOR@BOS",
+     "line": "F1"
+    },
+    {
+     "id": 6,
+     "pos": "D",
+     "salary": 5000,
+     "team": "EDM",
+     "opp": "SEA",
+     "game": "TOR@BOS",
+     "line": "D1"
+    },
+    {
+     "id": 7,
+     "pos": "D",
+     "salary": 4000,
+     "team": "PIT",
+     "opp": "NYR",
+     "game": "TOR@BOS",
+     "line": "D1"
+    },
+    {
+     "id": 8,
+     "pos": "G",
+     "salary": 8000,
+     "team": "BOS",
+     "opp": "TOR",
+     "game": "TOR@BOS"
+    },
+    {
+     "id": 9,
+     "pos": "C",
+     "salary": 4000,
+     "team": "EDM",
+     "opp": "SEA",
+     "game": "TOR@BOS",
+     "line": "F2"
+    }
+   ],
+   "legal": false
+  },
+  {
+   "sport": "NHL",
+   "kind": "classic",
+   "label": "no 3-skater team stack",
+   "players": [
+    {
+     "id": 1,
+     "pos": "C",
+     "salary": 6000,
+     "team": "BOS",
+     "opp": "TOR",
+     "game": "TOR@BOS",
+     "line": "F1"
+    },
+    {
+     "id": 2,
+     "pos": "C",
+     "salary": 5000,
+     "team": "EDM",
+     "opp": "SEA",
+     "game": "SEA@EDM",
+     "line": "F1"
+    },
+    {
+     "id": 3,
+     "pos": "W",
+     "salary": 6000,
+     "team": "BOS",
+     "opp": "TOR",
+     "game": "TOR@BOS",
+     "line": "F1"
+    },
+    {
+     "id": 4,
+     "pos": "W",
+     "salary": 5000,
+     "team": "NYR",
+     "opp": "PIT",
+     "game": "NYR@PIT",
+     "line": "F2"
+    },
+    {
+     "id": 5,
+     "pos": "W",
+     "salary": 4000,
+     "team": "PIT",
+     "opp": "NYR",
+     "game": "NYR@PIT",
+     "line": "F1"
+    },
+    {
+     "id": 6,
+     "pos": "D",
+     "salary": 5000,
+     "team": "EDM",
+     "opp": "SEA",
+     "game": "SEA@EDM",
+     "line": "D1"
+    },
+    {
+     "id": 7,
+     "pos": "D",
+     "salary": 4000,
+     "team": "PIT",
+     "opp": "NYR",
+     "game": "NYR@PIT",
+     "line": "D1"
+    },
+    {
+     "id": 8,
+     "pos": "G",
+     "salary": 8000,
+     "team": "BOS",
+     "opp": "TOR",
+     "game": "TOR@BOS"
+    },
+    {
+     "id": 9,
+     "pos": "C",
+     "salary": 4000,
+     "team": "SEA",
+     "opp": "EDM",
+     "game": "SEA@EDM",
+     "line": "F2"
+    }
+   ],
+   "legal": false
+  },
+  {
+   "sport": "NHL",
+   "kind": "classic",
+   "label": "D in UTIL legal",
+   "players": [
+    {
+     "id": 1,
+     "pos": "C",
+     "salary": 6000,
+     "team": "BOS",
+     "opp": "TOR",
+     "game": "TOR@BOS",
+     "line": "F1"
+    },
+    {
+     "id": 2,
+     "pos": "C",
+     "salary": 5000,
+     "team": "EDM",
+     "opp": "SEA",
+     "game": "SEA@EDM",
+     "line": "F1"
+    },
+    {
+     "id": 3,
+     "pos": "W",
+     "salary": 6000,
+     "team": "BOS",
+     "opp": "TOR",
+     "game": "TOR@BOS",
+     "line": "F1"
+    },
+    {
+     "id": 4,
+     "pos": "W",
+     "salary": 5000,
+     "team": "BOS",
+     "opp": "TOR",
+     "game": "TOR@BOS",
+     "line": "F2"
+    },
+    {
+     "id": 5,
+     "pos": "W",
+     "salary": 4000,
+     "team": "PIT",
+     "opp": "NYR",
+     "game": "NYR@PIT",
+     "line": "F1"
+    },
+    {
+     "id": 6,
+     "pos": "D",
+     "salary": 5000,
+     "team": "EDM",
+     "opp": "SEA",
+     "game": "SEA@EDM",
+     "line": "D1"
+    },
+    {
+     "id": 7,
+     "pos": "D",
+     "salary": 4000,
+     "team": "PIT",
+     "opp": "NYR",
+     "game": "NYR@PIT",
+     "line": "D1"
+    },
+    {
+     "id": 8,
+     "pos": "G",
+     "salary": 8000,
+     "team": "BOS",
+     "opp": "TOR",
+     "game": "TOR@BOS"
+    },
+    {
+     "id": 9,
+     "pos": "D",
+     "salary": 4000,
+     "team": "EDM",
+     "opp": "SEA",
+     "game": "SEA@EDM",
+     "line": "D2"
+    }
+   ],
+   "legal": true
+  },
+  {
+   "sport": "NHL",
+   "kind": "classic",
+   "label": "W in a C slot",
+   "players": [
+    {
+     "id": 1,
+     "pos": "W",
+     "salary": 6000,
+     "team": "BOS",
+     "opp": "TOR",
+     "game": "TOR@BOS",
+     "line": "F1"
+    },
+    {
+     "id": 2,
+     "pos": "C",
+     "salary": 5000,
+     "team": "EDM",
+     "opp": "SEA",
+     "game": "SEA@EDM",
+     "line": "F1"
+    },
+    {
+     "id": 3,
+     "pos": "W",
+     "salary": 6000,
+     "team": "BOS",
+     "opp": "TOR",
+     "game": "TOR@BOS",
+     "line": "F1"
+    },
+    {
+     "id": 4,
+     "pos": "W",
+     "salary": 5000,
+     "team": "BOS",
+     "opp": "TOR",
+     "game": "TOR@BOS",
+     "line": "F2"
+    },
+    {
+     "id": 5,
+     "pos": "W",
+     "salary": 4000,
+     "team": "PIT",
+     "opp": "NYR",
+     "game": "NYR@PIT",
+     "line": "F1"
+    },
+    {
+     "id": 6,
+     "pos": "D",
+     "salary": 5000,
+     "team": "EDM",
+     "opp": "SEA",
+     "game": "SEA@EDM",
+     "line": "D1"
+    },
+    {
+     "id": 7,
+     "pos": "D",
+     "salary": 4000,
+     "team": "PIT",
+     "opp": "NYR",
+     "game": "NYR@PIT",
+     "line": "D1"
+    },
+    {
+     "id": 8,
+     "pos": "G",
+     "salary": 8000,
+     "team": "BOS",
+     "opp": "TOR",
+     "game": "TOR@BOS"
+    },
+    {
+     "id": 9,
+     "pos": "C",
+     "salary": 4000,
+     "team": "EDM",
+     "opp": "SEA",
+     "game": "SEA@EDM",
+     "line": "F2"
+    }
+   ],
+   "legal": false
+  },
+  {
+   "sport": "NHL",
+   "kind": "classic",
+   "label": "8 players",
+   "players": [
+    {
+     "id": 1,
+     "pos": "C",
+     "salary": 6000,
+     "team": "BOS",
+     "opp": "TOR",
+     "game": "TOR@BOS",
+     "line": "F1"
+    },
+    {
+     "id": 2,
+     "pos": "C",
+     "salary": 5000,
+     "team": "EDM",
+     "opp": "SEA",
+     "game": "SEA@EDM",
+     "line": "F1"
+    },
+    {
+     "id": 3,
+     "pos": "W",
+     "salary": 6000,
+     "team": "BOS",
+     "opp": "TOR",
+     "game": "TOR@BOS",
+     "line": "F1"
+    },
+    {
+     "id": 4,
+     "pos": "W",
+     "salary": 5000,
+     "team": "BOS",
+     "opp": "TOR",
+     "game": "TOR@BOS",
+     "line": "F2"
+    },
+    {
+     "id": 5,
+     "pos": "W",
+     "salary": 4000,
+     "team": "PIT",
+     "opp": "NYR",
+     "game": "NYR@PIT",
+     "line": "F1"
+    },
+    {
+     "id": 6,
+     "pos": "D",
+     "salary": 5000,
+     "team": "EDM",
+     "opp": "SEA",
+     "game": "SEA@EDM",
+     "line": "D1"
+    },
+    {
+     "id": 7,
+     "pos": "D",
+     "salary": 4000,
+     "team": "PIT",
+     "opp": "NYR",
+     "game": "NYR@PIT",
+     "line": "D1"
+    },
+    {
+     "id": 8,
+     "pos": "G",
+     "salary": 8000,
+     "team": "BOS",
+     "opp": "TOR",
+     "game": "TOR@BOS"
+    }
+   ],
+   "legal": false
+  },
+  {
+   "sport": "NHL",
+   "kind": "showdown",
+   "label": "showdown G as CPT legal",
+   "players": [
+    {
+     "id": 1,
+     "pos": "G",
+     "salary": 8000,
+     "team": "BOS",
+     "opp": "TOR",
+     "game": "TOR@BOS",
+     "cpt_salary": 12000
+    },
+    {
+     "id": 2,
+     "pos": "C",
+     "salary": 7000,
+     "team": "TOR",
+     "opp": "BOS",
+     "game": "TOR@BOS"
+    },
+    {
+     "id": 3,
+     "pos": "W",
+     "salary": 6000,
+     "team": "BOS",
+     "opp": "TOR",
+     "game": "TOR@BOS"
+    },
+    {
+     "id": 4,
+     "pos": "W",
+     "salary": 6000,
+     "team": "TOR",
+     "opp": "BOS",
+     "game": "TOR@BOS"
+    },
+    {
+     "id": 5,
+     "pos": "D",
+     "salary": 5000,
+     "team": "BOS",
+     "opp": "TOR",
+     "game": "TOR@BOS"
+    },
+    {
+     "id": 6,
+     "pos": "D",
+     "salary": 4000,
+     "team": "TOR",
+     "opp": "BOS",
+     "game": "TOR@BOS"
+    }
+   ],
+   "legal": true
+  },
+  {
+   "sport": "NHL",
+   "kind": "showdown",
+   "label": "showdown one team",
+   "players": [
+    {
+     "id": 1,
+     "pos": "C",
+     "salary": 5000,
+     "team": "BOS",
+     "opp": "TOR",
+     "game": "TOR@BOS"
+    },
+    {
+     "id": 2,
+     "pos": "C",
+     "salary": 5000,
+     "team": "BOS",
+     "opp": "TOR",
+     "game": "TOR@BOS"
+    },
+    {
+     "id": 3,
+     "pos": "C",
+     "salary": 5000,
+     "team": "BOS",
+     "opp": "TOR",
+     "game": "TOR@BOS"
+    },
+    {
+     "id": 4,
+     "pos": "C",
+     "salary": 5000,
+     "team": "BOS",
+     "opp": "TOR",
+     "game": "TOR@BOS"
+    },
+    {
+     "id": 5,
+     "pos": "C",
+     "salary": 5000,
+     "team": "BOS",
+     "opp": "TOR",
+     "game": "TOR@BOS"
+    },
+    {
+     "id": 6,
+     "pos": "C",
+     "salary": 5000,
+     "team": "BOS",
+     "opp": "TOR",
+     "game": "TOR@BOS"
+    }
+   ],
+   "legal": false
+  },
+  {
+   "sport": "CFB",
+   "kind": "classic",
+   "label": "legal 2-QB (S-FLEX), one QB stacked",
+   "players": [
+    {
+     "id": 1,
+     "pos": "QB",
+     "salary": 8800,
+     "team": "ALPST",
+     "opp": "BETA",
+     "game": "ALPST@BETA"
+    },
+    {
+     "id": 2,
+     "pos": "RB",
+     "salary": 7800,
+     "team": "GAM",
+     "opp": "DELT",
+     "game": "GAM@DELT"
+    },
+    {
+     "id": 3,
+     "pos": "RB",
+     "salary": 5400,
+     "team": "BETA",
+     "opp": "ALPST",
+     "game": "ALPST@BETA"
+    },
+    {
+     "id": 4,
+     "pos": "WR",
+     "salary": 8200,
+     "team": "ALPST",
+     "opp": "BETA",
+     "game": "ALPST@BETA"
+    },
+    {
+     "id": 5,
+     "pos": "WR",
+     "salary": 5200,
+     "team": "DELT",
+     "opp": "GAM",
+     "game": "GAM@DELT"
+    },
+    {
+     "id": 6,
+     "pos": "WR",
+     "salary": 4000,
+     "team": "GAM",
+     "opp": "DELT",
+     "game": "GAM@DELT"
+    },
+    {
+     "id": 7,
+     "pos": "WR",
+     "salary": 3200,
+     "team": "BETA",
+     "opp": "ALPST",
+     "game": "ALPST@BETA"
+    },
+    {
+     "id": 8,
+     "pos": "QB",
+     "salary": 5200,
+     "team": "DELT",
+     "opp": "GAM",
+     "game": "GAM@DELT"
+    }
+   ],
+   "legal": true
+  },
+  {
+   "sport": "CFB",
+   "kind": "classic",
+   "label": "TE in FLEX illegal",
+   "players": [
+    {
+     "id": 1,
+     "pos": "QB",
+     "salary": 8800,
+     "team": "ALPST",
+     "opp": "BETA",
+     "game": "ALPST@BETA"
+    },
+    {
+     "id": 2,
+     "pos": "RB",
+     "salary": 7800,
+     "team": "GAM",
+     "opp": "DELT",
+     "game": "GAM@DELT"
+    },
+    {
+     "id": 3,
+     "pos": "RB",
+     "salary": 5400,
+     "team": "BETA",
+     "opp": "ALPST",
+     "game": "ALPST@BETA"
+    },
+    {
+     "id": 4,
+     "pos": "WR",
+     "salary": 8200,
+     "team": "ALPST",
+     "opp": "BETA",
+     "game": "ALPST@BETA"
+    },
+    {
+     "id": 5,
+     "pos": "WR",
+     "salary": 5200,
+     "team": "DELT",
+     "opp": "GAM",
+     "game": "GAM@DELT"
+    },
+    {
+     "id": 6,
+     "pos": "WR",
+     "salary": 4000,
+     "team": "GAM",
+     "opp": "DELT",
+     "game": "GAM@DELT"
+    },
+    {
+     "id": 7,
+     "pos": "TE",
+     "salary": 3200,
+     "team": "BETA",
+     "opp": "ALPST",
+     "game": "ALPST@BETA"
+    },
+    {
+     "id": 8,
+     "pos": "QB",
+     "salary": 5200,
+     "team": "DELT",
+     "opp": "GAM",
+     "game": "GAM@DELT"
+    }
+   ],
+   "legal": false
+  },
+  {
+   "sport": "CFB",
+   "kind": "classic",
+   "label": "QB in FLEX illegal",
+   "players": [
+    {
+     "id": 1,
+     "pos": "QB",
+     "salary": 8800,
+     "team": "ALPST",
+     "opp": "BETA",
+     "game": "ALPST@BETA"
+    },
+    {
+     "id": 2,
+     "pos": "RB",
+     "salary": 7800,
+     "team": "GAM",
+     "opp": "DELT",
+     "game": "GAM@DELT"
+    },
+    {
+     "id": 3,
+     "pos": "RB",
+     "salary": 5400,
+     "team": "BETA",
+     "opp": "ALPST",
+     "game": "ALPST@BETA"
+    },
+    {
+     "id": 4,
+     "pos": "WR",
+     "salary": 8200,
+     "team": "ALPST",
+     "opp": "BETA",
+     "game": "ALPST@BETA"
+    },
+    {
+     "id": 5,
+     "pos": "WR",
+     "salary": 5200,
+     "team": "DELT",
+     "opp": "GAM",
+     "game": "GAM@DELT"
+    },
+    {
+     "id": 6,
+     "pos": "WR",
+     "salary": 4000,
+     "team": "GAM",
+     "opp": "DELT",
+     "game": "GAM@DELT"
+    },
+    {
+     "id": 7,
+     "pos": "QB",
+     "salary": 3200,
+     "team": "BETA",
+     "opp": "ALPST",
+     "game": "ALPST@BETA"
+    },
+    {
+     "id": 8,
+     "pos": "QB",
+     "salary": 5200,
+     "team": "DELT",
+     "opp": "GAM",
+     "game": "GAM@DELT"
+    }
+   ],
+   "legal": false
+  },
+  {
+   "sport": "CFB",
+   "kind": "classic",
+   "label": "no QB stacked",
+   "players": [
+    {
+     "id": 1,
+     "pos": "QB",
+     "salary": 8800,
+     "team": "ALPST",
+     "opp": "BETA",
+     "game": "ALPST@BETA"
+    },
+    {
+     "id": 2,
+     "pos": "RB",
+     "salary": 7800,
+     "team": "GAM",
+     "opp": "DELT",
+     "game": "GAM@DELT"
+    },
+    {
+     "id": 3,
+     "pos": "RB",
+     "salary": 5400,
+     "team": "BETA",
+     "opp": "ALPST",
+     "game": "ALPST@BETA"
+    },
+    {
+     "id": 4,
+     "pos": "WR",
+     "salary": 8200,
+     "team": "GAM",
+     "opp": "DELT",
+     "game": "GAM@DELT"
+    },
+    {
+     "id": 5,
+     "pos": "WR",
+     "salary": 5200,
+     "team": "GAM",
+     "opp": "DELT",
+     "game": "GAM@DELT"
+    },
+    {
+     "id": 6,
+     "pos": "WR",
+     "salary": 4000,
+     "team": "GAM",
+     "opp": "DELT",
+     "game": "GAM@DELT"
+    },
+    {
+     "id": 7,
+     "pos": "WR",
+     "salary": 3200,
+     "team": "BETA",
+     "opp": "ALPST",
+     "game": "ALPST@BETA"
+    },
+    {
+     "id": 8,
+     "pos": "QB",
+     "salary": 5200,
+     "team": "DELT",
+     "opp": "GAM",
+     "game": "GAM@DELT"
+    }
+   ],
+   "legal": false
+  },
+  {
+   "sport": "CFB",
+   "kind": "classic",
+   "label": "one game only",
+   "players": [
+    {
+     "id": 1,
+     "pos": "QB",
+     "salary": 8800,
+     "team": "ALPST",
+     "opp": "BETA",
+     "game": "ALPST@BETA"
+    },
+    {
+     "id": 2,
+     "pos": "RB",
+     "salary": 7800,
+     "team": "GAM",
+     "opp": "DELT",
+     "game": "ALPST@BETA"
+    },
+    {
+     "id": 3,
+     "pos": "RB",
+     "salary": 5400,
+     "team": "BETA",
+     "opp": "ALPST",
+     "game": "ALPST@BETA"
+    },
+    {
+     "id": 4,
+     "pos": "WR",
+     "salary": 8200,
+     "team": "ALPST",
+     "opp": "BETA",
+     "game": "ALPST@BETA"
+    },
+    {
+     "id": 5,
+     "pos": "WR",
+     "salary": 5200,
+     "team": "DELT",
+     "opp": "GAM",
+     "game": "ALPST@BETA"
+    },
+    {
+     "id": 6,
+     "pos": "WR",
+     "salary": 4000,
+     "team": "GAM",
+     "opp": "DELT",
+     "game": "ALPST@BETA"
+    },
+    {
+     "id": 7,
+     "pos": "WR",
+     "salary": 3200,
+     "team": "BETA",
+     "opp": "ALPST",
+     "game": "ALPST@BETA"
+    },
+    {
+     "id": 8,
+     "pos": "QB",
+     "salary": 5200,
+     "team": "DELT",
+     "opp": "GAM",
+     "game": "ALPST@BETA"
+    }
+   ],
+   "legal": false
+  },
+  {
+   "sport": "CFB",
+   "kind": "classic",
+   "label": "over the cap",
+   "players": [
+    {
+     "id": 1,
+     "pos": "QB",
+     "salary": 8800,
+     "team": "ALPST",
+     "opp": "BETA",
+     "game": "ALPST@BETA"
+    },
+    {
+     "id": 2,
+     "pos": "RB",
+     "salary": 20000,
+     "team": "GAM",
+     "opp": "DELT",
+     "game": "GAM@DELT"
+    },
+    {
+     "id": 3,
+     "pos": "RB",
+     "salary": 5400,
+     "team": "BETA",
+     "opp": "ALPST",
+     "game": "ALPST@BETA"
+    },
+    {
+     "id": 4,
+     "pos": "WR",
+     "salary": 8200,
+     "team": "ALPST",
+     "opp": "BETA",
+     "game": "ALPST@BETA"
+    },
+    {
+     "id": 5,
+     "pos": "WR",
+     "salary": 5200,
+     "team": "DELT",
+     "opp": "GAM",
+     "game": "GAM@DELT"
+    },
+    {
+     "id": 6,
+     "pos": "WR",
+     "salary": 4000,
+     "team": "GAM",
+     "opp": "DELT",
+     "game": "GAM@DELT"
+    },
+    {
+     "id": 7,
+     "pos": "WR",
+     "salary": 3200,
+     "team": "BETA",
+     "opp": "ALPST",
+     "game": "ALPST@BETA"
+    },
+    {
+     "id": 8,
+     "pos": "QB",
+     "salary": 5200,
+     "team": "DELT",
+     "opp": "GAM",
+     "game": "GAM@DELT"
+    }
+   ],
+   "legal": false
+  },
+  {
+   "sport": "CFB",
+   "kind": "classic",
+   "label": "RB in S-FLEX legal",
+   "players": [
+    {
+     "id": 1,
+     "pos": "QB",
+     "salary": 8800,
+     "team": "ALPST",
+     "opp": "BETA",
+     "game": "ALPST@BETA"
+    },
+    {
+     "id": 2,
+     "pos": "RB",
+     "salary": 7800,
+     "team": "GAM",
+     "opp": "DELT",
+     "game": "GAM@DELT"
+    },
+    {
+     "id": 3,
+     "pos": "RB",
+     "salary": 5400,
+     "team": "BETA",
+     "opp": "ALPST",
+     "game": "ALPST@BETA"
+    },
+    {
+     "id": 4,
+     "pos": "WR",
+     "salary": 8200,
+     "team": "ALPST",
+     "opp": "BETA",
+     "game": "ALPST@BETA"
+    },
+    {
+     "id": 5,
+     "pos": "WR",
+     "salary": 5200,
+     "team": "DELT",
+     "opp": "GAM",
+     "game": "GAM@DELT"
+    },
+    {
+     "id": 6,
+     "pos": "WR",
+     "salary": 4000,
+     "team": "GAM",
+     "opp": "DELT",
+     "game": "GAM@DELT"
+    },
+    {
+     "id": 7,
+     "pos": "WR",
+     "salary": 3200,
+     "team": "BETA",
+     "opp": "ALPST",
+     "game": "ALPST@BETA"
+    },
+    {
+     "id": 8,
+     "pos": "RB",
+     "salary": 5200,
+     "team": "DELT",
+     "opp": "GAM",
+     "game": "GAM@DELT"
+    }
+   ],
+   "legal": true
+  }
+ ],
+ "implied_corr": [
+  {
+   "sport": "NHL",
+   "label": "with line/pp",
+   "players": [
+    {
+     "position": "C",
+     "team": "BOS",
+     "opp": "TOR",
+     "game": "TOR@BOS",
+     "line": "F1",
+     "pp_unit": "1"
+    },
+    {
+     "position": "W",
+     "team": "BOS",
+     "opp": "TOR",
+     "game": "TOR@BOS",
+     "line": "F1",
+     "pp_unit": "1"
+    },
+    {
+     "position": "W",
+     "team": "BOS",
+     "opp": "TOR",
+     "game": "TOR@BOS",
+     "line": "F2",
+     "pp_unit": "2"
+    },
+    {
+     "position": "D",
+     "team": "BOS",
+     "opp": "TOR",
+     "game": "TOR@BOS",
+     "line": "D1",
+     "pp_unit": "1"
+    },
+    {
+     "position": "G",
+     "team": "BOS",
+     "opp": "TOR",
+     "game": "TOR@BOS"
+    },
+    {
+     "position": "C",
+     "team": "TOR",
+     "opp": "BOS",
+     "game": "TOR@BOS",
+     "line": "F1",
+     "pp_unit": "1"
+    },
+    {
+     "position": "G",
+     "team": "TOR",
+     "opp": "BOS",
+     "game": "TOR@BOS"
+    },
+    {
+     "position": "W",
+     "team": "EDM",
+     "opp": "SEA",
+     "game": "SEA@EDM",
+     "line": "F1",
+     "pp_unit": "1"
+    }
+   ],
+   "matrix": [
+    [
+     1.0,
+     0.35,
+     0.085,
+     0.143,
+     0.04,
+     0.0225,
+     -0.135,
+     0.0
+    ],
+    [
+     0.35,
+     1.0,
+     0.085,
+     0.143,
+     0.04,
+     0.0225,
+     -0.135,
+     0.0
+    ],
+    [
+     0.085,
+     0.085,
+     1.0,
+     0.068,
+     0.04,
+     0.0225,
+     -0.135,
+     0.0
+    ],
+    [
+     0.143,
+     0.143,
+     0.068,
+     1.0,
+     0.032,
+     0.018,
+     -0.108,
+     0.0
+    ],
+    [
+     0.04,
+     0.04,
+     0.04,
+     0.032,
+     1.0,
+     -0.135,
+     -0.2025,
+     0.0
+    ],
+    [
+     0.0225,
+     0.0225,
+     0.0225,
+     0.018,
+     -0.135,
+     1.0,
+     0.04,
+     0.0
+    ],
+    [
+     -0.135,
+     -0.135,
+     -0.135,
+     -0.108,
+     -0.2025,
+     0.04,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tol": 1e-09
+  },
+  {
+   "sport": "NHL",
+   "label": "no attributes",
+   "players": [
+    {
+     "position": "C",
+     "team": "BOS",
+     "opp": "TOR",
+     "game": "TOR@BOS"
+    },
+    {
+     "position": "W",
+     "team": "BOS",
+     "opp": "TOR",
+     "game": "TOR@BOS"
+    },
+    {
+     "position": "W",
+     "team": "BOS",
+     "opp": "TOR",
+     "game": "TOR@BOS"
+    },
+    {
+     "position": "D",
+     "team": "BOS",
+     "opp": "TOR",
+     "game": "TOR@BOS"
+    },
+    {
+     "position": "G",
+     "team": "BOS",
+     "opp": "TOR",
+     "game": "TOR@BOS"
+    },
+    {
+     "position": "C",
+     "team": "TOR",
+     "opp": "BOS",
+     "game": "TOR@BOS"
+    },
+    {
+     "position": "G",
+     "team": "TOR",
+     "opp": "BOS",
+     "game": "TOR@BOS"
+    },
+    {
+     "position": "W",
+     "team": "EDM",
+     "opp": "SEA",
+     "game": "SEA@EDM"
+    }
+   ],
+   "matrix": [
+    [
+     1.0,
+     0.2875,
+     0.2875,
+     0.182810497238,
+     0.106195376762,
+     0.0225,
+     -0.254151678172,
+     0.0
+    ],
+    [
+     0.2875,
+     1.0,
+     0.2875,
+     0.182810497238,
+     0.106195376762,
+     0.0225,
+     -0.254151678172,
+     0.0
+    ],
+    [
+     0.2875,
+     0.2875,
+     1.0,
+     0.182810497238,
+     0.106195376762,
+     0.0225,
+     -0.254151678172,
+     0.0
+    ],
+    [
+     0.182810497238,
+     0.182810497238,
+     0.182810497238,
+     1.0,
+     0.062039052968,
+     0.018,
+     -0.162070295342,
+     0.0
+    ],
+    [
+     0.106195376762,
+     0.106195376762,
+     0.106195376762,
+     0.062039052968,
+     1.0,
+     -0.254151678172,
+     -0.2025,
+     0.0
+    ],
+    [
+     0.0225,
+     0.0225,
+     0.0225,
+     0.018,
+     -0.254151678172,
+     1.0,
+     0.106195376762,
+     0.0
+    ],
+    [
+     -0.254151678172,
+     -0.254151678172,
+     -0.254151678172,
+     -0.162070295342,
+     -0.2025,
+     0.106195376762,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tol": 1e-09
+  },
+  {
+   "sport": "CFB",
+   "label": "CFB QB/WR",
+   "players": [
+    {
+     "position": "QB",
+     "team": "A",
+     "opp": "B",
+     "game": "B@A"
+    },
+    {
+     "position": "WR",
+     "team": "A",
+     "opp": "B",
+     "game": "B@A"
+    },
+    {
+     "position": "WR",
+     "team": "B",
+     "opp": "A",
+     "game": "B@A"
+    },
+    {
+     "position": "RB",
+     "team": "A",
+     "opp": "B",
+     "game": "B@A"
+    },
+    {
+     "position": "QB",
+     "team": "C",
+     "opp": "D",
+     "game": "D@C"
+    }
+   ],
+   "matrix": [
+    [
+     1.0,
+     0.338,
+     0.098,
+     0.16,
+     0.0
+    ],
+    [
+     0.338,
+     1.0,
+     0.0784,
+     0.1271,
+     0.0
+    ],
+    [
+     0.098,
+     0.0784,
+     1.0,
+     0.056,
+     0.0
+    ],
+    [
+     0.16,
+     0.1271,
+     0.056,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "tol": 1e-09
+  }
+ ],
+ "malformed_mutations": [
+  {
+   "label": "unknown stack rule",
+   "sport": "NHL",
+   "path": [
+    "kinds",
+    "classic",
+    "stack_rules",
+    "goalie_stack_max"
+   ],
+   "value": 1
+  },
+  {
+   "label": "negative stack rule",
+   "sport": "NHL",
+   "path": [
+    "kinds",
+    "classic",
+    "stack_rules",
+    "team_stack_min"
+   ],
+   "value": -1
+  },
+  {
+   "label": "empty attr scope",
+   "sport": "NHL",
+   "path": [
+    "corr",
+    "factors",
+    2,
+    "scope"
+   ],
+   "value": "attr:"
+  },
+  {
+   "label": "fold_into an attr factor",
+   "sport": "NHL",
+   "path": [
+    "corr",
+    "factors",
+    2,
+    "fold_into"
+   ],
+   "value": "pp"
+  },
+  {
+   "label": "csv_extra not a list",
+   "sport": "NHL",
+   "path": [
+    "csv_extra"
+   ],
+   "value": "Line"
+  },
+  {
+   "label": "csv_extra empty name",
+   "sport": "NHL",
+   "path": [
+    "csv_extra"
+   ],
+   "value": [
+    "Line",
+    ""
+   ]
+  },
+  {
+   "label": "field_version 3",
+   "sport": "NFL",
+   "path": [
+    "field_version"
+   ],
+   "value": 3
+  },
+  {
+   "label": "showdown_split not bool",
+   "sport": "NFL",
+   "path": [
+    "ownership",
+    "showdown_split"
+   ],
+   "value": 1
+  },
+  {
+   "label": "sim.fast bad",
+   "sport": "NFL",
+   "path": [
+    "sim",
+    "fast"
+   ],
+   "value": {
+    "lineups": 0,
+    "sims": 100
+   }
+  },
+  {
+   "label": "early_prior not bool",
+   "sport": "NFL",
+   "path": [
+    "projection",
+    "early_prior"
+   ],
+   "value": "yes"
+  }
+ ]
+}

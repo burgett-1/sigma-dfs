@@ -1,0 +1,23 @@
+{
+ "_note": "Pins the Wave 1 (46b8231) NFL behaviour: every Wave 2 NFL carry-over switch at its legacy value. Used by tests/sport_replay.py --registry-overlay and web/tests/sport_golden.mjs --overlay.",
+ "registry": {
+  "sports": {
+   "NFL": {
+    "scoring": {
+     "id": "nfl-v1"
+    },
+    "field_version": 1,
+    "ownership": {
+     "showdown_split": false
+    },
+    "projection": {
+     "sigma_refit": false,
+     "early_prior": false
+    },
+    "sim": {
+     "fast": null
+    }
+   }
+  }
+ }
+}
