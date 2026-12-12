@@ -273,7 +273,7 @@ export function LateSwapTool({ players, slate, corr, runSim, defaults, specs, re
     const r = new FileReader();
     r.onload = (ev) => {
       const text = ev.target.result;
-      const d = parseEntries(text, specs ? [specs.classic, specs.showdown] : undefined);
+      const d = parseEntries(text, specs ? Object.values(specs).filter(Boolean) : undefined);
       if (!d && registry) {
         const head = text.replace(/\r/g, "").split("\n").map((l) => l.split(",")).find((c) => c.map((x) => x.trim().toUpperCase()).includes("ENTRY ID"));
         const other = head ? detectEntriesSport(head, registry) : null;
@@ -294,7 +294,7 @@ export function LateSwapTool({ players, slate, corr, runSim, defaults, specs, re
     const opts = { now: Date.now(), sims: Number(cfg.sims) || 20000, fieldSize: Number(cfg.fieldSize) || 10000,
       entryFee: Number(cfg.entryFee) || 0, firstPct: Number(cfg.firstPct) || 20, corr,
       exclude: exclude.map((n) => idx[n]).filter((x) => x != null), include: include.map((n) => idx[n]).filter((x) => x != null) };
-    if (specs) opts.spec = specs[doc.kind];
+    if (specs) opts.spec = specs[doc.kind] || specs.classic;
     runSim("lateswap", { players, doc, opts }, (f) => setBusy(Math.max(0.01, f))).then((r) => {
       setRes(r); setBusy(0); setPage(0);
       setChosen(new Set(r.entries.filter((e) => e.changed && e.after.roi > e.before.roi).map((e) => e.entryId)));
