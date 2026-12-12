@@ -101,7 +101,7 @@ def evaluate(our_rows: pd.DataFrame) -> dict:
                                 "median_error": round(float((g["proj"] - g["act"]).median()), 2), "p_value": round(p, 4),
                                 "median_ratio": round(ratio, 3)})
         use = nights >= MIN_NIGHTS and n >= MIN_PLAYERS and p < 0.01
-        corr.append({"lo": b.left, "hi": b.right, "ratio": round(ratio, 4) if use else 1.0})
+        corr.append({"lo": float(b.left), "hi": float(b.right), "ratio": round(ratio, 4) if use else 1.0})
     if any(c["ratio"] != 1.0 for c in corr):
         rep["level_correction"] = corr
     both = df[df["ind"].notna()]

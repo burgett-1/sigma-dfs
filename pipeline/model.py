@@ -485,9 +485,10 @@ def apply_benchmark(r: dict, ctx: Context) -> None:
     b = ctx.benchmark or {}
     q = np.asarray(r["q"], dtype=float)
     for c in b.get("level_correction") or []:
-        if c["lo"] < r["proj"] <= c["hi"] and c["ratio"] != 1.0:
-            q = q * c["ratio"]
-            r["live_correction"] = c["ratio"]
+        # bounds may have been saved as strings (np.int64 -> json default=str)
+        if float(c["lo"]) < r["proj"] <= float(c["hi"]) and float(c["ratio"]) != 1.0:
+            q = q * float(c["ratio"])
+            r["live_correction"] = float(c["ratio"])
             break
     w = float(b.get("blend_weight") or 0.0)
     ind = (ctx.industry or {}).get(norm_name(r["name"]) + "|" + r["team"])
