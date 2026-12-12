@@ -133,12 +133,18 @@ def joint_cap(cpt: np.ndarray, flex: np.ndarray, cap: float) -> tuple[np.ndarray
 
 
 def _showdown_split(live: list[dict], coef: dict, cap: float) -> None:
+    """CPT leg (100) and FLEX leg (500). W3.7: the CPT logit is divided by the
+    registry `cpt_temperature` and the CPT leg is capped at `cpt_cap` (re-spread
+    within the leg) before the joint cap; defaults (1.0, none) = Wave 2."""
+    own_cfg = get("NFL")["ownership"]
+    t_cpt = float(own_cfg.get("cpt_temperature") or 1.0)
+    c_cpt = own_cfg.get("cpt_cap")
     sq = starting_qbs(live)
     qb = np.array([1.0 if id(r) in sq else 0.0 for r in live])
     rows = _floored(live)
-    cpt_w = np.exp(_logit(rows, {**coef, "proj": CPT_PROJ_COEF}) + CPT_QB_BUMP * qb)
+    cpt_w = np.exp((_logit(rows, {**coef, "proj": CPT_PROJ_COEF}) + CPT_QB_BUMP * qb) / t_cpt)
     flex_w = np.exp(_logit(rows, coef) + FLEX_QB_BUMP * qb)
-    cpt = cap_spread(cpt_w / cpt_w.sum() * 100.0, cap)
+    cpt = cap_spread(cpt_w / cpt_w.sum() * 100.0, min(cap, float(c_cpt)) if c_cpt else cap)
     flex = cap_spread(flex_w / flex_w.sum() * 500.0, cap)
     cpt, flex = joint_cap(cpt, flex, cap)
     for r, c, f in zip(live, cpt, flex):

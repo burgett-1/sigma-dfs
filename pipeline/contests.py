@@ -52,7 +52,9 @@ SHRINK_N = 600          # player observations needed before the correction gets 
 # NFL lineups are re-split with their own slot tokens once detected (NBA parsing is untouched)
 SPORT_SLOT_RE = {"NFL": re.compile(r"(?:^|\s)(CPT|QB|RB|WR|TE|FLEX|DST)\s+"),
                  "NHL": re.compile(r"(?:^|\s)(CPT|C|W|D|G|UTIL|FLEX)\s+"),
-                 "CFB": re.compile(r"(?:^|\s)(CPT|QB|RB|WR|S-FLEX|FLEX|UTIL)\s+")}
+                 "CFB": re.compile(r"(?:^|\s)(CPT|QB|RB|WR|S-FLEX|FLEX|UTIL)\s+"),
+                 "MMA": re.compile(r"(?:^|\s)(F)\s+"),
+                 "GOLF": re.compile(r"(?:^|\s)(G)\s+")}
 NBA_SLOTS = {"PG", "SG", "SF", "PF", "C", "G", "F", "UTIL"}
 NBA_CORE = {"PG", "SG", "SF", "PF", "G", "F"}
 NFL_SLOTS = {"QB", "RB", "WR", "TE", "FLEX", "DST"}
@@ -74,7 +76,7 @@ ENTRY_HISTORY_RE = re.compile(r"entry-history", re.I)
 def accepted() -> set[str]:
     """Sports whose contest exports are imported: enabled sports with a pipeline."""
     from . import sports
-    return set(sports.enabled()) & {"NBA", "NFL", "NHL", "CFB"}
+    return set(sports.enabled()) & {"NBA", "NFL", "NHL", "CFB", "MMA", "GOLF"}
 
 
 def sport_rosters() -> dict[str, set[str]]:
@@ -573,7 +575,7 @@ def refresh() -> dict:
             refresh_nfl(contests)
         except Exception as e:  # noqa: BLE001 - never break the live loop
             log.warning("NFL contest history: %s", e)
-    for sport in ("NHL", "CFB"):
+    for sport in ("NHL", "CFB", "MMA", "GOLF"):
         if sport in accepted():
             try:
                 refresh_sport(contests, sport)
@@ -583,14 +585,16 @@ def refresh() -> dict:
 
 
 def refresh_sport(contests: list[dict], sport: str) -> dict:
-    """NHL / CFB: the public aggregate data/<sport>/contest_history.json."""
+    """NHL / CFB / MMA / GOLF: the public aggregate data/<sport>/contest_history.json."""
     from . import contest_history
     from .sports.paths import paths
     mod = sport.lower()
     data = __import__(f"pipeline.sports.{mod}.data", fromlist=["load_history"])
     hist = data.load_history(paths(sport, PUBLIC_OUT.parent).history)
+    ctx = contest_history.individual_context(hist, sport) if sport in ("MMA", "GOLF") else \
+        contest_history.roster_context(hist, sport)
     return contest_history.write_public(contests, SNAPSHOTS / mod, PUBLIC_OUT.parent / mod / "contest_history.json",
-                                        sport=sport, context=contest_history.roster_context(hist, sport))
+                                        sport=sport, context=ctx)
 
 
 def refresh_nfl(contests: list[dict]) -> dict:

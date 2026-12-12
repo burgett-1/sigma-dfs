@@ -146,6 +146,77 @@ def _bonus_calibration(df: pd.DataFrame, sigma: dict | None = None) -> dict:
     return out
 
 
+BONUS_STATS = (("pass_yds", 300, ("QB",)), ("rush_yds", 100, ("RB", "QB")), ("rec_yds", 100, ("WR", "TE", "RB")))
+
+
+def pav(x: np.ndarray, y: np.ndarray) -> tuple[list, list]:
+    """Isotonic (non-decreasing) regression of y on x by pool-adjacent-violators.
+    Returns knots (x, y) for np.interp."""
+    o = np.argsort(x, kind="stable")
+    xs, ys = np.asarray(x, float)[o], np.asarray(y, float)[o]
+    blocks = [[ys[i], 1.0, xs[i], xs[i]] for i in range(len(xs))]      # mean, weight, x lo, x hi
+    out = []
+    for b in blocks:
+        out.append(b)
+        while len(out) > 1 and out[-2][0] > out[-1][0]:
+            m2, w2, lo2, _ = out.pop(-2)
+            m1, w1, _, hi1 = out.pop(-1)
+            out.append([(m1 * w1 + m2 * w2) / (w1 + w2), w1 + w2, lo2, hi1])
+    kx, ky = [], []
+    for m, _, lo, hi in out:
+        kx += [lo, hi] if hi > lo else [lo]
+        ky += [m, m] if hi > lo else [m]
+    return [round(float(v), 6) for v in kx], [round(float(v), 6) for v in ky]
+
+
+def _bonus_pairs(df: pd.DataFrame, stat: str, thr: float, pos) -> tuple[np.ndarray, np.ndarray]:
+    g = df[df["position"].isin(pos) & df[f"{stat}_mu"].notna()]
+    p = g[f"{stat}_mu"].map(lambda m: M.bonus_expectation(float(m), stat, thr, 1.0)).to_numpy()
+    return p, (g[stat] >= thr).astype(float).to_numpy()
+
+
+def fit_bonus_cal(df: pd.DataFrame) -> dict:
+    return {stat: dict(zip(("x", "y"), pav(*_bonus_pairs(df, stat, thr, pos)))) for stat, thr, pos in BONUS_STATS
+            if len(_bonus_pairs(df, stat, thr, pos)[0]) >= 50}
+
+
+def calibration_error(p: np.ndarray, y: np.ndarray, min_n: int = 150) -> float | None:
+    """Decile-weighted |mean predicted - actual| over deciles with n >= min_n."""
+    if len(p) < 20:
+        return None
+    dec = pd.qcut(pd.Series(p).rank(method="first"), 10, labels=False).to_numpy()
+    num = den = 0.0
+    for d in range(10):
+        m = dec == d
+        if m.sum() >= min_n:
+            num += m.sum() * abs(p[m].mean() - y[m].mean())
+            den += m.sum()
+    return float(num / den) if den else None
+
+
+def bonus_cal_crossfit(df: pd.DataFrame, seasons: list[int]) -> dict:
+    """R8a: fit on one season, evaluate on the other (both ways); per stat the
+    pooled held-out calibration error, raw vs calibrated."""
+    out = {}
+    for stat, thr, pos in BONUS_STATS:
+        raw_p, cal_p, ys = [], [], []
+        for s in seasons:
+            tr, te = df[df["season"] != s], df[df["season"] == s]
+            p_tr, y_tr = _bonus_pairs(tr, stat, thr, pos)
+            p_te, y_te = _bonus_pairs(te, stat, thr, pos)
+            if len(p_tr) < 50 or len(p_te) == 0:
+                continue
+            kx, ky = pav(p_tr, y_tr)
+            raw_p.append(p_te)
+            cal_p.append(np.interp(p_te, kx, ky))
+            ys.append(y_te)
+        if ys:
+            P, C, Y = np.concatenate(raw_p), np.concatenate(cal_p), np.concatenate(ys)
+            out[stat] = {"n": int(len(Y)), "raw_error": round(calibration_error(P, Y) or float("nan"), 4),
+                         "calibrated_error": round(calibration_error(C, Y) or float("nan"), 4)}
+    return out
+
+
 def report(df: pd.DataFrame, held_out: pd.DataFrame | None = None, sigma: dict | None = None) -> dict:
     sc = get("NFL")["scoring"]
     res = {"version": 1, "sport": "NFL", "generated_at": datetime.now(timezone.utc).isoformat(),
@@ -230,6 +301,8 @@ def run_all(hist: pd.DataFrame, seasons: list[int], write: bool = True) -> dict:
     dist = fit_dist(base)
     if (get("NFL").get("projection") or {}).get("sigma_refit"):
         dist["sigma"] = fit_sigma(base)
+    if (get("NFL").get("projection") or {}).get("bonus_calibration"):
+        dist["bonus_cal"] = fit_bonus_cal(base)                # W3.7 R8a
     rep = report(base, held_df, dist.get("sigma"))
     fit = C.fit_loadings(hist[hist["season"].isin(seasons)], "NFL")
     rep["correlation_fit"] = {"used": fit["used"], "n": fit["n"], "reason": fit["reason"]}

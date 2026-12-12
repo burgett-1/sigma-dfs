@@ -77,14 +77,21 @@ def _phi(x: float) -> float:
 EARLY_PRIOR_GAMES, EARLY_PRIOR_WEIGHT = 4, 0.30
 
 
-def bonus_expectation(mu: float, stat: str, threshold: float, pts: float = 3.0, sigma: dict | None = None) -> float:
+def bonus_expectation(mu: float, stat: str, threshold: float, pts: float = 3.0, sigma: dict | None = None,
+                      cal: dict | None = None) -> float:
     """pts x P(yds >= threshold) with yds ~ Normal(mu, a + b mu). `sigma` (the weekly
-    refit, dist.json["sigma"]) replaces the initial (a, b) per stat when given."""
+    refit, dist.json["sigma"]) replaces the initial (a, b) per stat when given.
+    `cal` (W3.7 R8a, dist.json["bonus_cal"]) maps the probability through an
+    isotonic calibration {stat: {"x": [...], "y": [...]}} when given."""
     if mu <= 0:
         return 0.0
     a, b = (sigma or {}).get(stat) or SIGMA[stat]
     sd = a + b * mu
-    return pts * (1.0 - _phi((threshold - mu) / sd))
+    p = 1.0 - _phi((threshold - mu) / sd)
+    c = (cal or {}).get(stat)
+    if c and c.get("x"):
+        p = float(np.interp(p, c["x"], c["y"]))
+    return pts * p
 
 
 class Features:
@@ -233,6 +240,7 @@ def project(players: list[dict], hist: pd.DataFrame, ctx: dict[str, dict], seaso
     cfg = get(sport)
     pcfg = cfg.get("projection") or {}
     sigma = (dist or {}).get("sigma") if pcfg.get("sigma_refit") else None
+    bonus_cal = (dist or {}).get("bonus_cal") if pcfg.get("bonus_calibration") else None
     early_prior = bool(pcfg.get("early_prior"))
     not_playing = set(cfg.get("not_playing") or ["OUT", "DOUBTFUL"])
     tables = {p: scoring.table_for(sport, p) for p in ("QB", "DST", "K")}
@@ -285,7 +293,7 @@ def project(players: list[dict], hist: pd.DataFrame, ctx: dict[str, dict], seaso
             out["targets_share"], out["carries_share"] = round(sh["target"], 4), round(sh["carry"], 4)
             comp = _components(pos, f, sh, tv, env, F.pos_eff.get(pos, F.pos_eff.get("WR", {})))
             mean = scoring.score(comp, tables["QB"]) - _threshold_points(comp, tables["QB"])
-            mean += sum(bonus_expectation(comp.get(st, 0.0), st, t["gte"], t["pts"], sigma)
+            mean += sum(bonus_expectation(comp.get(st, 0.0), st, t["gte"], t["pts"], sigma, bonus_cal)
                         for t in tables["QB"].get("thresholds") or [] for st in [t["stat"]])
         mean = max(0.0, float(mean)) if status not in not_playing else 0.0
         out.update(_curve(mean, pos, dist, p.get("salary") or 0, sport))

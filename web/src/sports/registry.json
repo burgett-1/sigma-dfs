@@ -137,10 +137,11 @@
       },
       "ownership": {
         "coef": { "value": 1.40, "proj": 1.00, "bump": 1.5, "q": -0.6, "implied": 0.35 },
-        "cap": 80, "flex_split": { "RB": 0.33, "WR": 0.52, "TE": 0.15 }, "showdown_split": false
+        "cap": 80, "flex_split": { "RB": 0.33, "WR": 0.52, "TE": 0.15 }, "showdown_split": false,
+        "cpt_temperature": 1.0, "cpt_cap": null, "field_gumbel_t": 1.0
       },
       "projection": { "boom_multiple": 4.0, "bust_multiple": 2.0, "min_proj": 2.0, "opt_sims": 800, "opt_sims_showdown": 400,
-                      "sigma_refit": false, "early_prior": false },
+                      "sigma_refit": false, "early_prior": false, "bonus_calibration": false },
       "cadence": {
         "rows": [
           { "state": "lock_lt_3h", "lobby": 5, "salaries": 5, "context": 10, "project": 2, "opt": 5 },
@@ -569,6 +570,7 @@
      "label": "CFB",
      "dk_sport": "CFB",
      "enabled": false,
+     "collect_only": true,
      "data_prefix": "cfb/",
      "team_sport": true,
      "season": {
@@ -981,12 +983,14 @@
       "ui": { "pos_colors": { "P": "#f43f5e", "C": "#a78bfa", "1B": "#34d399", "2B": "#4a9eff", "3B": "#fb923c", "SS": "#f5b942", "OF": "#22d3ee" } }
     },
     "GOLF": {
-      "code": "GOLF", "label": "PGA", "dk_sport": "GOLF", "enabled": false, "data_prefix": "golf/", "team_sport": false,
+      "code": "GOLF", "label": "PGA", "dk_sport": "GOLF", "enabled": true, "data_prefix": "golf/", "team_sport": false,
+      "sim_model": "bank", "csv_extra": ["PCut", "PTop10", "PTop20", "PWin", "Wave", "Tee", "Modelled"],
       "season": { "windows": [["01-01", "12-31"]], "note_off": "Between events" },
       "lobby": { "window": "lookahead", "lookahead_hours": 120, "keep_after_start_hours": 96,
-                 "skip_words": ["tiers", "snake", "pick6", "in-game", "best ball", "arcade", "single stat"] },
+                 "skip_words": ["tiers", "snake", "pick6", "in-game", "best ball", "arcade", "single stat", "weekend", "team"] },
       "game_types": { "6": { "kind": "classic", "csv_ct": 29 }, "86": { "kind": "single_round", "csv_ct": 86 } },
-      "position_source": "roster", "use_csv_status": true, "status_map": {}, "play_prob": { "": 1.0 }, "not_playing": ["OUT"],
+      "position_source": "roster", "use_csv_status": true, "status_map": { "O": "OUT", "OUT": "OUT", "WD": "OUT" },
+      "play_prob": { "": 1.0 }, "not_playing": ["OUT"],
       "kinds": {
         "classic": {
           "cap": 50000, "positions": ["G"],
@@ -1001,28 +1005,97 @@
           "late_swap": "none", "enforce_rules": true, "field_min_salary": 48000, "pool_min_salary": 47000
         }
       },
-      "scoring": { "id": "golf-draft", "source": "DK Network (upd. 2024-03-07)", "as_of": "2026-11-26", "verified": false, "tables": null },
-      "corr": { "model": "game_team", "default": { "team": 0.0, "opp": 0.0 } },
-      "ui": { "pos_colors": { "G": "#34d399" } }
+      "scoring": {
+        "id": "golf-v1", "source": "DK Network golf scoring (updated 2024-03-07); finish table below 2nd and tie rule unverified",
+        "as_of": "2026-12-06", "verified": false, "default_table": "golfer", "kind_tables": { "single_round": "golfer_round" },
+        "notes": "Unverified: finish points below 2nd, the tie rule (full vs average), no made-cut bonus, WD keeps holes played, single-round = holes + round bonuses only.",
+        "tables": {
+          "golfer": {
+            "hole_outcomes": { "dbl_eagle": 13, "eagle": 8, "birdie": 3, "par": 0.5, "bogey": -0.5, "dbl_bogey": -1, "hole_in_one": 5 },
+            "round_bonuses": { "streak3": 3, "bogey_free": 3 },
+            "tournament_bonuses": { "all_under_70": 5 },
+            "finish_points": [[1, 1, 30], [2, 2, 20], [3, 3, 18], [4, 4, 16], [5, 5, 14], [6, 6, 12], [7, 7, 10], [8, 8, 9],
+                              [9, 9, 8], [10, 10, 7], [11, 15, 6], [16, 20, 5], [21, 25, 4], [26, 30, 3], [31, 40, 2], [41, 50, 1]],
+            "tie_rule": "full", "made_cut_bonus": null
+          },
+          "golfer_round": {
+            "hole_outcomes": { "dbl_eagle": 13, "eagle": 8, "birdie": 3, "par": 0.5, "bogey": -0.5, "dbl_bogey": -1, "hole_in_one": 5 },
+            "round_bonuses": { "streak3": 3, "bogey_free": 3 }
+          }
+        }
+      },
+      "cut_rules": {
+        "default": { "top": 65, "ties": true, "min_field": 81 },
+        "events": [
+          { "match": "Masters", "top": 50, "ties": true },
+          { "match": "U\\.?S\\.? Open", "top": 60, "ties": true },
+          { "match": "(The )?Open Championship", "top": 70, "ties": true },
+          { "match": "PGA Championship", "top": 70, "ties": true }
+        ]
+      },
+      "tours": { "modelled": ["PGA TOUR"], "not_modelled_note": "Not modelled (thin data)" },
+      "ownership": { "coef": { "value": 1.2, "proj": 1.1, "form": 0.5, "top10_salary": 0.4, "p_win": 0.3 }, "cap": 60, "calibrated": false },
+      "projection": { "S": 5000, "bank_K": 2000, "owner_S": 20000, "sigma_pooled": 2.8, "sigma_wave": 0.6, "opt_sims": 600 },
+      "corr": { "model": "bank" },
+      "cadence": {
+        "rows": [
+          { "state": "lock_lt_3h", "lobby": 10, "salaries": 5, "context": 10, "project": 5, "opt": 15 },
+          { "state": "lock_3_24h", "lobby": 30, "salaries": 30, "context": 30, "project": 20, "opt": 60 },
+          { "state": "lock_24_144h", "lobby": 120, "salaries": 120, "context": 120, "project": 60, "opt": 240 },
+          { "state": "in_progress", "lobby": 30, "salaries": 30, "context": null, "project": null, "opt": null, "live": 10 },
+          { "state": "no_group", "lobby": 360, "salaries": null, "context": null, "project": 360, "opt": null },
+          { "state": "off_season", "lobby": 1440, "salaries": null, "context": null, "project": 1440, "opt": null }
+        ],
+        "history": 360, "audit": { "weekday": 0, "hour_et": 10 }
+      },
+      "ui": { "pos_colors": { "G": "#34d399" }, "hide_columns": ["Team", "Opp", "Minutes", "FptsPerMin", "MinutesRestricted", "BatOrder"],
+              "tools": ["pool", "lineups", "single", "exposures", "ownership", "accuracy"] }
     },
     "MMA": {
-      "code": "MMA", "label": "MMA", "dk_sport": "MMA", "enabled": false, "data_prefix": "mma/", "team_sport": false,
+      "code": "MMA", "label": "MMA", "dk_sport": "MMA", "enabled": true, "data_prefix": "mma/", "team_sport": false,
+      "sim_model": "bank", "csv_extra": ["Bout", "PWin", "PKO", "PSUB", "PDEC", "PR1", "OddsSource", "LowHistory"],
       "season": { "windows": [["01-01", "12-31"]], "note_off": "Between cards" },
       "lobby": { "window": "lookahead", "lookahead_hours": 168, "keep_after_start_hours": 8,
                  "skip_words": ["tiers", "snake", "pick6", "in-game", "best ball", "arcade", "single stat"] },
       "game_types": { "168": { "kind": "classic", "csv_ct": 168 } },
-      "position_source": "roster", "use_csv_status": true, "status_map": {}, "play_prob": { "": 1.0 }, "not_playing": ["OUT"],
+      "position_source": "roster", "use_csv_status": true, "status_map": { "O": "OUT", "OUT": "OUT" },
+      "play_prob": { "": 1.0 }, "not_playing": ["OUT"],
       "kinds": {
         "classic": {
           "cap": 50000, "positions": ["F"],
           "slots": [ { "label": "F", "pos": ["F"] }, { "label": "F", "pos": ["F"] }, { "label": "F", "pos": ["F"] },
                      { "label": "F", "pos": ["F"] }, { "label": "F", "pos": ["F"] }, { "label": "F", "pos": ["F"] } ],
-          "late_swap": "per_game", "enforce_rules": true, "field_min_salary": 48000, "pool_min_salary": 47000
+          "late_swap": "per_game", "enforce_rules": true, "max_per_game": 1, "field_min_salary": 48000, "pool_min_salary": 47000
         }
       },
-      "scoring": { "id": "mma-draft", "source": "RotoWire scoring change (2021-01)", "as_of": "2026-11-26", "verified": false, "tables": null },
-      "corr": { "model": "game_team", "default": { "team": 0.0, "opp": 0.0 } },
-      "ui": { "pos_colors": { "F": "#f43f5e" } }
+      "scoring": {
+        "id": "mma-v1", "source": "RotoWire / DK MMA scoring (P3-1.2; DK page returned 403)", "as_of": "2026-12-06", "verified": false,
+        "default_table": "fighter",
+        "notes": "Unverified: DQ wins counted as finishes, the quick-win clock is fight time, no-contest stats score with no bonus, the opponent rule (max one fighter per bout).",
+        "tables": {
+          "fighter": {
+            "per_stat": { "strikes": 0.2, "sig_strikes": 0.2, "control_s": 0.03, "td": 5, "rev": 5, "kd": 10 },
+            "win_bonus": { "r1": 90, "r2": 70, "r3": 45, "r4": 40, "r5": 40, "decision": 30 },
+            "quick_win": { "seconds": 60, "pts": 25 }
+          }
+        }
+      },
+      "ownership": { "coef": { "value": 1.3, "proj": 1.0, "p_win": 0.8, "main_event": 0.4, "favourite": 0.3 }, "cap": 80, "calibrated": false },
+      "projection": { "S": 20000, "bank_K": 2000, "salary_k": 0.9, "opt_sims": 800 },
+      "corr": { "model": "bank" },
+      "cadence": {
+        "rows": [
+          { "state": "lock_lt_3h", "lobby": 10, "salaries": 5, "context": 10, "project": 5, "opt": 15 },
+          { "state": "lock_3_24h", "lobby": 30, "salaries": 30, "context": 60, "project": 30, "opt": 120 },
+          { "state": "lock_24_144h", "lobby": 120, "salaries": 120, "context": 360, "project": 120, "opt": null },
+          { "state": "in_progress", "lobby": 30, "salaries": 10, "context": 10, "project": 10, "opt": null },
+          { "state": "no_group", "lobby": 360, "salaries": null, "context": null, "project": 360, "opt": null },
+          { "state": "off_season", "lobby": 1440, "salaries": null, "context": null, "project": 1440, "opt": null }
+        ],
+        "history": 360, "audit": { "weekday": 3, "hour_et": 10 }
+      },
+      "ui": { "pos_colors": { "F": "#f43f5e" }, "hide_columns": ["Team", "Opp", "Minutes", "FptsPerMin", "MinutesRestricted", "BatOrder"],
+              "tools": ["pool", "lineups", "lateswap", "single", "exposures", "ownership", "accuracy"] }
     },
     "NAS": {
       "code": "NAS", "label": "NASCAR", "dk_sport": "NAS", "enabled": false, "data_prefix": "nas/", "team_sport": false,

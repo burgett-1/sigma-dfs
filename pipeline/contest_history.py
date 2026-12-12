@@ -349,7 +349,94 @@ def build(contests: list[dict], snapshots_dir: Path | None, nba_names: set[str] 
         doc["structure"] = nfl_structure([(t[2], t[4], d) for t, d in zip(staged, docs)], context or {})
     elif sport in ("NHL", "CFB"):
         doc["structure"] = roster_structure([(t[2], t[4], d) for t, d in zip(staged, docs)], context or {}, sport)
+    elif sport in ("MMA", "GOLF"):
+        doc["structure"] = individual_structure([(t[2], t[4], d) for t, d in zip(staged, docs)], context or {}, sport)
     return doc
+
+
+# ── MMA / GOLF structure blocks (W3; aggregates only) ──────────────────────
+def individual_context(hist, sport: str) -> dict:
+    """MMA: {(date, fighter key): opponent key}. GOLF: [(event start date, {golfer
+    key: made_cut})] for the lineup made-cut distribution."""
+    if hist is None or not len(hist):
+        return {"sport": sport}
+    if sport == "MMA":
+        return {"sport": sport, "opp": {(str(d), norm_name(str(n))): norm_name(str(o))
+                                        for d, n, o in hist[["date", "name", "opp_name"]].itertuples(index=False)}}
+    evs = []
+    for (eid, d), g in hist.drop_duplicates(["event_id", "golfer_id"]).groupby(["event_id", "date"]):
+        evs.append((str(d), {norm_name(str(n)): int(m) for n, m in zip(g["name"], g["made_cut"])}))
+    return {"sport": sport, "events": sorted(evs)}
+
+
+def individual_structure(items: list, ctx: dict, sport: str) -> dict:
+    """Ownership concentration over the whole pool (top-1, top-5, HHI), plus
+    MMA: the share of lineups that hold both fighters of a bout (DK's opponent rule
+    is unverified, OA-5); GOLF: the distribution of cut-makers per lineup."""
+    conc = {"top1": [], "top5": [], "hhi": []}
+    buckets: dict[str, int] = {}
+    win, pair_rates, cut_hist = [], [], np.zeros(7)
+    for c, scored, d in items:
+        buckets[d["size_bucket"]] = buckets.get(d["size_bucket"], 0) + 1
+        pts = sorted((e["points"] for e in scored), reverse=True)
+        if pts:
+            win.append(pts[0])
+        v = np.sort(np.array([o for o in (c.get("own") or {}).values() if o > 0]))[::-1]
+        if len(v):
+            sh = v / v.sum()
+            conc["top1"].append(sh[:1].sum())
+            conc["top5"].append(sh[:5].sum())
+            conc["hhi"].append((sh ** 2).sum())
+        day = c.get("file_date")
+        if sport == "MMA":
+            opp = ctx.get("opp") or {}
+            n = pairs = 0
+            for e in scored:
+                ks = {norm_name(nm) for _, nm in e["players"]}
+                if not ks:
+                    continue
+                n += 1
+                pairs += any(opp.get((dd, k)) in ks for k in ks for dd in _days_near(day))
+            if n:
+                pair_rates.append(pairs / n)
+        else:
+            ev = _event_near(ctx.get("events") or [], day)
+            if ev:
+                for e in scored:
+                    ks = [norm_name(nm) for _, nm in e["players"]]
+                    if ks:
+                        cut_hist[min(6, sum(ev.get(k, 0) for k in ks))] += 1
+    out = {"entries_buckets": buckets, "winning_score": _r(np.mean(win)) if win else None,
+           "ownership_concentration": {k: _r(np.mean(v), 4) if v else None for k, v in conc.items()}}
+    if sport == "MMA":
+        out["opponent_pair_rate"] = _r(np.mean(pair_rates), 4) if pair_rates else None
+    else:
+        tot = cut_hist.sum()
+        out["lineup_made_cut_distribution"] = {str(i): _r(cut_hist[i] / tot, 4) for i in range(7)} if tot else None
+    return out
+
+
+def _days_near(day: str | None) -> list[str]:
+    if not day:
+        return []
+    d0 = date.fromisoformat(day)
+    return [str(d0 - timedelta(days=k)) for k in range(0, 3)]
+
+
+def _event_near(events: list, day: str | None) -> dict | None:
+    """The golf event that started 0-7 days before the contest file's date."""
+    if not day:
+        return None
+    d0 = date.fromisoformat(day)
+    best = None
+    for start, made in events:
+        try:
+            ds = date.fromisoformat(start[:10])
+        except ValueError:
+            continue
+        if timedelta(0) <= d0 - ds <= timedelta(days=7):
+            best = made
+    return best
 
 
 # ── NHL / CFB structure blocks (aggregates only) ───────────────────────────

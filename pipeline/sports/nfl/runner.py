@@ -195,6 +195,8 @@ class NFLRunner:
                 h.update(kind=s.kind, game_count=s.game_count, game_starts=starts,
                          last_start=starts[-1] if starts else h.get("start_utc"),
                          excluded=dict(s.excluded or {}))
+                from ..base import archive_prelock          # W3.3.5 (new file only)
+                archive_prelock(SPORT, s, now, self.data_dir)
         st["groups"] = groups
         st["salaries_at"] = _iso(now)
         self._save(st)
@@ -423,6 +425,8 @@ class NFLRunner:
             try:
                 backtest.run_all(hist, [season - 1, season])
                 health.ok("NFL backtest", "audit.json refreshed")
+                from ..base import reconcile_safe                 # W3.3.6: reconcile.json (new file only)
+                reconcile_safe(SPORT, hist, now, self.data_dir)
             except Exception as e:  # noqa: BLE001
                 health.fail("NFL backtest", e)
                 return {"changed": False, "error": str(e)}

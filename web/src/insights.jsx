@@ -257,6 +257,7 @@ export function OwnershipLab({ doc, players, sport }) {
 // ── Model Accuracy ───────────────────────────────────────────────────────────
 export function ModelAccuracy({ audit, meta }) {
   if (!audit) return <div className="panel"><div className="skeleton" style={{ height: 160 }} /></div>;
+  if (audit.sport === "MMA" || audit.sport === "GOLF") return <IndividualAccuracy audit={audit} />;
   if (audit.sport && audit.sport !== "NBA") return <SportAccuracy audit={audit} />;
   if (audit.error || !audit.raw_model) return <EmptyState title="Accuracy report not available yet." text="The Mac publishes a backtest of the projection model (audit.json) after its nightly run." />;
   const rm = audit.raw_model || {}, dk = rm.dk_points || {}, mn = rm.minutes || {};
@@ -322,6 +323,38 @@ function SkaterEdge({ sk }) {
 
 // Accuracy for registry sports (nfl/audit.json): the keys that are present only;
 // NBA-only sections (minutes, factors) don't apply.
+// W3: MMA / GOLF backtests (mma/audit.json, golf/audit.json) as plain metric rows
+function IndividualAccuracy({ audit }) {
+  const sc = audit.scoring || {};
+  const badge = sc.verified === false ? <span className="chip" style={{ background: alpha(YE, 14), color: YE }}>{"Scoring unverified"}</span> : null;
+  const rows = [];
+  const add = (label, v, sub) => rows.push(<Kpi key={label} label={label} value={v == null ? "—" : v} sub={sub || ""} />);
+  const f = (v, d) => (fin(v) ? Number(v).toFixed(d) : null);
+  if (audit.sport === "MMA") {
+    if (!audit.win) return <EmptyState title="Accuracy report not available yet." text={audit.note || "The weekly backtest has not run yet."} />;
+    add("Win Brier", f(audit.win.brier, 3), "50/50 = 0.250 · rating-based");
+    add("Win log loss", f(audit.win.logloss, 3), "50/50 = " + f(audit.win.logloss_5050, 3));
+    if (audit.method) add("Method log loss", f(audit.method.logloss, 3), "base rates " + f(audit.method.base_logloss, 3));
+    if (audit.dk_points) add("DK pts RMSE", f(audit.dk_points.model.rmse, 1), "career mean " + f(audit.dk_points.career_mean.rmse, 1));
+  } else {
+    if (!audit.round_score) return <EmptyState title="Accuracy report not available yet." text={audit.note || "The weekly backtest has not run yet."} />;
+    add("Round RMSE", f(audit.round_score.model_rmse, 2), "trailing average " + f(audit.round_score.baseline_rmse, 2));
+    if (audit.made_cut) add("Made-cut Brier", f(audit.made_cut.brier, 3), "trailing rate " + f(audit.made_cut.baseline_brier, 3));
+    if (audit.finish_spearman) add("Finish rank corr.", f(audit.finish_spearman.model, 3), "baseline " + f(audit.finish_spearman.baseline, 3));
+    if (audit.cut_line_mae) add("Cut-line miss", f(audit.cut_line_mae.mae, 2), "strokes");
+  }
+  return (
+    <div className="stack">
+      <div className="panel anim-in">
+        <SectionHeader label="Model accuracy" title={(audit.sport || "") + " backtest"} sub={audit.method || ""} right={badge} />
+        <div className="hud-strip" style={{ margin: 0, padding: 0 }}>{rows}</div>
+        {audit.limits ? <div className="muted" style={{ fontSize: 12, marginTop: 8 }}>{audit.limits}</div> : null}
+        {audit.dk_points && typeof audit.dk_points === "string" ? <div className="muted" style={{ fontSize: 12 }}>{"DK points: " + audit.dk_points}</div> : null}
+      </div>
+    </div>
+  );
+}
+
 function SportAccuracy({ audit }) {
   const dk = (audit.dk_points && audit.dk_points.overall) || null;
   const sc = audit.scoring || {};

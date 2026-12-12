@@ -286,6 +286,9 @@ def load_salary_csv(slate: Slate, text: str, sport: str = "NBA") -> Slate:
 
 
 # registry sports: team codes up to 6 characters (CFB "APPST", "TA&M"); NBA keeps _GAME_INFO
+# W3 individual sports: MMA bouts as "<last name>@<last name> MM/DD/YYYY HH:MMPM ET" (verified on 157887)
+_GAME_INFO_NAMES = re.compile(r"([A-Za-z][A-Za-z'.\-]*(?: [A-Za-z][A-Za-z'.\-]*)*)@([A-Za-z][A-Za-z'.\-]*(?: [A-Za-z][A-Za-z'.\-]*)*)"
+                              r"\s+(\d{2}/\d{2}/\d{4})\s+(\d{1,2}:\d{2}\s*[AP]M)")
 _GAME_INFO_WIDE = re.compile(r"(?<![A-Z&])([A-Z&]{2,6})@([A-Z&]{2,6})\s+(\d{2}/\d{2}/\d{4})\s+(\d{1,2}:\d{2}\s*[AP]M)", re.I)
 
 
@@ -312,11 +315,20 @@ def _load_salary_csv_roster(slate: Slate, text: str, sport: str) -> Slate:
         if len(r) <= max(need) or not r[col["ID"]].strip().isdigit():
             continue
         name, team = r[col["Name"]].strip(), r[col["TeamAbbrev"]].strip().upper()
-        m = _GAME_INFO_WIDE.search(r[col["Game Info"]]) if "Game Info" in col and len(r) > col["Game Info"] else None
+        info = r[col["Game Info"]] if "Game Info" in col and len(r) > col["Game Info"] else ""
+        m = (_GAME_INFO_WIDE.search(info) if cfg.get("team_sport", True) else _GAME_INFO_NAMES.search(info)) if info else None
         if not m and cfg.get("team_sport", True):
             excluded["game_info"] = excluded.get("game_info", 0) + 1
             continue
         g = {}
+        if not m and not cfg.get("team_sport", True):
+            # W3 individual sports: an event-name Game Info (golf, or an MMA card without
+            # bout pairs) becomes one event-level "game" starting at the group's start
+            key = (r[col["Game Info"]].strip() if "Game Info" in col and len(r) > col["Game Info"] else "") or "EVENT"
+            if key not in games:
+                games[key] = {"competition_id": key, "name": key, "home": "", "away": "", "start_utc": slate.start_utc,
+                              "event": True}
+            g = games[key]
         if m:
             away, home, day, tm = m.groups()
             away, home = away.upper(), home.upper()
@@ -338,7 +350,8 @@ def _load_salary_csv_roster(slate: Slate, text: str, sport: str) -> Slate:
     reg_kind = slate.kind
     if by_player and reg_kind in ("classic", "showdown") and csv_kind != reg_kind:
         health.fail("DraftKings slate kind", f"group {slate.draft_group_id}: lobby says {reg_kind}, CSV is {csv_kind}")
-    slate.kind = csv_kind if by_player else reg_kind
+    # W3: registry kinds other than classic / showdown (golf single_round) keep the lobby's kind
+    slate.kind = csv_kind if by_player and reg_kind in ("classic", "showdown") else reg_kind
     spec = S.spec(sport, slate.kind)
     players = []
     for (name, team), p in by_player.items():
@@ -369,14 +382,34 @@ def _load_salary_csv_roster(slate: Slate, text: str, sport: str) -> Slate:
             "disabled": False, "eligible": el["slots"], "pos_code": el["code"], "dk_avg": avg,
             **({"start_flag": _start_flag(p["starting"])} if "Starting" in col else {}),
         })
+    if not cfg.get("team_sport", True):
+        _individual_teams(players)
     slate.players = [p for p in players if p["salary"] > 0]
-    slate.games = sorted(games.values(), key=lambda g: g["start_utc"])
+    slate.games = sorted(games.values(), key=lambda g: (g["start_utc"] is None, g["start_utc"] or datetime.min.replace(tzinfo=timezone.utc)))
     slate.game_count = len(slate.games) or slate.game_count
     slate.excluded = excluded
     if excluded:
         health.fail("DraftKings player eligibility",
                     f"group {slate.draft_group_id}: excluded " + ", ".join(f"{v} ({k})" for k, v in sorted(excluded.items())))
     return slate
+
+
+def _individual_teams(players: list[dict]) -> None:
+    """Non-team sports (MMA, GOLF): every player is his own "team"; in a paired
+    bout (an `A@B` Game Info with exactly two fighters) each fighter's opponent is
+    the other one. Fighters of an event-level game stay unpaired (the runner pairs
+    them from ESPN or excludes them)."""
+    by_game: dict = {}
+    for p in players:
+        by_game.setdefault(p.get("competition_id"), []).append(p)
+    for p in players:
+        p["team_dk"] = p["team"] = p["name"]
+        p["opp_dk"] = p["opp"] = ""
+        p["home"] = False
+    for key, ps in by_game.items():
+        if key and "@" in str(key) and len(ps) == 2:
+            ps[0]["opp_dk"] = ps[0]["opp"] = ps[1]["name"]
+            ps[1]["opp_dk"] = ps[1]["opp"] = ps[0]["name"]
 
 
 # DK "Starting" column (NHL goalies): values seen are blank and "P"; treated as a

@@ -4,7 +4,7 @@
 // ownership-drawn field (engine.simulateContest). The shared Mac pool uses exactly
 // solved lineups and 1,000,000 contests. Output has the same shape as
 // lineups/{id}.json so every Lineups feature (filters, likes, export) works on it.
-import { buildSim, sampleScores, bestFill, simulateContest, rngFrom, slotsFor, slotSalary, slotId, rulesOk, SALARY_CAP } from "./engine.js";
+import { attachBank, buildSim, sampleScores, bestFill, simulateContest, rngFrom, slotsFor, slotSalary, slotId, rulesOk, SALARY_CAP } from "./engine.js";
 
 export const SIZES = {
   quick: { lineups: 1000, sims: 5000, fieldSample: 1000 },
@@ -65,6 +65,7 @@ export function generatePool(allPlayers, opts, onProgress) {
   const t0 = Date.now();
   const spec = o.spec || null;
   const sim = buildSim(players, o.now || Date.now(), spec || undefined);
+  if (o.bank) attachBank(sim, players, o.bank);                                        // W3 scenario bank
   const rng = rngFrom(seed);
   const slots = slotsFor(kind, spec);
   const fillOpts = kind === "showdown" ? {} : { maxPerTeam: rules.max_per_team || undefined };

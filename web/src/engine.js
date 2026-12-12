@@ -122,6 +122,7 @@ export function fromCurve(q, u) {
 
 // n correlated simulated slates: Float32Array of n*P
 export function sampleScores(sim, n, rng, corr) {
+  if (sim.bank) return sampleScoresBank(sim, n, rng);
   if (sim.load) return sampleScoresFactor(sim, n, rng);
   const { P, mu, sd, pplay, Q, team, game, nTeam, nGame } = sim;
   const rg = Math.min(Math.max((corr && corr.opp) || 0.04, 0), 0.3);
@@ -143,6 +144,27 @@ export function sampleScores(sim, n, rng, corr) {
       const w = Math.max(1 - h[i] + z * Math.sqrt(h[i]), 0);
       out[base + i] = sd[i] > 0 ? mu[i] * w * w * w : mu[i];
     }
+  }
+  return out;
+}
+
+// W3 scenario bank (MMA / GOLF): each sim is one random row of the published bank,
+// so the browser keeps the pipeline's joint distribution (bout exclusivity, golf
+// cut / waves / finish). Players missing from the bank score 0.
+export function attachBank(sim, players, bank) {
+  if (!bank || !bank.rows || !bank.K) return sim;
+  const pos = new Map(bank.players.map((id, i) => [Number(id), i]));
+  sim.bank = { rows: bank.rows, K: bank.K, P: bank.players.length,
+    col: Int32Array.from(players.map((p) => (pos.has(Number(p.dkId)) ? pos.get(Number(p.dkId)) : -1))) };
+  return sim;
+}
+
+function sampleScoresBank(sim, n, rng) {
+  const { P } = sim, { rows, K, P: PB, col } = sim.bank;
+  const out = new Float32Array(n * P);
+  for (let s = 0; s < n; s++) {
+    const r = Math.min(K - 1, Math.floor(rng() * K)) * PB, base = s * P;
+    for (let i = 0; i < P; i++) out[base + i] = col[i] >= 0 ? rows[r + col[i]] : 0;
   }
   return out;
 }
@@ -179,6 +201,13 @@ export function rulesOk(lu, sim, opts) {
   if (!spec || !spec.enforceRules) return true;
   const ids = new Set(lu);
   if (ids.size !== lu.length) return false;
+  // max_per_game (MMA: one fighter per bout) is a build preference, not a DK rule:
+  // late swap (dkOnly) applies DK's rules only (W3 F3)
+  if (spec.maxPerGame && !(opts && opts.dkOnly)) {
+    const c = {};
+    for (const p of lu) { c[sim.game[p]] = (c[sim.game[p]] || 0) + 1; if (c[sim.game[p]] > spec.maxPerGame) return false; }
+  }
+  if (spec.teamSport === false) return true;
   if (new Set(lu.map((p) => sim.team[p])).size < spec.minTeams) return false;
   if (spec.slots.some((s) => s.mult)) return true;
   if (new Set(lu.map((p) => sim.game[p])).size < spec.minGames) return false;
@@ -313,7 +342,7 @@ export function bestFill(score, sim, players, fixed, open, opts = {}) {
   if (sim.spec && sim.spec.enforceRules) {
     // the spec's rules apply to the whole lineup: locked players plus the fill
     const fixedP = fixed.map((f) => f.p).filter((p) => p >= 0);
-    const ruleOpts = { stack: opts.stack };
+    const ruleOpts = { stack: opts.stack, dkOnly: opts.dkOnly };
     fopts = { ...opts, fullOk: (lu) => rulesOk(lu.concat(fixedP), sim, ruleOpts),
               seeds: opts.stack === false || fixedP.length ? null : stackSeeds(score, sim, avail) };
   }
@@ -378,8 +407,11 @@ function fillGeneric(score, sim, players, avail, open, budget, opts) {
   const teamCount = (lu) => { const c = {}; let m = 0; lu.forEach((p) => { c[sim.team[p]] = (c[sim.team[p]] || 0) + 1; m = Math.max(m, c[sim.team[p]]); }); return m; };
   const baseTeams = opts.fixedTeams || [];
   const fullOk = opts.fullOk;
+  // W3 (MMA): no fighter with his opponent in builds; late swap (dkOnly) follows DK only (F3)
+  const gameMax = opts.dkOnly ? 0 : (sim.spec && sim.spec.maxPerGame) || 0;
+  const gameOk = (lu) => { if (!gameMax) return true; const c = {}; for (const p of lu) { c[sim.game[p]] = (c[sim.game[p]] || 0) + 1; if (c[sim.game[p]] > gameMax) return false; } return true; };
   const legal = (lu) => canAssign(lu.map((p) => sim.code[p]), masks) && teamCount(lu.concat(baseTeams)) <= teamMax &&
-    (!fullOk || lu.length < n || fullOk(lu));
+    gameOk(lu) && (!fullOk || lu.length < n || fullOk(lu));
   let best = null, bestV = -1;
   const starts = [[]].concat(opts.seeds || []);
   for (const seed of starts) for (const mode of ["value", "points"]) {
@@ -484,7 +516,8 @@ export function sampleField(sim, players, kind, n, rng, spec) {
         let u = rng() * cw.reduce((a, b) => a + b, 0), k = 0;
         while (k < cw.length - 1 && (u -= cw[k]) > 0) k++;
         const cpt = order[k];
-        const fk = order.map((i) => [i, Math.log(Math.max((players[i].own || 0.05) - (players[i].cptOwn || 0), 0.05) / 100) + rng.gumbel()]);
+        const gt = spec.fieldGumbelT || 1;     // W3.7 field Gumbel temperature (registry ownership.field_gumbel_t)
+        const fk = order.map((i) => [i, Math.log(Math.max((players[i].own || 0.05) - (players[i].cptOwn || 0), 0.05) / 100) + gt * rng.gumbel()]);
         ord = [cpt].concat(fk.filter(([i]) => i !== cpt).sort((a, b) => b[1] - a[1]).map(([i]) => i));
       }
       const lu = targetedShowdown(ord, players, sim, slots, cap, spec.fieldMinSalary, rng);

@@ -1,0 +1,161 @@
+{
+ "events": [
+  {
+   "id": "600062700",
+   "name": "UFC Fight Night: Adesanya vs Kopylov",
+   "date": "2026-12-05T15:00Z",
+   "competitions": [
+    {
+     "id": "401933596",
+     "uid": "s:3301~l:3321~e:600062700~c:401933596",
+     "date": "2026-12-05T18:00Z",
+     "endDate": "2026-12-05T18:00Z",
+     "type": {
+      "id": "969",
+      "abbreviation": "Welterweight"
+     },
+     "timeValid": true,
+     "neutralSite": false,
+     "playByPlayAvailable": true,
+     "recent": false,
+     "competitors": [
+      {
+       "id": "4275020",
+       "uid": "s:3301~a:4275020",
+       "type": "athlete",
+       "order": 2,
+       "winner": false,
+       "athlete": {
+        "displayName": "Yaroslav Amosov"
+       },
+       "statistics": [],
+       "records": [
+        {
+         "name": "overall",
+         "abbreviation": "TOT",
+         "type": "total",
+         "summary": "30-2-0"
+        }
+       ]
+      },
+      {
+       "id": "4738092",
+       "uid": "s:3301~a:4738092",
+       "type": "athlete",
+       "order": 1,
+       "winner": true,
+       "athlete": {
+        "displayName": "Ian Machado Garry"
+       },
+       "statistics": [],
+       "records": [
+        {
+         "name": "overall",
+         "abbreviation": "TOT",
+         "type": "total",
+         "summary": "18-2-0"
+        }
+       ]
+      }
+     ],
+     "status": {
+      "clock": 228.0,
+      "displayClock": "3:48",
+      "period": 4,
+      "type": {
+       "id": "3",
+       "name": "STATUS_FINAL",
+       "state": "post",
+       "completed": true,
+       "description": "Final",
+       "detail": "Final",
+       "shortDetail": "Final"
+      },
+      "featured": false
+     },
+     "format": {
+      "regulation": {
+       "periods": 5
+      }
+     },
+     "startDate": "2026-12-05T18:00Z"
+    },
+    {
+     "id": "401938020",
+     "uid": "s:3301~l:3321~e:600062700~c:401938020",
+     "date": "2026-12-05T18:00Z",
+     "endDate": "2026-12-05T18:00Z",
+     "type": {
+      "id": "972",
+      "abbreviation": "Middleweight"
+     },
+     "timeValid": true,
+     "neutralSite": false,
+     "playByPlayAvailable": true,
+     "recent": false,
+     "competitors": [
+      {
+       "id": "4285679",
+       "uid": "s:3301~a:4285679",
+       "type": "athlete",
+       "order": 1,
+       "winner": false,
+       "athlete": {
+        "displayName": "Israel Adesanya"
+       },
+       "statistics": [],
+       "records": [
+        {
+         "name": "overall",
+         "abbreviation": "TOT",
+         "type": "total",
+         "summary": "24-7-0"
+        }
+       ]
+      },
+      {
+       "id": "4300149",
+       "uid": "s:3301~a:4300149",
+       "type": "athlete",
+       "order": 2,
+       "winner": true,
+       "athlete": {
+        "displayName": "Roman Kopylov"
+       },
+       "statistics": [],
+       "records": [
+        {
+         "name": "overall",
+         "abbreviation": "TOT",
+         "type": "total",
+         "summary": "17-5-0"
+        }
+       ]
+      }
+     ],
+     "status": {
+      "clock": 300.0,
+      "displayClock": "5:00",
+      "period": 5,
+      "type": {
+       "id": "3",
+       "name": "STATUS_FINAL",
+       "state": "post",
+       "completed": true,
+       "description": "Final",
+       "detail": "Final",
+       "shortDetail": "Final"
+      },
+      "featured": false
+     },
+     "format": {
+      "regulation": {
+       "periods": 5
+      }
+     },
+     "startDate": "2026-12-05T18:00Z"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "splits": {
+  "categories": [
+   {
+    "name": "general",
+    "stats": [
+     {
+      "name": "knockDowns",
+      "displayName": "Knockdowns",
+      "shortDisplayName": "Knockdowns",
+      "description": "Knockdowns",
+      "abbreviation": "KD",
+      "value": 0.0,
+      "displayValue": "0"
+     },
+     {
+      "name": "totalStrikesAttempted",
+      "displayName": "Total Strikes Attempts",
+      "shortDisplayName": "Total Strikes Attempts",
+      "description": "Total Strikes Attempts",
+      "abbreviation": "TSA",
+      "value": 210.0,
+      "displayValue": "210"
+     },
+     {
+      "name": "totalStrikesLanded",
+      "displayName": "Total Strikes Landed",
+      "shortDisplayName": "Strikes Landed",
+      "description": "Total Strikes Landed",
+      "abbreviation": "TSL",
+      "value": 120.0,
+      "displayValue": "120"
+     },
+     {
+      "name": "sigStrikesLanded",
+      "displayName": "Significant Strikes Landed",
+      "shortDisplayName": "Significant Strikes Landed",
+      "description": "Significant Strikes Landed",
+      "abbreviation": "SSL",
+      "value": 114.0,
+      "displayValue": "114"
+     },
+     {
+      "name": "takedownsLanded",
+      "displayName": "Takedowns Landed",
+      "shortDisplayName": "Takedowns Landed",
+      "description": "Takedowns Landed",
+      "abbreviation": "TDL",
+      "value": 0.0,
+      "displayValue": "0"
+     },
+     {
+      "name": "reversals",
+      "displayName": "Reversals",
+      "shortDisplayName": "Reversals",
+      "description": "Reversals",
+      "abbreviation": "RV",
+      "value": 0.0,
+      "displayValue": "0"
+     },
+     {
+      "name": "submissions",
+      "displayName": "Submissions",
+      "shortDisplayName": "Submissions",
+      "description": "Submissions",
+      "abbreviation": "SM",
+      "value": 0.0,
+      "displayValue": "0"
+     },
+     {
+      "name": "timeInControl",
+      "displayName": "Time in Control",
+      "description": "Time in Control",
+      "abbreviation": "TIC",
+      "value": 0.0,
+      "displayValue": "0:00"
+     }
+    ]
+   }
+  ]
+ }
+}
