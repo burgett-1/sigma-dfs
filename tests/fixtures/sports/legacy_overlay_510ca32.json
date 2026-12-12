@@ -1,0 +1,5 @@
+{"_note": "Pins the NFL production switch values of 510ca32 (Wave 2) so Wave 3 W3.7 switches can be compared byte-for-byte (W3.14 A4).",
+ "registry": {"sports": {"NFL": {"scoring": {"id": "nfl-v2"}, "field_version": 1,
+   "ownership": {"showdown_split": false, "cpt_temperature": 1.0, "cpt_cap": null, "field_gumbel_t": 1.0},
+   "projection": {"sigma_refit": false, "early_prior": false, "bonus_calibration": false},
+   "sim": {"fast": null}}}}}

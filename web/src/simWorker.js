@@ -1,5 +1,5 @@
 // Runs the heavy simulations off the main thread so the page stays responsive.
-import { buildSim, simulateContest } from "./engine.js";
+import { attachBank, buildSim, simulateContest } from "./engine.js";
 import { runLateSwap } from "./lateswap.js";
 import { generatePool } from "./poolgen.js";
 
@@ -10,6 +10,7 @@ self.onmessage = (ev) => {
     if (type === "single") {
       const { players, lineup, opts } = payload;
       const sim = buildSim(players, opts.now || Date.now(), opts.spec || undefined);   // spec: sports.js specFor
+      if (opts.bank) attachBank(sim, players, opts.bank);                                 // W3 scenario bank
       const [res] = simulateContest(sim, players, [lineup], opts, progress);
       self.postMessage({ id, result: res });
     } else if (type === "lateswap") {

@@ -50,6 +50,12 @@ export function LockIcon({ title }) {
 }
 
 // ── background simulation worker ────────────────────────────────────────────
+// W3: the current slate's scenario bank (MMA / GOLF; datautil.decodeBank), passed
+// to the worker's single-lineup and pool jobs so they sample the pipeline's joint
+// distribution. null for every other sport.
+let ACTIVE_BANK = null;
+export function setActiveBank(bank) { ACTIVE_BANK = bank || null; }
+
 export function useSimWorker() {
   const ref = useRef(null), jobs = useRef({}), nextId = useRef(1);
   useEffect(() => {
@@ -67,7 +73,9 @@ export function useSimWorker() {
   return (type, payload, onProgress) => new Promise((resolve, reject) => {
     const id = nextId.current++;
     jobs.current[id] = { resolve, reject, onProgress };
-    ref.current.postMessage({ id, type, payload });
+    const withBank = ACTIVE_BANK && (type === "single" || type === "pool" || type === "lateswap") && payload && payload.opts
+      ? { ...payload, opts: { ...payload.opts, bank: ACTIVE_BANK } } : payload;
+    ref.current.postMessage({ id, type, payload: withBank });
   });
 }
 

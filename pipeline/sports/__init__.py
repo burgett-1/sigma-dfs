@@ -69,6 +69,7 @@ def validate(reg: dict) -> list[str]:
         if extra is not None and (not isinstance(extra, list) or not all(isinstance(c, str) and c for c in extra)):
             errs.append(f"{key}: csv_extra must be a list of column names")
         errs += _switch_errors(key, s)
+        errs += _w3_errors(key, s)
         corr = s.get("corr") or {}
         names = {f.get("name"): f.get("scope") for f in corr.get("factors") or []}
         for f in corr.get("factors") or []:
@@ -86,6 +87,74 @@ def validate(reg: dict) -> list[str]:
     return errs
 
 
+TABLE_KEYS = {"per_stat", "thresholds", "buckets", "multi_cat", "note", "win_bonus", "quick_win", "hole_outcomes",
+              "round_bonuses", "tournament_bonuses", "finish_points", "tie_rule", "made_cut_bonus"}
+WIN_BONUS_KEYS = {"r1", "r2", "r3", "r4", "r5", "decision"}
+HOLE_KEYS = {"dbl_eagle", "eagle", "birdie", "par", "bogey", "dbl_bogey", "hole_in_one"}
+ROUND_BONUS_KEYS = {"streak3", "bogey_free"}
+TOURNAMENT_BONUS_KEYS = {"all_under_70"}
+
+
+def _num(v) -> bool:
+    return isinstance(v, (int, float)) and not isinstance(v, bool)
+
+
+def _w3_errors(key: str, s: dict) -> list[str]:
+    """Wave 3 keys: sim_model, collect_only, max_per_game, cut_rules and the
+    individual-sport scoring table types (same rules as sports.js w3Errors)."""
+    errs = []
+    if "sim_model" in s and s["sim_model"] not in ("copula", "bank"):
+        errs.append(f"{key}: sim_model must be copula or bank")
+    if "collect_only" in s and not isinstance(s["collect_only"], bool):
+        errs.append(f"{key}: collect_only must be a bool")
+    for kname, k in (s.get("kinds") or {}).items():
+        if "max_per_game" in k and not (isinstance(k["max_per_game"], int) and not isinstance(k["max_per_game"], bool)
+                                        and k["max_per_game"] >= 0):
+            errs.append(f"{key}.{kname}: max_per_game must be a non-negative integer")
+    for tname, t in (((s.get("scoring") or {}).get("tables")) or {}).items():
+        if not isinstance(t, dict):
+            errs.append(f"{key}: scoring table {tname} must be an object")
+            continue
+        for k in t:
+            if k not in TABLE_KEYS:
+                errs.append(f"{key}: scoring table {tname} has unknown key {k!r}")
+        for k, allowed in (("win_bonus", WIN_BONUS_KEYS), ("hole_outcomes", HOLE_KEYS),
+                           ("round_bonuses", ROUND_BONUS_KEYS), ("tournament_bonuses", TOURNAMENT_BONUS_KEYS)):
+            if k in t:
+                v = t[k]
+                if not isinstance(v, dict) or not set(v) <= allowed or not all(_num(x) for x in v.values()):
+                    errs.append(f"{key}: {tname}.{k} must map {sorted(allowed)} to numbers")
+        if "quick_win" in t:
+            q = t["quick_win"]
+            if not (isinstance(q, dict) and _num(q.get("seconds")) and q["seconds"] > 0 and _num(q.get("pts"))):
+                errs.append(f"{key}: {tname}.quick_win needs seconds > 0 and pts")
+        if "finish_points" in t:
+            fp = t["finish_points"]
+            ok = isinstance(fp, list) and all(isinstance(r, list) and len(r) == 3 and all(_num(x) for x in r)
+                                              and 1 <= r[0] <= r[1] for r in fp)
+            if ok:
+                ok = all(a[1] < b[0] for a, b in zip(fp, fp[1:]))
+            if not ok:
+                errs.append(f"{key}: {tname}.finish_points must be ascending [lo, hi, pts] rows")
+        if "tie_rule" in t and t["tie_rule"] not in ("full", "average"):
+            errs.append(f"{key}: {tname}.tie_rule must be full or average")
+    cr = s.get("cut_rules")
+    if cr is not None:
+        d = cr.get("default") if isinstance(cr, dict) else None
+        if not (isinstance(d, dict) and isinstance(d.get("top"), int) and d["top"] > 0):
+            errs.append(f"{key}: cut_rules.default.top must be a positive integer")
+        for e in (cr.get("events") or []) if isinstance(cr, dict) else []:
+            import re as _re
+            try:
+                _re.compile(str(e.get("match", "")))
+                good = bool(e.get("match")) and isinstance(e.get("top"), int) and e["top"] > 0
+            except _re.error:
+                good = False
+            if not good:
+                errs.append(f"{key}: cut_rules event {e.get('match')!r} needs a valid regex and a positive top")
+    return errs
+
+
 def _switch_errors(key: str, s: dict) -> list[str]:
     """Versioned behaviour switches (Wave 2; their legacy values reproduce 46b8231)."""
     errs = []
@@ -94,7 +163,12 @@ def _switch_errors(key: str, s: dict) -> list[str]:
         errs.append(f"{key}: ownership.showdown_split must be a bool")
     if "field_version" in s and s["field_version"] not in (1, 2):
         errs.append(f"{key}: field_version must be 1 or 2")
-    for sw in ("sigma_refit", "early_prior"):
+    for k, lo in (("cpt_temperature", 0.0), ("field_gumbel_t", 0.0)):
+        if k in own and not (_num(own[k]) and own[k] > lo):
+            errs.append(f"{key}: ownership.{k} must be a number > 0")
+    if own.get("cpt_cap") is not None and not (_num(own["cpt_cap"]) and 0 < own["cpt_cap"] <= 100):
+        errs.append(f"{key}: ownership.cpt_cap must be null or in (0, 100]")
+    for sw in ("sigma_refit", "early_prior", "bonus_calibration"):
         if sw in proj and not isinstance(proj[sw], bool):
             errs.append(f"{key}: projection.{sw} must be a bool")
     fast = simc.get("fast")

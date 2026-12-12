@@ -21,6 +21,7 @@ import time
 from datetime import datetime, timedelta
 from pathlib import Path
 
+import numpy as np
 import pandas as pd
 
 from .. import contests, health
@@ -36,6 +37,17 @@ LINEUPS_KEEP_DAYS = 14
 USER_AGENT = "Mozilla/5.0 (compatible; dfs-research-client/1.0)"   # generic: no owner name, email or repo
 
 
+def _now_iso() -> str:
+    from datetime import datetime as _dt, timezone as _tz
+    return _dt.now(_tz.utc).isoformat(timespec="seconds")
+
+
+def _stamp() -> str:
+    """R4 request start: sub-millisecond UTC timestamp (pacing gaps can be checked from the log)."""
+    from datetime import datetime as _dt, timezone as _tz
+    return _dt.now(_tz.utc).isoformat(timespec="microseconds")
+
+
 class TooManyRequests(RuntimeError):
     pass
 
@@ -48,7 +60,7 @@ class CachedClient:
     5xx answers back off exponentially (3 consecutive 429s raise)."""
 
     def __init__(self, cache, get_json=None, pace: float = 0.0, max_calls: int | None = None,
-                 deadline: float | None = None, clock=time.monotonic, sleep=time.sleep):
+                 deadline: float | None = None, clock=time.monotonic, sleep=time.sleep, manifest=None):
         self.cache = Path(cache)
         self.get_json = get_json
         self.pace = pace
@@ -60,7 +72,10 @@ class CachedClient:
         # with pacing, the first call also waits `pace` (a chunk follows other requests in the same loop)
         self._last = clock() if pace > 0 else -1e18
         self._latency = 0.0               # the last call's duration (next call assumed as slow)
+        self._started = None              # R4: wall-clock start of the last request sent
         self.counts: dict[str, int] = {}
+        # W3.8: dev backfills append {path, url, fetched_at, bytes, sha256} lines here
+        self.manifest = Path(manifest) if manifest else None
 
     def _wait(self) -> float:
         return max(0.0, self.pace - (self.clock() - self._last))
@@ -76,6 +91,7 @@ class CachedClient:
         if w > 0:
             self.sleep(w)
         t0 = self._last = self.clock()
+        self._started = _stamp()              # R4 (W3R1-O2): taken after the pacing wait, as the request goes out
         try:
             return fn(url)
         finally:
@@ -99,7 +115,9 @@ class CachedClient:
             return hit
         if not self.budget_left():
             return None
+        self._started = None
         doc = self._get(url)
+        started = self._started or _stamp()       # R4: when the (last) request was sent
         self.calls += 1
         host = url.split("/")[2]
         self.counts[host] = self.counts.get(host, 0) + 1
@@ -109,8 +127,18 @@ class CachedClient:
         p = self.path(kind, key)
         p.parent.mkdir(parents=True, exist_ok=True)
         tmp = p.with_name(p.name + ".tmp")
-        tmp.write_text(json.dumps(doc, separators=(",", ":")))
+        body = json.dumps(doc, separators=(",", ":"))
+        tmp.write_text(body)
         tmp.replace(p)
+        if self.manifest is not None:
+            try:
+                rel = str(p.resolve().relative_to(self.manifest.resolve().parent))
+            except ValueError:
+                rel = str(p)
+            with self.manifest.open("a") as f:
+                f.write(json.dumps({"path": rel, "url": url, "started_at": started, "fetched_at": _now_iso(),
+                                    "bytes": len(body.encode()),
+                                    "sha256": hashlib.sha256(body.encode()).hexdigest()}) + "\n")
         return doc
 
     def _get(self, url: str):
@@ -160,6 +188,7 @@ class SportRunner:
     rules_extra: dict = {"max_per_team": 8}
     chunked_history = True
     attribution = ""
+    blank_columns = _BLANK_COLUMNS      # basketball-only columns written empty (golf keeps LiveFP / GameProgress)
     pace = 1.0                  # F3: production history clients, <= 1 request/s per host
     clock = staticmethod(time.monotonic)
     sleep = staticmethod(time.sleep)
@@ -210,6 +239,10 @@ class SportRunner:
 
     def extra_values(self, r: dict) -> list:
         return []
+
+    def bank_for(self, dg: int, kind: str = "classic", owner: bool = False):
+        """(draftable ids, S x P scenarios) for scenario-bank sports (W3.3.1), else None."""
+        return None
 
     def sim_rows(self, rows: list[dict]) -> list[dict]:
         """The players sims and opt% may use (CFB prunes huge slates)."""
@@ -320,6 +353,7 @@ class SportRunner:
                 starts = sorted(_iso(g["start_utc"]) for g in s.games if g.get("start_utc"))
                 h.update(kind=s.kind, game_count=s.game_count, game_starts=starts,
                          last_start=starts[-1] if starts else h.get("start_utc"), excluded=dict(s.excluded or {}))
+                archive_prelock(self.sport, s, now, self.data_dir)
         st["groups"] = groups
         st["salaries_at"] = _iso(now)
         self._save(st)
@@ -413,10 +447,14 @@ class SportRunner:
             return {"changed": False}
         proj = self.cfg().get("projection") or {}
         work = [dict(r) for r in self.sim_rows(rows)]
+        sims_n = int(proj.get("opt_sims_showdown" if s.kind == "showdown" else "opt_sims", 600))
+        bank = self.bank_for(dg, s.kind)
         with health.scope(self.sport):
-            ownership.optimal_rates(work, s.kind, self.rules(), None,
-                                    sims=int(proj.get("opt_sims_showdown" if s.kind == "showdown" else "opt_sims", 600)),
-                                    spec=slots.spec(self.sport, s.kind), loadings=self.loadings())
+            if bank is not None:
+                bank_optimal_rates(work, s.kind, self.rules(), bank, sims_n, slots.spec(self.sport, s.kind))
+            else:
+                ownership.optimal_rates(work, s.kind, self.rules(), None, sims=sims_n,
+                                        spec=slots.spec(self.sport, s.kind), loadings=self.loadings())
         rates = {str(r.get("draftable_id")): (round(r["opt_pct"], 3), round(r["lev"], 3)) for r in work}
         st = self.state()
         st.setdefault("opt", {})[str(dg)] = {"hash": _opt_hash(rows), "rates": rates, "at": _iso(now)}
@@ -444,7 +482,8 @@ class SportRunner:
                                               exact=(phase == "exact"),
                                               seed=int(now.timestamp()) % 100000, kind=s.kind,
                                               spec=slots.spec(self.sport, s.kind), loadings=self.loadings(),
-                                              n_lineups=(fast or {}).get("lineups"), sims=(fast or {}).get("sims"))
+                                              n_lineups=(fast or {}).get("lineups"), sims=(fast or {}).get("sims"),
+                                              bank=self.bank_for(dg, s.kind, owner=True))
         except Exception as e:  # noqa: BLE001
             log.exception("%s simulation failed for %s: %s", self.sport, dg, e)
             return {"sims_ran": [], "sim_errors": [str(e)]}
@@ -470,6 +509,7 @@ class SportRunner:
             try:
                 self.run_audit(now)
                 health.ok(f"{self.sport} backtest", "audit.json refreshed")
+                reconcile_safe(self.sport, hist, now, self.data_dir)
             except Exception as e:  # noqa: BLE001
                 health.fail(f"{self.sport} backtest", e)
                 return {"changed": False, "error": str(e)}
@@ -482,19 +522,19 @@ class SportRunner:
     def rules(self) -> dict:
         k = self.cfg()["kinds"]
         return {**self.rules_extra, "max_per_game": len(k["classic"]["slots"]),
-                "min_salary": k["classic"]["pool_min_salary"], "min_salary_showdown": k["showdown"]["pool_min_salary"],
+                "min_salary": k["classic"]["pool_min_salary"], "min_salary_showdown": (k.get("showdown") or k["classic"])["pool_min_salary"],
                 "stack_rules": k["classic"].get("stack_rules"), "field_min_salary": k["classic"]["field_min_salary"]}
 
     def loadings(self) -> dict:
         fit = _read_json(self.P.state / "corr.json", {})
-        return fit["loadings"] if fit.get("used") and fit.get("loadings") else self.cfg()["corr"]["loadings"]
+        return fit["loadings"] if fit.get("used") and fit.get("loadings") else self.cfg()["corr"].get("loadings")
 
     def write_csv(self, path, rows: list[dict]) -> None:
         """The NBA header and format (run.csv_row), basketball-only columns empty,
         plus the sport's registry csv_extra columns (e.g. NHL Line,PP,PStart)."""
         from ..run import CSV_HEADER, csv_row
         extra = list(self.cfg().get("csv_extra") or [])
-        blank = [CSV_HEADER.index(c) for c in _BLANK_COLUMNS]
+        blank = [CSV_HEADER.index(c) for c in self.blank_columns]
         path.parent.mkdir(parents=True, exist_ok=True)
         tmp = path.with_suffix(".tmp")
         with tmp.open("w", newline="") as f:
@@ -573,3 +613,133 @@ class SportRunner:
                     f.unlink()
             except OSError:
                 pass
+
+
+# ── W3.3.5 pre-lock archive ──────────────────────────────────────────────────
+def first_lock(s) -> datetime | None:
+    starts = [g["start_utc"] for g in (s.games or []) if g.get("start_utc")]
+    return min(starts) if starts else s.start_utc
+
+
+def archive_prelock(sport: str, s, now: datetime, data_dir=None) -> bool:
+    """Copy the group's salary CSV (the last good fetch) to
+    state/salaries_prelock/{dg}.csv while the group is still unlocked. Never
+    overwritten after the first lock, and never replaced by a stripped or
+    header-only body (DK strips locked groups)."""
+    src = draftkings._salary_cache(s.draft_group_id, sport) if data_dir is None else \
+        paths(sport, data_dir).state / "salaries" / f"{s.draft_group_id}.csv"
+    prune_prelock(sport, now, data_dir)
+    lock = first_lock(s)
+    if not src.exists() or (lock is not None and now >= lock):
+        return False
+    body = src.read_bytes()
+    if len(body) < draftkings.MIN_CSV_BYTES or len(body.splitlines()) < 2:
+        return False
+    dst = paths(sport, data_dir).state / "salaries_prelock" / f"{s.draft_group_id}.csv"
+    if dst.exists() and dst.read_bytes() == body:
+        return False
+    dst.parent.mkdir(parents=True, exist_ok=True)
+    tmp = dst.with_name(dst.name + ".tmp")
+    tmp.write_bytes(body)
+    tmp.replace(dst)
+    return True
+
+
+PRELOCK_KEEP = timedelta(days=45)       # R2: reconciliation reads 28 days; bounds data-branch growth
+
+
+def prune_prelock(sport: str, now: datetime, data_dir=None) -> list[str]:
+    folder = paths(sport, data_dir).state / "salaries_prelock"
+    gone = []
+    for f in sorted(folder.glob("*.csv")) if folder.exists() else []:
+        if now.timestamp() - f.stat().st_mtime > PRELOCK_KEEP.total_seconds():
+            f.unlink()
+            gone.append(f.name)
+    return gone
+
+
+def bank_optimal_rates(rows: list[dict], kind: str, rules: dict, bank: tuple, sims: int, spec, seed: int = 7) -> None:
+    """opt% / leverage for scenario-bank sports: share of bank draws in which the
+    player is in the best legal lineup (same rules as lineup building)."""
+    from .. import sim
+    for r in rows:
+        r["opt_pct"], r["lev"] = 0.0, -float(r.get("own", 0.0))
+    pool = sim.build_pool(rows, kind, spec, bank=bank)
+    if len(pool.mu) < pool.spec.size:
+        return
+    rng = np.random.default_rng(seed)
+    counts = np.zeros(len(pool.mu))
+    done = dropped = 0
+    # F2 (W3 Round 1): no dropped draws. Individual 6-slot sports solve every draw
+    # exactly (HiGHS); otherwise a greedy miss falls back to the exact solver.
+    exact_all = sim.have_highs() and not pool.spec.team_sport and pool.spec.size <= 6
+    for score in sim.sample_scores(pool, sims, rng, {}).astype(np.float64):
+        if exact_all:     # W3R1-O1: the whole pool is a candidate (no top-k pruning)
+            lu = sim.exact_lineup(score, pool, rules, None, k=len(pool.mu))
+        else:
+            lu = sim.best_lineup(score, pool, rules)
+            if lu is None and sim.have_highs():
+                lu = sim.exact_lineup(score, pool, rules, None)
+        if lu:
+            counts[list(lu)] += 1
+            done += 1
+        else:
+            dropped += 1
+    if sims and dropped / sims > 0.02:
+        health.fail(f"{spec.sport} opt%", f"{dropped} of {sims} simulated slates had no lineup (no exact solver)")
+    if not done:
+        return
+    by_id = {int(pool.ids[i]): 100.0 * counts[i] / done for i in range(len(pool.ids))}
+    for r in rows:
+        r["opt_pct"] = by_id.get(int(r.get("draftable_id") or 0), 0.0)
+        r["lev"] = r["opt_pct"] - float(r.get("own", 0.0))
+
+
+def collect_prelock(sport: str, now: datetime, data_dir=None, get_json=None, get_text=None) -> dict:
+    """W3.3.7 collect-only (CFB while disabled): list the sport's lobby groups and
+    archive each unlocked group's salary CSV (never after its lock, never a
+    header-only body). Owner rule: nothing of a collect-only sport is published, so
+    the archive lives in the local, unpublished cache dir
+    (<cache>/<sport>/salaries_prelock/{dg}.csv plus collect.json), never under data/;
+    no projections, no slates, no sports.json entry."""
+    P = paths(sport, data_dir)
+    local = P.cache
+    log_path = local / "collect.json"
+    rec = _read_json(log_path, {"groups": {}})
+    got = 0
+    with health.scope(sport), _Patch(draftkings, get_json=get_json, get_text=get_text):
+        try:
+            listed = draftkings.list_draft_groups(now, sport)
+        except Exception as e:  # noqa: BLE001
+            return {"changed": False, "error": str(e)}
+        for s in listed:
+            if s.start_utc is not None and now >= s.start_utc:
+                continue
+            try:
+                text = draftkings.get_text(draftkings.SALARY_CSV_URL.format(ct=s.contest_type, dg=s.draft_group_id))
+            except Exception as e:  # noqa: BLE001
+                rec["groups"][str(s.draft_group_id)] = {"error": str(e)[:120], "at": _iso(now)}
+                continue
+            body = text.encode()
+            if len(body) < draftkings.MIN_CSV_BYTES or len(text.splitlines()) < 2:
+                continue
+            dst = local / "salaries_prelock" / f"{s.draft_group_id}.csv"
+            if not dst.exists() or dst.read_bytes() != body:
+                dst.parent.mkdir(parents=True, exist_ok=True)
+                tmp = dst.with_name(dst.name + ".tmp")
+                tmp.write_bytes(body)
+                tmp.replace(dst)
+                got += 1
+            rec["groups"][str(s.draft_group_id)] = {"kind": s.kind, "start_utc": _iso(s.start_utc), "archived_at": _iso(now)}
+    rec["last"] = _iso(now)
+    _write_json(log_path, rec)
+    return {"changed": bool(got), "archived": got}
+
+
+def reconcile_safe(sport: str, hist, now: datetime, data_dir=None) -> None:
+    """W3.3.6: write <sport>/reconcile.json; a failure never fails the audit."""
+    try:
+        from . import reconcile
+        reconcile.run(sport, hist, now, data_dir)
+    except Exception as e:  # noqa: BLE001
+        log.warning("%s reconciliation failed: %s", sport, e)

@@ -29,6 +29,7 @@ import os
 import subprocess
 import sys
 import time
+from pathlib import Path
 from datetime import datetime, timezone
 
 from . import contest_reminders, contests, owner, patterns, run as runner
@@ -211,6 +212,35 @@ def write_status(**kw) -> None:
     path.write_text(json.dumps(kw, indent=1))
 
 
+SHOULD_RUN_LOCK = 90 * 60
+
+
+def should_run(now, data_dir=None) -> bool:
+    """W3 inert probe (OA-1): True when any enabled sport's next lock is within 90
+    minutes, or a golf / MMA event is in play. Reads published state only."""
+    from . import sports
+    from .scheduler import Scheduler, nba_next_lock
+    root = Path(data_dir) if data_dir else DATA_DIR
+    nxt = nba_next_lock(root) if "NBA" in sports.enabled() else None
+    if nxt is not None and 0 <= (nxt - now).total_seconds() <= SHOULD_RUN_LOCK:
+        return True
+    codes = [c for c in sports.enabled() if c != "NBA"]
+    if not codes:
+        return False
+    try:
+        sched = Scheduler(codes, data_dir=root, collect=[])
+    except Exception:  # noqa: BLE001
+        return False
+    for code, r in sched.runners.items():
+        st = r.status(now)
+        n = st.get("next_lock")
+        if n is not None and 0 <= (n - now).total_seconds() <= SHOULD_RUN_LOCK:
+            return True
+        if code in ("GOLF", "MMA") and st.get("in_progress"):
+            return True
+    return False
+
+
 def make_scheduler():
     """The other sports' scheduler, or None when only NBA is enabled (SIGMA_SPORTS=NBA)."""
     from . import sports
@@ -319,7 +349,12 @@ def main(argv=None) -> int:
     ap.add_argument("--interval", type=float, default=60.0, help="seconds between projection passes")
     ap.add_argument("--no-notify", action="store_true")
     ap.add_argument("--force", action="store_true")
+    ap.add_argument("--should-run", action="store_true",
+                    help="exit 0 when an enabled sport locks within 90 min or a golf/MMA live window is open, else 1 "
+                         "(no network, no writes; for the run-window check, OA-1)")
     args = ap.parse_args(argv)
+    if args.should_run:
+        return 0 if should_run(datetime.now(timezone.utc)) else 1
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
     control = make_control()
     scheduler = make_scheduler()

@@ -3,7 +3,7 @@
 // with the same simulation model as the full-slate engine. Each entry's
 // original lineup and its candidates play the same simulated contests, so the
 // pre-swap vs post-swap ROI comparison is apples to apples.
-import { buildSim, bestFill, rngFrom, sampleScores, sampleField, simulateContest, slotsFor, slotSalary, CLASSIC_SLOTS, SHOWDOWN_SLOTS } from "./engine.js";
+import { attachBank, buildSim, bestFill, rngFrom, sampleScores, sampleField, simulateContest, slotsFor, slotSalary, CLASSIC_SLOTS, SHOWDOWN_SLOTS } from "./engine.js";
 import { slotColumnsMatch } from "./sports.js";
 
 function splitLine(line) {
@@ -50,10 +50,17 @@ export function parseEntries(text, spec) {
   return { kind, lines, header: h, slotCols, entries, sport: match ? match.sport : undefined };
 }
 
+// The simulation late swap scores with: the sport's model, or (W3R1-B1, MMA/GOLF)
+// the slate's published scenario bank, so opponents keep their real joint distribution.
+export function lateSwapSim(players, opts) {
+  const sim = buildSim(players, opts.now || Date.now(), opts.spec || undefined);
+  if (opts.bank) attachBank(sim, players, opts.bank);
+  return sim;
+}
+
 export function runLateSwap(players, doc, opts, onProgress) {
-  const now = opts.now || Date.now();
   const spec = opts.spec || undefined;
-  const sim = buildSim(players, now, spec);
+  const sim = lateSwapSim(players, opts);
   const kind = doc.kind;
   const slotDefs = slotsFor(kind, spec);
   const byId = new Map(), byCpt = new Map();
@@ -101,7 +108,7 @@ export function runLateSwap(players, doc, opts, onProgress) {
     if (open.length && !unknown) {
       // late swap keeps DraftKings' own rules only (stacks are a build-time preference)
       const fillWith = (score) => bestFill(score, sim, players, fixedForFill, open,
-        { exclude, unlockedOnly: true, fixedTeams, stack: false });
+        { exclude, unlockedOnly: true, fixedTeams, stack: false, dkOnly: true });     // W3 F3: e.g. MMA opponent pairs
       const pf = fillWith(proj);
       if (pf) add(toLineup(pf), "projection");
       for (let s = 0; s < nCand; s++) {

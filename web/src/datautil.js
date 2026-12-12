@@ -171,3 +171,31 @@ export function debounce(fn, ms, setT, clearT) {
   d.cancel = () => { if (h !== null) ct(h); h = null; };
   return d;
 }
+
+// W3 scenario bank (`<sport>/banks/{dg}.json`): base64 little-endian int16,
+// row-major K x P, divided by `scale`. Returns {players, K, rows (Float32Array)}
+// or null when the document is malformed (the simulator then falls back to the
+// published curves).
+export function decodeBank(doc) {
+  if (!doc || doc.version !== 1 || !Array.isArray(doc.players) || !(doc.K > 0) || typeof doc.data !== "string") return null;
+  let bin;
+  try { bin = typeof atob === "function" ? atob(doc.data) : Buffer.from(doc.data, "base64").toString("binary"); } catch (e) { return null; }
+  const K = doc.K, P = doc.players.length, scale = doc.scale || 10;
+  if (bin.length !== K * P * 2) return null;
+  const rows = new Float32Array(K * P);
+  for (let i = 0, j = 0; i < rows.length; i++, j += 2) {
+    let v = bin.charCodeAt(j) | (bin.charCodeAt(j + 1) << 8);
+    if (v >= 0x8000) v -= 0x10000;
+    rows[i] = v / scale;
+  }
+  return { players: doc.players.map(Number), K, rows };
+}
+
+// W3 F6: lineup-detail columns per sport. Individual sports (registry
+// team_sport:false: MMA, GOLF) have no Team column; MMA shows "vs <opponent>" in
+// the player cell instead. Team sports keep the original list.
+export function lineupHeaders(teamSport) {
+  const all = ["Slot", "Player", "Pos", "Team", "Salary", "Proj", "Own%", "Boom%", "Bust%", "Ceiling", "Floor"];
+  return teamSport === false ? all.filter((h) => h !== "Team") : all;
+}
+export function showTeamFilter(teamSport) { return teamSport !== false; }

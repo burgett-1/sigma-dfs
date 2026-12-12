@@ -33,9 +33,11 @@ from .config import ET
 
 log = logging.getLogger(__name__)
 
-JOB_ORDER = ("lobby", "salaries", "context", "project", "opt", "history", "audit")
+JOB_ORDER = ("lobby", "salaries", "context", "project", "opt", "history", "audit", "live", "collect")
 DEFAULT_DURATION = {"lobby": 3.0, "salaries": 6.0, "context": 4.0, "project": 6.0, "opt": 10.0, "history": 15.0,
-                    "audit": 120.0, "sim": 120.0}
+                    "audit": 120.0, "sim": 120.0, "live": 8.0, "collect": 6.0}
+LIVE_LOCK_MIN = 60.0          # W3: golf live jobs rank like a lock within 3 h
+COLLECT_MIN = 360.0           # W3.3.7: collect-only sports poll every 6 h
 EWMA_ALPHA = 0.3
 OVERDUE_FACTOR = 3.0
 NBA_LOCK_GUARD = timedelta(minutes=20)
@@ -88,7 +90,28 @@ def make_runner(code: str, data_dir=None):
     if code == "CFB":
         from .sports.cfb.runner import CFBRunner
         return CFBRunner(data_dir)
+    if code == "MMA":
+        from .sports.mma.runner import MMARunner
+        return MMARunner(data_dir)
+    if code == "GOLF":
+        from .sports.golf.runner import GolfRunner
+        return GolfRunner(data_dir)
     return None
+
+
+def _collect_path(code: str) -> Path:
+    from .sports.paths import paths
+    return paths(code).cache / "collect.json"
+
+
+def collect_codes(env: str | None = None) -> list[str]:
+    """W3.3.7: disabled sports with registry collect_only (CFB), run only when
+    SIGMA_SPORTS is not set (the kill switch turns them off too)."""
+    import os
+    raw = os.environ.get("SIGMA_SPORTS", "") if env is None else env
+    if raw.strip():
+        return []
+    return [c for c in sports.codes() if sports.get(c).get("collect_only") and not sports.get(c).get("enabled")]
 
 
 @dataclass
@@ -136,12 +159,14 @@ def in_season(code: str, status: dict, now: datetime) -> bool:
 
 
 class Scheduler:
-    def __init__(self, codes: list[str] | None = None, data_dir=None, clock=time.monotonic, runners: dict | None = None):
+    def __init__(self, codes: list[str] | None = None, data_dir=None, clock=time.monotonic, runners: dict | None = None,
+                 collect: list[str] | None = None):
         self.codes = [c for c in (codes if codes is not None else sports.enabled()) if c != "NBA"]
         self.data_dir = Path(data_dir) if data_dir else None
         self.clock = clock
         self.runners = runners if runners is not None else {c: r for c in self.codes if (r := make_runner(c, data_dir))}
         self.codes = [c for c in self.codes if c in self.runners]
+        self.collect = collect if collect is not None else (collect_codes() if codes is None else [])
 
     # ── paths ────────────────────────────────────────────────────────────────
     @property
@@ -178,6 +203,11 @@ class Scheduler:
                 jobs += [Job(code, "opt", row.get("opt"), lock_min, dg) for dg in runner.opt_candidates(now)]
             if season:
                 jobs.append(Job(code, "history", cad.get("history", 360), lock_min))
+            # golf live: during play windows even while a single-round group is still upcoming
+            live_cad = row.get("live") or next((r.get("live") for r in (cad.get("rows") or [])
+                                                if r.get("state") == "in_progress"), None)
+            if live_cad and getattr(runner, "in_play_window", None) and runner.in_play_window(now):
+                jobs.append(Job(code, "live", live_cad, min(lock_min, LIVE_LOCK_MIN)))
             # the weekly audit (a ~10-60 s backtest) never fits a loop's leftover time:
             # it runs from live.py's 600 s background block instead (run_background)
             for j in jobs:
@@ -189,6 +219,11 @@ class Scheduler:
                         continue
                 if last is None or (now - last).total_seconds() >= j.cadence_min * 60.0:
                     due.append(j)
+        for code in self.collect:
+            # collect-only state lives in the local cache (<cache>/<sport>/collect.json), never in data/
+            last = _parse(_read(_collect_path(code), {}).get("last"))
+            if last is None or (now - last).total_seconds() >= COLLECT_MIN * 60.0:
+                due.append(Job(code, "collect", COLLECT_MIN, 1e9))
         due.sort(key=lambda j: (j.lock_min, JOB_ORDER.index(j.name)))
         return due
 
@@ -275,7 +310,7 @@ class Scheduler:
         st = self.state()
         ran, changed = [], False
         nba_soon = nba_next_lock is not None and nba_next_lock - now <= NBA_LOCK_GUARD
-        locks = {c: self.runners[c].status(now).get("next_lock") for c in self.codes}
+        locks = {c: self.runners[c].status(now).get("next_lock") for c in self.codes}   # collect-only: no locks
         any_lock_soon = (nba_next_lock is not None and nba_next_lock - now <= BACKFILL_LOCK_GUARD) or \
             any(x is not None and x - now <= BACKFILL_LOCK_GUARD for x in locks.values())
         skipped: set[str] = set()
@@ -301,6 +336,12 @@ class Scheduler:
                 skipped.add(cand.key)
             if job is None or (stop is not None and stop()):
                 break
+            if job.name == "collect":
+                # F1 (W3-B1): runs without a runner, and nothing of it is recorded in data/
+                # (owner rule: CFB never on the site); errors and timing go to collect.json
+                self._run_collect(job, now)
+                skipped.add(job.key)
+                continue
             exp = self.expected(st, job)
             start = self.clock()
             try:
@@ -326,6 +367,23 @@ class Scheduler:
         _write(self._state_path(), st)
         changed = self.write_index(now) or changed
         return {"changed": changed, "ran": ran}
+
+    def _run_collect(self, job: Job, now: datetime) -> None:
+        from .sports.base import collect_prelock
+        start = self.clock()
+        try:
+            res = collect_prelock(job.sport, now, self.data_dir)
+        except Exception as e:  # noqa: BLE001
+            res = {"error": str(e)}
+        path = _collect_path(job.sport)
+        rec = _read(path, {"groups": {}})
+        rec["last"] = _iso(now)
+        rec["last_seconds"] = round(self.clock() - start, 3)
+        if res.get("error"):
+            rec["error"] = str(res["error"])[:200]
+        else:
+            rec.pop("error", None)
+        _write(path, rec)
 
     def _chunked(self, code: str) -> bool:
         return bool(getattr(self.runners[code], "chunked_history", False))

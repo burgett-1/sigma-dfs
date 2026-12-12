@@ -1,14 +1,14 @@
 
 import { useState, useRef, useEffect, useMemo, Fragment } from "react";
 import { fillEntries } from "./lateswap.js";
-import { MarketsView, ToolBoundary, StarterIcon, LockIcon, useSimWorker, SlatePicker, QuickFilters, matchesQuick, PatternsView, LateSwapTool, SingleLineupTool } from "./tools.jsx";
+import { MarketsView, ToolBoundary, StarterIcon, LockIcon, useSimWorker, setActiveBank, SlatePicker, QuickFilters, matchesQuick, PatternsView, LateSwapTool, SingleLineupTool } from "./tools.jsx";
 import { OH, BG, CARD, BR, MU, GR, RE, YE, TX, ACC, ACC2, SURF2, LINE2, POS_COLORS, alpha, posColors } from "./theme.js";
 import { HudStrip, ThemeToggle, EmptyState, StaleBanner, SlateOffline, LiveDot, SportSwitcher, ScoringBadge } from "./hud.jsx";
 import REGISTRY from "./sports/registry.json";
 import { specFor, sportBase, sportsIndex, validateRegistry, detectEntriesSport, pickInitialSport, listedSport } from "./sports.js";
 import { LeverageRadar, PoolInsights, OwnershipLab, ModelAccuracy, PlayerOutcome } from "./insights.jsx";
 import { QuantileBox, DivergingBar, BarList } from "./charts.jsx";
-import { quantileBox, realityCheck, synthSlate, freshness, validateContestHistory, sportsIndexOutcome } from "./datautil.js";
+import { quantileBox, realityCheck, synthSlate, freshness, validateContestHistory, sportsIndexOutcome, decodeBank, lineupHeaders, showTeamFilter } from "./datautil.js";
 import { useBrowserRun, BrowserRunPanel, RunSourceSwitch, OwnerPanel, OwnerChip } from "./runs.jsx";
 import { loadOwner, buildRunBody, runUrl } from "./owner.js";
 const SALARY_CAP_NBA=50000;
@@ -117,8 +117,27 @@ function starterBadge(p){
   var benched=p.unexpected==="benched"?<span title="Usual starter, not starting tonight" style={{marginLeft:5,fontSize:9,color:RE,fontWeight:800}}>{"NOT STARTING"}</span>:null;
   var surprise=p.unexpected==="starting"?<span title="Unexpected start" style={{marginLeft:2,fontSize:10}}>{"⚡"}</span>:null;
   var locked=p.gameStart&&Date.now()>=Date.parse(p.gameStart)?<LockIcon/>:null;
-  return <span><StarterIcon p={p}/>{surprise}{benched}{locked}{unitChips(p)}</span>;
+  return <span><StarterIcon p={p}/>{surprise}{benched}{locked}{unitChips(p)}{individualChips(p)}</span>;
 }
+// W3: MMA (win %, method split, R1 finish, odds source, low history) and golf
+// (cut / top-10 / win odds, R1 wave and tee) chips from the slate CSV extras
+function individualChips(p){
+  var d=p.ind;if(!d)return null;
+  var pc=function(x){return x==null||isNaN(x)?"–":Math.round(x*100)+"%";};
+  var chip=function(t,col,title){return <span key={t} title={title||""} style={{marginLeft:5,fontSize:9,color:col||MU,fontWeight:700}}>{t}</span>;};
+  if(d.Bout!=null||d.PKO!=null){
+    return <span>{chip("Win "+pc(d.PWin),d.PWin>=0.6?GR:d.PWin>=0.4?YE:RE,"Chance to win the bout")}
+      {chip("KO "+pc(d.PKO)+" · SUB "+pc(d.PSUB)+" · DEC "+pc(d.PDEC),MU,"How he wins (history-based)")}
+      {chip("R1 "+pc(d.PR1),MU,"Wins inside round 1")}
+      {d.OddsSource?chip(d.OddsSource==="market"?"odds":d.OddsSource,d.OddsSource==="market"?GR:YE,"Win probability source"):null}
+      {d.LowHistory?chip("low history",YE,"Fewer than 2 UFC fights: weight-class priors"):null}</span>;
+  }
+  if(d.Modelled===0)return chip("not modelled",MU,"Thin data: no projection");
+  return <span>{chip("Cut "+pc(d.PCut),d.PCut>=0.7?GR:d.PCut>=0.45?YE:RE,"Chance to make the cut")}
+    {chip("Top-10 "+pc(d.PTop10),MU)}{chip("Win "+pc(d.PWin),MU)}
+    {d.Wave?chip(d.Wave+(d.Tee?" "+fmtTee(d.Tee):""),MU,"Round 1 wave and tee time"):null}</span>;
+}
+function fmtTee(iso){try{return new Date(iso).toLocaleTimeString([],{hour:"numeric",minute:"2-digit"});}catch(e){return "";}}
 // NHL: inferred line / power-play unit ("L1 · PP1") and a goalie's start probability
 function unitChips(p){
   var parts=[];
@@ -138,12 +157,23 @@ function gauss(mu,sd){var u=0,v=0;while(u===0)u=Math.random();while(v===0)v=Math
 function simScore(p){return gauss(p.proj,getSd(p));}
 
 // ── parsers ────────────────────────────────────────────────────────────────
+function w3Fields(c,w3i){
+  var out=null;
+  Object.keys(w3i).forEach(function(k){
+    var j=w3i[k];if(j<0)return;var v=safeStr(c[j]).trim();if(v==="")return;
+    out=out||{};out[k]=/^(Bout|OddsSource|Wave|Tee)$/.test(k)?v:toFloat(v);
+  });
+  return out;
+}
 function parseProjections(text,sport){
   var lines=text.replace(/\r/g,"").split("\n").filter(function(l){return l.trim();});
   if(!lines.length)return[];
   // always skip row 0 (header); trailing extras (registry csv_extra, CptOwn) are found by name
   var hdr=splitLine(lines[0]),xi=function(k){var j=hdr.indexOf(k);return j<34?-1:j;};
   var iLine=xi("Line"),iPP=xi("PP"),iPS=xi("PStart"),iCpt=xi("CptOwn");
+  // W3 individual sports (registry csv_extra): MMA bout probabilities, golf cut / finish odds
+  var W3K=["Bout","PWin","PKO","PSUB","PDEC","PR1","OddsSource","LowHistory","PCut","PTop10","PTop20","Wave","Tee","Modelled"],w3i={};
+  W3K.forEach(function(k){w3i[k]=xi(k);});
   var players=[];
   for(var i=1;i<lines.length;i++){
     var c=splitLine(lines[i]);
@@ -174,7 +204,8 @@ function parseProjections(text,sport){
         // csv_extra (registry; NHL: Line, PP, PStart) after ProjBase (33); empty for NBA/NFL/CFB
         line:iLine<0?"":safeStr(c[iLine]).trim(),pp_unit:iPP<0?"":safeStr(c[iPP]).trim(),
         pStart:iPS<0||safeStr(c[iPS]).trim()===""?null:toFloat(c[iPS]),
-        cptOwn:iCpt<0||safeStr(c[iCpt]).trim()===""?null:toFloat(c[iCpt])
+        cptOwn:iCpt<0||safeStr(c[iCpt]).trim()===""?null:toFloat(c[iCpt]),
+        ind:w3Fields(c,w3i)
       });
     }
   }
@@ -800,7 +831,7 @@ function FiltersDropdown(props){
               <span style={{fontSize:11,color:MU}}>{"—"}</span>
               <input type="text" inputMode="numeric" placeholder="Max" value={props.fUniqMax} onChange={function(e){handleUniqChange(props.setFUniqMax,e.target.value);}} style={{width:64,background:SURF2,border:"1px solid "+(props.fUniqMax!==""?"#38bdf8":BR),borderRadius:4,color:TX,padding:"5px 7px",fontSize:12,textAlign:"center"}}/>
             </div>
-            <div style={{display:"flex",alignItems:"center",gap:6,marginBottom:10}}>
+            {showTeamFilter(props.teamSport)?<div style={{display:"flex",alignItems:"center",gap:6,marginBottom:10}}>
               <span style={{fontSize:12,color:MU,minWidth:88}}>{"Team"}</span>
               <select value={props.fTeam} onChange={function(e){props.setFTeam(e.target.value);}} style={{flex:1,background:SURF2,border:"1px solid "+(props.fTeam!==""?"#38bdf8":BR),borderRadius:4,color:props.fTeam!==""?TX:MU,padding:"5px 7px",fontSize:12,minWidth:0}}>
                 <option value={""}>{"Any"}</option>
@@ -809,7 +840,7 @@ function FiltersDropdown(props){
               <input type="text" inputMode="numeric" placeholder="Min" value={props.fTeamMin} onChange={function(e){if(e.target.value===""||/^\d+$/.test(e.target.value))props.setFTeamMin(e.target.value);}} style={{width:52,background:SURF2,border:"1px solid "+(props.fTeamMin!==""?"#38bdf8":BR),borderRadius:4,color:TX,padding:"5px 7px",fontSize:12,textAlign:"center"}}/>
               <span style={{fontSize:11,color:MU}}>{"—"}</span>
               <input type="text" inputMode="numeric" placeholder="Max" value={props.fTeamMax} onChange={function(e){if(e.target.value===""||/^\d+$/.test(e.target.value))props.setFTeamMax(e.target.value);}} style={{width:52,background:SURF2,border:"1px solid "+(props.fTeamMax!==""?"#38bdf8":BR),borderRadius:4,color:TX,padding:"5px 7px",fontSize:12,textAlign:"center"}}/>
-            </div>
+            </div>:null}
             <div style={{borderTop:"1px solid "+BR,marginTop:4,paddingTop:12}}>
               <div style={{fontSize:10,color:MU,fontWeight:700,textTransform:"uppercase",letterSpacing:1,marginBottom:8}}>{"Players"}</div>
               <PlayerTagInput label="Must Contain" color={GR} values={props.mustContain} onChange={props.setMustContain} allPlayers={props.allPlayers}/>
@@ -874,19 +905,20 @@ function ExposuresTab(props){
   );
 }
 
-function renderLineupDetail(lu,sport,pc){
+function renderLineupDetail(lu,sport,pc,teamSport){
   if(!lu.assigned)return null;
   var pcMap=pc||NBA_PC;
-  var headers=["Slot","Player","Pos","Team","Salary","Proj","Own%","Boom%","Bust%","Ceiling","Floor"];
+  var headers=lineupHeaders(teamSport);
+  var indiv=teamSport===false;
   var rows=lu.assigned.map(function(p,i){
     if(!p)return null;
     var cells;
     {
       cells=[
         <td key="sl" style={S.tblD}><span style={{color:MU,fontSize:11,fontWeight:700}}>{p.slot}</span></td>,
-        <td key="nm" style={S.tblD}><b>{p.name}</b>{starterBadge(p)}{p.injury?<span style={Object.assign({},pill(STATUS_COL[p.injury]||RE),{marginLeft:4,fontSize:9,padding:"1px 5px"})}>{STATUS_ABBR[p.injury]||"⚠"}</span>:null}</td>,
+        <td key="nm" style={S.tblD}><b>{p.name}</b>{indiv&&p.opp?<span style={{marginLeft:5,fontSize:10,color:MU}}>{"vs "+p.opp}</span>:null}{starterBadge(p)}{p.injury?<span style={Object.assign({},pill(STATUS_COL[p.injury]||RE),{marginLeft:4,fontSize:9,padding:"1px 5px"})}>{STATUS_ABBR[p.injury]||"⚠"}</span>:null}</td>,
         <td key="ps" style={S.tblD}><span style={pill(pcMap[p.pos]||MU)}>{p.pos}</span></td>,
-        <td key="tm" style={S.tblD}><span style={{color:MU}}>{p.team}</span></td>,
+        indiv?null:<td key="tm" style={S.tblD}><span style={{color:MU}}>{p.team}</span></td>,
         <td key="sa" style={S.tblD}><span style={{color:OH,fontWeight:700}}>{"$"}{(p.slot==="CPT"&&p.cptSalary?p.cptSalary:p.salary).toLocaleString()}</span></td>,
         <td key="pr" style={S.tblD}>{p.proj>0?(p.proj*(p.slot==="CPT"?1.5:1)).toFixed(2):"—"}</td>,
         <td key="ow" style={S.tblD}><span style={{color:p.own<10?GR:p.own>25?RE:TX}}>{p.own.toFixed(2)}{"%"}</span></td>,
@@ -944,7 +976,7 @@ function LineupCard(props){
           </button>
         </div>
       </div>
-      {expanded?renderLineupDetail(lu,props.sport,props.pc):null}
+      {expanded?renderLineupDetail(lu,props.sport,props.pc,props.teamSport):null}
     </div>
   );
 }
@@ -1068,6 +1100,9 @@ export default function App(){
     slateRef.current=sl.id;setSlateId(sl.id);
     if(sl.spotlight_file)sportJson(sl.spotlight_file).then(function(d){if(gen===SPORT.gen)setSpotlight(d);}).catch(function(){if(gen===SPORT.gen)setSpotlight(null);});
     setTeamStartMap(slateTeamStartMap(sl));
+    // W3: individual sports publish a scenario bank per slate; the browser sims sample it
+    setActiveBank(null);
+    if((REGISTRY.sports[SPORT.code]||{}).sim_model==="bank")sportJson("banks/"+sl.id+".json").then(function(d){if(gen===SPORT.gen&&slateRef.current===sl.id)setActiveBank(decodeBank(d));}).catch(function(){});
     return sportText(sl.file).then(function(t){
       if(gen!==SPORT.gen)return;                      // the sport changed while this was loading
       var parsed=applyLiveCsv(t,isUpdate);
@@ -1521,7 +1556,7 @@ export default function App(){
         <button style={Object.assign({},tabSt(false),{color:GR})} onClick={function(){setLikedIds(function(prev){var n=new Set(prev);pageLineups.forEach(function(l){n.add(l.id);});return n;});}}>{"👍 Like this page"}</button>
       </div>
     );
-    var luCards=pageLineups.map(function(lu){return <LineupCard key={lu.id} lu={lu} liked={likedIds.has(lu.id)} expanded={expanded===lu.id} onToggleExpand={function(id){setExpanded(function(e){return e===id?null:id;});}} onToggleLike={toggleLike} sport={sport} pc={pcMap}/>;});
+    var luCards=pageLineups.map(function(lu){return <LineupCard key={lu.id} lu={lu} liked={likedIds.has(lu.id)} expanded={expanded===lu.id} onToggleExpand={function(id){setExpanded(function(e){return e===id?null:id;});}} onToggleLike={toggleLike} sport={sport} pc={pcMap} teamSport={sportCfg.team_sport!==false}/>;});
     var noMatch=filteredLineups.length===0?<div style={Object.assign({},S.card,{textAlign:"center",padding:32})}><div style={{color:MU,fontSize:13}}>{"No lineups match the current filters."}</div></div>:null;
     lineupsContent=(
       <div>
@@ -1533,7 +1568,7 @@ export default function App(){
           <div style={{display:"flex",gap:8,alignItems:"center",flexWrap:"wrap"}}>
             <BulkLike lineups={filteredLineups} likedIds={likedIds} setLikedIds={setLikedIds} cover={poolInfo&&poolInfo.cover}/>
             <EntryManager sport={sport} playerIdData={playerIdData} teamStartMap={teamStartMap} onAddLineups={function(addFn){addFn(likedLineups);}} entries={emEntries} setEntries={setEmEntries} capacity={emCapacity} setCapacity={setEmCapacity} emPid={emPid} setEmPid={setEmPid} csvOk={emCsvOk} setCsvOk={setEmCsvOk}/>
-            <FiltersDropdown fOwnMin={fOwnMin} setFOwnMin={setFOwnMin} fOwnMax={fOwnMax} setFOwnMax={setFOwnMax} fProjMin={fProjMin} setFProjMin={setFProjMin} fProjMax={fProjMax} setFProjMax={setFProjMax} fUniqMin={fUniqMin} setFUniqMin={setFUniqMin} fUniqMax={fUniqMax} setFUniqMax={setFUniqMax} fTeam={fTeam} setFTeam={setFTeam} fTeamMin={fTeamMin} setFTeamMin={setFTeamMin} fTeamMax={fTeamMax} setFTeamMax={setFTeamMax} mustContain={mustContain} setMustContain={setMustContain} mustExclude={mustExclude} setMustExclude={setMustExclude} lineupType={lineupType} setLineupType={setLineupType} hasActiveFilters={hasActiveFilters} clearFilters={clearFilters} filteredCount={filteredLineups.length} totalCount={lineups.length} allPlayers={players} sport={sport}/>
+            <FiltersDropdown fOwnMin={fOwnMin} setFOwnMin={setFOwnMin} fOwnMax={fOwnMax} setFOwnMax={setFOwnMax} fProjMin={fProjMin} setFProjMin={setFProjMin} fProjMax={fProjMax} setFProjMax={setFProjMax} fUniqMin={fUniqMin} setFUniqMin={setFUniqMin} fUniqMax={fUniqMax} setFUniqMax={setFUniqMax} fTeam={fTeam} setFTeam={setFTeam} fTeamMin={fTeamMin} setFTeamMin={setFTeamMin} fTeamMax={fTeamMax} setFTeamMax={setFTeamMax} mustContain={mustContain} setMustContain={setMustContain} mustExclude={mustExclude} setMustExclude={setMustExclude} lineupType={lineupType} setLineupType={setLineupType} hasActiveFilters={hasActiveFilters} clearFilters={clearFilters} filteredCount={filteredLineups.length} totalCount={lineups.length} allPlayers={players} sport={sport} teamSport={sportCfg.team_sport!==false}/>
             <PlayerROIBoost players={players} boosts={playerBoosts} setBoosts={setPlayerBoosts} onApply={setAppliedBoosts} exposureMap={exposureMap}/>
             <button onClick={doExport} style={{padding:"6px 13px",background:likedCount>0?alpha(GR, 13):BR,color:likedCount>0?GR:MU,border:"1px solid "+(likedCount>0?alpha(GR, 27):BR),borderRadius:6,fontSize:12,fontWeight:700,cursor:likedCount>0?"pointer":"default",opacity:likedCount>0?1:0.5}}>{"⬇ Export"}{likedCount>0?" "+likedCount+" Lineup"+(likedCount!==1?"s":""):null}</button>
             <button onClick={function(){setLikedIds(new Set());}} style={{padding:"6px 13px",background:alpha(RE, 7),color:RE,border:"1px solid "+alpha(RE, 20),borderRadius:6,fontSize:12,fontWeight:700,cursor:"pointer",opacity:likedCount>0?1:0.3}}>{"Clear"}</button>
@@ -1554,7 +1589,7 @@ export default function App(){
           </div>
         </div>:null}
         {likedMissing>0?<div style={Object.assign({},S.card,{borderColor:YE,padding:"8px 12px",marginBottom:10,fontSize:12})}>{"⚠ "+likedMissing+" liked lineup"+(likedMissing!==1?"s are":" is")+" no longer in the pool (news changed the slate) and won't be exported."}<button onClick={function(){setLikedIds(function(prev){var have={};lineupsWithBoosts.forEach(function(l){have[l.id]=1;});var n=new Set();prev.forEach(function(id){if(have[id])n.add(id);});return n;});}} style={Object.assign({},tabSt(false),{marginLeft:8,padding:"3px 8px"})}>{"Remove them"}</button></div>:null}
-        <QuickFilters search={qSearch} setSearch={setQSearch} teams={Array.from(new Set(players.map(function(p){return (p.team||"").toUpperCase();}))).sort()} selTeams={qTeams} setSelTeams={setQTeams}/>
+        <QuickFilters search={qSearch} setSearch={setQSearch} teams={sportCfg.team_sport===false?[]:Array.from(new Set(players.map(function(p){return (p.team||"").toUpperCase();}))).sort()} selTeams={qTeams} setSelTeams={setQTeams}/>
         {noMatch}
         {pager}
         {luCards}
@@ -1739,6 +1774,10 @@ export default function App(){
             :<span className="chip" style={{background:alpha(ACC,12),color:ACC,alignSelf:"center",marginLeft:4}}>{sportLabel}</span>}
           <ScoringBadge verified={scoringVerified}/>
           {!isNBA?((sportCfg.ui&&sportCfg.ui.badges)||[]).map(function(b){return <span key={b} className="chip" style={{background:alpha(YE,14),color:YE,alignSelf:"center"}}>{b}</span>;}):null}
+          {spCode==="MMA"?<span className="chip" title="DraftKings' opponent rule is unverified: lineups never pair a fighter with his opponent" style={{background:alpha(MU,14),color:MU,alignSelf:"center"}}>{"One fighter per bout"}</span>:null}
+          {spCode==="GOLF"&&meta&&meta.modelled===false?<span className="chip" title={meta.note||""} style={{background:alpha(YE,14),color:YE,alignSelf:"center"}}>{"Not modelled (thin data)"}</span>:null}
+          {spCode==="GOLF"?<span className="chip" title="Until the run window is extended (OA-1), golf projections are final by 02:00 ET the night before and live updates start at 08:00 ET" style={{background:alpha(MU,14),color:MU,alignSelf:"center"}}>{"Final 02:00 ET · live from 08:00 ET"}</span>:null}
+          {spCode==="GOLF"&&meta&&meta.event?<span className="chip" title={meta.limits||""} style={{background:alpha(ACC,12),color:ACC,alignSelf:"center"}}>{meta.event}</span>:null}
           {!isNBA&&meta&&meta.lines&&meta.lines.source?<span className="chip" title="Forward lines, defence pairs and power-play units are inferred, not confirmed" style={{background:alpha(MU,14),color:MU,alignSelf:"center"}}>{"Lines inferred: "+meta.lines.source.map(function(x){return x==="shift_charts"?"shift charts":x==="toi_rank"?"ice time (fallback)":x;}).join(", ")}</span>:null}
           {ownerCfg?<span style={{alignSelf:"center"}}><OwnerChip/></span>:null}
         </div>

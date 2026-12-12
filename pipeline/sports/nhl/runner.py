@@ -152,6 +152,7 @@ class NHLRunner(SportRunner):
         rows = M.project(players, hist, self.ctx, day, nhl_season(now), dist, lines)
         have_pbp = bool(list((self.P.cache / "pbp").glob("*.json"))) if (self.P.cache / "pbp").exists() else False
         sources = lines_doc.get("source") or {}
+        self._lines_health(sources, hist, now)
         extras = {"join_rate": round(rate, 3), "history_rows": int(len(hist)),
                   "lines": {"source": sorted(set(sources.values())) or ["none"], "teams": len(sources)},
                   "correlation": {"model": "factor", "loadings": self.loadings()},
@@ -160,6 +161,29 @@ class NHLRunner(SportRunner):
             extras["scoring"] = {**{k: self.cfg()["scoring"].get(k) for k in ("id", "verified", "source", "as_of")},
                                  "gaps": ["sh_points", "shootout_goals"]}
         return {r["dk_player_id"]: r for r in rows}, extras
+
+    LINES_GRACE = timedelta(hours=24)
+
+    def _lines_health(self, sources: dict, hist, now: datetime) -> None:
+        """W3.7: warn ("NHL lines") when lines come from the TOI fallback (or none)
+        for more than 24 h after history is available; clear it once shift charts
+        populate. Nothing is written while lines are fine."""
+        st = self.state()
+        bad = bool(hist is not None and len(hist)) and (not sources or any(v != "shift_charts" for v in sources.values()))
+        if not bad:
+            if "lines_fallback_since" in st:
+                st.pop("lines_fallback_since")
+                self._save(st)
+                health._table().pop("NHL lines", None)          # inside health.scope("NHL") (project)
+            return
+        since = st.get("lines_fallback_since")
+        if since is None:
+            st["lines_fallback_since"] = now.isoformat()
+            self._save(st)
+            return
+        if now - datetime.fromisoformat(since) > self.LINES_GRACE:
+            kinds = sorted(set(sources.values())) or ["none"]
+            health.fail("NHL lines", f"line / PP units from {', '.join(kinds)} for over 24 h (no shift charts)")
 
     def estimate(self, rows: list[dict], kind: str) -> None:
         O.estimate(rows, kind)

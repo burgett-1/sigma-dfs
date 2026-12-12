@@ -93,6 +93,7 @@ class SlatePool:
     opp: np.ndarray | None = None       # opponent team index (-1 unknown), for stack rules
     line: np.ndarray | None = None      # (team, line) group index, -1 none (NHL line stacks)
     cpt_own: np.ndarray | None = None   # showdown captain ownership % (field v2)
+    bank: np.ndarray | None = None      # W3: S x P joint scenarios (individual sports); sampled by row
 
     def __post_init__(self):
         if self.spec is None:
@@ -104,9 +105,10 @@ def _game_key(r: dict):
 
 
 def build_pool(rows: list[dict], kind: str = "classic", spec: SlotSpec | None = None,
-               loadings: dict | None = None) -> SlatePool:
+               loadings: dict | None = None, bank: tuple | None = None) -> SlatePool:
     """Simulation arrays for the playable players of one slate. `loadings`
-    overrides the registry's factor loadings (a fitted set, sports/corr.py)."""
+    overrides the registry's factor loadings (a fitted set, sports/corr.py).
+    `bank` = (draftable ids, S x P scenarios) for individual sports (W3.3.1)."""
     spec = spec or nba_spec(kind)
     legacy = spec.sport == "NBA"
     min_proj = SIM["min_proj"] if legacy else spec.min_proj
@@ -162,7 +164,20 @@ def build_pool(rows: list[dict], kind: str = "classic", spec: SlotSpec | None = 
         opp=np.array([t_idx.get(r.get("opp_dk", ""), -1) for r in live], dtype=np.int64), line=line,
         cpt_own=(np.array([float(r.get("cpt_own") or 0.0) for r in live], dtype=np.float64)
                  if not legacy and live and any(r.get("cpt_own") is not None for r in live) else None),
+        bank=_bank_columns(bank, live) if bank is not None and not legacy else None,
     )
+
+
+def _bank_columns(bank: tuple, live: list[dict]) -> np.ndarray:
+    """The bank's columns in pool order (a player missing from the bank scores 0)."""
+    ids, scen = bank
+    pos = {int(x): i for i, x in enumerate(ids)}
+    out = np.zeros((scen.shape[0], len(live)), dtype=np.float32)
+    for j, r in enumerate(live):
+        i = pos.get(int(r.get("draftable_id") or 0))
+        if i is not None:
+            out[:, j] = scen[:, i]
+    return out
 
 
 def _corr_model(sport: str) -> str:
@@ -185,6 +200,8 @@ def _ndtr(z: np.ndarray) -> np.ndarray:
 def sample_scores(pool: SlatePool, n: int, rng: np.random.Generator, corr: dict) -> np.ndarray:
     """n x P matrix of simulated DK points (float32)."""
     P = len(pool.mu)
+    if pool.bank is not None:                  # W3 scenario bank: rows of a structural simulation
+        return pool.bank[rng.integers(0, pool.bank.shape[0], size=n)].astype(np.float32, copy=False)
     if pool.load is not None:
         return _marginals(pool, _factor_z(pool, n, rng), n, rng)
     rho_game = min(max(corr.get("opp", 0.04), 0.0), 0.3)
@@ -249,6 +266,12 @@ def rules_ok(lu, pool: SlatePool, stack: bool = True, partial: bool = False) -> 
     if not spec.enforce_rules:
         return True
     lu = [int(i) for i in lu]
+    if spec.max_per_game:                      # W3: non-NBA specs only (NBA has no max_per_game)
+        games = np.bincount(pool.game[lu])
+        if games.max() > spec.max_per_game:
+            return False
+    if not spec.team_sport:
+        return True
     if partial:
         stack = False
     elif len({int(pool.team[i]) for i in lu}) < spec.min_teams:
@@ -335,7 +358,7 @@ def best_lineup(score: np.ndarray, pool: SlatePool, rules: dict) -> tuple | None
         cand = _best_lineup(score, pool, rules, seed=seed, rule_ok=ok)
         if cand is not None and score[list(cand)].sum() > best_v:
             best, best_v = cand, float(score[list(cand)].sum())
-    if best is None and HOCKEY_RULES & sr.keys() and rules.get("min_salary"):
+    if best is None and (HOCKEY_RULES & sr.keys() or not pool.spec.team_sport) and rules.get("min_salary"):
         # R1: the draw's best legal lineup spends too little (zeroed players end the
         # greedy fill early): build it without the floor, then buy up to the floor
         free = {**rules, "min_salary": 0}
@@ -681,6 +704,8 @@ def exact_lineup(score: np.ndarray, pool: SlatePool, rules: dict, start: tuple |
     max_game = rules.get("max_per_game", 8)
     if spec.enforce_rules and spec.min_games >= 2:
         max_game = min(max_game, size - 1)
+    if spec.enforce_rules and spec.max_per_game:
+        max_game = min(max_game, spec.max_per_game)
     for g in set(pool.game[cand].tolist()):
         idx = np.nonzero(pool.game[cand] == g)[0]
         if len(idx) > max_game:
@@ -950,6 +975,12 @@ def _sample_field_showdown(pool: SlatePool, n: int, rng: np.random.Generator) ->
     return out
 
 
+def _field_gumbel_t(sport: str) -> float:
+    """W3.7: field v2 FLEX-order Gumbel temperature (registry ownership.field_gumbel_t, default 1)."""
+    from . import sports
+    return float((sports.get(sport).get("ownership") or {}).get("field_gumbel_t") or 1.0)
+
+
 def _field_version(sport: str) -> int:
     from . import sports
     return int(sports.get(sport).get("field_version", 1))
@@ -979,6 +1010,7 @@ def _sample_field_showdown_targeted(pool: SlatePool, n: int, rng: np.random.Gene
         return tot if k == r else None
 
     v2 = _field_version(spec.sport) >= 2 and pool.cpt_own is not None and pool.cpt_own.sum() > 0
+    gumbel_t = _field_gumbel_t(spec.sport)
     if v2:
         # field v2 (N3/R4): the captain is drawn by captain ownership, the FLEX order by
         # Gumbel-perturbed FLEX ownership (own - cpt_own), so lineups don't all share
@@ -990,7 +1022,7 @@ def _sample_field_showdown_targeted(pool: SlatePool, n: int, rng: np.random.Gene
         tries += 1
         if v2:
             cpt = int(rng.choice(len(w), p=p_cpt))
-            keys = w + rng.gumbel(size=len(w))
+            keys = w + gumbel_t * rng.gumbel(size=len(w))
             keys[cpt] = -np.inf
         else:
             keys = w + rng.gumbel(size=len(w))
@@ -1133,7 +1165,8 @@ def subpool(pool: SlatePool, idx: list[int]) -> SlatePool:
                      load=_sub_load(pool.load, ix), idio=pool.idio[ix] if pool.idio is not None else None,
                      opp=pool.opp[ix] if pool.opp is not None else None,
                      line=pool.line[ix] if pool.line is not None else None,
-                     cpt_own=pool.cpt_own[ix] if pool.cpt_own is not None else None)
+                     cpt_own=pool.cpt_own[ix] if pool.cpt_own is not None else None,
+                     bank=pool.bank[:, ix] if pool.bank is not None else None)
 
 
 def _sub_load(load: np.ndarray | None, ix: np.ndarray) -> np.ndarray | None:
@@ -1158,11 +1191,11 @@ def slot_order(lu: tuple, pool: SlatePool) -> list[int] | None:
 def build_slate_lineups(rows: list[dict], rules: dict, corr: dict, n_lineups: int | None = None,
                         sims: int | None = None, field_size: int | None = None, seed: int = 1,
                         exact: bool = True, kind: str = "classic", spec: SlotSpec | None = None,
-                        loadings: dict | None = None) -> dict:
+                        loadings: dict | None = None, bank: tuple | None = None) -> dict:
     n_lineups = n_lineups or SIM["lineups"]
     sims = sims or SIM["sims"]
     field_size = field_size or SIM["field_lineups"]
-    pool = build_pool(rows, kind, spec, loadings)
+    pool = build_pool(rows, kind, spec, loadings, bank=bank)
     spec = pool.spec
     if len(pool.mu) < spec.size:
         return {"lineups": [], "sims": 0, "kind": kind}

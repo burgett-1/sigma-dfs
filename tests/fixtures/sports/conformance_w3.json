@@ -1,0 +1,778 @@
+{
+ "_note": "Wave 3 conformance (MMA / GOLF) shared by tests/test_wave3_framework.py and web/tests/wave3.test.mjs. Hand-written expectations; the bank vector is a fixed K x P example (decode must equal `expected` exactly).",
+ "eligibility": [
+  {
+   "sport": "MMA",
+   "kind": "classic",
+   "roster_position": "F",
+   "position": "F",
+   "slots": [
+    "F"
+   ]
+  },
+  {
+   "sport": "MMA",
+   "kind": "classic",
+   "roster_position": "G",
+   "position": "F",
+   "slots": null
+  },
+  {
+   "sport": "MMA",
+   "kind": "classic",
+   "roster_position": "",
+   "position": "F",
+   "slots": null
+  },
+  {
+   "sport": "MMA",
+   "kind": "classic",
+   "roster_position": "F/UTIL",
+   "position": "F",
+   "slots": null
+  },
+  {
+   "sport": "GOLF",
+   "kind": "classic",
+   "roster_position": "G",
+   "position": "G",
+   "slots": [
+    "G"
+   ]
+  },
+  {
+   "sport": "GOLF",
+   "kind": "classic",
+   "roster_position": "F",
+   "position": "G",
+   "slots": null
+  },
+  {
+   "sport": "GOLF",
+   "kind": "single_round",
+   "roster_position": "G",
+   "position": "G",
+   "slots": [
+    "G"
+   ]
+  },
+  {
+   "sport": "GOLF",
+   "kind": "single_round",
+   "roster_position": "",
+   "position": "G",
+   "slots": null
+  }
+ ],
+ "legality": [
+  {
+   "sport": "MMA",
+   "kind": "classic",
+   "label": "6 fighters from 6 bouts",
+   "players": [
+    {
+     "id": 1,
+     "pos": "F",
+     "salary": 8000,
+     "team": "F1",
+     "opp": "",
+     "game": "B1"
+    },
+    {
+     "id": 2,
+     "pos": "F",
+     "salary": 8000,
+     "team": "F2",
+     "opp": "",
+     "game": "B2"
+    },
+    {
+     "id": 3,
+     "pos": "F",
+     "salary": 8000,
+     "team": "F3",
+     "opp": "",
+     "game": "B3"
+    },
+    {
+     "id": 4,
+     "pos": "F",
+     "salary": 8000,
+     "team": "F4",
+     "opp": "",
+     "game": "B4"
+    },
+    {
+     "id": 5,
+     "pos": "F",
+     "salary": 8000,
+     "team": "F5",
+     "opp": "",
+     "game": "B5"
+    },
+    {
+     "id": 6,
+     "pos": "F",
+     "salary": 8000,
+     "team": "F6",
+     "opp": "",
+     "game": "B6"
+    }
+   ],
+   "legal": true
+  },
+  {
+   "sport": "MMA",
+   "kind": "classic",
+   "label": "fighter with his opponent",
+   "players": [
+    {
+     "id": 1,
+     "pos": "F",
+     "salary": 8000,
+     "team": "F1",
+     "opp": "",
+     "game": "B1"
+    },
+    {
+     "id": 2,
+     "pos": "F",
+     "salary": 8000,
+     "team": "F2",
+     "opp": "",
+     "game": "B2"
+    },
+    {
+     "id": 3,
+     "pos": "F",
+     "salary": 8000,
+     "team": "F3",
+     "opp": "",
+     "game": "B3"
+    },
+    {
+     "id": 4,
+     "pos": "F",
+     "salary": 8000,
+     "team": "F4",
+     "opp": "",
+     "game": "B4"
+    },
+    {
+     "id": 5,
+     "pos": "F",
+     "salary": 8000,
+     "team": "F5",
+     "opp": "",
+     "game": "B5"
+    },
+    {
+     "id": 7,
+     "pos": "F",
+     "salary": 8000,
+     "team": "F7",
+     "opp": "",
+     "game": "B1"
+    }
+   ],
+   "legal": false
+  },
+  {
+   "sport": "MMA",
+   "kind": "classic",
+   "label": "over the cap",
+   "players": [
+    {
+     "id": 1,
+     "pos": "F",
+     "salary": 9000,
+     "team": "F1",
+     "opp": "",
+     "game": "B1"
+    },
+    {
+     "id": 2,
+     "pos": "F",
+     "salary": 9000,
+     "team": "F2",
+     "opp": "",
+     "game": "B2"
+    },
+    {
+     "id": 3,
+     "pos": "F",
+     "salary": 9000,
+     "team": "F3",
+     "opp": "",
+     "game": "B3"
+    },
+    {
+     "id": 4,
+     "pos": "F",
+     "salary": 9000,
+     "team": "F4",
+     "opp": "",
+     "game": "B4"
+    },
+    {
+     "id": 5,
+     "pos": "F",
+     "salary": 9000,
+     "team": "F5",
+     "opp": "",
+     "game": "B5"
+    },
+    {
+     "id": 6,
+     "pos": "F",
+     "salary": 9000,
+     "team": "F6",
+     "opp": "",
+     "game": "B6"
+    }
+   ],
+   "legal": false
+  },
+  {
+   "sport": "MMA",
+   "kind": "classic",
+   "label": "duplicate fighter",
+   "players": [
+    {
+     "id": 1,
+     "pos": "F",
+     "salary": 8000,
+     "team": "F1",
+     "opp": "",
+     "game": "B1"
+    },
+    {
+     "id": 2,
+     "pos": "F",
+     "salary": 8000,
+     "team": "F2",
+     "opp": "",
+     "game": "B2"
+    },
+    {
+     "id": 3,
+     "pos": "F",
+     "salary": 8000,
+     "team": "F3",
+     "opp": "",
+     "game": "B3"
+    },
+    {
+     "id": 4,
+     "pos": "F",
+     "salary": 8000,
+     "team": "F4",
+     "opp": "",
+     "game": "B4"
+    },
+    {
+     "id": 5,
+     "pos": "F",
+     "salary": 8000,
+     "team": "F5",
+     "opp": "",
+     "game": "B5"
+    },
+    {
+     "id": 1,
+     "pos": "F",
+     "salary": 8000,
+     "team": "F1",
+     "opp": "",
+     "game": "B1"
+    }
+   ],
+   "legal": false
+  },
+  {
+   "sport": "MMA",
+   "kind": "classic",
+   "label": "5 fighters",
+   "players": [
+    {
+     "id": 1,
+     "pos": "F",
+     "salary": 8000,
+     "team": "F1",
+     "opp": "",
+     "game": "B1"
+    },
+    {
+     "id": 2,
+     "pos": "F",
+     "salary": 8000,
+     "team": "F2",
+     "opp": "",
+     "game": "B2"
+    },
+    {
+     "id": 3,
+     "pos": "F",
+     "salary": 8000,
+     "team": "F3",
+     "opp": "",
+     "game": "B3"
+    },
+    {
+     "id": 4,
+     "pos": "F",
+     "salary": 8000,
+     "team": "F4",
+     "opp": "",
+     "game": "B4"
+    },
+    {
+     "id": 5,
+     "pos": "F",
+     "salary": 8000,
+     "team": "F5",
+     "opp": "",
+     "game": "B5"
+    }
+   ],
+   "legal": false
+  },
+  {
+   "sport": "GOLF",
+   "kind": "classic",
+   "label": "6 golfers, one event, one 'team' each",
+   "players": [
+    {
+     "id": 1,
+     "pos": "G",
+     "salary": 8300,
+     "team": "G1",
+     "opp": "",
+     "game": "EVT"
+    },
+    {
+     "id": 2,
+     "pos": "G",
+     "salary": 8300,
+     "team": "G2",
+     "opp": "",
+     "game": "EVT"
+    },
+    {
+     "id": 3,
+     "pos": "G",
+     "salary": 8300,
+     "team": "G3",
+     "opp": "",
+     "game": "EVT"
+    },
+    {
+     "id": 4,
+     "pos": "G",
+     "salary": 8300,
+     "team": "G4",
+     "opp": "",
+     "game": "EVT"
+    },
+    {
+     "id": 5,
+     "pos": "G",
+     "salary": 8300,
+     "team": "G5",
+     "opp": "",
+     "game": "EVT"
+    },
+    {
+     "id": 6,
+     "pos": "G",
+     "salary": 8300,
+     "team": "G6",
+     "opp": "",
+     "game": "EVT"
+    }
+   ],
+   "legal": true
+  },
+  {
+   "sport": "GOLF",
+   "kind": "classic",
+   "label": "golf over the cap",
+   "players": [
+    {
+     "id": 1,
+     "pos": "G",
+     "salary": 8400,
+     "team": "G1",
+     "opp": "",
+     "game": "EVT"
+    },
+    {
+     "id": 2,
+     "pos": "G",
+     "salary": 8400,
+     "team": "G2",
+     "opp": "",
+     "game": "EVT"
+    },
+    {
+     "id": 3,
+     "pos": "G",
+     "salary": 8400,
+     "team": "G3",
+     "opp": "",
+     "game": "EVT"
+    },
+    {
+     "id": 4,
+     "pos": "G",
+     "salary": 8400,
+     "team": "G4",
+     "opp": "",
+     "game": "EVT"
+    },
+    {
+     "id": 5,
+     "pos": "G",
+     "salary": 8400,
+     "team": "G5",
+     "opp": "",
+     "game": "EVT"
+    },
+    {
+     "id": 6,
+     "pos": "G",
+     "salary": 8400,
+     "team": "G6",
+     "opp": "",
+     "game": "EVT"
+    }
+   ],
+   "legal": false
+  },
+  {
+   "sport": "GOLF",
+   "kind": "single_round",
+   "label": "single round legal",
+   "players": [
+    {
+     "id": 1,
+     "pos": "G",
+     "salary": 8000,
+     "team": "G1",
+     "opp": "",
+     "game": "EVT"
+    },
+    {
+     "id": 2,
+     "pos": "G",
+     "salary": 8000,
+     "team": "G2",
+     "opp": "",
+     "game": "EVT"
+    },
+    {
+     "id": 3,
+     "pos": "G",
+     "salary": 8000,
+     "team": "G3",
+     "opp": "",
+     "game": "EVT"
+    },
+    {
+     "id": 4,
+     "pos": "G",
+     "salary": 8000,
+     "team": "G4",
+     "opp": "",
+     "game": "EVT"
+    },
+    {
+     "id": 5,
+     "pos": "G",
+     "salary": 8000,
+     "team": "G5",
+     "opp": "",
+     "game": "EVT"
+    },
+    {
+     "id": 6,
+     "pos": "G",
+     "salary": 8000,
+     "team": "G6",
+     "opp": "",
+     "game": "EVT"
+    }
+   ],
+   "legal": true
+  },
+  {
+   "sport": "GOLF",
+   "kind": "classic",
+   "label": "same golfer twice",
+   "players": [
+    {
+     "id": 1,
+     "pos": "G",
+     "salary": 8000,
+     "team": "G1",
+     "opp": "",
+     "game": "EVT"
+    },
+    {
+     "id": 1,
+     "pos": "G",
+     "salary": 8000,
+     "team": "G1",
+     "opp": "",
+     "game": "EVT"
+    },
+    {
+     "id": 3,
+     "pos": "G",
+     "salary": 8000,
+     "team": "G3",
+     "opp": "",
+     "game": "EVT"
+    },
+    {
+     "id": 4,
+     "pos": "G",
+     "salary": 8000,
+     "team": "G4",
+     "opp": "",
+     "game": "EVT"
+    },
+    {
+     "id": 5,
+     "pos": "G",
+     "salary": 8000,
+     "team": "G5",
+     "opp": "",
+     "game": "EVT"
+    },
+    {
+     "id": 6,
+     "pos": "G",
+     "salary": 8000,
+     "team": "G6",
+     "opp": "",
+     "game": "EVT"
+    }
+   ],
+   "legal": false
+  }
+ ],
+ "bank": {
+  "doc": {
+   "version": 1,
+   "dg": 42,
+   "players": [
+    101,
+    102,
+    103,
+    104,
+    105
+   ],
+   "K": 4,
+   "scale": 10,
+   "data": "AADFAeYAJQCcAIsB4P+AANoBhwJUAe8BIAFkBBIBmQBpAmYBjgCaAQ=="
+  },
+  "expected": [
+   [
+    0.0,
+    45.3,
+    23.0,
+    3.7,
+    15.6
+   ],
+   [
+    39.5,
+    -3.2,
+    12.8,
+    47.4,
+    64.7
+   ],
+   [
+    34.0,
+    49.5,
+    28.8,
+    112.4,
+    27.4
+   ],
+   [
+    15.3,
+    61.7,
+    35.8,
+    14.2,
+    41.0
+   ]
+  ],
+  "source": [
+   [
+    0.0,
+    45.34000015258789,
+    22.959999084472656,
+    3.6500000953674316,
+    15.609999656677246
+   ],
+   [
+    39.5099983215332,
+    -3.25,
+    12.84000015258789,
+    47.38999938964844,
+    64.68000030517578
+   ],
+   [
+    33.959999084472656,
+    49.47999954223633,
+    28.829999923706055,
+    112.41999816894531,
+    27.43000030517578
+   ],
+   [
+    15.279999732971191,
+    61.709999084472656,
+    35.75,
+    14.1899995803833,
+    40.9900016784668
+   ]
+  ]
+ },
+ "malformed_mutations": [
+  {
+   "label": "sim_model unknown",
+   "sport": "MMA",
+   "path": [
+    "sim_model"
+   ],
+   "value": "magic"
+  },
+  {
+   "label": "collect_only not bool",
+   "sport": "CFB",
+   "path": [
+    "collect_only"
+   ],
+   "value": "yes"
+  },
+  {
+   "label": "max_per_game negative",
+   "sport": "MMA",
+   "path": [
+    "kinds",
+    "classic",
+    "max_per_game"
+   ],
+   "value": -1
+  },
+  {
+   "label": "win_bonus unknown round",
+   "sport": "MMA",
+   "path": [
+    "scoring",
+    "tables",
+    "fighter",
+    "win_bonus",
+    "r6"
+   ],
+   "value": 10
+  },
+  {
+   "label": "quick_win seconds 0",
+   "sport": "MMA",
+   "path": [
+    "scoring",
+    "tables",
+    "fighter",
+    "quick_win",
+    "seconds"
+   ],
+   "value": 0
+  },
+  {
+   "label": "hole_outcomes unknown",
+   "sport": "GOLF",
+   "path": [
+    "scoring",
+    "tables",
+    "golfer",
+    "hole_outcomes",
+    "albatross2"
+   ],
+   "value": 1
+  },
+  {
+   "label": "finish_points overlap",
+   "sport": "GOLF",
+   "path": [
+    "scoring",
+    "tables",
+    "golfer",
+    "finish_points"
+   ],
+   "value": [
+    [
+     1,
+     2,
+     30
+    ],
+    [
+     2,
+     3,
+     20
+    ]
+   ]
+  },
+  {
+   "label": "tie_rule unknown",
+   "sport": "GOLF",
+   "path": [
+    "scoring",
+    "tables",
+    "golfer",
+    "tie_rule"
+   ],
+   "value": "split"
+  },
+  {
+   "label": "unknown table key",
+   "sport": "GOLF",
+   "path": [
+    "scoring",
+    "tables",
+    "golfer",
+    "bonus_x"
+   ],
+   "value": 1
+  },
+  {
+   "label": "cut_rules bad regex",
+   "sport": "GOLF",
+   "path": [
+    "cut_rules",
+    "events",
+    0,
+    "match"
+   ],
+   "value": "(unclosed"
+  },
+  {
+   "label": "cpt_cap above 100",
+   "sport": "NFL",
+   "path": [
+    "ownership",
+    "cpt_cap"
+   ],
+   "value": 120
+  },
+  {
+   "label": "bonus_calibration not bool",
+   "sport": "NFL",
+   "path": [
+    "projection",
+    "bonus_calibration"
+   ],
+   "value": 1
+  }
+ ]
+}

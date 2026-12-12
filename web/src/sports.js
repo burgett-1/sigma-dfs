@@ -45,6 +45,7 @@ export function validateRegistry(reg) {
       errs.push(`${key}: csv_extra must be a list of column names`);
     }
     errs.push(...switchErrors(key, s));
+    errs.push(...w3Errors(key, s));
     {
       const corr0 = s.corr || {};
       const names = {};
@@ -69,11 +70,64 @@ export function validateRegistry(reg) {
 }
 
 // versioned behaviour switches (legacy values reproduce 46b8231); same rules as Python
+// Wave 3 keys (same rules and order as pipeline.sports._w3_errors)
+const TABLE_KEYS = ["per_stat", "thresholds", "buckets", "multi_cat", "note", "win_bonus", "quick_win", "hole_outcomes",
+  "round_bonuses", "tournament_bonuses", "finish_points", "tie_rule", "made_cut_bonus"];
+const W3_MAPS = [["win_bonus", ["r1", "r2", "r3", "r4", "r5", "decision"]],
+  ["hole_outcomes", ["dbl_eagle", "eagle", "birdie", "par", "bogey", "dbl_bogey", "hole_in_one"]],
+  ["round_bonuses", ["streak3", "bogey_free"]], ["tournament_bonuses", ["all_under_70"]]];
+const isNum = (v) => typeof v === "number" && Number.isFinite(v);
+const isInt = (v) => Number.isInteger(v);
+function w3Errors(key, s) {
+  const errs = [];
+  if ("sim_model" in s && !["copula", "bank"].includes(s.sim_model)) errs.push(`${key}: sim_model must be copula or bank`);
+  if ("collect_only" in s && typeof s.collect_only !== "boolean") errs.push(`${key}: collect_only must be a bool`);
+  for (const [kname, k] of Object.entries(s.kinds || {})) {
+    if ("max_per_game" in k && !(isInt(k.max_per_game) && k.max_per_game >= 0)) errs.push(`${key}.${kname}: max_per_game must be a non-negative integer`);
+  }
+  const tables = (s.scoring && s.scoring.tables) || {};
+  for (const [tname, t] of Object.entries(tables)) {
+    if (!t || typeof t !== "object" || Array.isArray(t)) { errs.push(`${key}: scoring table ${tname} must be an object`); continue; }
+    for (const k of Object.keys(t)) if (!TABLE_KEYS.includes(k)) errs.push(`${key}: scoring table ${tname} has unknown key ${JSON.stringify(k)}`);
+    for (const [k, allowed] of W3_MAPS) {
+      if (!(k in t)) continue;
+      const v = t[k];
+      if (!v || typeof v !== "object" || Array.isArray(v) || !Object.keys(v).every((x) => allowed.includes(x)) || !Object.values(v).every(isNum)) {
+        errs.push(`${key}: ${tname}.${k} must map ${JSON.stringify([...allowed].sort())} to numbers`);
+      }
+    }
+    if ("quick_win" in t) {
+      const q = t.quick_win;
+      if (!(q && isNum(q.seconds) && q.seconds > 0 && isNum(q.pts))) errs.push(`${key}: ${tname}.quick_win needs seconds > 0 and pts`);
+    }
+    if ("finish_points" in t) {
+      const fp = t.finish_points;
+      let ok = Array.isArray(fp) && fp.every((r) => Array.isArray(r) && r.length === 3 && r.every(isNum) && r[0] >= 1 && r[0] <= r[1]);
+      if (ok) ok = fp.every((r, i) => i === 0 || fp[i - 1][1] < r[0]);
+      if (!ok) errs.push(`${key}: ${tname}.finish_points must be ascending [lo, hi, pts] rows`);
+    }
+    if ("tie_rule" in t && !["full", "average"].includes(t.tie_rule)) errs.push(`${key}: ${tname}.tie_rule must be full or average`);
+  }
+  const cr = s.cut_rules;
+  if (cr !== undefined && cr !== null) {
+    const d = cr && cr.default;
+    if (!(d && isInt(d.top) && d.top > 0)) errs.push(`${key}: cut_rules.default.top must be a positive integer`);
+    for (const e of (cr && cr.events) || []) {
+      let good = false;
+      try { new RegExp(String(e.match || "")); good = !!e.match && isInt(e.top) && e.top > 0; } catch (x) { good = false; }
+      if (!good) errs.push(`${key}: cut_rules event ${JSON.stringify(e.match)} needs a valid regex and a positive top`);
+    }
+  }
+  return errs;
+}
+
 function switchErrors(key, s) {
   const errs = [], own = s.ownership || {}, proj = s.projection || {}, sim = s.sim || {};
   if ("showdown_split" in own && typeof own.showdown_split !== "boolean") errs.push(`${key}: ownership.showdown_split must be a bool`);
   if ("field_version" in s && s.field_version !== 1 && s.field_version !== 2) errs.push(`${key}: field_version must be 1 or 2`);
-  for (const sw of ["sigma_refit", "early_prior"]) if (sw in proj && typeof proj[sw] !== "boolean") errs.push(`${key}: projection.${sw} must be a bool`);
+  for (const k of ["cpt_temperature", "field_gumbel_t"]) if (k in own && !(isNum(own[k]) && own[k] > 0)) errs.push(`${key}: ownership.${k} must be a number > 0`);
+  if (own.cpt_cap != null && !(isNum(own.cpt_cap) && own.cpt_cap > 0 && own.cpt_cap <= 100)) errs.push(`${key}: ownership.cpt_cap must be null or in (0, 100]`);
+  for (const sw of ["sigma_refit", "early_prior", "bonus_calibration"]) if (sw in proj && typeof proj[sw] !== "boolean") errs.push(`${key}: projection.${sw} must be a bool`);
   const f = sim.fast;
   if (f !== undefined && f !== null && !(typeof f === "object" && ["lineups", "sims"].every((k) => Number.isInteger(f[k]) && f[k] > 0))) {
     errs.push(`${key}: sim.fast must be null or {lineups, sims} positive integers`);
@@ -119,6 +173,8 @@ export function specFor(reg, sport, kind) {
     enforceRules: k.enforce_rules !== false, cptMult: cpt ? cpt.mult : 1, playProb,
     corr: s.corr || null, teamSport: s.team_sport !== false, fieldVersion: s.field_version || 1,
     aliases: s.position_aliases || {},
+    maxPerGame: k.max_per_game || 0, simModel: s.sim_model || "copula",
+    fieldGumbelT: (s.ownership && s.ownership.field_gumbel_t) || 1,
   };
 }
 
@@ -183,6 +239,11 @@ export function lineupLegal(players, spec, opts = {}) {
   }
   if (salary > spec.cap) return false;
   if (!spec.enforceRules) return true;
+  if (spec.maxPerGame && opts.stack !== false) {   // W3: build preference (MMA opponents); DK's own rules (stack:false) allow pairs, like slots.lineup_legal
+    const gc = {};
+    for (const p of players) { gc[p.game] = (gc[p.game] || 0) + 1; if (gc[p.game] > spec.maxPerGame) return false; }
+  }
+  if (spec.teamSport === false) return true;
   if (new Set(players.map((p) => p.team)).size < spec.minTeams) return false;
   if (spec.slots.some((s) => s.mult)) return true;
   if (new Set(players.map((p) => p.game)).size < spec.minGames) return false;

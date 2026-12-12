@@ -33,6 +33,8 @@ class SlotSpec:
     stack_rules: dict = field(default_factory=dict, compare=False, hash=False)
     play_prob: dict = field(default_factory=dict, compare=False, hash=False)
     aliases: dict = field(default_factory=dict, compare=False, hash=False)   # e.g. NHL LW/RW -> W
+    max_per_game: int = 0          # W3: e.g. MMA 1 = no fighter with his opponent (0 = no rule)
+    team_sport: bool = True        # W3: false for MMA / GOLF (each player is his own "team")
 
     @property
     def size(self) -> int:
@@ -103,6 +105,7 @@ def _spec_cached(sport: str, kind: str, reg_id: int) -> SlotSpec:
         min_proj=float(proj.get("min_proj", 0.0)),
         stack_rules=dict(k.get("stack_rules") or {}), play_prob=dict(s.get("play_prob") or {}),
         aliases=dict(s.get("position_aliases") or {}),
+        max_per_game=int(k.get("max_per_game", 0) or 0), team_sport=s.get("team_sport", True) is not False,
     )
 
 
@@ -215,6 +218,12 @@ def lineup_legal(players: list[dict], sp: SlotSpec, stack: bool = True) -> bool:
     if salary > sp.cap:
         return False
     if not sp.enforce_rules:
+        return True
+    if sp.max_per_game and stack:       # build preference; DK's own rules (stack=False) allow pairs
+        games = [p["game"] for p in players]
+        if max(games.count(g) for g in set(games)) > sp.max_per_game:
+            return False
+    if not sp.team_sport:
         return True
     if len({p["team"] for p in players}) < sp.min_teams:
         return False
