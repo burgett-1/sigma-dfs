@@ -1,0 +1,104 @@
+{
+ "updated_at": "2026-12-12T06:33:03.681754+00:00",
+ "date": "2026-12-11",
+ "slates": [
+  {
+   "id": 158173,
+   "name": "SAS vs BOS",
+   "main": true
+  }
+ ],
+ "players": 34,
+ "frozen_players": 0,
+ "next_lock_utc": null,
+ "injury_report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_01_30AM.pdf",
+ "injury_report_fetched": "2026-12-12T06:33:03.681754+00:00",
+ "espn_injuries_fetched": "2026-12-12T06:33:03.681754+00:00",
+ "lineups_feed_ok_at": "2026-12-12T06:33:03.681754+00:00",
+ "teams_confirmed": [
+  "BOS",
+  "SAS"
+ ],
+ "referee_crews": 10,
+ "odds_games": 1,
+ "history_games": 1672,
+ "factors": {
+  "used": true,
+  "backtest": {
+   "test_games": 6047,
+   "mae_baseline": 7.73,
+   "mae_with_factors": 7.719
+  },
+  "coef": {
+   "b2b": 0.05814810632803661,
+   "rest3": -0.02853702535834028,
+   "travel": 0.006033933171409252,
+   "tz_east": -0.002940016286255139,
+   "tz_west": -0.005771747861265011,
+   "altitude": -0.028489688136803377,
+   "home": 0.00929776513960117,
+   "ref": 1.9828002644456764,
+   "opp_def": 1.549578446586144
+  },
+  "note": null
+ },
+ "correlation": {
+  "team": 0.043,
+  "opp": 0.0222,
+  "team_games": 3192
+ },
+ "calibration": {
+  "used": true,
+  "date": "2026-12-11",
+  "n": 12561,
+  "note": null
+ },
+ "rules": {
+  "min_salary": 46600,
+  "max_per_team": 4,
+  "max_per_game": 6
+ },
+ "changes_this_run": 0,
+ "lineup_events_this_run": 0,
+ "sims_this_run": [],
+ "sources": {
+  "ESPN box scores": {
+   "ok": true,
+   "detail": "1672 games stored",
+   "at": "2026-12-12T06:33:04.874535+00:00"
+  },
+  "DraftKings lobby": {
+   "ok": true,
+   "detail": "",
+   "at": "2026-12-12T06:33:05.284021+00:00"
+  },
+  "DraftKings salaries": {
+   "ok": true,
+   "detail": "34 players in group 158173",
+   "at": "2026-12-12T06:33:05.586620+00:00"
+  },
+  "NBA injury report": {
+   "ok": true,
+   "detail": "Injury-Report_2026-12-12_01_30AM.pdf",
+   "at": "2026-12-12T06:33:06.413450+00:00"
+  },
+  "ESPN injuries": {
+   "ok": true,
+   "detail": "90 listed",
+   "at": "2026-12-12T06:33:06.481926+00:00"
+  },
+  "ESPN odds": {
+   "ok": true,
+   "detail": "1 games",
+   "at": "2026-12-12T06:33:06.532804+00:00"
+  },
+  "NBA.com starting lineups": {
+   "ok": true,
+   "detail": "2 teams posted",
+   "at": "2026-12-12T06:33:06.759266+00:00"
+  }
+ },
+ "control": {
+  "auth": "hmac-v1"
+ }
+}

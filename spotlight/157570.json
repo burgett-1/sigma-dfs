@@ -1,0 +1,138 @@
+{
+ "slate_id": 157570,
+ "updated_at": "2026-12-01T13:15:54.080365+00:00",
+ "kind": "showdown",
+ "games": 1,
+ "cards": [
+  {
+   "type": "winning_profile",
+   "player": "Vladislav Goldin",
+   "team": "MIA",
+   "salary": 1000,
+   "proj": 0.1,
+   "own": 0.6,
+   "headline": "Vladislav Goldin fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 26\u201340 in projected value appeared in 15% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 15.07,
+    "own": 0.6
+   },
+   "strength": 1.808,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Dru Smith",
+   "team": "MIA",
+   "salary": 1000,
+   "proj": 0.1,
+   "own": 0.6,
+   "headline": "Dru Smith fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 26\u201340 in projected value appeared in 15% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 15.07,
+    "own": 0.6
+   },
+   "strength": 1.807,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Tre Donaldson",
+   "team": "MIA",
+   "salary": 1000,
+   "proj": 0.1,
+   "own": 0.6,
+   "headline": "Tre Donaldson fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 26\u201340 in projected value appeared in 15% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 15.07,
+    "own": 0.6
+   },
+   "strength": 1.806,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Keshad Johnson",
+   "team": "MIA",
+   "salary": 1000,
+   "proj": 0.3,
+   "own": 0.7,
+   "headline": "Keshad Johnson fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 26\u201340 in projected value appeared in 15% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 15.07,
+    "own": 0.7
+   },
+   "strength": 1.798,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Corey Kispert",
+   "team": "ATL",
+   "salary": 2200,
+   "proj": 8.3,
+   "own": 7.0,
+   "headline": "Corey Kispert fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 11\u201315 in projected value appeared in 21% of the winning lineups. His projected ownership: 7%.",
+   "evidence": {
+    "suggested_exposure": 20.97,
+    "own": 7.0
+   },
+   "strength": 1.747,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Jalen Wilson",
+   "team": "ATL",
+   "salary": 2400,
+   "proj": 0.8,
+   "own": 0.7,
+   "headline": "Jalen Wilson fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 16\u201325 in projected value appeared in 13% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 12.73,
+    "own": 0.7
+   },
+   "strength": 1.503,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Myron Gardner",
+   "team": "MIA",
+   "salary": 2000,
+   "proj": 1.4,
+   "own": 0.8,
+   "headline": "Myron Gardner fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 16\u201325 in projected value appeared in 13% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 12.73,
+    "own": 0.8
+   },
+   "strength": 1.485,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Pelle Larsson",
+   "team": "MIA",
+   "salary": 5200,
+   "proj": 21.0,
+   "own": 9.2,
+   "headline": "Pelle Larsson fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 11\u201315 in projected value appeared in 21% of the winning lineups. His projected ownership: 9%.",
+   "evidence": {
+    "suggested_exposure": 20.97,
+    "own": 9.2
+   },
+   "strength": 1.466,
+   "strong": false
+  }
+ ],
+ "size_bucket": "small",
+ "history_slates": 6
+}

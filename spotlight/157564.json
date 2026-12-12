@@ -1,0 +1,185 @@
+{
+ "slate_id": 157564,
+ "updated_at": "2026-12-01T13:15:54.080365+00:00",
+ "kind": "classic",
+ "games": 6,
+ "cards": [
+  {
+   "type": "same_situation",
+   "player": "Jordan Hawkins",
+   "team": "CHI",
+   "salary": 3800,
+   "proj": 3.5,
+   "own": 0.2,
+   "headline": "Jordan Hawkins without Norman Powell",
+   "detail": "Averaged 17.0 DK pts in 6 games without them (vs 2.4 with). Hit 6x tonight's salary (23+ pts) in 1 of 6.",
+   "evidence": {
+    "games_without": 6,
+    "avg_without": 17.0,
+    "z": 5.97,
+    "avg_with": 2.4,
+    "hits_6x": 1,
+    "last_without": "2026-11-28"
+   },
+   "strength": 5.967,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Justin Edwards",
+   "team": "PHI",
+   "salary": 3300,
+   "proj": 0.0,
+   "own": 0.2,
+   "headline": "Justin Edwards without Jaylen Brown, Dean Wade",
+   "detail": "Averaged 11.3 DK pts in 75 games without them (vs 2.2 with). Hit 6x tonight's salary (20+ pts) in 12 of 75.",
+   "evidence": {
+    "games_without": 75,
+    "avg_without": 11.3,
+    "z": 5.9,
+    "avg_with": 2.2,
+    "hits_6x": 12,
+    "last_without": "2026-11-28"
+   },
+   "strength": 5.897,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Olivier-Maxence Prosper",
+   "team": "MEM",
+   "salary": 3800,
+   "proj": 9.0,
+   "own": 0.6,
+   "headline": "Olivier-Maxence Prosper without Zach Edey",
+   "detail": "Averaged 18.7 DK pts in 52 games without them (vs 8.9 with). Hit 6x tonight's salary (23+ pts) in 20 of 52.",
+   "evidence": {
+    "games_without": 52,
+    "avg_without": 18.7,
+    "z": 5.05,
+    "avg_with": 8.9,
+    "hits_6x": 20,
+    "last_without": "2026-11-29"
+   },
+   "strength": 5.049,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Jahmai Mashack",
+   "team": "MEM",
+   "salary": 3500,
+   "proj": 3.1,
+   "own": 0.2,
+   "headline": "Jahmai Mashack without Zach Edey",
+   "detail": "Averaged 16.4 DK pts in 31 games without them (vs 4.4 with). Hit 6x tonight's salary (21+ pts) in 11 of 31.",
+   "evidence": {
+    "games_without": 31,
+    "avg_without": 16.4,
+    "z": 4.56,
+    "avg_with": 4.4,
+    "hits_6x": 11,
+    "last_without": "2026-11-29"
+   },
+   "strength": 4.565,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Taylor Hendricks",
+   "team": "MEM",
+   "salary": 4500,
+   "proj": 14.8,
+   "own": 1.1,
+   "headline": "Taylor Hendricks without Zach Edey",
+   "detail": "Averaged 22.8 DK pts in 31 games without them (vs 12.4 with). Hit 6x tonight's salary (27+ pts) in 12 of 31.",
+   "evidence": {
+    "games_without": 31,
+    "avg_without": 22.8,
+    "z": 3.5,
+    "avg_with": 12.4,
+    "hits_6x": 12,
+    "last_without": "2026-11-29"
+   },
+   "strength": 3.496,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Josh Giddey",
+   "team": "CHI",
+   "salary": 7900,
+   "proj": 42.7,
+   "own": 22.8,
+   "headline": "Josh Giddey without Norman Powell",
+   "detail": "Averaged 44.6 DK pts in 59 games without them (vs 30.8 with). Hit 6x tonight's salary (47+ pts) in 27 of 59.",
+   "evidence": {
+    "games_without": 59,
+    "avg_without": 44.6,
+    "z": 3.29,
+    "avg_with": 30.8,
+    "hits_6x": 27,
+    "last_without": "2026-11-25"
+   },
+   "strength": 3.286,
+   "strong": true
+  },
+  {
+   "type": "surprise_start",
+   "player": "Lawson Lovering",
+   "team": "MEM",
+   "salary": 3400,
+   "proj": 19.4,
+   "own": 8.0,
+   "headline": "Lawson Lovering is starting (1 starts in his last 10)",
+   "detail": "Projected 20 minutes now. Historically 6.7% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.14285714285714285
+   },
+   "strength": 1.5,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Buddy Hield",
+   "team": "CHI",
+   "salary": 5500,
+   "proj": 27.0,
+   "own": 6.6,
+   "headline": "Buddy Hield without Norman Powell",
+   "detail": "Averaged 37.8 DK pts in 4 games without them (vs 15.3 with). Hit 6x tonight's salary (33+ pts) in 2 of 4.",
+   "evidence": {
+    "games_without": 4,
+    "avg_without": 37.8,
+    "z": 2.96,
+    "avg_with": 15.3,
+    "hits_6x": 2,
+    "last_without": "2026-11-28"
+   },
+   "strength": 2.964,
+   "strong": false
+  },
+  {
+   "type": "same_situation",
+   "player": "Zach Collins",
+   "team": "CHI",
+   "salary": 4100,
+   "proj": 6.5,
+   "own": 0.3,
+   "headline": "Zach Collins without Norman Powell",
+   "detail": "Averaged 17.8 DK pts in 13 games without them (vs 9.4 with). Hit 6x tonight's salary (25+ pts) in 3 of 13.",
+   "evidence": {
+    "games_without": 13,
+    "avg_without": 17.8,
+    "z": 2.54,
+    "avg_with": 9.4,
+    "hits_6x": 3,
+    "last_without": "2026-11-25"
+   },
+   "strength": 2.543,
+   "strong": false
+  }
+ ],
+ "size_bucket": "medium",
+ "history_slates": 6
+}

@@ -1,0 +1,109 @@
+{
+ "date": "2026-12-11",
+ "updated_at": "2026-12-12T06:33:03.681754+00:00",
+ "source": "NBA.com Today's Lineups (confirmed/expected); otherwise Sigma projection",
+ "feed_ok_at": "2026-12-12T06:33:03.681754+00:00",
+ "teams": [
+  {
+   "team": "BOS",
+   "opp": "",
+   "home": false,
+   "start_utc": null,
+   "status": "confirmed",
+   "starters": [
+    {
+     "name": "Jayson Tatum",
+     "position": "SF/PF",
+     "proj": 45.7,
+     "unexpected": ""
+    },
+    {
+     "name": "Paul George",
+     "position": "SF/PF",
+     "proj": 30.6,
+     "unexpected": ""
+    },
+    {
+     "name": "Derrick White",
+     "position": "PG/SG",
+     "proj": 25.8,
+     "unexpected": ""
+    },
+    {
+     "name": "Neemias Queta",
+     "position": "C",
+     "proj": 22.0,
+     "unexpected": ""
+    },
+    {
+     "name": "Jordan Walsh",
+     "position": "SG/SF",
+     "proj": 11.0,
+     "unexpected": ""
+    }
+   ],
+   "out": [],
+   "questionable": [],
+   "referees": [
+    "Zach Zarba",
+    "Gediminas Petraitis",
+    "John Butler"
+   ]
+  },
+  {
+   "team": "SAS",
+   "opp": "",
+   "home": false,
+   "start_utc": null,
+   "status": "confirmed",
+   "starters": [
+    {
+     "name": "Victor Wembanyama",
+     "position": "C",
+     "proj": 64.3,
+     "unexpected": ""
+    },
+    {
+     "name": "Stephon Castle",
+     "position": "SG",
+     "proj": 43.5,
+     "unexpected": ""
+    },
+    {
+     "name": "Dylan Harper",
+     "position": "PG/SF",
+     "proj": 39.6,
+     "unexpected": ""
+    },
+    {
+     "name": "De'Aaron Fox",
+     "position": "PG",
+     "proj": 0.0,
+     "unexpected": ""
+    },
+    {
+     "name": "Devin Vassell",
+     "position": "PF",
+     "proj": 28.6,
+     "unexpected": ""
+    }
+   ],
+   "out": [
+    "De'Aaron Fox",
+    "Tobias Harris",
+    "Keldon Johnson",
+    "Luke Kornet",
+    "Jayden Quaintance"
+   ],
+   "questionable": [],
+   "referees": [
+    "Zach Zarba",
+    "Gediminas Petraitis",
+    "John Butler"
+   ],
+   "benched": [
+    "Julian Champagnie"
+   ]
+  }
+ ]
+}

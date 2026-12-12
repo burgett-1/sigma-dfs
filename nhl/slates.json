@@ -1,0 +1,250 @@
+[
+ {
+  "id": 158122,
+  "name": "Main",
+  "main": true,
+  "kind": "classic",
+  "contest_locked": false,
+  "start_utc": "2026-12-13T00:00:00+00:00",
+  "game_count": 9,
+  "file": "slates/158122.csv",
+  "lineups_file": null,
+  "spotlight_file": null,
+  "size_bucket": "large",
+  "lineups_phase": null,
+  "inputs": "3b58aa8af556",
+  "games": [
+   {
+    "name": "EDM @ OTT",
+    "home": "OTT",
+    "away": "EDM",
+    "start_utc": "2026-12-13T00:00:00+00:00",
+    "start_et": "Sat 7:00 PM",
+    "start_minutes": 1140,
+    "locked": false
+   },
+   {
+    "name": "ANA @ BUF",
+    "home": "BUF",
+    "away": "ANA",
+    "start_utc": "2026-12-13T00:00:00+00:00",
+    "start_et": "Sat 7:00 PM",
+    "start_minutes": 1140,
+    "locked": false
+   },
+   {
+    "name": "UTA @ CHI",
+    "home": "CHI",
+    "away": "UTA",
+    "start_utc": "2026-12-13T00:00:00+00:00",
+    "start_et": "Sat 7:00 PM",
+    "start_minutes": 1140,
+    "locked": false
+   },
+   {
+    "name": "FLA @ DET",
+    "home": "DET",
+    "away": "FLA",
+    "start_utc": "2026-12-13T00:00:00+00:00",
+    "start_et": "Sat 7:00 PM",
+    "start_minutes": 1140,
+    "locked": false
+   },
+   {
+    "name": "VGK @ TOR",
+    "home": "TOR",
+    "away": "VGK",
+    "start_utc": "2026-12-13T00:00:00+00:00",
+    "start_et": "Sat 7:00 PM",
+    "start_minutes": 1140,
+    "locked": false
+   },
+   {
+    "name": "STL @ DAL",
+    "home": "DAL",
+    "away": "STL",
+    "start_utc": "2026-12-13T01:00:00+00:00",
+    "start_et": "Sat 8:00 PM",
+    "start_minutes": 1200,
+    "locked": false
+   },
+   {
+    "name": "WSH @ COL",
+    "home": "COL",
+    "away": "WSH",
+    "start_utc": "2026-12-13T02:00:00+00:00",
+    "start_et": "Sat 9:00 PM",
+    "start_minutes": 1260,
+    "locked": false
+   },
+   {
+    "name": "VAN @ LAK",
+    "home": "LAK",
+    "away": "VAN",
+    "start_utc": "2026-12-13T03:00:00+00:00",
+    "start_et": "Sat 10:00 PM",
+    "start_minutes": 1320,
+    "locked": false
+   },
+   {
+    "name": "NSH @ SEA",
+    "home": "SEA",
+    "away": "NSH",
+    "start_utc": "2026-12-13T03:00:00+00:00",
+    "start_et": "Sat 10:00 PM",
+    "start_minutes": 1320,
+    "locked": false
+   }
+  ],
+  "locked": false,
+  "sport": "NHL"
+ },
+ {
+  "id": 158120,
+  "name": "Early",
+  "main": false,
+  "kind": "classic",
+  "contest_locked": false,
+  "start_utc": "2026-12-12T18:00:00+00:00",
+  "game_count": 4,
+  "file": "slates/158120.csv",
+  "lineups_file": null,
+  "spotlight_file": null,
+  "size_bucket": "medium",
+  "lineups_phase": null,
+  "inputs": "ab230fb6d5ae",
+  "games": [
+   {
+    "name": "NJD @ BOS",
+    "home": "BOS",
+    "away": "NJD",
+    "start_utc": "2026-12-12T18:00:00+00:00",
+    "start_et": "Sat 1:00 PM",
+    "start_minutes": 780,
+    "locked": false
+   },
+   {
+    "name": "MTL @ CBJ",
+    "home": "CBJ",
+    "away": "MTL",
+    "start_utc": "2026-12-12T18:00:00+00:00",
+    "start_et": "Sat 1:00 PM",
+    "start_minutes": 780,
+    "locked": false
+   },
+   {
+    "name": "WPG @ MIN",
+    "home": "MIN",
+    "away": "WPG",
+    "start_utc": "2026-12-12T20:30:00+00:00",
+    "start_et": "Sat 3:30 PM",
+    "start_minutes": 930,
+    "locked": false
+   },
+   {
+    "name": "PIT @ TBL",
+    "home": "TBL",
+    "away": "PIT",
+    "start_utc": "2026-12-12T20:30:00+00:00",
+    "start_et": "Sat 3:30 PM",
+    "start_minutes": 930,
+    "locked": false
+   }
+  ],
+  "locked": false,
+  "sport": "NHL"
+ },
+ {
+  "id": 158129,
+  "name": "Late",
+  "main": false,
+  "kind": "classic",
+  "contest_locked": false,
+  "start_utc": "2026-12-13T03:00:00+00:00",
+  "game_count": 2,
+  "file": "slates/158129.csv",
+  "lineups_file": null,
+  "spotlight_file": null,
+  "size_bucket": "small",
+  "lineups_phase": null,
+  "inputs": "657e82b585f5",
+  "games": [
+   {
+    "name": "VAN @ LAK",
+    "home": "LAK",
+    "away": "VAN",
+    "start_utc": "2026-12-13T03:00:00+00:00",
+    "start_et": "Sat 10:00 PM",
+    "start_minutes": 1320,
+    "locked": false
+   },
+   {
+    "name": "NSH @ SEA",
+    "home": "SEA",
+    "away": "NSH",
+    "start_utc": "2026-12-13T03:00:00+00:00",
+    "start_et": "Sat 10:00 PM",
+    "start_minutes": 1320,
+    "locked": false
+   }
+  ],
+  "locked": false,
+  "sport": "NHL"
+ },
+ {
+  "id": 158127,
+  "name": "WSH @ COL",
+  "main": false,
+  "kind": "showdown",
+  "contest_locked": false,
+  "start_utc": "2026-12-13T02:00:00+00:00",
+  "game_count": 1,
+  "file": "slates/158127.csv",
+  "lineups_file": null,
+  "spotlight_file": null,
+  "size_bucket": "small",
+  "lineups_phase": null,
+  "inputs": "ef8f9b9e559c",
+  "games": [
+   {
+    "name": "WSH @ COL",
+    "home": "COL",
+    "away": "WSH",
+    "start_utc": "2026-12-13T02:00:00+00:00",
+    "start_et": "Sat 9:00 PM",
+    "start_minutes": 1260,
+    "locked": false
+   }
+  ],
+  "locked": false,
+  "sport": "NHL"
+ },
+ {
+  "id": 158121,
+  "name": "WPG @ MIN",
+  "main": false,
+  "kind": "showdown",
+  "contest_locked": false,
+  "start_utc": "2026-12-12T20:30:00+00:00",
+  "game_count": 1,
+  "file": "slates/158121.csv",
+  "lineups_file": null,
+  "spotlight_file": null,
+  "size_bucket": "small",
+  "lineups_phase": null,
+  "inputs": "5604cf6a1646",
+  "games": [
+   {
+    "name": "WPG @ MIN",
+    "home": "MIN",
+    "away": "WPG",
+    "start_utc": "2026-12-12T20:30:00+00:00",
+    "start_et": "Sat 3:30 PM",
+    "start_minutes": 930,
+    "locked": false
+   }
+  ],
+  "locked": false,
+  "sport": "NHL"
+ }
+]

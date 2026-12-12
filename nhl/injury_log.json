@@ -1,0 +1,310 @@
+[
+ {
+  "name": "Quinton Byfield",
+  "team": "LAK",
+  "from": "",
+  "to": "OUT",
+  "at": "2026-12-12T02:59:51.863532+00:00"
+ },
+ {
+  "name": "Philipp Grubauer",
+  "team": "SEA",
+  "from": "OUT",
+  "to": "",
+  "at": "2026-12-12T02:21:21.826109+00:00"
+ },
+ {
+  "name": "Erik Gustafsson",
+  "team": "LAK",
+  "from": "OUT",
+  "to": "",
+  "at": "2026-12-12T02:21:21.826109+00:00"
+ },
+ {
+  "name": "Nikolaj Ehlers",
+  "team": "CAR",
+  "from": "QUESTIONABLE",
+  "to": "OUT",
+  "at": "2026-12-11T22:00:29.019368+00:00"
+ },
+ {
+  "name": "Gavin McKenna",
+  "team": "TOR",
+  "from": "OUT",
+  "to": "",
+  "at": "2026-12-11T21:00:25.202815+00:00"
+ },
+ {
+  "name": "Porter Martone",
+  "team": "PHI",
+  "from": "QUESTIONABLE",
+  "to": "OUT",
+  "at": "2026-12-11T20:28:53.250757+00:00"
+ },
+ {
+  "name": "Robert Thomas",
+  "team": "STL",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-11T19:40:40.528478+00:00"
+ },
+ {
+  "name": "Tomas Hertl",
+  "team": "VGK",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-11T19:40:40.528478+00:00"
+ },
+ {
+  "name": "Jake DeBrusk",
+  "team": "VAN",
+  "from": "OUT",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-11T19:40:40.528478+00:00"
+ },
+ {
+  "name": "Tyler Bertuzzi",
+  "team": "CHI",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-11T19:40:40.528478+00:00"
+ },
+ {
+  "name": "Josh Norris",
+  "team": "BUF",
+  "from": "OUT",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-11T19:40:40.528478+00:00"
+ },
+ {
+  "name": "Connor Murphy",
+  "team": "EDM",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-11T19:40:40.528478+00:00"
+ },
+ {
+  "name": "Lars Eller",
+  "team": "FLA",
+  "from": "OUT",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-11T19:40:40.528478+00:00"
+ },
+ {
+  "name": "Garnet Hathaway",
+  "team": "FLA",
+  "from": "OUT",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-11T19:40:40.528478+00:00"
+ },
+ {
+  "name": "Alec Regula",
+  "team": "EDM",
+  "from": "OUT",
+  "to": "",
+  "at": "2026-12-11T19:40:40.528478+00:00"
+ },
+ {
+  "name": "Kaiden Guhle",
+  "team": "MTL",
+  "from": "",
+  "to": "OUT",
+  "at": "2026-12-11T19:40:40.528478+00:00"
+ },
+ {
+  "name": "Danila Yurov",
+  "team": "MIN",
+  "from": "OUT",
+  "to": "",
+  "at": "2026-12-11T19:40:40.528478+00:00"
+ },
+ {
+  "name": "Alexandre Texier",
+  "team": "MTL",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-11T19:40:40.528478+00:00"
+ },
+ {
+  "name": "Mario Ferraro",
+  "team": "WPG",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-11T19:40:40.528478+00:00"
+ },
+ {
+  "name": "Trevor van Riemsdyk",
+  "team": "PIT",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-11T19:40:40.528478+00:00"
+ },
+ {
+  "name": "Nikita Zadorov",
+  "team": "BOS",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-11T19:40:40.528478+00:00"
+ },
+ {
+  "name": "Tanner Jeannot",
+  "team": "BOS",
+  "from": "OUT",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-11T19:40:40.528478+00:00"
+ },
+ {
+  "name": "Alex Iafallo",
+  "team": "WPG",
+  "from": "OUT",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-11T19:40:40.528478+00:00"
+ },
+ {
+  "name": "Nick Foligno",
+  "team": "MIN",
+  "from": "",
+  "to": "OUT",
+  "at": "2026-12-11T19:40:40.528478+00:00"
+ },
+ {
+  "name": "Will Borgen",
+  "team": "BOS",
+  "from": "OUT",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-11T19:40:40.528478+00:00"
+ },
+ {
+  "name": "David Reinbacher",
+  "team": "MTL",
+  "from": "OUT",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-11T19:40:40.528478+00:00"
+ },
+ {
+  "name": "William Carrier",
+  "team": "CAR",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-11T16:45:25.754703+00:00"
+ },
+ {
+  "name": "Jake DeBrusk",
+  "team": "VAN",
+  "from": "QUESTIONABLE",
+  "to": "OUT",
+  "at": "2026-12-11T01:47:35.978659+00:00"
+ },
+ {
+  "name": "Mavrik Bourque",
+  "team": "NSH",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-11T01:47:35.978659+00:00"
+ },
+ {
+  "name": "Kailer Yamamoto",
+  "team": "UTA",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-11T01:43:06.791712+00:00"
+ },
+ {
+  "name": "John Marino",
+  "team": "UTA",
+  "from": "OUT",
+  "to": "",
+  "at": "2026-12-11T00:27:29.040304+00:00"
+ },
+ {
+  "name": "Nick Schmaltz",
+  "team": "UTA",
+  "from": "OUT",
+  "to": "",
+  "at": "2026-12-11T00:11:47.603755+00:00"
+ },
+ {
+  "name": "Ivan Demidov",
+  "team": "MTL",
+  "from": "QUESTIONABLE",
+  "to": "OUT",
+  "at": "2026-12-10T23:53:47.133179+00:00"
+ },
+ {
+  "name": "Tyson Kozak",
+  "team": "BUF",
+  "from": "OUT",
+  "to": "",
+  "at": "2026-12-10T23:19:43.155370+00:00"
+ },
+ {
+  "name": "Nick Robertson",
+  "team": "PIT",
+  "from": "OUT",
+  "to": "",
+  "at": "2026-12-10T20:22:24.250563+00:00"
+ },
+ {
+  "name": "Troy Terry",
+  "team": "ANA",
+  "from": "",
+  "to": "OUT",
+  "at": "2026-12-10T19:37:19.615357+00:00"
+ },
+ {
+  "name": "Mika Zibanejad",
+  "team": "NYR",
+  "from": "OUT",
+  "to": "",
+  "at": "2026-12-10T17:37:03.904334+00:00"
+ },
+ {
+  "name": "Will Borgen",
+  "team": "BOS",
+  "from": "",
+  "to": "OUT",
+  "at": "2026-12-10T17:20:27.439889+00:00"
+ },
+ {
+  "name": "Tanner Jeannot",
+  "team": "BOS",
+  "from": "",
+  "to": "OUT",
+  "at": "2026-12-10T17:20:27.439889+00:00"
+ },
+ {
+  "name": "Mackie Samoskevich",
+  "team": "SEA",
+  "from": "QUESTIONABLE",
+  "to": "OUT",
+  "at": "2026-12-10T17:04:33.493537+00:00"
+ },
+ {
+  "name": "Josh Norris",
+  "team": "BUF",
+  "from": "QUESTIONABLE",
+  "to": "OUT",
+  "at": "2026-12-10T17:04:33.493537+00:00"
+ },
+ {
+  "name": "Jonas Brodin",
+  "team": "MIN",
+  "from": "",
+  "to": "OUT",
+  "at": "2026-12-10T17:04:33.493537+00:00"
+ },
+ {
+  "name": "Mike Matheson",
+  "team": "MTL",
+  "from": "OUT",
+  "to": "",
+  "at": "2026-12-10T16:54:08.875561+00:00"
+ },
+ {
+  "name": "Alex Iafallo",
+  "team": "WPG",
+  "from": "QUESTIONABLE",
+  "to": "OUT",
+  "at": "2026-12-10T16:48:25.956367+00:00"
+ }
+]

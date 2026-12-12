@@ -1,0 +1,42 @@
+{
+ "version": 1,
+ "updated_at": "2026-12-12T05:05:41.365648+00:00",
+ "sports": [
+  {
+   "code": "NBA",
+   "label": "NBA",
+   "base": "",
+   "enabled": true,
+   "in_season": true,
+   "status": "live",
+   "slates": 1,
+   "next_lock_utc": null,
+   "season_note": "",
+   "scoring_verified": true
+  },
+  {
+   "code": "NFL",
+   "label": "NFL",
+   "base": "nfl/",
+   "enabled": true,
+   "in_season": true,
+   "status": "live",
+   "slates": 22,
+   "next_lock_utc": "2026-12-13T18:00:00+00:00",
+   "season_note": "",
+   "scoring_verified": false
+  },
+  {
+   "code": "NHL",
+   "label": "NHL",
+   "base": "nhl/",
+   "enabled": true,
+   "in_season": true,
+   "status": "live",
+   "slates": 10,
+   "next_lock_utc": "2026-12-12T18:00:00+00:00",
+   "season_note": "",
+   "scoring_verified": false
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "updated_at": "2026-12-12T05:05:41.365648+00:00",
+ "date": "2026-12-12",
+ "sport": "NHL",
+ "slates": [
+  {
+   "id": 158122,
+   "name": "Main",
+   "main": true
+  },
+  {
+   "id": 158120,
+   "name": "Early",
+   "main": false
+  },
+  {
+   "id": 158129,
+   "name": "Late",
+   "main": false
+  },
+  {
+   "id": 158127,
+   "name": "WSH @ COL",
+   "main": false
+  },
+  {
+   "id": 158121,
+   "name": "WPG @ MIN",
+   "main": false
+  }
+ ],
+ "players": 754,
+ "next_lock_utc": "2026-12-12T18:00:00+00:00",
+ "scoring": {
+  "id": "nhl-v1",
+  "verified": false,
+  "source": "DK Network NHL 101 (2025-09-30)",
+  "as_of": "2026-11-27"
+ },
+ "excluded_players": {
+  "game_info": 179
+ },
+ "rules": {
+  "max_per_team": 8,
+  "max_per_game": 9,
+  "min_salary": 48000,
+  "min_salary_showdown": 44000,
+  "stack_rules": {
+   "no_goalie_vs_skaters": true,
+   "team_stack_min": 3,
+   "line_stack_min": 0,
+   "secondary_stack_min": 0
+  },
+  "field_min_salary": 48500
+ },
+ "changes_this_run": 0,
+ "attribution": "NHL web API (api-web.nhle.com), ESPN",
+ "join_rate": 0.448,
+ "history_rows": 600,
+ "lines": {
+  "source": [
+   "toi_rank"
+  ],
+  "teams": 32
+ },
+ "correlation": {
+  "model": "factor",
+  "loadings": {
+   "C": {
+    "game": 0.15,
+    "team": 0.25,
+    "line": 0.45,
+    "pp": 0.25
+   },
+   "W": {
+    "game": 0.15,
+    "team": 0.25,
+    "line": 0.45,
+    "pp": 0.25
+   },
+   "D": {
+    "game": 0.12,
+    "team": 0.2,
+    "line": 0.25,
+    "pp": 0.3
+   },
+   "G": {
+    "game": -0.15,
+    "team": 0.25,
+    "opp:team": -0.45
+   }
+  }
+ },
+ "scoring_gaps": [],
+ "sources": {
+  "DraftKings lobby": {
+   "ok": true,
+   "detail": "",
+   "at": "2026-12-12T05:05:41.870453+00:00"
+  },
+  "DraftKings player eligibility": {
+   "ok": false,
+   "detail": "group 158118: excluded 118 (game_info)",
+   "at": "2026-12-12T05:05:44.233802+00:00"
+  },
+  "DraftKings salaries": {
+   "ok": false,
+   "detail": "group 158135 has no players yet (106 bytes)",
+   "at": "2026-12-12T05:05:44.639447+00:00"
+  },
+  "ESPN NHL scoreboard": {
+   "ok": true,
+   "detail": "13 games, 13 with totals",
+   "at": "2026-12-12T05:05:44.044117+00:00"
+  },
+  "ESPN NHL injuries": {
+   "ok": true,
+   "detail": "121 players listed",
+   "at": "2026-12-12T05:05:44.171730+00:00"
+  }
+ },
+ "control": {
+  "auth": "hmac-v1"
+ }
+}

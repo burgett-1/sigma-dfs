@@ -1,0 +1,43 @@
+{
+ "date": "2026-12-11",
+ "teams": {
+  "BOS": {
+   "status": "confirmed",
+   "starters": [
+    "Jordan Walsh",
+    "Jayson Tatum",
+    "Derrick White",
+    "Paul George",
+    "Neemias Queta"
+   ],
+   "positions": [
+    "SG",
+    "SF",
+    "PG",
+    "PF",
+    "C"
+   ],
+   "game_id": "0062600001",
+   "source": "NBA.com"
+  },
+  "SAS": {
+   "status": "confirmed",
+   "starters": [
+    "Dylan Harper",
+    "Stephon Castle",
+    "De'Aaron Fox",
+    "Devin Vassell",
+    "Victor Wembanyama"
+   ],
+   "positions": [
+    "SG",
+    "SF",
+    "PG",
+    "PF",
+    "C"
+   ],
+   "game_id": "0062600001",
+   "source": "NBA.com"
+  }
+ }
+}

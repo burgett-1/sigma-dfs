@@ -1,0 +1,19 @@
+[
+ {
+  "id": 158173,
+  "name": "SAS vs BOS",
+  "main": true,
+  "kind": "showdown",
+  "contest_locked": false,
+  "start_utc": "2026-12-12T01:00:00+00:00",
+  "game_count": 0,
+  "file": "slates/158173.csv",
+  "lineups_file": null,
+  "spotlight_file": "spotlight/158173.json",
+  "size_bucket": "small",
+  "lineups_phase": null,
+  "inputs": "8889c69168e16b1e",
+  "games": [],
+  "locked": false
+ }
+]

@@ -1,0 +1,2553 @@
+{
+ "players": {
+  "8476880": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8481656": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8471214": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8478440": {
+   "line": "F2",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8479400": {
+   "line": "F2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8481580": {
+   "line": "F2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8478463": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8484186": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8475343": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8482088": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8482148": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8479520": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8474590": {
+   "line": "D1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8479345": {
+   "line": "D1",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8480796": {
+   "line": "D2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8478911": {
+   "line": "D2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8480873": {
+   "line": "D3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8477845": {
+   "line": "D3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8476887": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8475158": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8476539": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8474564": {
+   "line": "F2",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8478047": {
+   "line": "F2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8482062": {
+   "line": "F2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8475287": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8482768": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8477446": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8485405": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8483465": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8479370": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8476869": {
+   "line": "D1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8474600": {
+   "line": "D1",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8480246": {
+   "line": "D2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8482482": {
+   "line": "D2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8482111": {
+   "line": "D3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8481056": {
+   "line": "D3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8479343": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8483431": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8482699": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8477951": {
+   "line": "F2",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8482175": {
+   "line": "F2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8480855": {
+   "line": "F2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8478831": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8478474": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8479977": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8479293": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8475461": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8479410": {
+   "line": "D1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8480434": {
+   "line": "D1",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8477220": {
+   "line": "D2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8478507": {
+   "line": "D2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8474013": {
+   "line": "D3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8484386": {
+   "line": "D3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8480459": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8482077": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8480023": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8479385": {
+   "line": "F2",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8475170": {
+   "line": "F2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8477402": {
+   "line": "F2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8483516": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8482089": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8477573": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8478472": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8480281": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8475760": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8475753": {
+   "line": "D1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8475764": {
+   "line": "D1",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8481598": {
+   "line": "D2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8476892": {
+   "line": "D2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8481006": {
+   "line": "D3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8482733": {
+   "line": "D3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8476460": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8478398": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8480014": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8473604": {
+   "line": "F2",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8480113": {
+   "line": "F2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8476480": {
+   "line": "F2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8475799": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8474679": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8482787": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8480289": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8476871": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8481043": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8477504": {
+   "line": "D1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8480145": {
+   "line": "D1",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8476331": {
+   "line": "D2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8477938": {
+   "line": "D2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8474568": {
+   "line": "D3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8479378": {
+   "line": "D3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8484144": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8483493": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8481624": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8476882": {
+   "line": "F2",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8477479": {
+   "line": "F2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8477987": {
+   "line": "F2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8477444": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8473422": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8482703": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8477450": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8483450": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8478043": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8483506": {
+   "line": "D1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8482176": {
+   "line": "D1",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8481568": {
+   "line": "D2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8476473": {
+   "line": "D2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8482807": {
+   "line": "D3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8484783": {
+   "line": "D3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8480893": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8476432": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8477497": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8475745": {
+   "line": "F2",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8484166": {
+   "line": "F2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8481716": {
+   "line": "F2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8482660": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8479671": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8482705": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8480806": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8477425": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8479944": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8478460": {
+   "line": "D1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8478500": {
+   "line": "D1",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8476923": {
+   "line": "D2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8475790": {
+   "line": "D2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8479371": {
+   "line": "D3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8483485": {
+   "line": "D3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8477451": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8478493": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8478508": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8481557": {
+   "line": "F2",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8482079": {
+   "line": "F2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8478864": {
+   "line": "F2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8475149": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8475765": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8475220": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8483499": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8483452": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8476994": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8482122": {
+   "line": "D1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8478136": {
+   "line": "D1",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8474716": {
+   "line": "D2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8484798": {
+   "line": "D2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8474567": {
+   "line": "D3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8483460": {
+   "line": "D3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8477500": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8478445": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8475151": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8477494": {
+   "line": "F2",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8475314": {
+   "line": "F2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8476419": {
+   "line": "F2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8482476": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8475231": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8481601": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8477407": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8484958": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8485702": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8477950": {
+   "line": "D1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8481014": {
+   "line": "D1",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8476917": {
+   "line": "D2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8477506": {
+   "line": "D2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8485366": {
+   "line": "D3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8476429": {
+   "line": "D3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8475172": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8480797": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8474150": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8482679": {
+   "line": "F2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8476399": {
+   "line": "F2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8480028": {
+   "line": "F2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8484860": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8482074": {
+   "line": "F3",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8481068": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8483609": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8479066": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8477993": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8478397": {
+   "line": "D1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8477346": {
+   "line": "D1",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8480860": {
+   "line": "D2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8477810": {
+   "line": "D2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8479402": {
+   "line": "D3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8481167": {
+   "line": "D3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8477933": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8473419": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8477935": {
+   "line": "F1",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8482113": {
+   "line": "F2",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8480185": {
+   "line": "F2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8477409": {
+   "line": "F2",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8478542": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8482713": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8480003": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8479316": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8479981": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8478421": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8477932": {
+   "line": "D1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8478055": {
+   "line": "D1",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8478859": {
+   "line": "D2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8477495": {
+   "line": "D2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8473507": {
+   "line": "D3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8475179": {
+   "line": "D3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8471675": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8476483": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8471215": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8481481": {
+   "line": "F2",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8477511": {
+   "line": "F2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8485414": {
+   "line": "F2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8480980": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8481577": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8482758": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8478569": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8480842": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8479638": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8471724": {
+   "line": "D1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8478854": {
+   "line": "D1",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8478450": {
+   "line": "D2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8474578": {
+   "line": "D2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8478452": {
+   "line": "D3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8484839": {
+   "line": "D3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8477404": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8476453": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8478010": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8476826": {
+   "line": "F2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8479542": {
+   "line": "F2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8478519": {
+   "line": "F2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8477416": {
+   "line": "F3",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8482070": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8482201": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8480995": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8483447": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8480876": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8475167": {
+   "line": "D1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8482929": {
+   "line": "D1",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8474151": {
+   "line": "D2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8478416": {
+   "line": "D2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8481719": {
+   "line": "D3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8478178": {
+   "line": "D3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8477956": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8478401": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8479987": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8477496": {
+   "line": "F2",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8483489": {
+   "line": "F2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8479999": {
+   "line": "F2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8479661": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8476374": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8478042": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8479591": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8482177": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8480355": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8479325": {
+   "line": "D1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8477507": {
+   "line": "D1",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8479369": {
+   "line": "D2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8480035": {
+   "line": "D2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8482511": {
+   "line": "D3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8476854": {
+   "line": "D3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8480801": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8481596": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8482116": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8478020": {
+   "line": "F2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8482092": {
+   "line": "F2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8480188": {
+   "line": "F2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8481528": {
+   "line": "F3",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8473512": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8474189": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8474102": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8476393": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8477073": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8482105": {
+   "line": "D1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8478469": {
+   "line": "D1",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8482245": {
+   "line": "D2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8475324": {
+   "line": "D2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8482131": {
+   "line": "D3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8484321": {
+   "line": "D3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8478483": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8478403": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8481604": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8476881": {
+   "line": "F2",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8475913": {
+   "line": "F2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8476448": {
+   "line": "F2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8477964": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8479353": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8475191": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8476438": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8476925": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8478434": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8477447": {
+   "line": "D1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8478396": {
+   "line": "D1",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8480727": {
+   "line": "D2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8475188": {
+   "line": "D2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8478468": {
+   "line": "D3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8481527": {
+   "line": "D3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8480018": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8483515": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8481540": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8481618": {
+   "line": "F2",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8478133": {
+   "line": "F2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8476981": {
+   "line": "F2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8482737": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8482775": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8475848": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8479339": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8481523": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8484984": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8483457": {
+   "line": "D1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8476875": {
+   "line": "D1",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8480865": {
+   "line": "D2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8482087": {
+   "line": "D2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8478851": {
+   "line": "D3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8482964": {
+   "line": "D3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8477949": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8479420": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8475722": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8480064": {
+   "line": "F2",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8480802": {
+   "line": "F2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8482097": {
+   "line": "F2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8483468": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8482659": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8481522": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8479941": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8479359": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8477419": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8480839": {
+   "line": "D1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8481524": {
+   "line": "D1",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8479982": {
+   "line": "D2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8480807": {
+   "line": "D2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8480196": {
+   "line": "D3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8481564": {
+   "line": "D3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8478402": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8477934": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8476454": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8479365": {
+   "line": "F2",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8478233": {
+   "line": "F2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8477953": {
+   "line": "F2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8485493": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8474641": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8483512": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8481617": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8481491": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8483455": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8480803": {
+   "line": "D1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8475218": {
+   "line": "D1",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8476967": {
+   "line": "D2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8477498": {
+   "line": "D2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8480834": {
+   "line": "D3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8480831": {
+   "line": "D3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8476479": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8482124": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8477960": {
+   "line": "F1",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8477942": {
+   "line": "F2",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8471685": {
+   "line": "F2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8482155": {
+   "line": "F2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8479675": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8483808": {
+   "line": "F3",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8477998": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8476469": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8481532": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8482408": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8474563": {
+   "line": "D1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8479998": {
+   "line": "D1",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8475208": {
+   "line": "D2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8476879": {
+   "line": "D2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8482730": {
+   "line": "D3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8476441": {
+   "line": "D3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8482740": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8478449": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8478420": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8480027": {
+   "line": "F2",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8475794": {
+   "line": "F2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8475168": {
+   "line": "F2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8479351": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8476889": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8476278": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8482145": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8484829": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8479414": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8480036": {
+   "line": "D1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8476902": {
+   "line": "D1",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8481581": {
+   "line": "D2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8480878": {
+   "line": "D2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8483425": {
+   "line": "D3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8480950": {
+   "line": "D3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8479318": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8482720": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8477939": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8475166": {
+   "line": "F2",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8482259": {
+   "line": "F2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8481711": {
+   "line": "F2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8478462": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8477503": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8478057": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8478904": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8475714": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8481582": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8476931": {
+   "line": "D1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8475690": {
+   "line": "D1",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8476853": {
+   "line": "D2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8478443": {
+   "line": "D2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8481122": {
+   "line": "D3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8475171": {
+   "line": "D3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8481559": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8478414": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8480002": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8479407": {
+   "line": "F2",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8482110": {
+   "line": "F2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8477015": {
+   "line": "F2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8476292": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8481032": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8479996": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8476822": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8481721": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8474149": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8477488": {
+   "line": "D1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8482684": {
+   "line": "D1",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8476462": {
+   "line": "D2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8478399": {
+   "line": "D2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8483495": {
+   "line": "D3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8475455": {
+   "line": "D3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8479337": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8474141": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8477946": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8482078": {
+   "line": "F2",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8477429": {
+   "line": "F2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8477456": {
+   "line": "F2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8483464": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8484794": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8478891": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8484471": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8479992": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8481725": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8482762": {
+   "line": "D1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8481542": {
+   "line": "D1",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8484223": {
+   "line": "D2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8475279": {
+   "line": "D2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8481607": {
+   "line": "D3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8474612": {
+   "line": "D3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8476461": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8482159": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8480220": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8478439": {
+   "line": "F2",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8477989": {
+   "line": "F2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8481553": {
+   "line": "F2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8481533": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8484387": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8480015": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8477903": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8479022": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8475235": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8477948": {
+   "line": "D1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8482142": {
+   "line": "D1",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8476372": {
+   "line": "D2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8480874": {
+   "line": "D2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8481178": {
+   "line": "D3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8478454": {
+   "line": "D3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8477476": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8480039": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8475754": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8477492": {
+   "line": "F2",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8477501": {
+   "line": "F2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8480835": {
+   "line": "F2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8476455": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8478109": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8480448": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8481641": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8479525": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8484149": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8480069": {
+   "line": "D1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8478038": {
+   "line": "D1",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8470613": {
+   "line": "D2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8479398": {
+   "line": "D2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8476312": {
+   "line": "D3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8484258": {
+   "line": "D3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8478427": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8482093": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8477940": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8480830": {
+   "line": "F2",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8482809": {
+   "line": "F2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8482702": {
+   "line": "F2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8473533": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8476921": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8475791": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8477478": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8480762": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8480829": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8480336": {
+   "line": "D1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8476958": {
+   "line": "D1",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8476906": {
+   "line": "D2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8478970": {
+   "line": "D2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8480817": {
+   "line": "D3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8482100": {
+   "line": "D3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8478550": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8476459": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8476468": {
+   "line": "F1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8482157": {
+   "line": "F2",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8482109": {
+   "line": "F2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8476389": {
+   "line": "F2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8477839": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8479390": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8483690": {
+   "line": "F3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8475842": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8482460": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8481726": {
+   "line": "F4",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8479323": {
+   "line": "D1",
+   "pp_unit": "1",
+   "confidence": 0.0
+  },
+  "8478882": {
+   "line": "D1",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8477369": {
+   "line": "D2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8482073": {
+   "line": "D2",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8478840": {
+   "line": "D3",
+   "pp_unit": "",
+   "confidence": 0.0
+  },
+  "8480001": {
+   "line": "D3",
+   "pp_unit": "",
+   "confidence": 0.0
+  }
+ },
+ "source": {
+  "SEA": "toi_rank",
+  "WSH": "toi_rank",
+  "VAN": "toi_rank",
+  "NSH": "toi_rank",
+  "UTA": "toi_rank",
+  "STL": "toi_rank",
+  "WPG": "toi_rank",
+  "CHI": "toi_rank",
+  "CBJ": "toi_rank",
+  "MIN": "toi_rank",
+  "NYI": "toi_rank",
+  "CGY": "toi_rank",
+  "FLA": "toi_rank",
+  "PIT": "toi_rank",
+  "TBL": "toi_rank",
+  "BOS": "toi_rank",
+  "OTT": "toi_rank",
+  "VGK": "toi_rank",
+  "MTL": "toi_rank",
+  "ANA": "toi_rank",
+  "BUF": "toi_rank",
+  "EDM": "toi_rank",
+  "LAK": "toi_rank",
+  "SJS": "toi_rank",
+  "DAL": "toi_rank",
+  "TOR": "toi_rank",
+  "NJD": "toi_rank",
+  "DET": "toi_rank",
+  "PHI": "toi_rank",
+  "COL": "toi_rank",
+  "CAR": "toi_rank",
+  "NYR": "toi_rank"
+ }
+}

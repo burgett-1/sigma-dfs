@@ -1,0 +1,231 @@
+{
+ "updated_at": "2026-12-12T05:05:41.365648+00:00",
+ "date": "2026-12-12",
+ "sport": "NFL",
+ "week": "2026 W14",
+ "slates": [
+  {
+   "id": 157848,
+   "name": "Main",
+   "main": true
+  },
+  {
+   "id": 157851,
+   "name": "Afternoon Only",
+   "main": false
+  },
+  {
+   "id": 157847,
+   "name": "Thu-Mon",
+   "main": false
+  },
+  {
+   "id": 157850,
+   "name": "Sun-Mon",
+   "main": false
+  },
+  {
+   "id": 157849,
+   "name": "Early Only",
+   "main": false
+  },
+  {
+   "id": 157852,
+   "name": "Afternoon Turbo",
+   "main": false
+  },
+  {
+   "id": 157853,
+   "name": "Primetime",
+   "main": false
+  },
+  {
+   "id": 157863,
+   "name": "KC @ CIN",
+   "main": false
+  },
+  {
+   "id": 157866,
+   "name": "LAR @ SF",
+   "main": false
+  },
+  {
+   "id": 157867,
+   "name": "BUF @ GB",
+   "main": false
+  },
+  {
+   "id": 157868,
+   "name": "PIT @ JAX",
+   "main": false
+  },
+  {
+   "id": 157855,
+   "name": "DEN @ NYJ",
+   "main": false
+  },
+  {
+   "id": 157856,
+   "name": "NO @ CAR",
+   "main": false
+  },
+  {
+   "id": 157857,
+   "name": "CHI @ MIA",
+   "main": false
+  },
+  {
+   "id": 157858,
+   "name": "IND @ PHI",
+   "main": false
+  },
+  {
+   "id": 157859,
+   "name": "HOU @ WAS",
+   "main": false
+  },
+  {
+   "id": 157860,
+   "name": "TEN @ DET",
+   "main": false
+  },
+  {
+   "id": 157861,
+   "name": "ATL @ CLE",
+   "main": false
+  },
+  {
+   "id": 157862,
+   "name": "TB @ BAL",
+   "main": false
+  },
+  {
+   "id": 157864,
+   "name": "LAC @ LV",
+   "main": false
+  },
+  {
+   "id": 157865,
+   "name": "NYG @ SEA",
+   "main": false
+  }
+ ],
+ "players": 767,
+ "next_lock_utc": "2026-12-13T18:00:00+00:00",
+ "scoring": {
+  "id": "nfl-v2",
+  "verified": false,
+  "source": "RotoWire DFS 101 (2023-03); DK Network bonuses (2020-06-27)",
+  "as_of": "2026-11-26"
+ },
+ "correlation": {
+  "model": "factor",
+  "loadings": {
+   "DST": {
+    "team": 0.11770341210253057,
+    "rush": 0.23540682420506115,
+    "opp:team": -0.4708136484101223,
+    "opp:pass": -0.2942585302563264
+   },
+   "K": {
+    "game": 0.15,
+    "team": 0.35
+   },
+   "QB": {
+    "game": 0.34203147552803437,
+    "team": 0.22802098368535628,
+    "pass": 0.6270577051347298
+   },
+   "RB": {
+    "game": 0.08837593440544396,
+    "team": 0.1227443533408944,
+    "rush": 0.19639096534543105,
+    "pass": 0.04909774133635776
+   },
+   "TE": {
+    "game": 0.1807759613260491,
+    "team": 0.12325633726776074,
+    "pass": 0.3122493877449939
+   },
+   "WR": {
+    "game": 0.2268731613153119,
+    "team": 0.13612389678918713,
+    "pass": 0.40837169036756144
+   }
+  },
+  "implied": {
+   "QB-own WR": 0.3647,
+   "QB-own TE": 0.2857,
+   "QB-own RB": 0.089,
+   "QB-opp WR": 0.0776,
+   "DST-opp QB": -0.2919,
+   "DST-own RB": 0.0607,
+   "different games": 0.0
+  },
+  "fit": {
+   "used": true,
+   "n": 868,
+   "reason": "fit accepted"
+  }
+ },
+ "ownership_cal": {
+  "used": true,
+  "contests": 4,
+  "tau": {
+   "QB": 1.325,
+   "RB": 1.1,
+   "WR": 1.35,
+   "TE": 1.2,
+   "DST": 1.7
+  }
+ },
+ "excluded_players": {
+  "game_info": 53
+ },
+ "join_rate": 0.846,
+ "history_rows": 20082,
+ "rules": {
+  "max_per_team": 8,
+  "max_per_game": 9,
+  "min_salary": 48000,
+  "min_salary_showdown": 44000,
+  "stack_rules": {
+   "qb_stack_min": 1,
+   "no_dst_vs_qb": true,
+   "bring_back_min": 0
+  },
+  "field_min_salary": 48500
+ },
+ "changes_this_run": 0,
+ "attribution": "nflverse (CC-BY 4.0), ESPN",
+ "sources": {
+  "DraftKings lobby": {
+   "ok": true,
+   "detail": "",
+   "at": "2026-12-12T05:06:37.133492+00:00"
+  },
+  "DraftKings salaries": {
+   "ok": false,
+   "detail": "group 157884 has no players yet (97 bytes)",
+   "at": "2026-12-12T05:06:42.503568+00:00"
+  },
+  "DraftKings player eligibility": {
+   "ok": false,
+   "detail": "group 157847: excluded 53 (game_info)",
+   "at": "2026-12-12T05:06:42.349973+00:00"
+  },
+  "ESPN NFL scoreboard": {
+   "ok": true,
+   "detail": "14 games, 14 with lines",
+   "at": "2026-12-12T05:06:41.937912+00:00"
+  },
+  "ESPN NFL injuries": {
+   "ok": true,
+   "detail": "188 players listed",
+   "at": "2026-12-12T05:06:42.274962+00:00"
+  }
+ },
+ "control": {
+  "auth": "hmac-v1"
+ }
+}

@@ -1,0 +1,263 @@
+{
+ "slate_id": 157453,
+ "updated_at": "2026-12-01T07:11:12.371193+00:00",
+ "kind": "showdown",
+ "games": 1,
+ "cards": [
+  {
+   "type": "same_situation",
+   "player": "Daniss Jenkins",
+   "team": "DET",
+   "salary": 8000,
+   "proj": 32.2,
+   "own": 24.4,
+   "headline": "Daniss Jenkins without Cade Cunningham",
+   "detail": "Averaged 34.6 DK pts in 22 games without them (vs 17.3 with). Hit 6x tonight's salary (48+ pts) in 2 of 22.",
+   "evidence": {
+    "games_without": 22,
+    "avg_without": 34.6,
+    "z": 7.56,
+    "avg_with": 17.3,
+    "hits_6x": 2,
+    "last_without": "2026-11-29"
+   },
+   "strength": 7.561,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Paul Reed",
+   "team": "DET",
+   "salary": 6800,
+   "proj": 25.9,
+   "own": 10.7,
+   "headline": "Paul Reed without Cade Cunningham",
+   "detail": "Averaged 27.5 DK pts in 20 games without them (vs 17.9 with). Hit 6x tonight's salary (41+ pts) in 2 of 20.",
+   "evidence": {
+    "games_without": 20,
+    "avg_without": 27.5,
+    "z": 3.18,
+    "avg_with": 17.9,
+    "hits_6x": 2,
+    "last_without": "2026-11-29"
+   },
+   "strength": 3.175,
+   "strong": true
+  },
+  {
+   "type": "surprise_start",
+   "player": "Ryan Nembhard",
+   "team": "DEN",
+   "salary": 2400,
+   "proj": 20.2,
+   "own": 66.9,
+   "headline": "Ryan Nembhard is starting (0 starts in his last 10)",
+   "detail": "Projected 22 minutes now. Historically 6.7% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.0
+   },
+   "strength": 1.5,
+   "strong": true
+  },
+  {
+   "type": "surprise_start",
+   "player": "Julian Strawther",
+   "team": "DEN",
+   "salary": 1600,
+   "proj": 16.4,
+   "own": 80.0,
+   "headline": "Julian Strawther is starting (0 starts in his last 10)",
+   "detail": "Projected 20 minutes now. Historically 6.7% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.0
+   },
+   "strength": 1.5,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Trevon Brazile",
+   "team": "DEN",
+   "salary": 1000,
+   "proj": 16.3,
+   "own": 80.0,
+   "headline": "Trevon Brazile without Spencer Jones",
+   "detail": "Averaged 19.5 DK pts in 7 games without them (vs 9.1 with). Hit 6x tonight's salary (6+ pts) in 7 of 7.",
+   "evidence": {
+    "games_without": 7,
+    "avg_without": 19.5,
+    "z": 2.99,
+    "avg_with": 9.1,
+    "hits_6x": 7,
+    "last_without": "2026-11-04"
+   },
+   "strength": 2.989,
+   "strong": false
+  },
+  {
+   "type": "same_situation",
+   "player": "Javonte Green",
+   "team": "DET",
+   "salary": 5400,
+   "proj": 11.9,
+   "own": 4.4,
+   "headline": "Javonte Green without Cade Cunningham",
+   "detail": "Averaged 20.0 DK pts in 22 games without them (vs 12.9 with). Hit 6x tonight's salary (32+ pts) in 4 of 22.",
+   "evidence": {
+    "games_without": 22,
+    "avg_without": 20.0,
+    "z": 2.81,
+    "avg_with": 12.9,
+    "hits_6x": 4,
+    "last_without": "2026-11-29"
+   },
+   "strength": 2.806,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Bryce Hopkins",
+   "team": "DEN",
+   "salary": 1000,
+   "proj": 0.1,
+   "own": 1.3,
+   "headline": "Bryce Hopkins fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 18.69,
+    "own": 1.3
+   },
+   "strength": 2.175,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Isaac Jones",
+   "team": "DET",
+   "salary": 1000,
+   "proj": 0.0,
+   "own": 1.3,
+   "headline": "Isaac Jones fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 18.69,
+    "own": 1.3
+   },
+   "strength": 2.174,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "DaRon Holmes II",
+   "team": "DEN",
+   "salary": 1000,
+   "proj": 0.1,
+   "own": 1.3,
+   "headline": "DaRon Holmes II fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 18.69,
+    "own": 1.3
+   },
+   "strength": 2.173,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Cam Whitmore",
+   "team": "DEN",
+   "salary": 1000,
+   "proj": 1.8,
+   "own": 2.3,
+   "headline": "Cam Whitmore fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 2%.",
+   "evidence": {
+    "suggested_exposure": 18.69,
+    "own": 2.3
+   },
+   "strength": 2.05,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Kevin Huerter",
+   "team": "DET",
+   "salary": 6600,
+   "proj": 15.4,
+   "own": 3.6,
+   "headline": "Kevin Huerter fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 4%.",
+   "evidence": {
+    "suggested_exposure": 18.69,
+    "own": 3.6
+   },
+   "strength": 1.887,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Christian Braun",
+   "team": "DEN",
+   "salary": 7000,
+   "proj": 18.6,
+   "own": 4.7,
+   "headline": "Christian Braun fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 5%.",
+   "evidence": {
+    "suggested_exposure": 18.69,
+    "own": 4.7
+   },
+   "strength": 1.751,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Aaron Gordon",
+   "team": "DEN",
+   "salary": 6400,
+   "proj": 17.9,
+   "own": 4.7,
+   "headline": "Aaron Gordon fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 5%.",
+   "evidence": {
+    "suggested_exposure": 18.69,
+    "own": 4.7
+   },
+   "strength": 1.743,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "DeMar DeRozan",
+   "team": "DEN",
+   "salary": 4800,
+   "proj": 15.5,
+   "own": 4.9,
+   "headline": "DeMar DeRozan fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 5%.",
+   "evidence": {
+    "suggested_exposure": 18.69,
+    "own": 4.9
+   },
+   "strength": 1.725,
+   "strong": false
+  },
+  {
+   "type": "surprise_start",
+   "player": "Isaiah Joe",
+   "team": "DET",
+   "salary": 6200,
+   "proj": 26.7,
+   "own": 20.8,
+   "headline": "Isaiah Joe is starting (1 starts in his last 10)",
+   "detail": "Projected 26 minutes now. Historically 6.7% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.1111111111111111
+   },
+   "strength": 1.5,
+   "strong": false
+  }
+ ],
+ "size_bucket": "small",
+ "history_slates": 6
+}
