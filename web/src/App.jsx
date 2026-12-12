@@ -990,7 +990,10 @@ export default function App(){
   SPORT.code=spCode;SPORT.base=spCode==="NBA"?"":sportBase(REGISTRY,spCode);
   var isNBA=spCode==="NBA";
   var sportCfg=REGISTRY.sports[spCode]||REGISTRY.sports.NBA;
-  var specs=useMemo(function(){return spCode==="NBA"?null:{classic:specFor(REGISTRY,spCode,"classic"),showdown:specFor(REGISTRY,spCode,"showdown")};},[spCode]);
+  // one spec per contest kind the registry lists (classic/showdown for team sports;
+  // MMA has only classic, golf has classic + single_round). Missing kinds stay null.
+  var specs=useMemo(function(){if(spCode==="NBA")return null;var o={classic:specFor(REGISTRY,spCode,"classic"),showdown:specFor(REGISTRY,spCode,"showdown")};var ks=(REGISTRY.sports[spCode]&&REGISTRY.sports[spCode].kinds)||{};Object.keys(ks).forEach(function(k){if(!o[k])o[k]=specFor(REGISTRY,spCode,k);});return o;},[spCode]);
+  var specList=specs?Object.keys(specs).map(function(k){return specs[k];}).filter(Boolean):undefined;
   var ps=useState([]);var players=ps[0];var setPlayers=ps[1];
   var ls=useState([]);var lineups=ls[0];var setLineups=ls[1];
   var lids=useState(new Set());var likedIds=lids[0];var setLikedIds=lids[1];
@@ -1426,7 +1429,7 @@ export default function App(){
     var fname;
     if(playerIdData&&playerIdData.rawLines&&/entry id/i.test(playerIdData.rawLines.join("\n"))){
       // Contests -> Edit Entries: fill the entries file DraftKings gave you
-      var res=fillEntries(playerIdData.rawLines.join("\n"),entryLineups,specs?[specs.classic,specs.showdown]:undefined);
+      var res=fillEntries(playerIdData.rawLines.join("\n"),entryLineups,specList);
       if(res.error){alert(res.error);return;}
       csvContent=res.csv;fname="DKEntries_filled_"+res.filled+".csv";
       alert("Filled "+res.filled+" of "+res.entries+" entries"+(res.extra?" ("+res.extra+" liked lineups had no entry left)":"")+
@@ -1447,7 +1450,7 @@ export default function App(){
   var likedCount=likedIds.size;
   var sportEmoji="🏀";
   var sportLabel=isNBA?"NBA":spCode;
-  var posList=isNBA?["ALL","PG","SG","SF","PF","C"]:["ALL"].concat(specs.classic.positions,specs.showdown.positions.filter(function(x){return specs.classic.positions.indexOf(x)===-1;}));
+  var posList=["ALL","PG","SG","SF","PF","C"];if(!isNBA){posList=["ALL"];(specList||[]).forEach(function(sp){sp.positions.forEach(function(x){if(posList.indexOf(x)===-1)posList.push(x);});});}
   var pcMap=isNBA?NBA_PC:posColors(spCode,REGISTRY);
   var showSwitch=REG_OK&&sportsList&&sportsList.length>1;
   var sportEntry=(sportsList||[]).find(function(x){return x.code===spCode;});
@@ -1470,7 +1473,7 @@ export default function App(){
 
   var curSlate=null;for(var csi=0;csi<slates.length;csi++){if(slates[csi].id===slateId)curSlate=slates[csi];}
   if(!curSlate&&archivedSlate&&archivedSlate.id===slateId)curSlate=archivedSlate;
-  var curSpec=specs&&curSlate?specs[curSlate.kind==="showdown"?"showdown":"classic"]:null;   // null for NBA: legacy rules
+  var curSpec=specs&&curSlate?(specs[curSlate.kind]||specs.classic):null;   // null for NBA: legacy rules
   var isArchived=!!(curSlate&&curSlate.archived);
   var offline=!!meta&&!slates.length&&!curSlate&&projSource!=="manual"&&!players.length;
   var poolOutdated=!!(poolInfo&&curSlate&&poolInfo.inputs&&curSlate.inputs&&poolInfo.inputs!==curSlate.inputs);
