@@ -1,0 +1,73 @@
+﻿Position,Name + ID,Name,ID,Roster Position,Salary,Game Info,TeamAbbrev,AvgPointsPerGame,Status,Starting
+PF,Cameron Boozer (45307636) (LOCKED),Cameron Boozer,45307636,CPT,17100,Final,MEM,39.2,,
+PG/SG,Tyler Herro (45307605) (LOCKED),Tyler Herro,45307605,CPT,16200,Final,MIL,36.6,,Starter
+PG/SG,Ty Jerome (45307637) (LOCKED),Ty Jerome,45307637,CPT,15900,Final,MEM,35.9,,
+SG,Cedric Coward (45307606) (LOCKED),Cedric Coward,45307606,CPT,14700,Final,MEM,35.5,,Starter
+PF/C,Kel'el Ware (45307607) (LOCKED),Kel'el Ware,45307607,CPT,14400,Final,MIL,26.3,,Starter
+PG,Ryan Rollins (45307608) (LOCKED),Ryan Rollins,45307608,CPT,13200,Final,MIL,25.1,,Starter
+PG/SG,Cam Spencer (45307609) (LOCKED),Cam Spencer,45307609,CPT,12000,Final,MEM,28.4,,Starter
+PF,Cameron Boozer (45307600) (LOCKED),Cameron Boozer,45307600,UTIL,11400,Final,MEM,39.2,,
+SF,Jaime Jaquez Jr. (45307610) (LOCKED),Jaime Jaquez Jr.,45307610,CPT,11100,Final,MIL,27.1,,Starter
+PG/SG,Tyler Herro (45307569) (LOCKED),Tyler Herro,45307569,UTIL,10800,Final,MIL,36.6,,Starter
+PG/SG,Ty Jerome (45307601) (LOCKED),Ty Jerome,45307601,UTIL,10600,Final,MEM,35.9,,
+PG/SG,Brayden Burries (45307611) (LOCKED),Brayden Burries,45307611,CPT,10500,Final,MIL,24.9,,
+PF,Kyle Kuzma (45307612) (LOCKED),Kyle Kuzma,45307612,CPT,9900,Final,MIL,24.8,,
+SG,Cedric Coward (45307570) (LOCKED),Cedric Coward,45307570,UTIL,9800,Final,MEM,35.5,,Starter
+PF/C,Kel'el Ware (45307571) (LOCKED),Kel'el Ware,45307571,UTIL,9600,Final,MIL,26.3,,Starter
+C,Myles Turner (45307638) (LOCKED),Myles Turner,45307638,CPT,9600,Final,MIL,25.1,,
+C,Zach Edey (45307613) (LOCKED),Zach Edey,45307613,CPT,9300,Final,MEM,21.3,,Starter
+PG,Ryan Rollins (45307572) (LOCKED),Ryan Rollins,45307572,UTIL,8800,Final,MIL,25.1,,Starter
+PG,Scotty Pippen Jr. (45307614) (LOCKED),Scotty Pippen Jr.,45307614,CPT,8700,Final,MEM,14,,
+PF,Kris Murray (45307615) (LOCKED),Kris Murray,45307615,CPT,8400,Final,MEM,12.9,,Starter
+PF/C,Isaiah Stewart (45307616) (LOCKED),Isaiah Stewart,45307616,CPT,8100,Final,MEM,18.8,,
+PG/SG,Cam Spencer (45307573) (LOCKED),Cam Spencer,45307573,UTIL,8000,Final,MEM,28.4,,Starter
+SF,Jaylen Wells (45307617) (LOCKED),Jaylen Wells,45307617,CPT,7500,Final,MEM,19.3,,Starter
+SF,Jaime Jaquez Jr. (45307574) (LOCKED),Jaime Jaquez Jr.,45307574,UTIL,7400,Final,MIL,27.1,,Starter
+SF/PF,Taylor Hendricks (45307618) (LOCKED),Taylor Hendricks,45307618,CPT,7200,Final,MEM,16.2,,
+PG/SG,Brayden Burries (45307575) (LOCKED),Brayden Burries,45307575,UTIL,7000,Final,MIL,24.9,,
+PF,Kyle Kuzma (45307576) (LOCKED),Kyle Kuzma,45307576,UTIL,6600,Final,MIL,24.8,,
+PF/C,Ousmane Dieng (45307619) (LOCKED),Ousmane Dieng,45307619,CPT,6600,Final,MIL,13.8,,
+C,Myles Turner (45307602) (LOCKED),Myles Turner,45307602,UTIL,6400,Final,MIL,25.1,,
+PF,Jerami Grant (45307620) (LOCKED),Jerami Grant,45307620,CPT,6300,Final,MEM,18,,
+C,Zach Edey (45307577) (LOCKED),Zach Edey,45307577,UTIL,6200,Final,MEM,21.3,,Starter
+PG,Javon Small (45307621) (LOCKED),Javon Small,45307621,CPT,6000,Final,MEM,20.2,,
+PG,Scotty Pippen Jr. (45307578) (LOCKED),Scotty Pippen Jr.,45307578,UTIL,5800,Final,MEM,14,,
+PF,Kris Murray (45307579) (LOCKED),Kris Murray,45307579,UTIL,5600,Final,MEM,12.9,,Starter
+PF/C,Isaiah Stewart (45307580) (LOCKED),Isaiah Stewart,45307580,UTIL,5400,Final,MEM,18.8,,
+SF/PF,Nate Ament (45307622) (LOCKED),Nate Ament,45307622,CPT,5400,Final,MIL,12.5,,
+SF,Jaylen Wells (45307581) (LOCKED),Jaylen Wells,45307581,UTIL,5000,Final,MEM,19.3,,Starter
+SF/PF,Taylor Hendricks (45307582) (LOCKED),Taylor Hendricks,45307582,UTIL,4800,Final,MEM,16.2,,
+PF/C,Ousmane Dieng (45307583) (LOCKED),Ousmane Dieng,45307583,UTIL,4400,Final,MIL,13.8,,
+PF,Jerami Grant (45307584) (LOCKED),Jerami Grant,45307584,UTIL,4200,Final,MEM,18,,
+PG/SG,Jahmai Mashack (45307623) (LOCKED),Jahmai Mashack,45307623,CPT,4200,Final,MEM,6.6,,
+PG,Javon Small (45307585) (LOCKED),Javon Small,45307585,UTIL,4000,Final,MEM,20.2,,
+SG/SF,Kasparas Jakucionis (45307624) (LOCKED),Kasparas Jakucionis,45307624,CPT,3900,Final,MIL,17.1,,
+SF/PF,Nate Ament (45307586) (LOCKED),Nate Ament,45307586,UTIL,3600,Final,MIL,12.5,,
+SF/PF,Olivier-Maxence Prosper (45307625) (LOCKED),Olivier-Maxence Prosper,45307625,CPT,3600,Final,MEM,9,,
+PG/SG,Jahmai Mashack (45307587) (LOCKED),Jahmai Mashack,45307587,UTIL,2800,Final,MEM,6.6,,
+SG/SF,AJ Green (45307626) (LOCKED),AJ Green,45307626,CPT,2700,Final,MIL,10.7,,
+SG/SF,Kasparas Jakucionis (45307588) (LOCKED),Kasparas Jakucionis,45307588,UTIL,2600,Final,MIL,17.1,,
+SF/PF,Olivier-Maxence Prosper (45307589) (LOCKED),Olivier-Maxence Prosper,45307589,UTIL,2400,Final,MEM,9,,
+C,Pete Nance (45307627) (LOCKED),Pete Nance,45307627,CPT,2400,Final,MIL,14.6,,Starter
+PG,Cormac Ryan (45307628) (LOCKED),Cormac Ryan,45307628,CPT,2100,Final,MIL,10.5,,
+SG/SF,AJ Green (45307590) (LOCKED),AJ Green,45307590,UTIL,1800,Final,MIL,10.7,,
+SF,Gary Trent Jr. (45307629) (LOCKED),Gary Trent Jr.,45307629,CPT,1800,Final,MIL,7.5,,
+C,Pete Nance (45307591) (LOCKED),Pete Nance,45307591,UTIL,1600,Final,MIL,14.6,,Starter
+C,Jericho Sims (45307630) (LOCKED),Jericho Sims,45307630,CPT,1500,Final,MIL,4,,
+SF/PF,Karim Lopez (45307631) (LOCKED),Karim Lopez,45307631,CPT,1500,Final,MEM,3,,
+PG,Kam Jones (45307632) (LOCKED),Kam Jones,45307632,CPT,1500,Final,MIL,0,,
+C,Quinten Post (45307633) (LOCKED),Quinten Post,45307633,CPT,1500,Final,MEM,7.3,,
+C,Bogoljub Markovic (45307634) (LOCKED),Bogoljub Markovic,45307634,CPT,1500,Final,MIL,2.4,,
+PG/SF,Caris LeVert (45307635) (LOCKED),Caris LeVert,45307635,CPT,1500,Final,MIL,5.3,,
+PF,Gregory Jackson (45307639) (LOCKED),Gregory Jackson,45307639,CPT,1500,Final,MEM,13.4,,
+SG,Richie Saunders (45307640) (LOCKED),Richie Saunders,45307640,CPT,1500,Final,MEM,0,,
+PG,Cormac Ryan (45307592) (LOCKED),Cormac Ryan,45307592,UTIL,1400,Final,MIL,10.5,,
+SF,Gary Trent Jr. (45307593) (LOCKED),Gary Trent Jr.,45307593,UTIL,1200,Final,MIL,7.5,,
+C,Jericho Sims (45307594) (LOCKED),Jericho Sims,45307594,UTIL,1000,Final,MIL,4,,
+SF/PF,Karim Lopez (45307595) (LOCKED),Karim Lopez,45307595,UTIL,1000,Final,MEM,3,,
+PG,Kam Jones (45307596) (LOCKED),Kam Jones,45307596,UTIL,1000,Final,MIL,0,,
+C,Quinten Post (45307597) (LOCKED),Quinten Post,45307597,UTIL,1000,Final,MEM,7.3,,
+C,Bogoljub Markovic (45307598) (LOCKED),Bogoljub Markovic,45307598,UTIL,1000,Final,MIL,2.4,,
+PG/SF,Caris LeVert (45307599) (LOCKED),Caris LeVert,45307599,UTIL,1000,Final,MIL,5.3,,
+PF,Gregory Jackson (45307603) (LOCKED),Gregory Jackson,45307603,UTIL,1000,Final,MEM,13.4,,
+SG,Richie Saunders (45307604) (LOCKED),Richie Saunders,45307604,UTIL,1000,Final,MEM,0,,

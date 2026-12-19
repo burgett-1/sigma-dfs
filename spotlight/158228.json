@@ -1,0 +1,173 @@
+{
+ "slate_id": 158228,
+ "updated_at": "2026-12-13T05:43:47.167423+00:00",
+ "kind": "showdown",
+ "games": 1,
+ "cards": [
+  {
+   "type": "surprise_start",
+   "player": "Myron Gardner",
+   "team": "MIA",
+   "salary": 1400,
+   "proj": 20.1,
+   "own": 80.0,
+   "headline": "Myron Gardner is starting (2 starts in his last 10)",
+   "detail": "Projected 20 minutes now. Historically 7.1% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.2
+   },
+   "strength": 1.5,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Ryan Conwell",
+   "team": "MIA",
+   "salary": 4000,
+   "proj": 18.2,
+   "own": 19.8,
+   "headline": "Ryan Conwell without Pelle Larsson",
+   "detail": "Averaged 24.2 DK pts in 3 games without them (vs 13.5 with). Hit 6x tonight's salary (24+ pts) in 2 of 3.",
+   "evidence": {
+    "games_without": 3,
+    "avg_without": 24.2,
+    "z": 2.72,
+    "avg_with": 13.5,
+    "hits_6x": 2,
+    "last_without": "2026-11-16"
+   },
+   "strength": 2.724,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Keshad Johnson",
+   "team": "MIA",
+   "salary": 1000,
+   "proj": 1.1,
+   "own": 2.3,
+   "headline": "Keshad Johnson fits the winning profile, and the field is light on him",
+   "detail": "On small slates (12 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 2%.",
+   "evidence": {
+    "suggested_exposure": 18.62,
+    "own": 2.3
+   },
+   "strength": 2.044,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "James Wiseman",
+   "team": "NYK",
+   "salary": 1000,
+   "proj": 4.1,
+   "own": 8.6,
+   "headline": "James Wiseman fits the winning profile, and the field is light on him",
+   "detail": "On small slates (12 in the history), players ranked 7\u201310 in projected value appeared in 25% of the winning lineups. His projected ownership: 9%.",
+   "evidence": {
+    "suggested_exposure": 24.7,
+    "own": 8.6
+   },
+   "strength": 2.014,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Simone Fontecchio",
+   "team": "MIA",
+   "salary": 2000,
+   "proj": 2.8,
+   "own": 2.7,
+   "headline": "Simone Fontecchio fits the winning profile, and the field is light on him",
+   "detail": "On small slates (12 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 3%.",
+   "evidence": {
+    "suggested_exposure": 18.62,
+    "own": 2.7
+   },
+   "strength": 1.995,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Tim Hardaway Jr.",
+   "team": "MIA",
+   "salary": 1000,
+   "proj": 1.9,
+   "own": 3.1,
+   "headline": "Tim Hardaway Jr. fits the winning profile, and the field is light on him",
+   "detail": "On small slates (12 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 3%.",
+   "evidence": {
+    "suggested_exposure": 18.62,
+    "own": 3.1
+   },
+   "strength": 1.945,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Nikola Jovic",
+   "team": "MIA",
+   "salary": 2600,
+   "proj": 4.4,
+   "own": 3.1,
+   "headline": "Nikola Jovic fits the winning profile, and the field is light on him",
+   "detail": "On small slates (12 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 3%.",
+   "evidence": {
+    "suggested_exposure": 18.62,
+    "own": 3.1
+   },
+   "strength": 1.943,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Jose Alvarado",
+   "team": "NYK",
+   "salary": 1600,
+   "proj": 5.9,
+   "own": 7.6,
+   "headline": "Jose Alvarado fits the winning profile, and the field is light on him",
+   "detail": "On small slates (12 in the history), players ranked 11\u201315 in projected value appeared in 22% of the winning lineups. His projected ownership: 8%.",
+   "evidence": {
+    "suggested_exposure": 22.32,
+    "own": 7.6
+   },
+   "strength": 1.844,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Nick Richards",
+   "team": "MIA",
+   "salary": 1000,
+   "proj": 2.5,
+   "own": 3.9,
+   "headline": "Nick Richards fits the winning profile, and the field is light on him",
+   "detail": "On small slates (12 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 4%.",
+   "evidence": {
+    "suggested_exposure": 18.62,
+    "own": 3.9
+   },
+   "strength": 1.835,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Tre Donaldson",
+   "team": "MIA",
+   "salary": 1000,
+   "proj": 0.0,
+   "own": 1.7,
+   "headline": "Tre Donaldson fits the winning profile, and the field is light on him",
+   "detail": "On small slates (12 in the history), players ranked 26\u201340 in projected value with a rotation teammate out appeared in 16% of the winning lineups. His projected ownership: 2%.",
+   "evidence": {
+    "suggested_exposure": 15.55,
+    "own": 1.7
+   },
+   "strength": 1.729,
+   "strong": false
+  }
+ ],
+ "size_bucket": "small",
+ "history_slates": 12
+}

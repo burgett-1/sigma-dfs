@@ -1,0 +1,21 @@
+{
+ "updated_at": "2026-12-18T13:09:33.248846+00:00",
+ "date": "2026-12-18",
+ "sport": "MMA",
+ "slates": [],
+ "message": "No UFC card open on DraftKings in the next 7 days",
+ "scoring": {
+  "id": "mma-v1",
+  "verified": false
+ },
+ "sources": {
+  "DraftKings lobby": {
+   "ok": false,
+   "detail": "403 Client Error: Forbidden for url: https://www.draftkings.com/lobby/getcontests?sport=MMA",
+   "at": "2026-12-18T13:09:47.089522+00:00"
+  }
+ },
+ "control": {
+  "auth": "hmac-v1"
+ }
+}

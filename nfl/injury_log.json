@@ -1,0 +1,2102 @@
+[
+ {
+  "name": "CeeDee Lamb",
+  "team": "DAL",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T17:25:43.342502+00:00"
+ },
+ {
+  "name": "Parker Washington",
+  "team": "JAX",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T17:25:43.342502+00:00"
+ },
+ {
+  "name": "Javonte Williams",
+  "team": "DAL",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T17:25:43.342502+00:00"
+ },
+ {
+  "name": "Ollie Gordon II",
+  "team": "MIA",
+  "from": "DOUBTFUL",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T17:25:43.342502+00:00"
+ },
+ {
+  "name": "Seth McGowan",
+  "team": "IND",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T17:25:43.342502+00:00"
+ },
+ {
+  "name": "Caleb Douglas",
+  "team": "MIA",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T17:25:43.342502+00:00"
+ },
+ {
+  "name": "Chris Godwin Jr.",
+  "team": "TB",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T17:25:43.342502+00:00"
+ },
+ {
+  "name": "Kayshon Boutte",
+  "team": "HOU",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T17:25:43.342502+00:00"
+ },
+ {
+  "name": "Rashod Bateman",
+  "team": "BAL",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T17:25:43.342502+00:00"
+ },
+ {
+  "name": "Ashton Dulin",
+  "team": "IND",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T17:25:43.342502+00:00"
+ },
+ {
+  "name": "Zach Charbonnet",
+  "team": "SEA",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T17:25:43.342502+00:00"
+ },
+ {
+  "name": "D'Andre Swift",
+  "team": "CHI",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T17:25:43.342502+00:00"
+ },
+ {
+  "name": "Dallas Goedert",
+  "team": "PHI",
+  "from": "DOUBTFUL",
+  "to": "OUT",
+  "at": "2026-12-18T17:25:43.342502+00:00"
+ },
+ {
+  "name": "Darius Cooper",
+  "team": "PHI",
+  "from": "",
+  "to": "OUT",
+  "at": "2026-12-18T17:25:43.342502+00:00"
+ },
+ {
+  "name": "Irvin Charles",
+  "team": "SEA",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T17:25:43.342502+00:00"
+ },
+ {
+  "name": "Patrick Mahomes",
+  "team": "KC",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T17:25:43.342502+00:00"
+ },
+ {
+  "name": "Charlie Smyth",
+  "team": "NO",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T17:25:43.342502+00:00"
+ },
+ {
+  "name": "Chris Boswell",
+  "team": "PIT",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T17:25:43.342502+00:00"
+ },
+ {
+  "name": "Bucky Irving",
+  "team": "TB",
+  "from": "",
+  "to": "OUT",
+  "at": "2026-12-18T16:54:48.528819+00:00"
+ },
+ {
+  "name": "Zay Flowers",
+  "team": "BAL",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T16:54:48.528819+00:00"
+ },
+ {
+  "name": "Joe Burrow",
+  "team": "CIN",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T16:54:48.528819+00:00"
+ },
+ {
+  "name": "Bhayshul Tuten",
+  "team": "JAX",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T16:54:48.528819+00:00"
+ },
+ {
+  "name": "Brock Bowers",
+  "team": "LV",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T16:54:48.528819+00:00"
+ },
+ {
+  "name": "Josh Jacobs",
+  "team": "GB",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T16:54:48.528819+00:00"
+ },
+ {
+  "name": "Trevor Lawrence",
+  "team": "JAX",
+  "from": "QUESTIONABLE",
+  "to": "OUT",
+  "at": "2026-12-18T16:54:48.528819+00:00"
+ },
+ {
+  "name": "Harold Fannin Jr.",
+  "team": "CLE",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T16:54:48.528819+00:00"
+ },
+ {
+  "name": "Alvin Kamara",
+  "team": "NO",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T16:54:48.528819+00:00"
+ },
+ {
+  "name": "Xavier Hutchinson",
+  "team": "HOU",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T16:54:48.528819+00:00"
+ },
+ {
+  "name": "Tank Dell",
+  "team": "HOU",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T16:54:48.528819+00:00"
+ },
+ {
+  "name": "Samaje Perine",
+  "team": "CIN",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T16:54:48.528819+00:00"
+ },
+ {
+  "name": "Connor Heyward",
+  "team": "LV",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T16:54:48.528819+00:00"
+ },
+ {
+  "name": "Travis Homer",
+  "team": "PIT",
+  "from": "QUESTIONABLE",
+  "to": "OUT",
+  "at": "2026-12-18T16:54:48.528819+00:00"
+ },
+ {
+  "name": "Kyle Pitts Sr.",
+  "team": "ATL",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T16:54:48.528819+00:00"
+ },
+ {
+  "name": "Greg Dulcich",
+  "team": "MIA",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T16:54:48.528819+00:00"
+ },
+ {
+  "name": "Brandon Aiyuk",
+  "team": "WAS",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T16:54:48.528819+00:00"
+ },
+ {
+  "name": "Jalen Nailor",
+  "team": "LV",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T16:54:48.528819+00:00"
+ },
+ {
+  "name": "Darren Waller",
+  "team": "CAR",
+  "from": "QUESTIONABLE",
+  "to": "DOUBTFUL",
+  "at": "2026-12-18T16:54:48.528819+00:00"
+ },
+ {
+  "name": "Zachariah Branch",
+  "team": "ATL",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T16:54:48.528819+00:00"
+ },
+ {
+  "name": "Xavier Gipson",
+  "team": "NYG",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T16:54:48.528819+00:00"
+ },
+ {
+  "name": "Drew Ogletree",
+  "team": "IND",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T16:54:48.528819+00:00"
+ },
+ {
+  "name": "Dan Villari",
+  "team": "LAR",
+  "from": "",
+  "to": "OUT",
+  "at": "2026-12-18T16:54:48.528819+00:00"
+ },
+ {
+  "name": "Colson Yankoff",
+  "team": "WAS",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T16:54:48.528819+00:00"
+ },
+ {
+  "name": "Feleipe Franks",
+  "team": "CAR",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T16:54:48.528819+00:00"
+ },
+ {
+  "name": "Keleki Latu",
+  "team": "BUF",
+  "from": "",
+  "to": "OUT",
+  "at": "2026-12-18T16:54:48.528819+00:00"
+ },
+ {
+  "name": "Rhamondre Stevenson",
+  "team": "NE",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T16:54:48.528819+00:00"
+ },
+ {
+  "name": "Isiah Pacheco",
+  "team": "DET",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T16:54:48.528819+00:00"
+ },
+ {
+  "name": "T.J. Hockenson",
+  "team": "MIN",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T16:54:48.528819+00:00"
+ },
+ {
+  "name": "DeMario Douglas",
+  "team": "NE",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T16:54:48.528819+00:00"
+ },
+ {
+  "name": "Reggie Gilliam",
+  "team": "NE",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T16:54:48.528819+00:00"
+ },
+ {
+  "name": "Harrison Butker",
+  "team": "KC",
+  "from": "OUT",
+  "to": "",
+  "at": "2026-12-18T16:54:48.528819+00:00"
+ },
+ {
+  "name": "Bucky Irving",
+  "team": "TB",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T14:50:53.462661+00:00"
+ },
+ {
+  "name": "Zay Flowers",
+  "team": "BAL",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T14:50:53.462661+00:00"
+ },
+ {
+  "name": "Joe Burrow",
+  "team": "CIN",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T14:50:53.462661+00:00"
+ },
+ {
+  "name": "Bhayshul Tuten",
+  "team": "JAX",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T14:50:53.462661+00:00"
+ },
+ {
+  "name": "Brock Bowers",
+  "team": "LV",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T14:50:53.462661+00:00"
+ },
+ {
+  "name": "Josh Jacobs",
+  "team": "GB",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T14:50:53.462661+00:00"
+ },
+ {
+  "name": "Harold Fannin Jr.",
+  "team": "CLE",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T14:50:53.462661+00:00"
+ },
+ {
+  "name": "Alvin Kamara",
+  "team": "NO",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T14:50:53.462661+00:00"
+ },
+ {
+  "name": "Xavier Hutchinson",
+  "team": "HOU",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T14:50:53.462661+00:00"
+ },
+ {
+  "name": "Tank Dell",
+  "team": "HOU",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T14:50:53.462661+00:00"
+ },
+ {
+  "name": "Samaje Perine",
+  "team": "CIN",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T14:50:53.462661+00:00"
+ },
+ {
+  "name": "Connor Heyward",
+  "team": "LV",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T14:50:53.462661+00:00"
+ },
+ {
+  "name": "Travis Homer",
+  "team": "PIT",
+  "from": "OUT",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T14:50:53.462661+00:00"
+ },
+ {
+  "name": "Kyle Pitts Sr.",
+  "team": "ATL",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T14:50:53.462661+00:00"
+ },
+ {
+  "name": "Greg Dulcich",
+  "team": "MIA",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T14:50:53.462661+00:00"
+ },
+ {
+  "name": "Jalen Nailor",
+  "team": "LV",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T14:50:53.462661+00:00"
+ },
+ {
+  "name": "Darren Waller",
+  "team": "CAR",
+  "from": "DOUBTFUL",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T14:50:53.462661+00:00"
+ },
+ {
+  "name": "Zachariah Branch",
+  "team": "ATL",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T14:50:53.462661+00:00"
+ },
+ {
+  "name": "Xavier Gipson",
+  "team": "NYG",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T14:50:53.462661+00:00"
+ },
+ {
+  "name": "Drew Ogletree",
+  "team": "IND",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T14:50:53.462661+00:00"
+ },
+ {
+  "name": "Colson Yankoff",
+  "team": "WAS",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T14:50:53.462661+00:00"
+ },
+ {
+  "name": "Feleipe Franks",
+  "team": "CAR",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T14:50:53.462661+00:00"
+ },
+ {
+  "name": "Zach Charbonnet",
+  "team": "SEA",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T14:50:53.462661+00:00"
+ },
+ {
+  "name": "Dallas Goedert",
+  "team": "PHI",
+  "from": "OUT",
+  "to": "DOUBTFUL",
+  "at": "2026-12-18T14:50:53.462661+00:00"
+ },
+ {
+  "name": "Darius Cooper",
+  "team": "PHI",
+  "from": "OUT",
+  "to": "",
+  "at": "2026-12-18T14:50:53.462661+00:00"
+ },
+ {
+  "name": "Keleki Latu",
+  "team": "BUF",
+  "from": "OUT",
+  "to": "",
+  "at": "2026-12-18T14:50:53.462661+00:00"
+ },
+ {
+  "name": "Rhamondre Stevenson",
+  "team": "NE",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T14:50:53.462661+00:00"
+ },
+ {
+  "name": "Isiah Pacheco",
+  "team": "DET",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T14:50:53.462661+00:00"
+ },
+ {
+  "name": "T.J. Hockenson",
+  "team": "MIN",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T14:50:53.462661+00:00"
+ },
+ {
+  "name": "Kimani Vidal",
+  "team": "LAC",
+  "from": "OUT",
+  "to": "DOUBTFUL",
+  "at": "2026-12-18T14:50:53.462661+00:00"
+ },
+ {
+  "name": "DeMario Douglas",
+  "team": "NE",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T14:50:53.462661+00:00"
+ },
+ {
+  "name": "Tre' Harris",
+  "team": "LAC",
+  "from": "OUT",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T14:50:53.462661+00:00"
+ },
+ {
+  "name": "Kurtis Rourke",
+  "team": "SF",
+  "from": "OUT",
+  "to": "",
+  "at": "2026-12-18T14:50:53.462661+00:00"
+ },
+ {
+  "name": "Jake Browning",
+  "team": "LAC",
+  "from": "OUT",
+  "to": "",
+  "at": "2026-12-18T14:50:53.462661+00:00"
+ },
+ {
+  "name": "Reggie Gilliam",
+  "team": "NE",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T14:50:53.462661+00:00"
+ },
+ {
+  "name": "Brandin Cooks",
+  "team": "SF",
+  "from": "OUT",
+  "to": "",
+  "at": "2026-12-18T14:50:53.462661+00:00"
+ },
+ {
+  "name": "Jacob Cowing",
+  "team": "SF",
+  "from": "OUT",
+  "to": "",
+  "at": "2026-12-18T14:50:53.462661+00:00"
+ },
+ {
+  "name": "Charlie Smyth",
+  "team": "NO",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T14:50:53.462661+00:00"
+ },
+ {
+  "name": "Chris Boswell",
+  "team": "PIT",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T14:50:53.462661+00:00"
+ },
+ {
+  "name": "Bucky Irving",
+  "team": "TB",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T14:19:37.957883+00:00"
+ },
+ {
+  "name": "Zay Flowers",
+  "team": "BAL",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T14:19:37.957883+00:00"
+ },
+ {
+  "name": "Joe Burrow",
+  "team": "CIN",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T14:19:37.957883+00:00"
+ },
+ {
+  "name": "Bhayshul Tuten",
+  "team": "JAX",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T14:19:37.957883+00:00"
+ },
+ {
+  "name": "Brock Bowers",
+  "team": "LV",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T14:19:37.957883+00:00"
+ },
+ {
+  "name": "Josh Jacobs",
+  "team": "GB",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T14:19:37.957883+00:00"
+ },
+ {
+  "name": "Harold Fannin Jr.",
+  "team": "CLE",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T14:19:37.957883+00:00"
+ },
+ {
+  "name": "Alvin Kamara",
+  "team": "NO",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T14:19:37.957883+00:00"
+ },
+ {
+  "name": "Xavier Hutchinson",
+  "team": "HOU",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T14:19:37.957883+00:00"
+ },
+ {
+  "name": "Tank Dell",
+  "team": "HOU",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T14:19:37.957883+00:00"
+ },
+ {
+  "name": "Samaje Perine",
+  "team": "CIN",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T14:19:37.957883+00:00"
+ },
+ {
+  "name": "Connor Heyward",
+  "team": "LV",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T14:19:37.957883+00:00"
+ },
+ {
+  "name": "Travis Homer",
+  "team": "PIT",
+  "from": "QUESTIONABLE",
+  "to": "OUT",
+  "at": "2026-12-18T14:19:37.957883+00:00"
+ },
+ {
+  "name": "Kyle Pitts Sr.",
+  "team": "ATL",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T14:19:37.957883+00:00"
+ },
+ {
+  "name": "Greg Dulcich",
+  "team": "MIA",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T14:19:37.957883+00:00"
+ },
+ {
+  "name": "Jalen Nailor",
+  "team": "LV",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T14:19:37.957883+00:00"
+ },
+ {
+  "name": "Darren Waller",
+  "team": "CAR",
+  "from": "QUESTIONABLE",
+  "to": "DOUBTFUL",
+  "at": "2026-12-18T14:19:37.957883+00:00"
+ },
+ {
+  "name": "Zachariah Branch",
+  "team": "ATL",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T14:19:37.957883+00:00"
+ },
+ {
+  "name": "Xavier Gipson",
+  "team": "NYG",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T14:19:37.957883+00:00"
+ },
+ {
+  "name": "Drew Ogletree",
+  "team": "IND",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T14:19:37.957883+00:00"
+ },
+ {
+  "name": "Colson Yankoff",
+  "team": "WAS",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T14:19:37.957883+00:00"
+ },
+ {
+  "name": "Feleipe Franks",
+  "team": "CAR",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T14:19:37.957883+00:00"
+ },
+ {
+  "name": "Zach Charbonnet",
+  "team": "SEA",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T14:19:37.957883+00:00"
+ },
+ {
+  "name": "Dallas Goedert",
+  "team": "PHI",
+  "from": "DOUBTFUL",
+  "to": "OUT",
+  "at": "2026-12-18T14:19:37.957883+00:00"
+ },
+ {
+  "name": "Darius Cooper",
+  "team": "PHI",
+  "from": "",
+  "to": "OUT",
+  "at": "2026-12-18T14:19:37.957883+00:00"
+ },
+ {
+  "name": "Keleki Latu",
+  "team": "BUF",
+  "from": "",
+  "to": "OUT",
+  "at": "2026-12-18T14:19:37.957883+00:00"
+ },
+ {
+  "name": "Rhamondre Stevenson",
+  "team": "NE",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T14:19:37.957883+00:00"
+ },
+ {
+  "name": "Isiah Pacheco",
+  "team": "DET",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T14:19:37.957883+00:00"
+ },
+ {
+  "name": "T.J. Hockenson",
+  "team": "MIN",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T14:19:37.957883+00:00"
+ },
+ {
+  "name": "Kimani Vidal",
+  "team": "LAC",
+  "from": "DOUBTFUL",
+  "to": "OUT",
+  "at": "2026-12-18T14:19:37.957883+00:00"
+ },
+ {
+  "name": "DeMario Douglas",
+  "team": "NE",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T14:19:37.957883+00:00"
+ },
+ {
+  "name": "Tre' Harris",
+  "team": "LAC",
+  "from": "QUESTIONABLE",
+  "to": "OUT",
+  "at": "2026-12-18T14:19:37.957883+00:00"
+ },
+ {
+  "name": "Kurtis Rourke",
+  "team": "SF",
+  "from": "",
+  "to": "OUT",
+  "at": "2026-12-18T14:19:37.957883+00:00"
+ },
+ {
+  "name": "Jake Browning",
+  "team": "LAC",
+  "from": "",
+  "to": "OUT",
+  "at": "2026-12-18T14:19:37.957883+00:00"
+ },
+ {
+  "name": "Reggie Gilliam",
+  "team": "NE",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T14:19:37.957883+00:00"
+ },
+ {
+  "name": "Brandin Cooks",
+  "team": "SF",
+  "from": "",
+  "to": "OUT",
+  "at": "2026-12-18T14:19:37.957883+00:00"
+ },
+ {
+  "name": "Jacob Cowing",
+  "team": "SF",
+  "from": "",
+  "to": "OUT",
+  "at": "2026-12-18T14:19:37.957883+00:00"
+ },
+ {
+  "name": "Charlie Smyth",
+  "team": "NO",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T14:19:37.957883+00:00"
+ },
+ {
+  "name": "Chris Boswell",
+  "team": "PIT",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T14:19:37.957883+00:00"
+ },
+ {
+  "name": "Bucky Irving",
+  "team": "TB",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T13:40:50.777075+00:00"
+ },
+ {
+  "name": "Zay Flowers",
+  "team": "BAL",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T13:40:50.777075+00:00"
+ },
+ {
+  "name": "Joe Burrow",
+  "team": "CIN",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T13:40:50.777075+00:00"
+ },
+ {
+  "name": "Bhayshul Tuten",
+  "team": "JAX",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T13:40:50.777075+00:00"
+ },
+ {
+  "name": "Brock Bowers",
+  "team": "LV",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T13:40:50.777075+00:00"
+ },
+ {
+  "name": "Josh Jacobs",
+  "team": "GB",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T13:40:50.777075+00:00"
+ },
+ {
+  "name": "Harold Fannin Jr.",
+  "team": "CLE",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T13:40:50.777075+00:00"
+ },
+ {
+  "name": "Alvin Kamara",
+  "team": "NO",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T13:40:50.777075+00:00"
+ },
+ {
+  "name": "Xavier Hutchinson",
+  "team": "HOU",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T13:40:50.777075+00:00"
+ },
+ {
+  "name": "Tank Dell",
+  "team": "HOU",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T13:40:50.777075+00:00"
+ },
+ {
+  "name": "Samaje Perine",
+  "team": "CIN",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T13:40:50.777075+00:00"
+ },
+ {
+  "name": "Connor Heyward",
+  "team": "LV",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T13:40:50.777075+00:00"
+ },
+ {
+  "name": "Travis Homer",
+  "team": "PIT",
+  "from": "OUT",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T13:40:50.777075+00:00"
+ },
+ {
+  "name": "Kyle Pitts Sr.",
+  "team": "ATL",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T13:40:50.777075+00:00"
+ },
+ {
+  "name": "Greg Dulcich",
+  "team": "MIA",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T13:40:50.777075+00:00"
+ },
+ {
+  "name": "Jalen Nailor",
+  "team": "LV",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T13:40:50.777075+00:00"
+ },
+ {
+  "name": "Darren Waller",
+  "team": "CAR",
+  "from": "DOUBTFUL",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T13:40:50.777075+00:00"
+ },
+ {
+  "name": "Zachariah Branch",
+  "team": "ATL",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T13:40:50.777075+00:00"
+ },
+ {
+  "name": "Xavier Gipson",
+  "team": "NYG",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T13:40:50.777075+00:00"
+ },
+ {
+  "name": "Drew Ogletree",
+  "team": "IND",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T13:40:50.777075+00:00"
+ },
+ {
+  "name": "Colson Yankoff",
+  "team": "WAS",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T13:40:50.777075+00:00"
+ },
+ {
+  "name": "Feleipe Franks",
+  "team": "CAR",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T13:40:50.777075+00:00"
+ },
+ {
+  "name": "Zach Charbonnet",
+  "team": "SEA",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T13:40:50.777075+00:00"
+ },
+ {
+  "name": "Dallas Goedert",
+  "team": "PHI",
+  "from": "OUT",
+  "to": "DOUBTFUL",
+  "at": "2026-12-18T13:40:50.777075+00:00"
+ },
+ {
+  "name": "Darius Cooper",
+  "team": "PHI",
+  "from": "OUT",
+  "to": "",
+  "at": "2026-12-18T13:40:50.777075+00:00"
+ },
+ {
+  "name": "Keleki Latu",
+  "team": "BUF",
+  "from": "OUT",
+  "to": "",
+  "at": "2026-12-18T13:40:50.777075+00:00"
+ },
+ {
+  "name": "Rhamondre Stevenson",
+  "team": "NE",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T13:40:50.777075+00:00"
+ },
+ {
+  "name": "Isiah Pacheco",
+  "team": "DET",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T13:40:50.777075+00:00"
+ },
+ {
+  "name": "T.J. Hockenson",
+  "team": "MIN",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T13:40:50.777075+00:00"
+ },
+ {
+  "name": "Kimani Vidal",
+  "team": "LAC",
+  "from": "OUT",
+  "to": "DOUBTFUL",
+  "at": "2026-12-18T13:40:50.777075+00:00"
+ },
+ {
+  "name": "DeMario Douglas",
+  "team": "NE",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T13:40:50.777075+00:00"
+ },
+ {
+  "name": "Tre' Harris",
+  "team": "LAC",
+  "from": "OUT",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T13:40:50.777075+00:00"
+ },
+ {
+  "name": "Kurtis Rourke",
+  "team": "SF",
+  "from": "OUT",
+  "to": "",
+  "at": "2026-12-18T13:40:50.777075+00:00"
+ },
+ {
+  "name": "Jake Browning",
+  "team": "LAC",
+  "from": "OUT",
+  "to": "",
+  "at": "2026-12-18T13:40:50.777075+00:00"
+ },
+ {
+  "name": "Reggie Gilliam",
+  "team": "NE",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T13:40:50.777075+00:00"
+ },
+ {
+  "name": "Brandin Cooks",
+  "team": "SF",
+  "from": "OUT",
+  "to": "",
+  "at": "2026-12-18T13:40:50.777075+00:00"
+ },
+ {
+  "name": "Jacob Cowing",
+  "team": "SF",
+  "from": "OUT",
+  "to": "",
+  "at": "2026-12-18T13:40:50.777075+00:00"
+ },
+ {
+  "name": "Charlie Smyth",
+  "team": "NO",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T13:40:50.777075+00:00"
+ },
+ {
+  "name": "Chris Boswell",
+  "team": "PIT",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T13:40:50.777075+00:00"
+ },
+ {
+  "name": "Bucky Irving",
+  "team": "TB",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T06:52:13.159835+00:00"
+ },
+ {
+  "name": "Zay Flowers",
+  "team": "BAL",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T06:52:13.159835+00:00"
+ },
+ {
+  "name": "Joe Burrow",
+  "team": "CIN",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T06:52:13.159835+00:00"
+ },
+ {
+  "name": "Bhayshul Tuten",
+  "team": "JAX",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T06:52:13.159835+00:00"
+ },
+ {
+  "name": "Brock Bowers",
+  "team": "LV",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T06:52:13.159835+00:00"
+ },
+ {
+  "name": "Josh Jacobs",
+  "team": "GB",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T06:52:13.159835+00:00"
+ },
+ {
+  "name": "Harold Fannin Jr.",
+  "team": "CLE",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T06:52:13.159835+00:00"
+ },
+ {
+  "name": "Alvin Kamara",
+  "team": "NO",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T06:52:13.159835+00:00"
+ },
+ {
+  "name": "Xavier Hutchinson",
+  "team": "HOU",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T06:52:13.159835+00:00"
+ },
+ {
+  "name": "Tank Dell",
+  "team": "HOU",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T06:52:13.159835+00:00"
+ },
+ {
+  "name": "Samaje Perine",
+  "team": "CIN",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T06:52:13.159835+00:00"
+ },
+ {
+  "name": "Connor Heyward",
+  "team": "LV",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T06:52:13.159835+00:00"
+ },
+ {
+  "name": "Travis Homer",
+  "team": "PIT",
+  "from": "QUESTIONABLE",
+  "to": "OUT",
+  "at": "2026-12-18T06:52:13.159835+00:00"
+ },
+ {
+  "name": "Kyle Pitts Sr.",
+  "team": "ATL",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T06:52:13.159835+00:00"
+ },
+ {
+  "name": "Greg Dulcich",
+  "team": "MIA",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T06:52:13.159835+00:00"
+ },
+ {
+  "name": "Jalen Nailor",
+  "team": "LV",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T06:52:13.159835+00:00"
+ },
+ {
+  "name": "Darren Waller",
+  "team": "CAR",
+  "from": "QUESTIONABLE",
+  "to": "DOUBTFUL",
+  "at": "2026-12-18T06:52:13.159835+00:00"
+ },
+ {
+  "name": "Zachariah Branch",
+  "team": "ATL",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T06:52:13.159835+00:00"
+ },
+ {
+  "name": "Xavier Gipson",
+  "team": "NYG",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T06:52:13.159835+00:00"
+ },
+ {
+  "name": "Drew Ogletree",
+  "team": "IND",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T06:52:13.159835+00:00"
+ },
+ {
+  "name": "Colson Yankoff",
+  "team": "WAS",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T06:52:13.159835+00:00"
+ },
+ {
+  "name": "Feleipe Franks",
+  "team": "CAR",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T06:52:13.159835+00:00"
+ },
+ {
+  "name": "Zach Charbonnet",
+  "team": "SEA",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T06:52:13.159835+00:00"
+ },
+ {
+  "name": "Dallas Goedert",
+  "team": "PHI",
+  "from": "DOUBTFUL",
+  "to": "OUT",
+  "at": "2026-12-18T06:52:13.159835+00:00"
+ },
+ {
+  "name": "Darius Cooper",
+  "team": "PHI",
+  "from": "",
+  "to": "OUT",
+  "at": "2026-12-18T06:52:13.159835+00:00"
+ },
+ {
+  "name": "Keleki Latu",
+  "team": "BUF",
+  "from": "",
+  "to": "OUT",
+  "at": "2026-12-18T06:52:13.159835+00:00"
+ },
+ {
+  "name": "Rhamondre Stevenson",
+  "team": "NE",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T06:52:13.159835+00:00"
+ },
+ {
+  "name": "Isiah Pacheco",
+  "team": "DET",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T06:52:13.159835+00:00"
+ },
+ {
+  "name": "T.J. Hockenson",
+  "team": "MIN",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T06:52:13.159835+00:00"
+ },
+ {
+  "name": "Kimani Vidal",
+  "team": "LAC",
+  "from": "DOUBTFUL",
+  "to": "OUT",
+  "at": "2026-12-18T06:52:13.159835+00:00"
+ },
+ {
+  "name": "DeMario Douglas",
+  "team": "NE",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T06:52:13.159835+00:00"
+ },
+ {
+  "name": "Tre' Harris",
+  "team": "LAC",
+  "from": "QUESTIONABLE",
+  "to": "OUT",
+  "at": "2026-12-18T06:52:13.159835+00:00"
+ },
+ {
+  "name": "Kurtis Rourke",
+  "team": "SF",
+  "from": "",
+  "to": "OUT",
+  "at": "2026-12-18T06:52:13.159835+00:00"
+ },
+ {
+  "name": "Jake Browning",
+  "team": "LAC",
+  "from": "",
+  "to": "OUT",
+  "at": "2026-12-18T06:52:13.159835+00:00"
+ },
+ {
+  "name": "Reggie Gilliam",
+  "team": "NE",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T06:52:13.159835+00:00"
+ },
+ {
+  "name": "Brandin Cooks",
+  "team": "SF",
+  "from": "",
+  "to": "OUT",
+  "at": "2026-12-18T06:52:13.159835+00:00"
+ },
+ {
+  "name": "Jacob Cowing",
+  "team": "SF",
+  "from": "",
+  "to": "OUT",
+  "at": "2026-12-18T06:52:13.159835+00:00"
+ },
+ {
+  "name": "Charlie Smyth",
+  "team": "NO",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T06:52:13.159835+00:00"
+ },
+ {
+  "name": "Chris Boswell",
+  "team": "PIT",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T06:52:13.159835+00:00"
+ },
+ {
+  "name": "Bucky Irving",
+  "team": "TB",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T06:05:03.990033+00:00"
+ },
+ {
+  "name": "Zay Flowers",
+  "team": "BAL",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T06:05:03.990033+00:00"
+ },
+ {
+  "name": "Joe Burrow",
+  "team": "CIN",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T06:05:03.990033+00:00"
+ },
+ {
+  "name": "Bhayshul Tuten",
+  "team": "JAX",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T06:05:03.990033+00:00"
+ },
+ {
+  "name": "Brock Bowers",
+  "team": "LV",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T06:05:03.990033+00:00"
+ },
+ {
+  "name": "Josh Jacobs",
+  "team": "GB",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T06:05:03.990033+00:00"
+ },
+ {
+  "name": "Harold Fannin Jr.",
+  "team": "CLE",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T06:05:03.990033+00:00"
+ },
+ {
+  "name": "Alvin Kamara",
+  "team": "NO",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T06:05:03.990033+00:00"
+ },
+ {
+  "name": "Xavier Hutchinson",
+  "team": "HOU",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T06:05:03.990033+00:00"
+ },
+ {
+  "name": "Tank Dell",
+  "team": "HOU",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T06:05:03.990033+00:00"
+ },
+ {
+  "name": "Samaje Perine",
+  "team": "CIN",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T06:05:03.990033+00:00"
+ },
+ {
+  "name": "Connor Heyward",
+  "team": "LV",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T06:05:03.990033+00:00"
+ },
+ {
+  "name": "Travis Homer",
+  "team": "PIT",
+  "from": "OUT",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T06:05:03.990033+00:00"
+ },
+ {
+  "name": "Kyle Pitts Sr.",
+  "team": "ATL",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T06:05:03.990033+00:00"
+ },
+ {
+  "name": "Greg Dulcich",
+  "team": "MIA",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T06:05:03.990033+00:00"
+ },
+ {
+  "name": "Jalen Nailor",
+  "team": "LV",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T06:05:03.990033+00:00"
+ },
+ {
+  "name": "Darren Waller",
+  "team": "CAR",
+  "from": "DOUBTFUL",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T06:05:03.990033+00:00"
+ },
+ {
+  "name": "Zachariah Branch",
+  "team": "ATL",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T06:05:03.990033+00:00"
+ },
+ {
+  "name": "Xavier Gipson",
+  "team": "NYG",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T06:05:03.990033+00:00"
+ },
+ {
+  "name": "Drew Ogletree",
+  "team": "IND",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T06:05:03.990033+00:00"
+ },
+ {
+  "name": "Colson Yankoff",
+  "team": "WAS",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T06:05:03.990033+00:00"
+ },
+ {
+  "name": "Feleipe Franks",
+  "team": "CAR",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T06:05:03.990033+00:00"
+ },
+ {
+  "name": "Zach Charbonnet",
+  "team": "SEA",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T06:05:03.990033+00:00"
+ },
+ {
+  "name": "Dallas Goedert",
+  "team": "PHI",
+  "from": "OUT",
+  "to": "DOUBTFUL",
+  "at": "2026-12-18T06:05:03.990033+00:00"
+ },
+ {
+  "name": "Darius Cooper",
+  "team": "PHI",
+  "from": "OUT",
+  "to": "",
+  "at": "2026-12-18T06:05:03.990033+00:00"
+ },
+ {
+  "name": "Keleki Latu",
+  "team": "BUF",
+  "from": "OUT",
+  "to": "",
+  "at": "2026-12-18T06:05:03.990033+00:00"
+ },
+ {
+  "name": "Rhamondre Stevenson",
+  "team": "NE",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T06:05:03.990033+00:00"
+ },
+ {
+  "name": "Isiah Pacheco",
+  "team": "DET",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T06:05:03.990033+00:00"
+ },
+ {
+  "name": "T.J. Hockenson",
+  "team": "MIN",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T06:05:03.990033+00:00"
+ },
+ {
+  "name": "Kimani Vidal",
+  "team": "LAC",
+  "from": "OUT",
+  "to": "DOUBTFUL",
+  "at": "2026-12-18T06:05:03.990033+00:00"
+ },
+ {
+  "name": "DeMario Douglas",
+  "team": "NE",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T06:05:03.990033+00:00"
+ },
+ {
+  "name": "Tre' Harris",
+  "team": "LAC",
+  "from": "OUT",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T06:05:03.990033+00:00"
+ },
+ {
+  "name": "Kurtis Rourke",
+  "team": "SF",
+  "from": "OUT",
+  "to": "",
+  "at": "2026-12-18T06:05:03.990033+00:00"
+ },
+ {
+  "name": "Jake Browning",
+  "team": "LAC",
+  "from": "OUT",
+  "to": "",
+  "at": "2026-12-18T06:05:03.990033+00:00"
+ },
+ {
+  "name": "Reggie Gilliam",
+  "team": "NE",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T06:05:03.990033+00:00"
+ },
+ {
+  "name": "Brandin Cooks",
+  "team": "SF",
+  "from": "OUT",
+  "to": "",
+  "at": "2026-12-18T06:05:03.990033+00:00"
+ },
+ {
+  "name": "Jacob Cowing",
+  "team": "SF",
+  "from": "OUT",
+  "to": "",
+  "at": "2026-12-18T06:05:03.990033+00:00"
+ },
+ {
+  "name": "Charlie Smyth",
+  "team": "NO",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T06:05:03.990033+00:00"
+ },
+ {
+  "name": "Chris Boswell",
+  "team": "PIT",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T06:05:03.990033+00:00"
+ },
+ {
+  "name": "Bucky Irving",
+  "team": "TB",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T05:49:23.007661+00:00"
+ },
+ {
+  "name": "Zay Flowers",
+  "team": "BAL",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T05:49:23.007661+00:00"
+ },
+ {
+  "name": "Joe Burrow",
+  "team": "CIN",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T05:49:23.007661+00:00"
+ },
+ {
+  "name": "Bhayshul Tuten",
+  "team": "JAX",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T05:49:23.007661+00:00"
+ },
+ {
+  "name": "Brock Bowers",
+  "team": "LV",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T05:49:23.007661+00:00"
+ },
+ {
+  "name": "Josh Jacobs",
+  "team": "GB",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T05:49:23.007661+00:00"
+ },
+ {
+  "name": "Harold Fannin Jr.",
+  "team": "CLE",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T05:49:23.007661+00:00"
+ },
+ {
+  "name": "Alvin Kamara",
+  "team": "NO",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T05:49:23.007661+00:00"
+ },
+ {
+  "name": "Xavier Hutchinson",
+  "team": "HOU",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T05:49:23.007661+00:00"
+ },
+ {
+  "name": "Tank Dell",
+  "team": "HOU",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T05:49:23.007661+00:00"
+ },
+ {
+  "name": "Samaje Perine",
+  "team": "CIN",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T05:49:23.007661+00:00"
+ },
+ {
+  "name": "Connor Heyward",
+  "team": "LV",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T05:49:23.007661+00:00"
+ },
+ {
+  "name": "Travis Homer",
+  "team": "PIT",
+  "from": "QUESTIONABLE",
+  "to": "OUT",
+  "at": "2026-12-18T05:49:23.007661+00:00"
+ },
+ {
+  "name": "Kyle Pitts Sr.",
+  "team": "ATL",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T05:49:23.007661+00:00"
+ },
+ {
+  "name": "Greg Dulcich",
+  "team": "MIA",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T05:49:23.007661+00:00"
+ },
+ {
+  "name": "Jalen Nailor",
+  "team": "LV",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T05:49:23.007661+00:00"
+ },
+ {
+  "name": "Darren Waller",
+  "team": "CAR",
+  "from": "QUESTIONABLE",
+  "to": "DOUBTFUL",
+  "at": "2026-12-18T05:49:23.007661+00:00"
+ },
+ {
+  "name": "Zachariah Branch",
+  "team": "ATL",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T05:49:23.007661+00:00"
+ },
+ {
+  "name": "Xavier Gipson",
+  "team": "NYG",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T05:49:23.007661+00:00"
+ },
+ {
+  "name": "Drew Ogletree",
+  "team": "IND",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T05:49:23.007661+00:00"
+ },
+ {
+  "name": "Colson Yankoff",
+  "team": "WAS",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T05:49:23.007661+00:00"
+ },
+ {
+  "name": "Feleipe Franks",
+  "team": "CAR",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T05:49:23.007661+00:00"
+ },
+ {
+  "name": "Zach Charbonnet",
+  "team": "SEA",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T05:49:23.007661+00:00"
+ },
+ {
+  "name": "Dallas Goedert",
+  "team": "PHI",
+  "from": "DOUBTFUL",
+  "to": "OUT",
+  "at": "2026-12-18T05:49:23.007661+00:00"
+ },
+ {
+  "name": "Darius Cooper",
+  "team": "PHI",
+  "from": "",
+  "to": "OUT",
+  "at": "2026-12-18T05:49:23.007661+00:00"
+ },
+ {
+  "name": "Keleki Latu",
+  "team": "BUF",
+  "from": "",
+  "to": "OUT",
+  "at": "2026-12-18T05:49:23.007661+00:00"
+ },
+ {
+  "name": "Rhamondre Stevenson",
+  "team": "NE",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T05:49:23.007661+00:00"
+ },
+ {
+  "name": "Isiah Pacheco",
+  "team": "DET",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T05:49:23.007661+00:00"
+ },
+ {
+  "name": "T.J. Hockenson",
+  "team": "MIN",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T05:49:23.007661+00:00"
+ },
+ {
+  "name": "Kimani Vidal",
+  "team": "LAC",
+  "from": "DOUBTFUL",
+  "to": "OUT",
+  "at": "2026-12-18T05:49:23.007661+00:00"
+ },
+ {
+  "name": "DeMario Douglas",
+  "team": "NE",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T05:49:23.007661+00:00"
+ },
+ {
+  "name": "Tre' Harris",
+  "team": "LAC",
+  "from": "QUESTIONABLE",
+  "to": "OUT",
+  "at": "2026-12-18T05:49:23.007661+00:00"
+ },
+ {
+  "name": "Kurtis Rourke",
+  "team": "SF",
+  "from": "",
+  "to": "OUT",
+  "at": "2026-12-18T05:49:23.007661+00:00"
+ },
+ {
+  "name": "Jake Browning",
+  "team": "LAC",
+  "from": "",
+  "to": "OUT",
+  "at": "2026-12-18T05:49:23.007661+00:00"
+ },
+ {
+  "name": "Reggie Gilliam",
+  "team": "NE",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T05:49:23.007661+00:00"
+ },
+ {
+  "name": "Brandin Cooks",
+  "team": "SF",
+  "from": "",
+  "to": "OUT",
+  "at": "2026-12-18T05:49:23.007661+00:00"
+ },
+ {
+  "name": "Jacob Cowing",
+  "team": "SF",
+  "from": "",
+  "to": "OUT",
+  "at": "2026-12-18T05:49:23.007661+00:00"
+ },
+ {
+  "name": "Charlie Smyth",
+  "team": "NO",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T05:49:23.007661+00:00"
+ },
+ {
+  "name": "Chris Boswell",
+  "team": "PIT",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T05:49:23.007661+00:00"
+ },
+ {
+  "name": "Bucky Irving",
+  "team": "TB",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T05:02:18.671391+00:00"
+ },
+ {
+  "name": "Zay Flowers",
+  "team": "BAL",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T05:02:18.671391+00:00"
+ },
+ {
+  "name": "Joe Burrow",
+  "team": "CIN",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T05:02:18.671391+00:00"
+ },
+ {
+  "name": "Bhayshul Tuten",
+  "team": "JAX",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T05:02:18.671391+00:00"
+ },
+ {
+  "name": "Brock Bowers",
+  "team": "LV",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T05:02:18.671391+00:00"
+ },
+ {
+  "name": "Josh Jacobs",
+  "team": "GB",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T05:02:18.671391+00:00"
+ },
+ {
+  "name": "Harold Fannin Jr.",
+  "team": "CLE",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T05:02:18.671391+00:00"
+ },
+ {
+  "name": "Alvin Kamara",
+  "team": "NO",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T05:02:18.671391+00:00"
+ },
+ {
+  "name": "Xavier Hutchinson",
+  "team": "HOU",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T05:02:18.671391+00:00"
+ },
+ {
+  "name": "Tank Dell",
+  "team": "HOU",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T05:02:18.671391+00:00"
+ },
+ {
+  "name": "Samaje Perine",
+  "team": "CIN",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T05:02:18.671391+00:00"
+ },
+ {
+  "name": "Connor Heyward",
+  "team": "LV",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T05:02:18.671391+00:00"
+ },
+ {
+  "name": "Travis Homer",
+  "team": "PIT",
+  "from": "OUT",
+  "to": "QUESTIONABLE",
+  "at": "2026-12-18T05:02:18.671391+00:00"
+ },
+ {
+  "name": "Kyle Pitts Sr.",
+  "team": "ATL",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T05:02:18.671391+00:00"
+ },
+ {
+  "name": "Greg Dulcich",
+  "team": "MIA",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T05:02:18.671391+00:00"
+ },
+ {
+  "name": "Jalen Nailor",
+  "team": "LV",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "at": "2026-12-18T05:02:18.671391+00:00"
+ }
+]

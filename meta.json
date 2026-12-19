@@ -1,0 +1,151 @@
+{
+ "updated_at": "2026-12-19T01:47:44.064466+00:00",
+ "date": "2026-12-18",
+ "slates": [
+  {
+   "id": 158396,
+   "name": "Main",
+   "main": true
+  },
+  {
+   "id": 158401,
+   "name": "Night",
+   "main": false
+  },
+  {
+   "id": 158400,
+   "name": "Turbo",
+   "main": false
+  },
+  {
+   "id": 158405,
+   "name": "HOU @ MEM",
+   "main": false
+  },
+  {
+   "id": 158403,
+   "name": "GSW @ TOR",
+   "main": false
+  },
+  {
+   "id": 158404,
+   "name": "CLE @ DET",
+   "main": false
+  }
+ ],
+ "players": 422,
+ "frozen_players": 0,
+ "next_lock_utc": null,
+ "injury_report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_08_45PM.pdf",
+ "injury_report_fetched": "2026-12-19T01:47:44.064466+00:00",
+ "espn_injuries_fetched": "2026-12-19T01:47:44.064466+00:00",
+ "lineups_feed_ok_at": "2026-12-19T01:47:44.064466+00:00",
+ "teams_confirmed": [
+  "BKN",
+  "BOS",
+  "CHA",
+  "CHI",
+  "CLE",
+  "DET",
+  "GSW",
+  "HOU",
+  "LAC",
+  "LAL",
+  "MEM",
+  "MIA",
+  "MIL",
+  "MIN",
+  "NOP",
+  "NYK",
+  "OKC",
+  "ORL",
+  "PHX",
+  "SAC",
+  "SAS",
+  "TOR",
+  "UTA",
+  "WAS"
+ ],
+ "referee_crews": 12,
+ "odds_games": 9,
+ "history_games": 1715,
+ "factors": {
+  "used": true,
+  "backtest": {
+   "test_games": 6219,
+   "mae_baseline": 7.664,
+   "mae_with_factors": 7.648
+  },
+  "coef": {
+   "b2b": 0.057145471241025446,
+   "rest3": -0.02784846981271365,
+   "travel": 0.004820006720751316,
+   "tz_east": -0.0036006995997875974,
+   "tz_west": -0.003817368291541116,
+   "altitude": -0.02571530455654733,
+   "home": 0.009891841087288793,
+   "ref": 1.7356573897770964,
+   "opp_def": 1.5437635519645452
+  },
+  "note": null
+ },
+ "correlation": {
+  "team": 0.0422,
+  "opp": 0.0207,
+  "team_games": 3280
+ },
+ "calibration": {
+  "used": true,
+  "date": "2026-12-18",
+  "n": 12679,
+  "note": null
+ },
+ "rules": {
+  "min_salary": 47100,
+  "max_per_team": 5,
+  "max_per_game": 8
+ },
+ "changes_this_run": 6,
+ "lineup_events_this_run": 13,
+ "sims_this_run": [],
+ "sources": {
+  "ESPN box scores": {
+   "ok": true,
+   "detail": "1715 games stored",
+   "at": "2026-12-19T01:47:46.648001+00:00"
+  },
+  "DraftKings lobby": {
+   "ok": true,
+   "detail": "",
+   "at": "2026-12-19T01:47:47.350182+00:00"
+  },
+  "DraftKings salaries": {
+   "ok": true,
+   "detail": "35 players in group 158404",
+   "at": "2026-12-19T01:48:34.659974+00:00"
+  },
+  "NBA injury report": {
+   "ok": true,
+   "detail": "Injury-Report_2026-12-18_08_45PM.pdf",
+   "at": "2026-12-19T01:48:35.800954+00:00"
+  },
+  "ESPN injuries": {
+   "ok": true,
+   "detail": "114 listed",
+   "at": "2026-12-19T01:48:35.906246+00:00"
+  },
+  "ESPN odds": {
+   "ok": true,
+   "detail": "9 games",
+   "at": "2026-12-19T01:48:35.967287+00:00"
+  },
+  "NBA.com starting lineups": {
+   "ok": true,
+   "detail": "24 teams posted",
+   "at": "2026-12-19T01:48:36.298391+00:00"
+  }
+ },
+ "control": {
+  "auth": "hmac-v1"
+ }
+}

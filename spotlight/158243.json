@@ -1,0 +1,178 @@
+{
+ "slate_id": 158243,
+ "updated_at": "2026-12-14T05:15:36.257574+00:00",
+ "kind": "showdown",
+ "games": 1,
+ "cards": [
+  {
+   "type": "same_situation",
+   "player": "Jordan Hawkins",
+   "team": "CHI",
+   "salary": 2800,
+   "proj": 6.0,
+   "own": 2.2,
+   "headline": "Jordan Hawkins without Norman Powell",
+   "detail": "Averaged 16.4 DK pts in 9 games without them (vs 2.4 with). Hit 6x tonight's salary (17+ pts) in 4 of 9.",
+   "evidence": {
+    "games_without": 9,
+    "avg_without": 16.4,
+    "z": 4.42,
+    "avg_with": 2.4,
+    "hits_6x": 4,
+    "last_without": "2026-12-07"
+   },
+   "strength": 4.425,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Josh Giddey",
+   "team": "CHI",
+   "salary": 9000,
+   "proj": 42.4,
+   "own": 80.0,
+   "headline": "Josh Giddey without Norman Powell",
+   "detail": "Averaged 44.2 DK pts in 61 games without them (vs 31.2 with). Hit 6x tonight's salary (54+ pts) in 19 of 61.",
+   "evidence": {
+    "games_without": 61,
+    "avg_without": 44.2,
+    "z": 3.27,
+    "avg_with": 31.2,
+    "hits_6x": 19,
+    "last_without": "2026-12-03"
+   },
+   "strength": 3.272,
+   "strong": true
+  },
+  {
+   "type": "winning_profile",
+   "player": "Tobe Awaka",
+   "team": "CHI",
+   "salary": 1000,
+   "proj": 0.3,
+   "own": 0.5,
+   "headline": "Tobe Awaka fits the winning profile, and the field is light on him",
+   "detail": "On small slates (13 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 18.73,
+    "own": 0.5
+   },
+   "strength": 2.276,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Dailyn Swain",
+   "team": "CHI",
+   "salary": 2400,
+   "proj": 2.2,
+   "own": 0.8,
+   "headline": "Dailyn Swain fits the winning profile, and the field is light on him",
+   "detail": "On small slates (13 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 18.73,
+    "own": 0.8
+   },
+   "strength": 2.244,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Jaylin Sellers",
+   "team": "CHI",
+   "salary": 3600,
+   "proj": 7.8,
+   "own": 2.5,
+   "headline": "Jaylin Sellers fits the winning profile, and the field is light on him",
+   "detail": "On small slates (13 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 3%.",
+   "evidence": {
+    "suggested_exposure": 18.73,
+    "own": 2.5
+   },
+   "strength": 2.025,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Patrick Williams",
+   "team": "CHI",
+   "salary": 3200,
+   "proj": 9.1,
+   "own": 4.7,
+   "headline": "Patrick Williams fits the winning profile, and the field is light on him",
+   "detail": "On small slates (13 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 5%.",
+   "evidence": {
+    "suggested_exposure": 18.73,
+    "own": 4.7
+   },
+   "strength": 1.759,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Bruce Thornton",
+   "team": "HOU",
+   "salary": 1000,
+   "proj": 0.1,
+   "own": 0.5,
+   "headline": "Bruce Thornton fits the winning profile, and the field is light on him",
+   "detail": "On small slates (13 in the history), players ranked 26\u201340 in projected value appeared in 12% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 12.43,
+    "own": 0.5
+   },
+   "strength": 1.496,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Isaiah Crawford",
+   "team": "HOU",
+   "salary": 1000,
+   "proj": 0.1,
+   "own": 0.5,
+   "headline": "Isaiah Crawford fits the winning profile, and the field is light on him",
+   "detail": "On small slates (13 in the history), players ranked 26\u201340 in projected value appeared in 12% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 12.43,
+    "own": 0.5
+   },
+   "strength": 1.496,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Bogdan Bogdanovic",
+   "team": "HOU",
+   "salary": 1400,
+   "proj": 0.3,
+   "own": 0.5,
+   "headline": "Bogdan Bogdanovic fits the winning profile, and the field is light on him",
+   "detail": "On small slates (13 in the history), players ranked 26\u201340 in projected value appeared in 12% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 12.43,
+    "own": 0.5
+   },
+   "strength": 1.493,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Clint Capela",
+   "team": "HOU",
+   "salary": 1200,
+   "proj": 0.3,
+   "own": 0.5,
+   "headline": "Clint Capela fits the winning profile, and the field is light on him",
+   "detail": "On small slates (13 in the history), players ranked 26\u201340 in projected value appeared in 12% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 12.43,
+    "own": 0.5
+   },
+   "strength": 1.491,
+   "strong": false
+  }
+ ],
+ "size_bucket": "small",
+ "history_slates": 13
+}

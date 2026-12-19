@@ -1,0 +1,100 @@
+{
+ "version": 1,
+ "sport": "NHL",
+ "generated_at": "2026-12-11T15:11:12.605088+00:00",
+ "method": "walk-forward by game day, data before each day only",
+ "vegas_mode": "ratings (historical ESPN lines not cached)",
+ "scoring": {
+  "id": "nhl-v1",
+  "verified": false,
+  "source": "DK Network NHL 101 (2025-09-30)"
+ },
+ "population": {
+  "rows": 12,
+  "days": 1
+ },
+ "dk_points": {
+  "skaters": {
+   "model": {
+    "n": 0,
+    "mae": null,
+    "rmse": null,
+    "bias": null,
+    "corr": null
+   },
+   "model_median": {
+    "n": 0,
+    "mae": null,
+    "rmse": null,
+    "bias": null,
+    "corr": null
+   },
+   "season_mean": {
+    "n": 0,
+    "mae": null,
+    "rmse": null,
+    "bias": null,
+    "corr": null
+   },
+   "last5": {
+    "n": 0,
+    "mae": null,
+    "rmse": null,
+    "bias": null,
+    "corr": null
+   }
+  },
+  "by_group": {},
+  "goalies": {
+   "p_start_weighted": {
+    "n": 12,
+    "mae": 7.317,
+    "rmse": 11.847,
+    "bias": -7.2,
+    "corr": null
+   },
+   "oracle": {
+    "n": 12,
+    "mae": 7.317,
+    "rmse": 11.847,
+    "bias": -7.2,
+    "corr": null
+   },
+   "season_mean": {
+    "n": 0,
+    "mae": null,
+    "rmse": null,
+    "bias": null,
+    "corr": null
+   }
+  },
+  "overall": {
+   "model": {
+    "n": 12,
+    "mae": 7.317,
+    "rmse": 11.847,
+    "bias": -7.2,
+    "corr": null
+   }
+  }
+ },
+ "goalie_start_brier": 0.25,
+ "distribution": {
+  "held_out": {
+   "share_below": {
+    "0.1": 0.1667,
+    "0.25": 0.1667,
+    "0.5": 0.1667,
+    "0.75": 0.1667,
+    "0.9": 0.1667
+   },
+   "n": 6
+  },
+  "held_out_def": "in-sample"
+ },
+ "corr_fit": {
+  "used": false,
+  "reason": "NHL role-pair fit needs historical line assignments; registry defaults"
+ },
+ "runtime_s": 0.0
+}

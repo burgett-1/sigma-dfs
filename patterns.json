@@ -1,0 +1,331 @@
+{
+ "version": 2,
+ "nights": 24,
+ "slates_analysed": 28,
+ "lineups_analysed": 560,
+ "date_range": [
+  "2026-11-16",
+  "2026-12-15"
+ ],
+ "structure": {
+  "salary_used_median": 49600,
+  "salary_used_p5": 47100,
+  "pct_using_49k_plus": 79.4,
+  "avg_studs_9k_plus": 0.95,
+  "avg_mid_5k_9k": 4.65,
+  "avg_value_under_5k": 2.4,
+  "avg_punts_3_5k_or_less": 0.68,
+  "pct_3plus_from_one_team": 55.4,
+  "pct_4plus_from_one_game": 61.3,
+  "pct_with_bring_back": 99.4,
+  "avg_games_used": 3.32
+ },
+ "why_players_hit": {
+  "teammate_out_pct": 15.9,
+  "surprise_start_pct": 6.8,
+  "minutes_spike_pct": 38.0,
+  "overtime_pct": 2.4,
+  "blowout_game_pct": 12.5,
+  "high_total_game_pct": 47.3,
+  "median_points_vs_projection": 1.51,
+  "pct_outside_top20_projected_value": 51.0
+ },
+ "rules": {
+  "min_salary": 47100,
+  "max_per_team": 5,
+  "max_per_game": 8
+ },
+ "buckets": {
+  "small": {
+   "label": "1-3 games",
+   "slates": 15,
+   "lineups_analysed": 300,
+   "structure": {
+    "salary_used_median": 49550,
+    "salary_used_p5": 46395,
+    "pct_using_49k_plus": 71.3,
+    "avg_studs_9k_plus": 0.98,
+    "avg_mid_5k_9k": 4.58,
+    "avg_value_under_5k": 2.43,
+    "avg_punts_3_5k_or_less": 0.65,
+    "pct_3plus_from_one_team": 91.0,
+    "pct_4plus_from_one_game": 98.7,
+    "pct_with_bring_back": 100.0,
+    "avg_games_used": 2.13
+   },
+   "why_players_hit": {
+    "teammate_out_pct": 12.2,
+    "surprise_start_pct": 5.1,
+    "minutes_spike_pct": 36.8,
+    "overtime_pct": 6.0,
+    "blowout_game_pct": 10.3,
+    "high_total_game_pct": 56.0,
+    "median_points_vs_projection": 1.41,
+    "pct_outside_top20_projected_value": 32.8
+   },
+   "rules": {
+    "min_salary": 46300,
+    "max_per_team": 5,
+    "max_per_game": 8
+   }
+  },
+  "medium": {
+   "label": "4-6 games",
+   "slates": 10,
+   "lineups_analysed": 200,
+   "structure": {
+    "salary_used_median": 49700,
+    "salary_used_p5": 47400,
+    "pct_using_49k_plus": 83.5,
+    "avg_studs_9k_plus": 0.88,
+    "avg_mid_5k_9k": 4.98,
+    "avg_value_under_5k": 2.14,
+    "avg_punts_3_5k_or_less": 0.68,
+    "pct_3plus_from_one_team": 33.5,
+    "pct_4plus_from_one_game": 37.0,
+    "pct_with_bring_back": 99.5,
+    "avg_games_used": 4.03
+   },
+   "why_players_hit": {
+    "teammate_out_pct": 24.8,
+    "surprise_start_pct": 6.8,
+    "minutes_spike_pct": 45.6,
+    "overtime_pct": 5.4,
+    "blowout_game_pct": 15.9,
+    "high_total_game_pct": 41.4,
+    "median_points_vs_projection": 1.64,
+    "pct_outside_top20_projected_value": 64.5
+   },
+   "rules": {
+    "min_salary": 47400,
+    "max_per_team": 3,
+    "max_per_game": 6
+   }
+  },
+  "large": {
+   "label": "7-15 games",
+   "slates": 3,
+   "lineups_analysed": 60,
+   "structure": {
+    "salary_used_median": 49700,
+    "salary_used_p5": 48695,
+    "pct_using_49k_plus": 90.0,
+    "avg_studs_9k_plus": 1.13,
+    "avg_mid_5k_9k": 3.92,
+    "avg_value_under_5k": 2.95,
+    "avg_punts_3_5k_or_less": 1.05,
+    "pct_3plus_from_one_team": 1.7,
+    "pct_4plus_from_one_game": 6.7,
+    "pct_with_bring_back": 96.7,
+    "avg_games_used": 5.22
+   },
+   "why_players_hit": {
+    "teammate_out_pct": 22.7,
+    "surprise_start_pct": 13.8,
+    "minutes_spike_pct": 41.5,
+    "overtime_pct": 1.0,
+    "blowout_game_pct": 15.8,
+    "high_total_game_pct": 34.4,
+    "median_points_vs_projection": 1.78,
+    "pct_outside_top20_projected_value": 83.8
+   },
+   "rules": {
+    "min_salary": 48600,
+    "max_per_team": 3,
+    "max_per_game": 4
+   }
+  }
+ },
+ "exposure_model": {
+  "small": {
+   "table": {
+    "1-3|0": {
+     "exp": 31.44,
+     "n": 43
+    },
+    "1-3|1": {
+     "exp": 16.87,
+     "n": 2
+    },
+    "4-6|0": {
+     "exp": 27.29,
+     "n": 42
+    },
+    "4-6|1": {
+     "exp": 18.78,
+     "n": 3
+    },
+    "7-10|0": {
+     "exp": 26.16,
+     "n": 56
+    },
+    "7-10|1": {
+     "exp": 20.14,
+     "n": 4
+    },
+    "11-15|0": {
+     "exp": 22.65,
+     "n": 66
+    },
+    "11-15|1": {
+     "exp": 19.61,
+     "n": 9
+    },
+    "16-25|0": {
+     "exp": 14.54,
+     "n": 122
+    },
+    "16-25|1": {
+     "exp": 19.23,
+     "n": 22
+    },
+    "26-40|0": {
+     "exp": 12.26,
+     "n": 180
+    },
+    "26-40|1": {
+     "exp": 16.17,
+     "n": 21
+    },
+    "41+|0": {
+     "exp": 5.7,
+     "n": 99
+    },
+    "41+|1": {
+     "exp": 15.1,
+     "n": 17
+    }
+   },
+   "players": 686,
+   "slates": 15
+  },
+  "medium": {
+   "table": {
+    "1-3|0": {
+     "exp": 12.53,
+     "n": 26
+    },
+    "1-3|1": {
+     "exp": 12.1,
+     "n": 4
+    },
+    "4-6|0": {
+     "exp": 15.97,
+     "n": 23
+    },
+    "4-6|1": {
+     "exp": 6.66,
+     "n": 7
+    },
+    "7-10|0": {
+     "exp": 10.17,
+     "n": 38
+    },
+    "7-10|1": {
+     "exp": 10.36,
+     "n": 2
+    },
+    "11-15|0": {
+     "exp": 7.45,
+     "n": 46
+    },
+    "11-15|1": {
+     "exp": 12.69,
+     "n": 4
+    },
+    "16-25|0": {
+     "exp": 7.15,
+     "n": 89
+    },
+    "16-25|1": {
+     "exp": 14.79,
+     "n": 11
+    },
+    "26-40|0": {
+     "exp": 10.72,
+     "n": 118
+    },
+    "26-40|1": {
+     "exp": 13.33,
+     "n": 32
+    },
+    "41+|0": {
+     "exp": 4.9,
+     "n": 480
+    },
+    "41+|1": {
+     "exp": 6.87,
+     "n": 94
+    }
+   },
+   "players": 974,
+   "slates": 10
+  },
+  "large": {
+   "table": {
+    "1-3|0": {
+     "exp": 3.37,
+     "n": 9
+    },
+    "1-3|1": {
+     "exp": 4.38,
+     "n": 0
+    },
+    "4-6|0": {
+     "exp": 4.01,
+     "n": 9
+    },
+    "4-6|1": {
+     "exp": 4.38,
+     "n": 0
+    },
+    "7-10|0": {
+     "exp": 5.39,
+     "n": 12
+    },
+    "7-10|1": {
+     "exp": 4.38,
+     "n": 0
+    },
+    "11-15|0": {
+     "exp": 6.14,
+     "n": 15
+    },
+    "11-15|1": {
+     "exp": 4.38,
+     "n": 0
+    },
+    "16-25|0": {
+     "exp": 4.76,
+     "n": 26
+    },
+    "16-25|1": {
+     "exp": 3.86,
+     "n": 4
+    },
+    "26-40|0": {
+     "exp": 6.09,
+     "n": 40
+    },
+    "26-40|1": {
+     "exp": 7.75,
+     "n": 5
+    },
+    "41+|0": {
+     "exp": 3.18,
+     "n": 376
+    },
+    "41+|1": {
+     "exp": 6.54,
+     "n": 52
+    }
+   },
+   "players": 548,
+   "slates": 3
+  }
+ },
+ "real_contests": {
+  "count": 0,
+  "contests": []
+ }
+}

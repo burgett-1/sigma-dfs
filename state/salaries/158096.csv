@@ -1,0 +1,71 @@
+﻿Position,Name + ID,Name,ID,Roster Position,Salary,Game Info,TeamAbbrev,AvgPointsPerGame,Status,Starting
+PF,Giannis Antetokounmpo (45266679) (LOCKED),Giannis Antetokounmpo,45266679,PF/F/UTIL,11200,Final,MIA,55.7,,Starter
+SG,Donovan Mitchell (45266702) (LOCKED),Donovan Mitchell,45266702,SG/G/UTIL,8900,Final,CLE,42.4,,Starter
+C,Bam Adebayo (45266717) (LOCKED),Bam Adebayo,45266717,C/UTIL,8500,Final,MIA,40.5,,Starter
+PF,Zion Williamson (45266735) (LOCKED),Zion Williamson,45266735,PF/F/UTIL,7800,Final,NOP,39.5,,Starter
+PF,Julius Randle (45266686) (LOCKED),Julius Randle,45266686,PF/F/UTIL,7500,Final,BKN,38.4,,Starter
+PG,James Harden (45266664) (LOCKED),James Harden,45266664,PG/G/UTIL,7400,Final,CLE,36.3,,Starter
+SG/SF,Michael Porter Jr. (45266725) (LOCKED),Michael Porter Jr.,45266725,SG/SF/F/G/UTIL,7400,Final,BKN,35.7,,Starter
+PG,Davion Mitchell (45266722) (LOCKED),Davion Mitchell,45266722,PG/G/UTIL,7000,Final,MIA,35.8,,Starter
+PG,Jeremiah Fears (45266889) (LOCKED),Jeremiah Fears,45266889,PG/G/UTIL,7000,Final,NOP,32.6,,Starter
+PF/C,Evan Mobley (45266768) (LOCKED),Evan Mobley,45266768,PF/C/F/UTIL,6900,Final,CLE,33.7,,Starter
+SG/SF,Trey Murphy III (45266738) (LOCKED),Trey Murphy III,45266738,SG/SF/F/G/UTIL,6700,Final,NOP,31.6,,Starter
+C,Jarrett Allen (45266715) (LOCKED),Jarrett Allen,45266715,C/UTIL,6400,Final,CLE,30.3,,Starter
+C,Day'Ron Sharpe (45266792) (LOCKED),Day'Ron Sharpe,45266792,C/UTIL,6400,Final,BKN,29.3,,Starter
+SG/SF,Saddiq Bey (45266743) (LOCKED),Saddiq Bey,45266743,SG/SF/F/G/UTIL,5600,Final,NOP,27.5,,
+SF/PF,Peyton Watson (45266817) (LOCKED),Peyton Watson,45266817,SF/PF/F/UTIL,5500,Final,CLE,24.8,,Starter
+PG/SG,Jalen Green (45266797) (LOCKED),Jalen Green,45266797,PG/SG/G/UTIL,5300,Final,NOP,24.2,,
+SG/SF,Klay Thompson (45266669) (LOCKED),Klay Thompson,45266669,SG/SF/F/G/UTIL,5200,Final,MIA,23.8,,Starter
+PF/C,Derik Queen (45266878) (LOCKED),Derik Queen,45266878,PF/C/F/UTIL,5100,Final,NOP,27.1,,
+PG/SG,Mikel Brown Jr. (45266904) (LOCKED),Mikel Brown Jr.,45266904,PG/SG/G/UTIL,5100,Final,BKN,23.4,,Starter
+SF/PF,Danny Wolf (45266863) (LOCKED),Danny Wolf,45266863,SF/PF/F/UTIL,4800,Final,BKN,23,,Starter
+C,Yves Missi (45266869) (LOCKED),Yves Missi,45266869,C/UTIL,4800,Final,NOP,20.2,,Starter
+SG/SF,Pelle Larsson (45266772) (LOCKED),Pelle Larsson,45266772,SG/SF/F/G/UTIL,4700,Final,MIA,21.7,,Starter
+SF/PF,Jaylon Tyson (45266821) (LOCKED),Jaylon Tyson,45266821,SF/PF/F/UTIL,4700,Final,CLE,17.2,,
+PG/SG,Nolan Traore (45266892) (LOCKED),Nolan Traore,45266892,PG/SG/G/UTIL,4600,Final,BKN,22.2,,
+PF/C,Bobby Portis (45266682) (LOCKED),Bobby Portis,45266682,PF/C/F/UTIL,4500,Final,MIA,18.7,,
+SG/SF,Meleek Thomas (45266899) (LOCKED),Meleek Thomas,45266899,SG/SF/F/G/UTIL,4400,Final,CLE,21.7,,
+PG,Jordan Poole (45266730) (LOCKED),Jordan Poole,45266730,PG/G/UTIL,4300,Final,NOP,21.2,,
+SF/PF,Noah Clowney (45266835) (LOCKED),Noah Clowney,45266835,SF/PF/F/UTIL,4100,Final,BKN,17.1,,
+SG,Sam Merrill (45266709) (LOCKED),Sam Merrill,45266709,SG/G/UTIL,4000,Final,CLE,17.4,,
+PG/SG,Ryan Conwell (45266853) (LOCKED),Ryan Conwell,45266853,PG/SG/G/UTIL,4000,Final,MIA,15,,
+PG/SG,Egor Demin (45266882) (LOCKED),Egor Demin,45266882,PG/SG/G/UTIL,4000,Final,BKN,19,,
+SF/PF,Andrew Wiggins (45266689) (LOCKED),Andrew Wiggins,45266689,SF/PF/F/UTIL,3900,Final,MIA,18.1,,
+C,Moritz Wagner (45266705) (LOCKED),Moritz Wagner,45266705,C/UTIL,3900,Final,BKN,17.1,,
+SF,Herbert Jones (45266719) (LOCKED),Herbert Jones,45266719,SF/F/UTIL,3900,Final,NOP,15.3,,Starter
+SG/SF,Bryce McGowens (45266809) (LOCKED),Bryce McGowens,45266809,SG/SF/F/G/UTIL,3800,Final,NOP,12.7,,
+PG/SG,Tyrese Proctor (45266842) (LOCKED),Tyrese Proctor,45266842,PG/SG/G/UTIL,3600,Final,CLE,16.3,,
+PG/SG,Keon Ellis (45266760) (LOCKED),Keon Ellis,45266760,PG/SG/G/UTIL,3500,Final,BKN,12.1,,
+PF/C,Nikola Jovic (45266825) (LOCKED),Nikola Jovic,45266825,PF/C/F/UTIL,3500,Final,MIA,12.6,,
+C,Thomas Bryant (45266707) (LOCKED),Thomas Bryant,45266707,C/UTIL,3400,Final,CLE,15.2,,
+SF/PF,Mario Hezonja (45266693) (LOCKED),Mario Hezonja,45266693,SF/PF/F/UTIL,3300,Final,CLE,17.9,,
+SG/SF,Bennedict Mathurin (45266782) (LOCKED),Bennedict Mathurin,45266782,SG/SF/F/G/UTIL,3300,Final,NOP,9.1,,
+PF/C,Trendon Watford (45266748) (LOCKED),Trendon Watford,45266748,PF/C/F/UTIL,3200,Final,NOP,14.5,,
+SG/SF,Myron Gardner (45266755) (LOCKED),Myron Gardner,45266755,SG/SF/F/G/UTIL,3200,Final,MIA,7.3,,
+C,Grant Nelson (45266777) (LOCKED),Grant Nelson,45266777,C/UTIL,3200,Final,BKN,12.1,,
+SF/PF,Simone Fontecchio (45266801) (LOCKED),Simone Fontecchio,45266801,SF/PF/F/UTIL,3200,Final,MIA,8.3,,
+C,DeAndre Jordan (45266667) (LOCKED),DeAndre Jordan,45266667,C/UTIL,3000,Final,NOP,15.5,,
+SG/SF,Tim Hardaway Jr. (45266674) (LOCKED),Tim Hardaway Jr.,45266674,SG/SF/F/G/UTIL,3000,Final,MIA,7.8,,
+PG/SF,Terance Mann (45266697) (LOCKED),Terance Mann,45266697,PG/SF/F/G/UTIL,3000,Final,BKN,4.5,,
+PG,Dru Smith (45266712) (LOCKED),Dru Smith,45266712,PG/G/UTIL,3000,Final,MIA,8,,
+C,Nick Richards (45266733) (LOCKED),Nick Richards,45266733,C/UTIL,3000,Final,MIA,3.4,,
+SF,Keshad Johnson (45266752) (LOCKED),Keshad Johnson,45266752,SF/F/UTIL,3000,Final,MIA,1.5,,
+SF/PF,Norchad Omier (45266764) (LOCKED),Norchad Omier,45266764,SF/PF/F/UTIL,3000,Final,CLE,13.4,,
+PG,Craig Porter Jr. (45266779) (LOCKED),Craig Porter Jr.,45266779,PG/G/UTIL,3000,Final,CLE,7.7,,
+C,Vladislav Goldin (45266787) (LOCKED),Vladislav Goldin,45266787,C/UTIL,3000,Final,MIA,0,,
+SF,Jaron Pierre Jr. (45266789) (LOCKED),Jaron Pierre Jr.,45266789,SF/F/UTIL,3000,Final,NOP,10.8,,
+SF,Zack Austin (45266794) (LOCKED),Zack Austin,45266794,SF/F/UTIL,3000,Final,CLE,3.8,,
+PF/C,Josh Minott (45266805) (LOCKED),Josh Minott,45266805,PF/C/F/UTIL,3000,Final,BKN,5.7,,
+PF,Julian Reese (45266814) (LOCKED),Julian Reese,45266814,PF/F/UTIL,3000,Final,NOP,3.4,,
+PF/C,Karlo Matkovic (45266829) (LOCKED),Karlo Matkovic,45266829,PF/C/F/UTIL,3000,Final,NOP,12.9,,
+C,Khalifa Diop (45266833) (LOCKED),Khalifa Diop,45266833,C/UTIL,3000,Final,CLE,0.9,,
+PG,Tre Donaldson (45266839) (LOCKED),Tre Donaldson,45266839,PG/G/UTIL,3000,Final,MIA,0.3,,
+SF/PF,Nae'Qwan Tomlin (45266846) (LOCKED),Nae'Qwan Tomlin,45266846,SF/PF/F/UTIL,3000,Final,CLE,0,,
+PF,Tyler Bilodeau (45266850) (LOCKED),Tyler Bilodeau,45266850,PF/F/UTIL,3000,Final,BKN,2.8,,
+PF,Malik Dia (45266857) (LOCKED),Malik Dia,45266857,PF/F/UTIL,3000,Final,NOP,4.4,,
+PF,Joshua Jefferson (45266860) (LOCKED),Joshua Jefferson,45266860,PF/F/UTIL,3000,Final,BKN,0,,
+C,Ernest Udeh Jr. (45266867) (LOCKED),Ernest Udeh Jr.,45266867,C/UTIL,3000,Final,CLE,2.8,,
+PF/C,Chaney Johnson (45266871) (LOCKED),Chaney Johnson,45266871,PF/C/F/UTIL,3000,Final,BKN,10.3,,
+PG,AJ Johnson (45266875) (LOCKED),AJ Johnson,45266875,PG/G/UTIL,3000,Final,NOP,2.8,,
+SG,Drake Powell (45266886) (LOCKED),Drake Powell,45266886,SG/G/UTIL,3000,Final,BKN,4.6,,
+PG,Ben Saraf (45266896) (LOCKED),Ben Saraf,45266896,PG/G/UTIL,3000,Final,BKN,7.1,,

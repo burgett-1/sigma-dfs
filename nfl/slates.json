@@ -1,0 +1,1214 @@
+[
+ {
+  "id": 157983,
+  "name": "Main",
+  "main": true,
+  "kind": "classic",
+  "contest_locked": false,
+  "start_utc": "2026-12-20T18:00:00+00:00",
+  "game_count": 11,
+  "file": "slates/157983.csv",
+  "lineups_file": null,
+  "spotlight_file": null,
+  "size_bucket": "large",
+  "lineups_phase": null,
+  "inputs": "ddabfc31f8e2",
+  "games": [
+   {
+    "name": "CIN @ CAR",
+    "home": "CAR",
+    "away": "CIN",
+    "start_utc": "2026-12-20T18:00:00+00:00",
+    "start_et": "Sun 1:00 PM",
+    "start_minutes": 780,
+    "locked": false
+   },
+   {
+    "name": "ATL @ WAS",
+    "home": "WAS",
+    "away": "ATL",
+    "start_utc": "2026-12-20T18:00:00+00:00",
+    "start_et": "Sun 1:00 PM",
+    "start_minutes": 780,
+    "locked": false
+   },
+   {
+    "name": "NO @ TB",
+    "home": "TB",
+    "away": "NO",
+    "start_utc": "2026-12-20T18:00:00+00:00",
+    "start_et": "Sun 1:00 PM",
+    "start_minutes": 780,
+    "locked": false
+   },
+   {
+    "name": "MIA @ GB",
+    "home": "GB",
+    "away": "MIA",
+    "start_utc": "2026-12-20T18:00:00+00:00",
+    "start_et": "Sun 1:00 PM",
+    "start_minutes": 780,
+    "locked": false
+   },
+   {
+    "name": "BAL @ PIT",
+    "home": "PIT",
+    "away": "BAL",
+    "start_utc": "2026-12-20T18:00:00+00:00",
+    "start_et": "Sun 1:00 PM",
+    "start_minutes": 780,
+    "locked": false
+   },
+   {
+    "name": "IND @ TEN",
+    "home": "TEN",
+    "away": "IND",
+    "start_utc": "2026-12-20T18:00:00+00:00",
+    "start_et": "Sun 1:00 PM",
+    "start_minutes": 780,
+    "locked": false
+   },
+   {
+    "name": "JAX @ HOU",
+    "home": "HOU",
+    "away": "JAX",
+    "start_utc": "2026-12-20T18:00:00+00:00",
+    "start_et": "Sun 1:00 PM",
+    "start_minutes": 780,
+    "locked": false
+   },
+   {
+    "name": "CLE @ NYG",
+    "home": "NYG",
+    "away": "CLE",
+    "start_utc": "2026-12-20T18:00:00+00:00",
+    "start_et": "Sun 1:00 PM",
+    "start_minutes": 780,
+    "locked": false
+   },
+   {
+    "name": "NYJ @ ARI",
+    "home": "ARI",
+    "away": "NYJ",
+    "start_utc": "2026-12-20T21:05:00+00:00",
+    "start_et": "Sun 4:05 PM",
+    "start_minutes": 965,
+    "locked": false
+   },
+   {
+    "name": "DAL @ LAR",
+    "home": "LAR",
+    "away": "DAL",
+    "start_utc": "2026-12-20T21:25:00+00:00",
+    "start_et": "Sun 4:25 PM",
+    "start_minutes": 985,
+    "locked": false
+   },
+   {
+    "name": "DEN @ LV",
+    "home": "LV",
+    "away": "DEN",
+    "start_utc": "2026-12-20T21:25:00+00:00",
+    "start_et": "Sun 4:25 PM",
+    "start_minutes": 985,
+    "locked": false
+   }
+  ],
+  "locked": false,
+  "sport": "NFL"
+ },
+ {
+  "id": 158282,
+  "name": "Afternoon Only",
+  "main": false,
+  "kind": "classic",
+  "contest_locked": false,
+  "start_utc": "2026-12-20T21:05:00+00:00",
+  "game_count": 3,
+  "file": "slates/158282.csv",
+  "lineups_file": null,
+  "spotlight_file": null,
+  "size_bucket": "small",
+  "lineups_phase": null,
+  "inputs": "b92a92e8abcd",
+  "games": [
+   {
+    "name": "NYJ @ ARI",
+    "home": "ARI",
+    "away": "NYJ",
+    "start_utc": "2026-12-20T21:05:00+00:00",
+    "start_et": "Sun 4:05 PM",
+    "start_minutes": 965,
+    "locked": false
+   },
+   {
+    "name": "DAL @ LAR",
+    "home": "LAR",
+    "away": "DAL",
+    "start_utc": "2026-12-20T21:25:00+00:00",
+    "start_et": "Sun 4:25 PM",
+    "start_minutes": 985,
+    "locked": false
+   },
+   {
+    "name": "DEN @ LV",
+    "home": "LV",
+    "away": "DEN",
+    "start_utc": "2026-12-20T21:25:00+00:00",
+    "start_et": "Sun 4:25 PM",
+    "start_minutes": 985,
+    "locked": false
+   }
+  ],
+  "locked": false,
+  "sport": "NFL"
+ },
+ {
+  "id": 158320,
+  "name": "Sat",
+  "main": false,
+  "kind": "classic",
+  "contest_locked": false,
+  "start_utc": "2026-12-19T22:00:00+00:00",
+  "game_count": 2,
+  "file": "slates/158320.csv",
+  "lineups_file": null,
+  "spotlight_file": null,
+  "size_bucket": "small",
+  "lineups_phase": null,
+  "inputs": "ad528ec6d6cd",
+  "games": [
+   {
+    "name": "SEA @ PHI",
+    "home": "PHI",
+    "away": "SEA",
+    "start_utc": "2026-12-19T22:00:00+00:00",
+    "start_et": "Sat 5:00 PM",
+    "start_minutes": 1020,
+    "locked": false
+   },
+   {
+    "name": "CHI @ BUF",
+    "home": "BUF",
+    "away": "CHI",
+    "start_utc": "2026-12-20T01:20:00+00:00",
+    "start_et": "Sat 8:20 PM",
+    "start_minutes": 1220,
+    "locked": false
+   }
+  ],
+  "locked": false,
+  "sport": "NFL"
+ },
+ {
+  "id": 158279,
+  "name": "Thu-Mon",
+  "main": false,
+  "kind": "classic",
+  "contest_locked": false,
+  "start_utc": "2026-12-18T01:15:00+00:00",
+  "game_count": 15,
+  "file": "slates/158279.csv",
+  "lineups_file": null,
+  "spotlight_file": null,
+  "size_bucket": "large",
+  "lineups_phase": null,
+  "inputs": "9581395b9712",
+  "games": [
+   {
+    "name": "SEA @ PHI",
+    "home": "PHI",
+    "away": "SEA",
+    "start_utc": "2026-12-19T22:00:00+00:00",
+    "start_et": "Sat 5:00 PM",
+    "start_minutes": 1020,
+    "locked": false
+   },
+   {
+    "name": "CHI @ BUF",
+    "home": "BUF",
+    "away": "CHI",
+    "start_utc": "2026-12-20T01:20:00+00:00",
+    "start_et": "Sat 8:20 PM",
+    "start_minutes": 1220,
+    "locked": false
+   },
+   {
+    "name": "CIN @ CAR",
+    "home": "CAR",
+    "away": "CIN",
+    "start_utc": "2026-12-20T18:00:00+00:00",
+    "start_et": "Sun 1:00 PM",
+    "start_minutes": 780,
+    "locked": false
+   },
+   {
+    "name": "ATL @ WAS",
+    "home": "WAS",
+    "away": "ATL",
+    "start_utc": "2026-12-20T18:00:00+00:00",
+    "start_et": "Sun 1:00 PM",
+    "start_minutes": 780,
+    "locked": false
+   },
+   {
+    "name": "NO @ TB",
+    "home": "TB",
+    "away": "NO",
+    "start_utc": "2026-12-20T18:00:00+00:00",
+    "start_et": "Sun 1:00 PM",
+    "start_minutes": 780,
+    "locked": false
+   },
+   {
+    "name": "MIA @ GB",
+    "home": "GB",
+    "away": "MIA",
+    "start_utc": "2026-12-20T18:00:00+00:00",
+    "start_et": "Sun 1:00 PM",
+    "start_minutes": 780,
+    "locked": false
+   },
+   {
+    "name": "BAL @ PIT",
+    "home": "PIT",
+    "away": "BAL",
+    "start_utc": "2026-12-20T18:00:00+00:00",
+    "start_et": "Sun 1:00 PM",
+    "start_minutes": 780,
+    "locked": false
+   },
+   {
+    "name": "IND @ TEN",
+    "home": "TEN",
+    "away": "IND",
+    "start_utc": "2026-12-20T18:00:00+00:00",
+    "start_et": "Sun 1:00 PM",
+    "start_minutes": 780,
+    "locked": false
+   },
+   {
+    "name": "JAX @ HOU",
+    "home": "HOU",
+    "away": "JAX",
+    "start_utc": "2026-12-20T18:00:00+00:00",
+    "start_et": "Sun 1:00 PM",
+    "start_minutes": 780,
+    "locked": false
+   },
+   {
+    "name": "CLE @ NYG",
+    "home": "NYG",
+    "away": "CLE",
+    "start_utc": "2026-12-20T18:00:00+00:00",
+    "start_et": "Sun 1:00 PM",
+    "start_minutes": 780,
+    "locked": false
+   },
+   {
+    "name": "NYJ @ ARI",
+    "home": "ARI",
+    "away": "NYJ",
+    "start_utc": "2026-12-20T21:05:00+00:00",
+    "start_et": "Sun 4:05 PM",
+    "start_minutes": 965,
+    "locked": false
+   },
+   {
+    "name": "DAL @ LAR",
+    "home": "LAR",
+    "away": "DAL",
+    "start_utc": "2026-12-20T21:25:00+00:00",
+    "start_et": "Sun 4:25 PM",
+    "start_minutes": 985,
+    "locked": false
+   },
+   {
+    "name": "DEN @ LV",
+    "home": "LV",
+    "away": "DEN",
+    "start_utc": "2026-12-20T21:25:00+00:00",
+    "start_et": "Sun 4:25 PM",
+    "start_minutes": 985,
+    "locked": false
+   },
+   {
+    "name": "DET @ MIN",
+    "home": "MIN",
+    "away": "DET",
+    "start_utc": "2026-12-21T01:20:00+00:00",
+    "start_et": "Sun 8:20 PM",
+    "start_minutes": 1220,
+    "locked": false
+   },
+   {
+    "name": "NE @ KC",
+    "home": "KC",
+    "away": "NE",
+    "start_utc": "2026-12-22T01:15:00+00:00",
+    "start_et": "Mon 8:15 PM",
+    "start_minutes": 1215,
+    "locked": false
+   }
+  ],
+  "locked": false,
+  "sport": "NFL"
+ },
+ {
+  "id": 158357,
+  "name": "Sat-Sun",
+  "main": false,
+  "kind": "classic",
+  "contest_locked": false,
+  "start_utc": "2026-12-20T01:20:00+00:00",
+  "game_count": 13,
+  "file": "slates/158357.csv",
+  "lineups_file": null,
+  "spotlight_file": null,
+  "size_bucket": "large",
+  "lineups_phase": null,
+  "inputs": "40c7badbb30c",
+  "games": [
+   {
+    "name": "CHI @ BUF",
+    "home": "BUF",
+    "away": "CHI",
+    "start_utc": "2026-12-20T01:20:00+00:00",
+    "start_et": "Sat 8:20 PM",
+    "start_minutes": 1220,
+    "locked": false
+   },
+   {
+    "name": "CIN @ CAR",
+    "home": "CAR",
+    "away": "CIN",
+    "start_utc": "2026-12-20T18:00:00+00:00",
+    "start_et": "Sun 1:00 PM",
+    "start_minutes": 780,
+    "locked": false
+   },
+   {
+    "name": "ATL @ WAS",
+    "home": "WAS",
+    "away": "ATL",
+    "start_utc": "2026-12-20T18:00:00+00:00",
+    "start_et": "Sun 1:00 PM",
+    "start_minutes": 780,
+    "locked": false
+   },
+   {
+    "name": "NO @ TB",
+    "home": "TB",
+    "away": "NO",
+    "start_utc": "2026-12-20T18:00:00+00:00",
+    "start_et": "Sun 1:00 PM",
+    "start_minutes": 780,
+    "locked": false
+   },
+   {
+    "name": "MIA @ GB",
+    "home": "GB",
+    "away": "MIA",
+    "start_utc": "2026-12-20T18:00:00+00:00",
+    "start_et": "Sun 1:00 PM",
+    "start_minutes": 780,
+    "locked": false
+   },
+   {
+    "name": "BAL @ PIT",
+    "home": "PIT",
+    "away": "BAL",
+    "start_utc": "2026-12-20T18:00:00+00:00",
+    "start_et": "Sun 1:00 PM",
+    "start_minutes": 780,
+    "locked": false
+   },
+   {
+    "name": "IND @ TEN",
+    "home": "TEN",
+    "away": "IND",
+    "start_utc": "2026-12-20T18:00:00+00:00",
+    "start_et": "Sun 1:00 PM",
+    "start_minutes": 780,
+    "locked": false
+   },
+   {
+    "name": "JAX @ HOU",
+    "home": "HOU",
+    "away": "JAX",
+    "start_utc": "2026-12-20T18:00:00+00:00",
+    "start_et": "Sun 1:00 PM",
+    "start_minutes": 780,
+    "locked": false
+   },
+   {
+    "name": "CLE @ NYG",
+    "home": "NYG",
+    "away": "CLE",
+    "start_utc": "2026-12-20T18:00:00+00:00",
+    "start_et": "Sun 1:00 PM",
+    "start_minutes": 780,
+    "locked": false
+   },
+   {
+    "name": "NYJ @ ARI",
+    "home": "ARI",
+    "away": "NYJ",
+    "start_utc": "2026-12-20T21:05:00+00:00",
+    "start_et": "Sun 4:05 PM",
+    "start_minutes": 965,
+    "locked": false
+   },
+   {
+    "name": "DAL @ LAR",
+    "home": "LAR",
+    "away": "DAL",
+    "start_utc": "2026-12-20T21:25:00+00:00",
+    "start_et": "Sun 4:25 PM",
+    "start_minutes": 985,
+    "locked": false
+   },
+   {
+    "name": "DEN @ LV",
+    "home": "LV",
+    "away": "DEN",
+    "start_utc": "2026-12-20T21:25:00+00:00",
+    "start_et": "Sun 4:25 PM",
+    "start_minutes": 985,
+    "locked": false
+   },
+   {
+    "name": "DET @ MIN",
+    "home": "MIN",
+    "away": "DET",
+    "start_utc": "2026-12-21T01:20:00+00:00",
+    "start_et": "Sun 8:20 PM",
+    "start_minutes": 1220,
+    "locked": false
+   }
+  ],
+  "locked": false,
+  "sport": "NFL"
+ },
+ {
+  "id": 158281,
+  "name": "Sun-Mon",
+  "main": false,
+  "kind": "classic",
+  "contest_locked": false,
+  "start_utc": "2026-12-20T18:00:00+00:00",
+  "game_count": 13,
+  "file": "slates/158281.csv",
+  "lineups_file": null,
+  "spotlight_file": null,
+  "size_bucket": "large",
+  "lineups_phase": null,
+  "inputs": "2c4f17a683e1",
+  "games": [
+   {
+    "name": "CIN @ CAR",
+    "home": "CAR",
+    "away": "CIN",
+    "start_utc": "2026-12-20T18:00:00+00:00",
+    "start_et": "Sun 1:00 PM",
+    "start_minutes": 780,
+    "locked": false
+   },
+   {
+    "name": "ATL @ WAS",
+    "home": "WAS",
+    "away": "ATL",
+    "start_utc": "2026-12-20T18:00:00+00:00",
+    "start_et": "Sun 1:00 PM",
+    "start_minutes": 780,
+    "locked": false
+   },
+   {
+    "name": "NO @ TB",
+    "home": "TB",
+    "away": "NO",
+    "start_utc": "2026-12-20T18:00:00+00:00",
+    "start_et": "Sun 1:00 PM",
+    "start_minutes": 780,
+    "locked": false
+   },
+   {
+    "name": "MIA @ GB",
+    "home": "GB",
+    "away": "MIA",
+    "start_utc": "2026-12-20T18:00:00+00:00",
+    "start_et": "Sun 1:00 PM",
+    "start_minutes": 780,
+    "locked": false
+   },
+   {
+    "name": "BAL @ PIT",
+    "home": "PIT",
+    "away": "BAL",
+    "start_utc": "2026-12-20T18:00:00+00:00",
+    "start_et": "Sun 1:00 PM",
+    "start_minutes": 780,
+    "locked": false
+   },
+   {
+    "name": "IND @ TEN",
+    "home": "TEN",
+    "away": "IND",
+    "start_utc": "2026-12-20T18:00:00+00:00",
+    "start_et": "Sun 1:00 PM",
+    "start_minutes": 780,
+    "locked": false
+   },
+   {
+    "name": "JAX @ HOU",
+    "home": "HOU",
+    "away": "JAX",
+    "start_utc": "2026-12-20T18:00:00+00:00",
+    "start_et": "Sun 1:00 PM",
+    "start_minutes": 780,
+    "locked": false
+   },
+   {
+    "name": "CLE @ NYG",
+    "home": "NYG",
+    "away": "CLE",
+    "start_utc": "2026-12-20T18:00:00+00:00",
+    "start_et": "Sun 1:00 PM",
+    "start_minutes": 780,
+    "locked": false
+   },
+   {
+    "name": "NYJ @ ARI",
+    "home": "ARI",
+    "away": "NYJ",
+    "start_utc": "2026-12-20T21:05:00+00:00",
+    "start_et": "Sun 4:05 PM",
+    "start_minutes": 965,
+    "locked": false
+   },
+   {
+    "name": "DAL @ LAR",
+    "home": "LAR",
+    "away": "DAL",
+    "start_utc": "2026-12-20T21:25:00+00:00",
+    "start_et": "Sun 4:25 PM",
+    "start_minutes": 985,
+    "locked": false
+   },
+   {
+    "name": "DEN @ LV",
+    "home": "LV",
+    "away": "DEN",
+    "start_utc": "2026-12-20T21:25:00+00:00",
+    "start_et": "Sun 4:25 PM",
+    "start_minutes": 985,
+    "locked": false
+   },
+   {
+    "name": "DET @ MIN",
+    "home": "MIN",
+    "away": "DET",
+    "start_utc": "2026-12-21T01:20:00+00:00",
+    "start_et": "Sun 8:20 PM",
+    "start_minutes": 1220,
+    "locked": false
+   },
+   {
+    "name": "NE @ KC",
+    "home": "KC",
+    "away": "NE",
+    "start_utc": "2026-12-22T01:15:00+00:00",
+    "start_et": "Mon 8:15 PM",
+    "start_minutes": 1215,
+    "locked": false
+   }
+  ],
+  "locked": false,
+  "sport": "NFL"
+ },
+ {
+  "id": 158280,
+  "name": "Early Only",
+  "main": false,
+  "kind": "classic",
+  "contest_locked": false,
+  "start_utc": "2026-12-20T18:00:00+00:00",
+  "game_count": 8,
+  "file": "slates/158280.csv",
+  "lineups_file": null,
+  "spotlight_file": null,
+  "size_bucket": "large",
+  "lineups_phase": null,
+  "inputs": "dfd851ba6b4f",
+  "games": [
+   {
+    "name": "CIN @ CAR",
+    "home": "CAR",
+    "away": "CIN",
+    "start_utc": "2026-12-20T18:00:00+00:00",
+    "start_et": "Sun 1:00 PM",
+    "start_minutes": 780,
+    "locked": false
+   },
+   {
+    "name": "ATL @ WAS",
+    "home": "WAS",
+    "away": "ATL",
+    "start_utc": "2026-12-20T18:00:00+00:00",
+    "start_et": "Sun 1:00 PM",
+    "start_minutes": 780,
+    "locked": false
+   },
+   {
+    "name": "NO @ TB",
+    "home": "TB",
+    "away": "NO",
+    "start_utc": "2026-12-20T18:00:00+00:00",
+    "start_et": "Sun 1:00 PM",
+    "start_minutes": 780,
+    "locked": false
+   },
+   {
+    "name": "MIA @ GB",
+    "home": "GB",
+    "away": "MIA",
+    "start_utc": "2026-12-20T18:00:00+00:00",
+    "start_et": "Sun 1:00 PM",
+    "start_minutes": 780,
+    "locked": false
+   },
+   {
+    "name": "BAL @ PIT",
+    "home": "PIT",
+    "away": "BAL",
+    "start_utc": "2026-12-20T18:00:00+00:00",
+    "start_et": "Sun 1:00 PM",
+    "start_minutes": 780,
+    "locked": false
+   },
+   {
+    "name": "IND @ TEN",
+    "home": "TEN",
+    "away": "IND",
+    "start_utc": "2026-12-20T18:00:00+00:00",
+    "start_et": "Sun 1:00 PM",
+    "start_minutes": 780,
+    "locked": false
+   },
+   {
+    "name": "JAX @ HOU",
+    "home": "HOU",
+    "away": "JAX",
+    "start_utc": "2026-12-20T18:00:00+00:00",
+    "start_et": "Sun 1:00 PM",
+    "start_minutes": 780,
+    "locked": false
+   },
+   {
+    "name": "CLE @ NYG",
+    "home": "NYG",
+    "away": "CLE",
+    "start_utc": "2026-12-20T18:00:00+00:00",
+    "start_et": "Sun 1:00 PM",
+    "start_minutes": 780,
+    "locked": false
+   }
+  ],
+  "locked": false,
+  "sport": "NFL"
+ },
+ {
+  "id": 158283,
+  "name": "Afternoon Turbo",
+  "main": false,
+  "kind": "classic",
+  "contest_locked": false,
+  "start_utc": "2026-12-20T21:25:00+00:00",
+  "game_count": 2,
+  "file": "slates/158283.csv",
+  "lineups_file": null,
+  "spotlight_file": null,
+  "size_bucket": "small",
+  "lineups_phase": null,
+  "inputs": "67b86f10a251",
+  "games": [
+   {
+    "name": "DAL @ LAR",
+    "home": "LAR",
+    "away": "DAL",
+    "start_utc": "2026-12-20T21:25:00+00:00",
+    "start_et": "Sun 4:25 PM",
+    "start_minutes": 985,
+    "locked": false
+   },
+   {
+    "name": "DEN @ LV",
+    "home": "LV",
+    "away": "DEN",
+    "start_utc": "2026-12-20T21:25:00+00:00",
+    "start_et": "Sun 4:25 PM",
+    "start_minutes": 985,
+    "locked": false
+   }
+  ],
+  "locked": false,
+  "sport": "NFL"
+ },
+ {
+  "id": 158284,
+  "name": "Primetime",
+  "main": false,
+  "kind": "classic",
+  "contest_locked": false,
+  "start_utc": "2026-12-21T01:20:00+00:00",
+  "game_count": 2,
+  "file": "slates/158284.csv",
+  "lineups_file": null,
+  "spotlight_file": null,
+  "size_bucket": "small",
+  "lineups_phase": null,
+  "inputs": "7d8fbc418e61",
+  "games": [
+   {
+    "name": "DET @ MIN",
+    "home": "MIN",
+    "away": "DET",
+    "start_utc": "2026-12-21T01:20:00+00:00",
+    "start_et": "Sun 8:20 PM",
+    "start_minutes": 1220,
+    "locked": false
+   },
+   {
+    "name": "NE @ KC",
+    "home": "KC",
+    "away": "NE",
+    "start_utc": "2026-12-22T01:15:00+00:00",
+    "start_et": "Mon 8:15 PM",
+    "start_minutes": 1215,
+    "locked": false
+   }
+  ],
+  "locked": false,
+  "sport": "NFL"
+ },
+ {
+  "id": 158288,
+  "name": "CHI @ BUF",
+  "main": false,
+  "kind": "showdown",
+  "contest_locked": false,
+  "start_utc": "2026-12-20T01:20:00+00:00",
+  "game_count": 1,
+  "file": "slates/158288.csv",
+  "lineups_file": null,
+  "spotlight_file": null,
+  "size_bucket": "small",
+  "lineups_phase": null,
+  "inputs": "cf652b2ab129",
+  "games": [
+   {
+    "name": "CHI @ BUF",
+    "home": "BUF",
+    "away": "CHI",
+    "start_utc": "2026-12-20T01:20:00+00:00",
+    "start_et": "Sat 8:20 PM",
+    "start_minutes": 1220,
+    "locked": false
+   }
+  ],
+  "locked": false,
+  "sport": "NFL"
+ },
+ {
+  "id": 158293,
+  "name": "CIN @ CAR",
+  "main": false,
+  "kind": "showdown",
+  "contest_locked": false,
+  "start_utc": "2026-12-20T18:00:00+00:00",
+  "game_count": 1,
+  "file": "slates/158293.csv",
+  "lineups_file": null,
+  "spotlight_file": null,
+  "size_bucket": "small",
+  "lineups_phase": null,
+  "inputs": "72d662c5dc24",
+  "games": [
+   {
+    "name": "CIN @ CAR",
+    "home": "CAR",
+    "away": "CIN",
+    "start_utc": "2026-12-20T18:00:00+00:00",
+    "start_et": "Sun 1:00 PM",
+    "start_minutes": 780,
+    "locked": false
+   }
+  ],
+  "locked": false,
+  "sport": "NFL"
+ },
+ {
+  "id": 158299,
+  "name": "DAL @ LAR",
+  "main": false,
+  "kind": "showdown",
+  "contest_locked": false,
+  "start_utc": "2026-12-20T21:25:00+00:00",
+  "game_count": 1,
+  "file": "slates/158299.csv",
+  "lineups_file": null,
+  "spotlight_file": null,
+  "size_bucket": "small",
+  "lineups_phase": null,
+  "inputs": "fba1f422021f",
+  "games": [
+   {
+    "name": "DAL @ LAR",
+    "home": "LAR",
+    "away": "DAL",
+    "start_utc": "2026-12-20T21:25:00+00:00",
+    "start_et": "Sun 4:25 PM",
+    "start_minutes": 985,
+    "locked": false
+   }
+  ],
+  "locked": false,
+  "sport": "NFL"
+ },
+ {
+  "id": 158300,
+  "name": "DET @ MIN",
+  "main": false,
+  "kind": "showdown",
+  "contest_locked": false,
+  "start_utc": "2026-12-21T01:20:00+00:00",
+  "game_count": 1,
+  "file": "slates/158300.csv",
+  "lineups_file": null,
+  "spotlight_file": null,
+  "size_bucket": "small",
+  "lineups_phase": null,
+  "inputs": "ca089e11a74d",
+  "games": [
+   {
+    "name": "DET @ MIN",
+    "home": "MIN",
+    "away": "DET",
+    "start_utc": "2026-12-21T01:20:00+00:00",
+    "start_et": "Sun 8:20 PM",
+    "start_minutes": 1220,
+    "locked": false
+   }
+  ],
+  "locked": false,
+  "sport": "NFL"
+ },
+ {
+  "id": 158301,
+  "name": "NE @ KC",
+  "main": false,
+  "kind": "showdown",
+  "contest_locked": false,
+  "start_utc": "2026-12-22T01:15:00+00:00",
+  "game_count": 1,
+  "file": "slates/158301.csv",
+  "lineups_file": null,
+  "spotlight_file": null,
+  "size_bucket": "small",
+  "lineups_phase": null,
+  "inputs": "d807c06145a1",
+  "games": [
+   {
+    "name": "NE @ KC",
+    "home": "KC",
+    "away": "NE",
+    "start_utc": "2026-12-22T01:15:00+00:00",
+    "start_et": "Mon 8:15 PM",
+    "start_minutes": 1215,
+    "locked": false
+   }
+  ],
+  "locked": false,
+  "sport": "NFL"
+ },
+ {
+  "id": 158287,
+  "name": "SEA @ PHI",
+  "main": false,
+  "kind": "showdown",
+  "contest_locked": false,
+  "start_utc": "2026-12-19T22:00:00+00:00",
+  "game_count": 1,
+  "file": "slates/158287.csv",
+  "lineups_file": null,
+  "spotlight_file": null,
+  "size_bucket": "small",
+  "lineups_phase": null,
+  "inputs": "9f78a844afe7",
+  "games": [
+   {
+    "name": "SEA @ PHI",
+    "home": "PHI",
+    "away": "SEA",
+    "start_utc": "2026-12-19T22:00:00+00:00",
+    "start_et": "Sat 5:00 PM",
+    "start_minutes": 1020,
+    "locked": false
+   }
+  ],
+  "locked": false,
+  "sport": "NFL"
+ },
+ {
+  "id": 158289,
+  "name": "NO @ TB",
+  "main": false,
+  "kind": "showdown",
+  "contest_locked": false,
+  "start_utc": "2026-12-20T18:00:00+00:00",
+  "game_count": 1,
+  "file": "slates/158289.csv",
+  "lineups_file": null,
+  "spotlight_file": null,
+  "size_bucket": "small",
+  "lineups_phase": null,
+  "inputs": "85ab7a296c65",
+  "games": [
+   {
+    "name": "NO @ TB",
+    "home": "TB",
+    "away": "NO",
+    "start_utc": "2026-12-20T18:00:00+00:00",
+    "start_et": "Sun 1:00 PM",
+    "start_minutes": 780,
+    "locked": false
+   }
+  ],
+  "locked": false,
+  "sport": "NFL"
+ },
+ {
+  "id": 158290,
+  "name": "IND @ TEN",
+  "main": false,
+  "kind": "showdown",
+  "contest_locked": false,
+  "start_utc": "2026-12-20T18:00:00+00:00",
+  "game_count": 1,
+  "file": "slates/158290.csv",
+  "lineups_file": null,
+  "spotlight_file": null,
+  "size_bucket": "small",
+  "lineups_phase": null,
+  "inputs": "10c36b017238",
+  "games": [
+   {
+    "name": "IND @ TEN",
+    "home": "TEN",
+    "away": "IND",
+    "start_utc": "2026-12-20T18:00:00+00:00",
+    "start_et": "Sun 1:00 PM",
+    "start_minutes": 780,
+    "locked": false
+   }
+  ],
+  "locked": false,
+  "sport": "NFL"
+ },
+ {
+  "id": 158291,
+  "name": "BAL @ PIT",
+  "main": false,
+  "kind": "showdown",
+  "contest_locked": false,
+  "start_utc": "2026-12-20T18:00:00+00:00",
+  "game_count": 1,
+  "file": "slates/158291.csv",
+  "lineups_file": null,
+  "spotlight_file": null,
+  "size_bucket": "small",
+  "lineups_phase": null,
+  "inputs": "f824d853f504",
+  "games": [
+   {
+    "name": "BAL @ PIT",
+    "home": "PIT",
+    "away": "BAL",
+    "start_utc": "2026-12-20T18:00:00+00:00",
+    "start_et": "Sun 1:00 PM",
+    "start_minutes": 780,
+    "locked": false
+   }
+  ],
+  "locked": false,
+  "sport": "NFL"
+ },
+ {
+  "id": 158292,
+  "name": "MIA @ GB",
+  "main": false,
+  "kind": "showdown",
+  "contest_locked": false,
+  "start_utc": "2026-12-20T18:00:00+00:00",
+  "game_count": 1,
+  "file": "slates/158292.csv",
+  "lineups_file": null,
+  "spotlight_file": null,
+  "size_bucket": "small",
+  "lineups_phase": null,
+  "inputs": "b7132df6c4c1",
+  "games": [
+   {
+    "name": "MIA @ GB",
+    "home": "GB",
+    "away": "MIA",
+    "start_utc": "2026-12-20T18:00:00+00:00",
+    "start_et": "Sun 1:00 PM",
+    "start_minutes": 780,
+    "locked": false
+   }
+  ],
+  "locked": false,
+  "sport": "NFL"
+ },
+ {
+  "id": 158294,
+  "name": "CLE @ NYG",
+  "main": false,
+  "kind": "showdown",
+  "contest_locked": false,
+  "start_utc": "2026-12-20T18:00:00+00:00",
+  "game_count": 1,
+  "file": "slates/158294.csv",
+  "lineups_file": null,
+  "spotlight_file": null,
+  "size_bucket": "small",
+  "lineups_phase": null,
+  "inputs": "03d70058c97d",
+  "games": [
+   {
+    "name": "CLE @ NYG",
+    "home": "NYG",
+    "away": "CLE",
+    "start_utc": "2026-12-20T18:00:00+00:00",
+    "start_et": "Sun 1:00 PM",
+    "start_minutes": 780,
+    "locked": false
+   }
+  ],
+  "locked": false,
+  "sport": "NFL"
+ },
+ {
+  "id": 158295,
+  "name": "ATL @ WAS",
+  "main": false,
+  "kind": "showdown",
+  "contest_locked": false,
+  "start_utc": "2026-12-20T18:00:00+00:00",
+  "game_count": 1,
+  "file": "slates/158295.csv",
+  "lineups_file": null,
+  "spotlight_file": null,
+  "size_bucket": "small",
+  "lineups_phase": null,
+  "inputs": "ae764a53d2f3",
+  "games": [
+   {
+    "name": "ATL @ WAS",
+    "home": "WAS",
+    "away": "ATL",
+    "start_utc": "2026-12-20T18:00:00+00:00",
+    "start_et": "Sun 1:00 PM",
+    "start_minutes": 780,
+    "locked": false
+   }
+  ],
+  "locked": false,
+  "sport": "NFL"
+ },
+ {
+  "id": 158296,
+  "name": "JAX @ HOU",
+  "main": false,
+  "kind": "showdown",
+  "contest_locked": false,
+  "start_utc": "2026-12-20T18:00:00+00:00",
+  "game_count": 1,
+  "file": "slates/158296.csv",
+  "lineups_file": null,
+  "spotlight_file": null,
+  "size_bucket": "small",
+  "lineups_phase": null,
+  "inputs": "106d57f9f077",
+  "games": [
+   {
+    "name": "JAX @ HOU",
+    "home": "HOU",
+    "away": "JAX",
+    "start_utc": "2026-12-20T18:00:00+00:00",
+    "start_et": "Sun 1:00 PM",
+    "start_minutes": 780,
+    "locked": false
+   }
+  ],
+  "locked": false,
+  "sport": "NFL"
+ },
+ {
+  "id": 158297,
+  "name": "NYJ @ ARI",
+  "main": false,
+  "kind": "showdown",
+  "contest_locked": false,
+  "start_utc": "2026-12-20T21:05:00+00:00",
+  "game_count": 1,
+  "file": "slates/158297.csv",
+  "lineups_file": null,
+  "spotlight_file": null,
+  "size_bucket": "small",
+  "lineups_phase": null,
+  "inputs": "e6b16af4277f",
+  "games": [
+   {
+    "name": "NYJ @ ARI",
+    "home": "ARI",
+    "away": "NYJ",
+    "start_utc": "2026-12-20T21:05:00+00:00",
+    "start_et": "Sun 4:05 PM",
+    "start_minutes": 965,
+    "locked": false
+   }
+  ],
+  "locked": false,
+  "sport": "NFL"
+ },
+ {
+  "id": 158298,
+  "name": "DEN @ LV",
+  "main": false,
+  "kind": "showdown",
+  "contest_locked": false,
+  "start_utc": "2026-12-20T21:25:00+00:00",
+  "game_count": 1,
+  "file": "slates/158298.csv",
+  "lineups_file": null,
+  "spotlight_file": null,
+  "size_bucket": "small",
+  "lineups_phase": null,
+  "inputs": "38f511600129",
+  "games": [
+   {
+    "name": "DEN @ LV",
+    "home": "LV",
+    "away": "DEN",
+    "start_utc": "2026-12-20T21:25:00+00:00",
+    "start_et": "Sun 4:25 PM",
+    "start_minutes": 985,
+    "locked": false
+   }
+  ],
+  "locked": false,
+  "sport": "NFL"
+ }
+]

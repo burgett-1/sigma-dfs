@@ -1,0 +1,71 @@
+﻿Position,Name + ID,Name,ID,Roster Position,Salary,Game Info,TeamAbbrev,AvgPointsPerGame,Status,Starting
+PG,Cade Cunningham (45399184) (LOCKED),Cade Cunningham,45399184,CPT,15900,In-Progress,DET,47,OUT,
+SG,Donovan Mitchell (45399152) (LOCKED),Donovan Mitchell,45399152,CPT,15000,In-Progress,CLE,42.7,,Starter
+PG,James Harden (45399153) (LOCKED),James Harden,45399153,CPT,13200,In-Progress,CLE,37.2,,Starter
+PF,Ausar Thompson (45399154) (LOCKED),Ausar Thompson,45399154,CPT,12600,In-Progress,DET,35.2,,Starter
+PF/C,Evan Mobley (45399155) (LOCKED),Evan Mobley,45399155,CPT,12300,In-Progress,CLE,35.2,,Starter
+PG/SG,Daniss Jenkins (45399156) (LOCKED),Daniss Jenkins,45399156,CPT,11400,In-Progress,DET,28.3,,Starter
+C,Jarrett Allen (45399157) (LOCKED),Jarrett Allen,45399157,CPT,11100,In-Progress,CLE,29.5,,Starter
+PG,Cade Cunningham (45399149) (LOCKED),Cade Cunningham,45399149,UTIL,10600,In-Progress,DET,47,OUT,
+SG/SF,Isaiah Joe (45399158) (LOCKED),Isaiah Joe,45399158,CPT,10500,In-Progress,DET,26.3,,Starter
+C,Jalen Duren (45399159) (LOCKED),Jalen Duren,45399159,CPT,10200,In-Progress,DET,27.6,Q,
+SG,Donovan Mitchell (45399117) (LOCKED),Donovan Mitchell,45399117,UTIL,10000,In-Progress,CLE,42.7,,Starter
+PF/C,John Collins (45399160) (LOCKED),John Collins,45399160,CPT,9600,In-Progress,DET,23.4,,Starter
+C,Paul Reed (45399161) (LOCKED),Paul Reed,45399161,CPT,9300,In-Progress,DET,27,OUT,
+SG/SF,Duncan Robinson (45399162) (LOCKED),Duncan Robinson,45399162,CPT,9000,In-Progress,DET,25.1,,Starter
+PG,James Harden (45399118) (LOCKED),James Harden,45399118,UTIL,8800,In-Progress,CLE,37.2,,Starter
+SF/PF,Peyton Watson (45399163) (LOCKED),Peyton Watson,45399163,CPT,8700,In-Progress,CLE,23.7,,
+PF,Ausar Thompson (45399119) (LOCKED),Ausar Thompson,45399119,UTIL,8400,In-Progress,DET,35.2,,Starter
+SG/SF,Kevin Huerter (45399164) (LOCKED),Kevin Huerter,45399164,CPT,8400,In-Progress,DET,21,,
+PF/C,Evan Mobley (45399120) (LOCKED),Evan Mobley,45399120,UTIL,8200,In-Progress,CLE,35.2,,Starter
+PG/SG,Daniss Jenkins (45399121) (LOCKED),Daniss Jenkins,45399121,UTIL,7600,In-Progress,DET,28.3,,Starter
+PF,Javonte Green (45399165) (LOCKED),Javonte Green,45399165,CPT,7500,In-Progress,DET,14.1,OUT,
+C,Jarrett Allen (45399122) (LOCKED),Jarrett Allen,45399122,UTIL,7400,In-Progress,CLE,29.5,,Starter
+SG,Sam Merrill (45399166) (LOCKED),Sam Merrill,45399166,CPT,7200,In-Progress,CLE,18.3,,Starter
+SG/SF,Isaiah Joe (45399123) (LOCKED),Isaiah Joe,45399123,UTIL,7000,In-Progress,DET,26.3,,Starter
+C,Jalen Duren (45399124) (LOCKED),Jalen Duren,45399124,UTIL,6800,In-Progress,DET,27.6,Q,
+PG/SF,Meleek Thomas (45399167) (LOCKED),Meleek Thomas,45399167,CPT,6600,In-Progress,CLE,20.7,,
+PF/C,John Collins (45399125) (LOCKED),John Collins,45399125,UTIL,6400,In-Progress,DET,23.4,,Starter
+C,Paul Reed (45399126) (LOCKED),Paul Reed,45399126,UTIL,6200,In-Progress,DET,27,OUT,
+SG/SF,Duncan Robinson (45399127) (LOCKED),Duncan Robinson,45399127,UTIL,6000,In-Progress,DET,25.1,,Starter
+PF,Jaylon Tyson (45399168) (LOCKED),Jaylon Tyson,45399168,CPT,6000,In-Progress,CLE,15.2,,
+SF/PF,Peyton Watson (45399128) (LOCKED),Peyton Watson,45399128,UTIL,5800,In-Progress,CLE,23.7,,
+SG/SF,Kevin Huerter (45399129) (LOCKED),Kevin Huerter,45399129,UTIL,5600,In-Progress,DET,21,,
+C,Tolu Smith (45399169) (LOCKED),Tolu Smith,45399169,CPT,5400,In-Progress,DET,9.4,,
+PF,Javonte Green (45399130) (LOCKED),Javonte Green,45399130,UTIL,5000,In-Progress,DET,14.1,OUT,
+SG,Sam Merrill (45399131) (LOCKED),Sam Merrill,45399131,UTIL,4800,In-Progress,CLE,18.3,,Starter
+SF/PF,Ronald Holland II (45399170) (LOCKED),Ronald Holland II,45399170,CPT,4800,In-Progress,DET,15.8,,
+SG/SF,Chaz Lanier (45399171) (LOCKED),Chaz Lanier,45399171,CPT,4500,In-Progress,DET,6.1,,
+PG/SF,Meleek Thomas (45399132) (LOCKED),Meleek Thomas,45399132,UTIL,4400,In-Progress,CLE,20.7,,
+PG,Craig Porter Jr. (45399172) (LOCKED),Craig Porter Jr.,45399172,CPT,4200,In-Progress,CLE,8.7,,
+PF,Jaylon Tyson (45399133) (LOCKED),Jaylon Tyson,45399133,UTIL,4000,In-Progress,CLE,15.2,,
+C,Tolu Smith (45399134) (LOCKED),Tolu Smith,45399134,UTIL,3600,In-Progress,DET,9.4,,
+PG,Ebuka Okorie (45399173) (LOCKED),Ebuka Okorie,45399173,CPT,3600,In-Progress,DET,7.4,,
+SF/PF,Ronald Holland II (45399135) (LOCKED),Ronald Holland II,45399135,UTIL,3200,In-Progress,DET,15.8,,
+SG/SF,Chaz Lanier (45399136) (LOCKED),Chaz Lanier,45399136,UTIL,3000,In-Progress,DET,6.1,,
+C,Thomas Bryant (45399174) (LOCKED),Thomas Bryant,45399174,CPT,3000,In-Progress,CLE,14.9,,
+PG,Craig Porter Jr. (45399137) (LOCKED),Craig Porter Jr.,45399137,UTIL,2800,In-Progress,CLE,8.7,,
+PG,Ebuka Okorie (45399138) (LOCKED),Ebuka Okorie,45399138,UTIL,2400,In-Progress,DET,7.4,,
+PG,Tyrese Proctor (45399175) (LOCKED),Tyrese Proctor,45399175,CPT,2400,In-Progress,CLE,14.6,,
+C,Thomas Bryant (45399139) (LOCKED),Thomas Bryant,45399139,UTIL,2000,In-Progress,CLE,14.9,,
+PG,Tyrese Proctor (45399140) (LOCKED),Tyrese Proctor,45399140,UTIL,1600,In-Progress,CLE,14.6,,
+C,Ugonna Onyenso (45399176) (LOCKED),Ugonna Onyenso,45399176,CPT,1500,In-Progress,DET,0,,
+SF,Zack Austin (45399177) (LOCKED),Zack Austin,45399177,CPT,1500,In-Progress,CLE,4.4,,
+PF/C,Isaac Jones (45399178) (LOCKED),Isaac Jones,45399178,CPT,1500,In-Progress,DET,2.4,,
+SF/PF,Mario Hezonja (45399179) (LOCKED),Mario Hezonja,45399179,CPT,1500,In-Progress,CLE,17.3,,
+C,Ernest Udeh Jr. (45399180) (LOCKED),Ernest Udeh Jr.,45399180,CPT,1500,In-Progress,CLE,2.8,,
+SF/PF,Norchad Omier (45399181) (LOCKED),Norchad Omier,45399181,CPT,1500,In-Progress,CLE,12,,
+C,Khalifa Diop (45399182) (LOCKED),Khalifa Diop,45399182,CPT,1500,In-Progress,CLE,0.9,,
+PG,EJ Harkless (45399183) (LOCKED),EJ Harkless,45399183,CPT,1500,In-Progress,DET,9.8,,
+PF,Taurean Prince (45399185) (LOCKED),Taurean Prince,45399185,CPT,1500,In-Progress,DET,4.8,OUT,
+SF/PF,Nae'Qwan Tomlin (45399186) (LOCKED),Nae'Qwan Tomlin,45399186,CPT,1500,In-Progress,CLE,0,OUT,
+C,Ugonna Onyenso (45399141) (LOCKED),Ugonna Onyenso,45399141,UTIL,1000,In-Progress,DET,0,,
+SF,Zack Austin (45399142) (LOCKED),Zack Austin,45399142,UTIL,1000,In-Progress,CLE,4.4,,
+PF/C,Isaac Jones (45399143) (LOCKED),Isaac Jones,45399143,UTIL,1000,In-Progress,DET,2.4,,
+SF/PF,Mario Hezonja (45399144) (LOCKED),Mario Hezonja,45399144,UTIL,1000,In-Progress,CLE,17.3,,
+C,Ernest Udeh Jr. (45399145) (LOCKED),Ernest Udeh Jr.,45399145,UTIL,1000,In-Progress,CLE,2.8,,
+SF/PF,Norchad Omier (45399146) (LOCKED),Norchad Omier,45399146,UTIL,1000,In-Progress,CLE,12,,
+C,Khalifa Diop (45399147) (LOCKED),Khalifa Diop,45399147,UTIL,1000,In-Progress,CLE,0.9,,
+PG,EJ Harkless (45399148) (LOCKED),EJ Harkless,45399148,UTIL,1000,In-Progress,DET,9.8,,
+PF,Taurean Prince (45399150) (LOCKED),Taurean Prince,45399150,UTIL,1000,In-Progress,DET,4.8,OUT,
+SF/PF,Nae'Qwan Tomlin (45399151) (LOCKED),Nae'Qwan Tomlin,45399151,UTIL,1000,In-Progress,CLE,0,OUT,

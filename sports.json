@@ -1,0 +1,66 @@
+{
+ "version": 1,
+ "updated_at": "2026-12-18T18:00:18.992123+00:00",
+ "sports": [
+  {
+   "code": "NBA",
+   "label": "NBA",
+   "base": "",
+   "enabled": true,
+   "in_season": true,
+   "status": "live",
+   "slates": 6,
+   "next_lock_utc": "2026-12-19T00:00:00+00:00",
+   "season_note": "",
+   "scoring_verified": true
+  },
+  {
+   "code": "NFL",
+   "label": "NFL",
+   "base": "nfl/",
+   "enabled": true,
+   "in_season": true,
+   "status": "live",
+   "slates": 25,
+   "next_lock_utc": "2026-12-19T22:00:00+00:00",
+   "season_note": "",
+   "scoring_verified": false
+  },
+  {
+   "code": "NHL",
+   "label": "NHL",
+   "base": "nhl/",
+   "enabled": true,
+   "in_season": true,
+   "status": "live",
+   "slates": 8,
+   "next_lock_utc": "2026-12-19T00:00:00+00:00",
+   "season_note": "",
+   "scoring_verified": false
+  },
+  {
+   "code": "GOLF",
+   "label": "PGA",
+   "base": "golf/",
+   "enabled": true,
+   "in_season": true,
+   "status": "no_slate",
+   "slates": 0,
+   "next_lock_utc": null,
+   "season_note": "",
+   "scoring_verified": false
+  },
+  {
+   "code": "MMA",
+   "label": "MMA",
+   "base": "mma/",
+   "enabled": true,
+   "in_season": true,
+   "status": "no_slate",
+   "slates": 0,
+   "next_lock_utc": null,
+   "season_note": "",
+   "scoring_verified": false
+  }
+ ]
+}

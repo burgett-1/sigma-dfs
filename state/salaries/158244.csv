@@ -1,0 +1,71 @@
+﻿Position,Name + ID,Name,ID,Roster Position,Salary,Game Info,TeamAbbrev,AvgPointsPerGame,Status,Starting
+PG/SG,Darius Acuff Jr. (45317021) (LOCKED),Darius Acuff Jr.,45317021,CPT,16800,Final,SAC,42.1,,Starter
+C,Domantas Sabonis (45317022) (LOCKED),Domantas Sabonis,45317022,CPT,15600,Final,SAC,39.1,,Starter
+PF,Zion Williamson (45317023) (LOCKED),Zion Williamson,45317023,CPT,14400,Final,NOP,39.5,,Starter
+SF,Michael Porter Jr. (45317024) (LOCKED),Michael Porter Jr.,45317024,CPT,13800,Final,NOP,35.7,,Starter
+PG,Jeremiah Fears (45317025) (LOCKED),Jeremiah Fears,45317025,CPT,12600,Final,NOP,32.6,,Starter
+SF,Zach LaVine (45317054) (LOCKED),Zach LaVine,45317054,CPT,12300,Final,SAC,32,,Starter
+SG,De'Andre Hunter (45317026) (LOCKED),De'Andre Hunter,45317026,CPT,11400,Final,SAC,26,,Starter
+PG/SG,Darius Acuff Jr. (45316986) (LOCKED),Darius Acuff Jr.,45316986,UTIL,11200,Final,SAC,42.1,,Starter
+SF/PF,Keegan Murray (45317027) (LOCKED),Keegan Murray,45317027,CPT,11100,Final,SAC,23.3,,
+C,Domantas Sabonis (45316987) (LOCKED),Domantas Sabonis,45316987,UTIL,10400,Final,SAC,39.1,,Starter
+SG/SF,Saddiq Bey (45317028) (LOCKED),Saddiq Bey,45317028,CPT,10200,Final,NOP,27.5,,
+PF,Zion Williamson (45316988) (LOCKED),Zion Williamson,45316988,UTIL,9600,Final,NOP,39.5,,Starter
+PG/SG,Jalen Green (45317029) (LOCKED),Jalen Green,45317029,CPT,9600,Final,NOP,24.2,,Starter
+SF,Michael Porter Jr. (45316989) (LOCKED),Michael Porter Jr.,45316989,UTIL,9200,Final,NOP,35.7,,Starter
+PF/C,Derik Queen (45317030) (LOCKED),Derik Queen,45317030,CPT,8700,Final,NOP,27.1,,
+PG,Jeremiah Fears (45316990) (LOCKED),Jeremiah Fears,45316990,UTIL,8400,Final,NOP,32.6,,Starter
+SF,Zach LaVine (45317019) (LOCKED),Zach LaVine,45317019,UTIL,8200,Final,SAC,32,,Starter
+C,Yves Missi (45317031) (LOCKED),Yves Missi,45317031,CPT,7800,Final,NOP,20.2,,Starter
+SG,De'Andre Hunter (45316991) (LOCKED),De'Andre Hunter,45316991,UTIL,7600,Final,SAC,26,,Starter
+PF/C,Precious Achiuwa (45317032) (LOCKED),Precious Achiuwa,45317032,CPT,7500,Final,SAC,21.4,,
+SF/PF,Keegan Murray (45316992) (LOCKED),Keegan Murray,45316992,UTIL,7400,Final,SAC,23.3,,
+C,Maxime Raynaud (45317033) (LOCKED),Maxime Raynaud,45317033,CPT,7200,Final,SAC,14.6,,
+SG/SF,Saddiq Bey (45316993) (LOCKED),Saddiq Bey,45316993,UTIL,6800,Final,NOP,27.5,,
+PG/SG,Jalen Green (45316994) (LOCKED),Jalen Green,45316994,UTIL,6400,Final,NOP,24.2,,Starter
+PG/SG,Malik Monk (45317034) (LOCKED),Malik Monk,45317034,CPT,6300,Final,SAC,15.8,,
+SF,Herbert Jones (45317035) (LOCKED),Herbert Jones,45317035,CPT,6000,Final,NOP,15.3,,
+PF/C,Derik Queen (45316995) (LOCKED),Derik Queen,45316995,UTIL,5800,Final,NOP,27.1,,
+SG/SF,Bryce McGowens (45317036) (LOCKED),Bryce McGowens,45317036,CPT,5400,Final,NOP,12.7,,
+C,Yves Missi (45316996) (LOCKED),Yves Missi,45316996,UTIL,5200,Final,NOP,20.2,,Starter
+PF/C,Precious Achiuwa (45316997) (LOCKED),Precious Achiuwa,45316997,UTIL,5000,Final,SAC,21.4,,
+C,Maxime Raynaud (45316998) (LOCKED),Maxime Raynaud,45316998,UTIL,4800,Final,SAC,14.6,,
+SF,Leaky Black (45317037) (LOCKED),Leaky Black,45317037,CPT,4800,Final,SAC,13.7,,Starter
+PG/SG,Malik Monk (45316999) (LOCKED),Malik Monk,45316999,UTIL,4200,Final,SAC,15.8,,
+PG/SG,Emanuel Sharp (45317038) (LOCKED),Emanuel Sharp,45317038,CPT,4200,Final,SAC,10.6,,
+SF,Herbert Jones (45317000) (LOCKED),Herbert Jones,45317000,UTIL,4000,Final,NOP,15.3,,
+SG/SF,Bryce McGowens (45317001) (LOCKED),Bryce McGowens,45317001,UTIL,3600,Final,NOP,12.7,,
+C,Dylan Cardwell (45317039) (LOCKED),Dylan Cardwell,45317039,CPT,3600,Final,SAC,12.7,,
+SG,Bennedict Mathurin (45317040) (LOCKED),Bennedict Mathurin,45317040,CPT,3300,Final,NOP,9.1,,
+SF,Leaky Black (45317002) (LOCKED),Leaky Black,45317002,UTIL,3200,Final,SAC,13.7,,Starter
+PG/SG,Emanuel Sharp (45317003) (LOCKED),Emanuel Sharp,45317003,UTIL,2800,Final,SAC,10.6,,
+C,Dylan Cardwell (45317004) (LOCKED),Dylan Cardwell,45317004,UTIL,2400,Final,SAC,12.7,,
+PF/C,Trendon Watford (45317041) (LOCKED),Trendon Watford,45317041,CPT,2400,Final,NOP,14.5,,
+SG,Bennedict Mathurin (45317005) (LOCKED),Bennedict Mathurin,45317005,UTIL,2200,Final,NOP,9.1,,
+PG/SG,Gabe Vincent (45317042) (LOCKED),Gabe Vincent,45317042,CPT,2100,Final,SAC,9.3,,
+PF/C,Trendon Watford (45317006) (LOCKED),Trendon Watford,45317006,UTIL,1600,Final,NOP,14.5,,
+C,DeAndre Jordan (45317043) (LOCKED),DeAndre Jordan,45317043,CPT,1500,Final,NOP,15.5,,
+SG/SF,Jaron Pierre Jr. (45317044) (LOCKED),Jaron Pierre Jr.,45317044,CPT,1500,Final,NOP,10.8,,
+PG,Sean Pedulla (45317045) (LOCKED),Sean Pedulla,45317045,CPT,1500,Final,SAC,0,,
+C,Malik Dia (45317046) (LOCKED),Malik Dia,45317046,CPT,1500,Final,NOP,4.4,,
+PF/C,Karlo Matkovic (45317047) (LOCKED),Karlo Matkovic,45317047,CPT,1500,Final,NOP,12.9,,
+SF/PF,Daeqwon Plowden (45317048) (LOCKED),Daeqwon Plowden,45317048,CPT,1500,Final,SAC,5.6,,
+PG,Terance Mann (45317049) (LOCKED),Terance Mann,45317049,CPT,1500,Final,NOP,4.5,,
+C,Julian Reese (45317050) (LOCKED),Julian Reese,45317050,CPT,1500,Final,NOP,3.4,,
+C,Jonathan Mogbo (45317051) (LOCKED),Jonathan Mogbo,45317051,CPT,1500,Final,SAC,9.2,,
+PG,AJ Johnson (45317052) (LOCKED),AJ Johnson,45317052,CPT,1500,Final,NOP,2.8,,
+SF/PF,Alex Karaban (45317053) (LOCKED),Alex Karaban,45317053,CPT,1500,Final,SAC,3,,
+PG,Ben Simmons (45317055) (LOCKED),Ben Simmons,45317055,CPT,1500,Final,SAC,0,,
+PG/SG,Gabe Vincent (45317007) (LOCKED),Gabe Vincent,45317007,UTIL,1400,Final,SAC,9.3,,
+C,DeAndre Jordan (45317008) (LOCKED),DeAndre Jordan,45317008,UTIL,1000,Final,NOP,15.5,,
+SG/SF,Jaron Pierre Jr. (45317009) (LOCKED),Jaron Pierre Jr.,45317009,UTIL,1000,Final,NOP,10.8,,
+PG,Sean Pedulla (45317010) (LOCKED),Sean Pedulla,45317010,UTIL,1000,Final,SAC,0,,
+C,Malik Dia (45317011) (LOCKED),Malik Dia,45317011,UTIL,1000,Final,NOP,4.4,,
+PF/C,Karlo Matkovic (45317012) (LOCKED),Karlo Matkovic,45317012,UTIL,1000,Final,NOP,12.9,,
+SF/PF,Daeqwon Plowden (45317013) (LOCKED),Daeqwon Plowden,45317013,UTIL,1000,Final,SAC,5.6,,
+PG,Terance Mann (45317014) (LOCKED),Terance Mann,45317014,UTIL,1000,Final,NOP,4.5,,
+C,Julian Reese (45317015) (LOCKED),Julian Reese,45317015,UTIL,1000,Final,NOP,3.4,,
+C,Jonathan Mogbo (45317016) (LOCKED),Jonathan Mogbo,45317016,UTIL,1000,Final,SAC,9.2,,
+PG,AJ Johnson (45317017) (LOCKED),AJ Johnson,45317017,UTIL,1000,Final,NOP,2.8,,
+SF/PF,Alex Karaban (45317018) (LOCKED),Alex Karaban,45317018,UTIL,1000,Final,SAC,3,,
+PG,Ben Simmons (45317020) (LOCKED),Ben Simmons,45317020,UTIL,1000,Final,SAC,0,,

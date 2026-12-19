@@ -1,0 +1,21 @@
+{
+ "updated_at": "2026-12-18T13:09:33.248846+00:00",
+ "date": "2026-12-18",
+ "sport": "GOLF",
+ "slates": [],
+ "message": "No PGA TOUR contest open on DraftKings in the next 5 days",
+ "scoring": {
+  "id": "golf-v1",
+  "verified": false
+ },
+ "sources": {
+  "DraftKings lobby": {
+   "ok": false,
+   "detail": "403 Client Error: Forbidden for url: https://www.draftkings.com/lobby/getcontests?sport=GOLF",
+   "at": "2026-12-18T13:09:46.860221+00:00"
+  }
+ },
+ "control": {
+  "auth": "hmac-v1"
+ }
+}

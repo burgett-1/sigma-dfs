@@ -1,0 +1,352 @@
+[
+ {
+  "id": 158441,
+  "name": "Main",
+  "main": true,
+  "kind": "classic",
+  "contest_locked": false,
+  "start_utc": "2026-12-19T00:00:00+00:00",
+  "game_count": 7,
+  "file": "slates/158441.csv",
+  "lineups_file": null,
+  "spotlight_file": null,
+  "size_bucket": "medium",
+  "lineups_phase": null,
+  "inputs": "ae2b2ac5fdcf",
+  "games": [
+   {
+    "name": "SEA @ PIT",
+    "home": "PIT",
+    "away": "SEA",
+    "start_utc": "2026-12-19T00:00:00+00:00",
+    "start_et": "Fri 7:00 PM",
+    "start_minutes": 1140,
+    "locked": false
+   },
+   {
+    "name": "DET @ PHI",
+    "home": "PHI",
+    "away": "DET",
+    "start_utc": "2026-12-19T00:00:00+00:00",
+    "start_et": "Fri 7:00 PM",
+    "start_minutes": 1140,
+    "locked": false
+   },
+   {
+    "name": "NSH @ NYR",
+    "home": "NYR",
+    "away": "NSH",
+    "start_utc": "2026-12-19T00:00:00+00:00",
+    "start_et": "Fri 7:00 PM",
+    "start_minutes": 1140,
+    "locked": false
+   },
+   {
+    "name": "MTL @ BUF",
+    "home": "BUF",
+    "away": "MTL",
+    "start_utc": "2026-12-19T00:30:00+00:00",
+    "start_et": "Fri 7:30 PM",
+    "start_minutes": 1170,
+    "locked": false
+   },
+   {
+    "name": "ANA @ MIN",
+    "home": "MIN",
+    "away": "ANA",
+    "start_utc": "2026-12-19T01:00:00+00:00",
+    "start_et": "Fri 8:00 PM",
+    "start_minutes": 1200,
+    "locked": false
+   },
+   {
+    "name": "CAR @ COL",
+    "home": "COL",
+    "away": "CAR",
+    "start_utc": "2026-12-19T02:00:00+00:00",
+    "start_et": "Fri 9:00 PM",
+    "start_minutes": 1260,
+    "locked": false
+   },
+   {
+    "name": "NYI @ VGK",
+    "home": "VGK",
+    "away": "NYI",
+    "start_utc": "2026-12-19T03:00:00+00:00",
+    "start_et": "Fri 10:00 PM",
+    "start_minutes": 1320,
+    "locked": false
+   }
+  ],
+  "locked": false,
+  "sport": "NHL"
+ },
+ {
+  "id": 158450,
+  "name": "Main",
+  "main": false,
+  "kind": "classic",
+  "contest_locked": false,
+  "start_utc": "2026-12-20T00:00:00+00:00",
+  "game_count": 6,
+  "file": "slates/158450.csv",
+  "lineups_file": null,
+  "spotlight_file": null,
+  "size_bucket": "medium",
+  "lineups_phase": null,
+  "inputs": "78c85837011f",
+  "games": [
+   {
+    "name": "TBL @ TOR",
+    "home": "TOR",
+    "away": "TBL",
+    "start_utc": "2026-12-20T00:00:00+00:00",
+    "start_et": "Sat 7:00 PM",
+    "start_minutes": 1140,
+    "locked": false
+   },
+   {
+    "name": "STL @ WSH",
+    "home": "WSH",
+    "away": "STL",
+    "start_utc": "2026-12-20T00:00:00+00:00",
+    "start_et": "Sat 7:00 PM",
+    "start_minutes": 1140,
+    "locked": false
+   },
+   {
+    "name": "DAL @ WPG",
+    "home": "WPG",
+    "away": "DAL",
+    "start_utc": "2026-12-20T00:00:00+00:00",
+    "start_et": "Sat 7:00 PM",
+    "start_minutes": 1140,
+    "locked": false
+   },
+   {
+    "name": "LAK @ CBJ",
+    "home": "CBJ",
+    "away": "LAK",
+    "start_utc": "2026-12-20T00:00:00+00:00",
+    "start_et": "Sat 7:00 PM",
+    "start_minutes": 1140,
+    "locked": false
+   },
+   {
+    "name": "MTL @ MIN",
+    "home": "MIN",
+    "away": "MTL",
+    "start_utc": "2026-12-20T00:00:00+00:00",
+    "start_et": "Sat 7:00 PM",
+    "start_minutes": 1140,
+    "locked": false
+   },
+   {
+    "name": "SJS @ VAN",
+    "home": "VAN",
+    "away": "SJS",
+    "start_utc": "2026-12-20T03:00:00+00:00",
+    "start_et": "Sat 10:00 PM",
+    "start_minutes": 1320,
+    "locked": false
+   }
+  ],
+  "locked": false,
+  "sport": "NHL"
+ },
+ {
+  "id": 158448,
+  "name": "Early",
+  "main": false,
+  "kind": "classic",
+  "contest_locked": false,
+  "start_utc": "2026-12-19T17:00:00+00:00",
+  "game_count": 3,
+  "file": "slates/158448.csv",
+  "lineups_file": null,
+  "spotlight_file": null,
+  "size_bucket": "small",
+  "lineups_phase": null,
+  "inputs": "5cd463f9f9b8",
+  "games": [
+   {
+    "name": "BOS @ NJD",
+    "home": "NJD",
+    "away": "BOS",
+    "start_utc": "2026-12-19T17:00:00+00:00",
+    "start_et": "Sat 12:00 PM",
+    "start_minutes": 720,
+    "locked": false
+   },
+   {
+    "name": "CGY @ FLA",
+    "home": "FLA",
+    "away": "CGY",
+    "start_utc": "2026-12-19T18:00:00+00:00",
+    "start_et": "Sat 1:00 PM",
+    "start_minutes": 780,
+    "locked": false
+   },
+   {
+    "name": "UTA @ EDM",
+    "home": "EDM",
+    "away": "UTA",
+    "start_utc": "2026-12-19T20:30:00+00:00",
+    "start_et": "Sat 3:30 PM",
+    "start_minutes": 930,
+    "locked": false
+   }
+  ],
+  "locked": false,
+  "sport": "NHL"
+ },
+ {
+  "id": 158445,
+  "name": "Late",
+  "main": false,
+  "kind": "classic",
+  "contest_locked": false,
+  "start_utc": "2026-12-19T02:00:00+00:00",
+  "game_count": 2,
+  "file": "slates/158445.csv",
+  "lineups_file": null,
+  "spotlight_file": null,
+  "size_bucket": "small",
+  "lineups_phase": null,
+  "inputs": "269f6174aba9",
+  "games": [
+   {
+    "name": "CAR @ COL",
+    "home": "COL",
+    "away": "CAR",
+    "start_utc": "2026-12-19T02:00:00+00:00",
+    "start_et": "Fri 9:00 PM",
+    "start_minutes": 1260,
+    "locked": false
+   },
+   {
+    "name": "NYI @ VGK",
+    "home": "VGK",
+    "away": "NYI",
+    "start_utc": "2026-12-19T03:00:00+00:00",
+    "start_et": "Fri 10:00 PM",
+    "start_minutes": 1320,
+    "locked": false
+   }
+  ],
+  "locked": false,
+  "sport": "NHL"
+ },
+ {
+  "id": 158440,
+  "name": "CHI @ OTT",
+  "main": false,
+  "kind": "showdown",
+  "contest_locked": true,
+  "start_utc": "2026-12-18T18:00:00+00:00",
+  "game_count": 1,
+  "file": "slates/158440.csv",
+  "lineups_file": null,
+  "spotlight_file": null,
+  "size_bucket": "small",
+  "lineups_phase": null,
+  "inputs": "fec02ad6daf0",
+  "games": [
+   {
+    "name": "CHI @ OTT",
+    "home": "OTT",
+    "away": "CHI",
+    "start_utc": "2026-12-18T18:00:00+00:00",
+    "start_et": "Fri 1:00 PM",
+    "start_minutes": 780,
+    "locked": true
+   }
+  ],
+  "locked": true,
+  "sport": "NHL"
+ },
+ {
+  "id": 158446,
+  "name": "NYI @ VGK",
+  "main": false,
+  "kind": "showdown",
+  "contest_locked": false,
+  "start_utc": "2026-12-19T03:00:00+00:00",
+  "game_count": 1,
+  "file": "slates/158446.csv",
+  "lineups_file": null,
+  "spotlight_file": null,
+  "size_bucket": "small",
+  "lineups_phase": null,
+  "inputs": "16b24d4ee523",
+  "games": [
+   {
+    "name": "NYI @ VGK",
+    "home": "VGK",
+    "away": "NYI",
+    "start_utc": "2026-12-19T03:00:00+00:00",
+    "start_et": "Fri 10:00 PM",
+    "start_minutes": 1320,
+    "locked": false
+   }
+  ],
+  "locked": false,
+  "sport": "NHL"
+ },
+ {
+  "id": 158454,
+  "name": "SJS @ VAN",
+  "main": false,
+  "kind": "showdown",
+  "contest_locked": false,
+  "start_utc": "2026-12-20T03:00:00+00:00",
+  "game_count": 1,
+  "file": "slates/158454.csv",
+  "lineups_file": null,
+  "spotlight_file": null,
+  "size_bucket": "small",
+  "lineups_phase": null,
+  "inputs": "42017c70fd09",
+  "games": [
+   {
+    "name": "SJS @ VAN",
+    "home": "VAN",
+    "away": "SJS",
+    "start_utc": "2026-12-20T03:00:00+00:00",
+    "start_et": "Sat 10:00 PM",
+    "start_minutes": 1320,
+    "locked": false
+   }
+  ],
+  "locked": false,
+  "sport": "NHL"
+ },
+ {
+  "id": 158449,
+  "name": "UTA @ EDM",
+  "main": false,
+  "kind": "showdown",
+  "contest_locked": false,
+  "start_utc": "2026-12-19T20:30:00+00:00",
+  "game_count": 1,
+  "file": "slates/158449.csv",
+  "lineups_file": null,
+  "spotlight_file": null,
+  "size_bucket": "small",
+  "lineups_phase": null,
+  "inputs": "350b8f7063ab",
+  "games": [
+   {
+    "name": "UTA @ EDM",
+    "home": "EDM",
+    "away": "UTA",
+    "start_utc": "2026-12-19T20:30:00+00:00",
+    "start_et": "Sat 3:30 PM",
+    "start_minutes": 930,
+    "locked": false
+   }
+  ],
+  "locked": false,
+  "sport": "NHL"
+ }
+]

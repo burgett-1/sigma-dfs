@@ -1,0 +1,153 @@
+{
+ "slate_id": 158403,
+ "updated_at": "2026-12-19T01:47:44.064466+00:00",
+ "kind": "showdown",
+ "games": 1,
+ "cards": [
+  {
+   "type": "surprise_start",
+   "player": "Jamal Shead",
+   "team": "TOR",
+   "salary": 4400,
+   "proj": 26.1,
+   "own": 50.3,
+   "headline": "Jamal Shead is starting (1 starts in his last 10)",
+   "detail": "Projected 31 minutes now. Historically 6.8% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.1
+   },
+   "strength": 1.5,
+   "strong": true
+  },
+  {
+   "type": "winning_profile",
+   "player": "Jaden Bradley",
+   "team": "TOR",
+   "salary": 1000,
+   "proj": 0.0,
+   "own": 0.3,
+   "headline": "Jaden Bradley fits the winning profile, and the field is light on him",
+   "detail": "On small slates (15 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 19.23,
+    "own": 0.3
+   },
+   "strength": 2.367,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Kyle Anderson",
+   "team": "TOR",
+   "salary": 1000,
+   "proj": 0.4,
+   "own": 0.3,
+   "headline": "Kyle Anderson fits the winning profile, and the field is light on him",
+   "detail": "On small slates (15 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 19.23,
+    "own": 0.3
+   },
+   "strength": 2.362,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Malevy Leons",
+   "team": "GSW",
+   "salary": 1000,
+   "proj": 0.8,
+   "own": 0.4,
+   "headline": "Malevy Leons fits the winning profile, and the field is light on him",
+   "detail": "On small slates (15 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 19.23,
+    "own": 0.4
+   },
+   "strength": 2.354,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Will Richard",
+   "team": "GSW",
+   "salary": 2800,
+   "proj": 6.0,
+   "own": 1.1,
+   "headline": "Will Richard fits the winning profile, and the field is light on him",
+   "detail": "On small slates (15 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 19.23,
+    "own": 1.1
+   },
+   "strength": 2.266,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Graham Ike",
+   "team": "GSW",
+   "salary": 1000,
+   "proj": 3.1,
+   "own": 1.7,
+   "headline": "Graham Ike fits the winning profile, and the field is light on him",
+   "detail": "On small slates (15 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 2%.",
+   "evidence": {
+    "suggested_exposure": 19.23,
+    "own": 1.7
+   },
+   "strength": 2.185,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "L.J. Cryer",
+   "team": "GSW",
+   "salary": 1600,
+   "proj": 4.8,
+   "own": 1.8,
+   "headline": "L.J. Cryer fits the winning profile, and the field is light on him",
+   "detail": "On small slates (15 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 2%.",
+   "evidence": {
+    "suggested_exposure": 19.23,
+    "own": 1.8
+   },
+   "strength": 2.182,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Ja'Kobe Walter",
+   "team": "TOR",
+   "salary": 6000,
+   "proj": 18.5,
+   "own": 4.3,
+   "headline": "Ja'Kobe Walter fits the winning profile, and the field is light on him",
+   "detail": "On small slates (15 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 4%.",
+   "evidence": {
+    "suggested_exposure": 19.23,
+    "own": 4.3
+   },
+   "strength": 1.866,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Georges Niang",
+   "team": "GSW",
+   "salary": 3000,
+   "proj": 11.5,
+   "own": 4.6,
+   "headline": "Georges Niang fits the winning profile, and the field is light on him",
+   "detail": "On small slates (15 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 5%.",
+   "evidence": {
+    "suggested_exposure": 19.23,
+    "own": 4.6
+   },
+   "strength": 1.83,
+   "strong": false
+  }
+ ],
+ "size_bucket": "small",
+ "history_slates": 15
+}

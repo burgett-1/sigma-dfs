@@ -1,0 +1,486 @@
+{
+ "groups": {},
+ "empty_polls": 7,
+ "last_group_seen_at": "2026-12-12T21:59:22.630770+00:00",
+ "lobby_at": "2026-12-15T16:36:45.063664+00:00",
+ "salaries_at": "2026-12-12T22:55:44.570474+00:00",
+ "context": {
+  "bouts": [
+   {
+    "event_id": "600061401",
+    "event": "UFC 335: Oliveira vs. Lopes",
+    "bout_id": "401936140",
+    "date": "2026-12-12",
+    "start": "2026-12-12T22:00Z",
+    "order": 0,
+    "weight_class": "Flyweight",
+    "sched_rounds": 3,
+    "completed": true,
+    "period": 3,
+    "clock": 300.0,
+    "fighters": [
+     {
+      "id": "5310567",
+      "name": "Roque Concei\u00e7\u00e3o",
+      "winner": true,
+      "record": "13-3-0"
+     },
+     {
+      "id": "5399264",
+      "name": "Nilson Rojas",
+      "winner": false,
+      "record": "9-2-0"
+     }
+    ]
+   },
+   {
+    "event_id": "600061401",
+    "event": "UFC 335: Oliveira vs. Lopes",
+    "bout_id": "401938971",
+    "date": "2026-12-12",
+    "start": "2026-12-12T22:00Z",
+    "order": 1,
+    "weight_class": "W Strawweight",
+    "sched_rounds": 3,
+    "completed": false,
+    "period": 1,
+    "clock": 0.0,
+    "fighters": [
+     {
+      "id": "3115931",
+      "name": "Angela Hill",
+      "winner": false,
+      "record": "19-16-0"
+     },
+     {
+      "id": "5157674",
+      "name": "Shanelle Dyer",
+      "winner": false,
+      "record": "8-1-0"
+     }
+    ]
+   },
+   {
+    "event_id": "600061401",
+    "event": "UFC 335: Oliveira vs. Lopes",
+    "bout_id": "401938970",
+    "date": "2026-12-12",
+    "start": "2026-12-12T22:00Z",
+    "order": 2,
+    "weight_class": "Featherweight",
+    "sched_rounds": 3,
+    "completed": false,
+    "period": 0,
+    "clock": 0.0,
+    "fighters": [
+     {
+      "id": "5212854",
+      "name": "Malcolm Wellmaker",
+      "winner": false,
+      "record": "10-3-0"
+     },
+     {
+      "id": "5145575",
+      "name": "John Yannis",
+      "winner": false,
+      "record": "10-5-0"
+     }
+    ]
+   },
+   {
+    "event_id": "600061401",
+    "event": "UFC 335: Oliveira vs. Lopes",
+    "bout_id": "401936998",
+    "date": "2026-12-12",
+    "start": "2026-12-12T22:00Z",
+    "order": 3,
+    "weight_class": "W Bantamweight",
+    "sched_rounds": 3,
+    "completed": false,
+    "period": 0,
+    "clock": 0.0,
+    "fighters": [
+     {
+      "id": "4916251",
+      "name": "Jacqueline Cavalcanti",
+      "winner": false,
+      "record": "10-2-0"
+     },
+     {
+      "id": "4916259",
+      "name": "Michelle Montague",
+      "winner": false,
+      "record": "8-0-0"
+     }
+    ]
+   },
+   {
+    "event_id": "600061401",
+    "event": "UFC 335: Oliveira vs. Lopes",
+    "bout_id": "401930356",
+    "date": "2026-12-13",
+    "start": "2026-12-13T00:00Z",
+    "order": 4,
+    "weight_class": "Catch Weight",
+    "sched_rounds": 3,
+    "completed": false,
+    "period": 0,
+    "clock": 0.0,
+    "fighters": [
+     {
+      "id": "5307124",
+      "name": "Quentin Pasley",
+      "winner": false,
+      "record": "4-0-0"
+     },
+     {
+      "id": "5122234",
+      "name": "Junior Tafa",
+      "winner": false,
+      "record": "7-6-0"
+     }
+    ]
+   },
+   {
+    "event_id": "600061401",
+    "event": "UFC 335: Oliveira vs. Lopes",
+    "bout_id": "401937588",
+    "date": "2026-12-13",
+    "start": "2026-12-13T00:00Z",
+    "order": 5,
+    "weight_class": "Bantamweight",
+    "sched_rounds": 3,
+    "completed": false,
+    "period": 0,
+    "clock": 0.0,
+    "fighters": [
+     {
+      "id": "3961293",
+      "name": "Chris Gutierrez",
+      "winner": false,
+      "record": "22-7-2"
+     },
+     {
+      "id": "5001014",
+      "name": "Cody Haddon",
+      "winner": false,
+      "record": "9-1-0"
+     }
+    ]
+   },
+   {
+    "event_id": "600061401",
+    "event": "UFC 335: Oliveira vs. Lopes",
+    "bout_id": "401937587",
+    "date": "2026-12-13",
+    "start": "2026-12-13T00:00Z",
+    "order": 6,
+    "weight_class": "Lightweight",
+    "sched_rounds": 3,
+    "completed": false,
+    "period": 0,
+    "clock": 0.0,
+    "fighters": [
+     {
+      "id": "4354421",
+      "name": "Chase Hooper",
+      "winner": false,
+      "record": "17-5-1"
+     },
+     {
+      "id": "3163772",
+      "name": "Chris Padilla",
+      "winner": false,
+      "record": "18-6-1"
+     }
+    ]
+   },
+   {
+    "event_id": "600061401",
+    "event": "UFC 335: Oliveira vs. Lopes",
+    "bout_id": "401936138",
+    "date": "2026-12-13",
+    "start": "2026-12-13T00:00Z",
+    "order": 7,
+    "weight_class": "Bantamweight",
+    "sched_rounds": 3,
+    "completed": false,
+    "period": 0,
+    "clock": 0.0,
+    "fighters": [
+     {
+      "id": "4237015",
+      "name": "Kyler Phillips",
+      "winner": false,
+      "record": "12-5-0"
+     },
+     {
+      "id": "4917037",
+      "name": "Ethyn Ewing",
+      "winner": false,
+      "record": "10-2-0"
+     }
+    ]
+   },
+   {
+    "event_id": "600061401",
+    "event": "UFC 335: Oliveira vs. Lopes",
+    "bout_id": "401938150",
+    "date": "2026-12-13",
+    "start": "2026-12-13T02:00Z",
+    "order": 8,
+    "weight_class": "Light Heavyweight",
+    "sched_rounds": 3,
+    "completed": false,
+    "period": 0,
+    "clock": 0.0,
+    "fighters": [
+     {
+      "id": "5292022",
+      "name": "Damian Pinas",
+      "winner": false,
+      "record": "11-1-0"
+     },
+     {
+      "id": "5282842",
+      "name": "Chris Ewert",
+      "winner": false,
+      "record": "9-2-0"
+     }
+    ]
+   },
+   {
+    "event_id": "600061401",
+    "event": "UFC 335: Oliveira vs. Lopes",
+    "bout_id": "401938585",
+    "date": "2026-12-13",
+    "start": "2026-12-13T02:00Z",
+    "order": 9,
+    "weight_class": "Catch Weight",
+    "sched_rounds": 3,
+    "completed": false,
+    "period": 0,
+    "clock": 0.0,
+    "fighters": [
+     {
+      "id": "2502364",
+      "name": "King Green",
+      "winner": false,
+      "record": "36-18-1"
+     },
+     {
+      "id": "3894823",
+      "name": "Jared Gordon",
+      "winner": false,
+      "record": "21-10-0"
+     }
+    ]
+   },
+   {
+    "event_id": "600061401",
+    "event": "UFC 335: Oliveira vs. Lopes",
+    "bout_id": "401913651",
+    "date": "2026-12-13",
+    "start": "2026-12-13T02:00Z",
+    "order": 10,
+    "weight_class": "Flyweight",
+    "sched_rounds": 3,
+    "completed": false,
+    "period": 0,
+    "clock": 0.0,
+    "fighters": [
+     {
+      "id": "3027545",
+      "name": "Brandon Moreno",
+      "winner": false,
+      "record": "24-10-2"
+     },
+     {
+      "id": "4375156",
+      "name": "Charles Johnson",
+      "winner": false,
+      "record": "20-9-0"
+     }
+    ]
+   },
+   {
+    "event_id": "600061401",
+    "event": "UFC 335: Oliveira vs. Lopes",
+    "bout_id": "401928327",
+    "date": "2026-12-13",
+    "start": "2026-12-13T02:00Z",
+    "order": 11,
+    "weight_class": "Heavyweight",
+    "sched_rounds": 5,
+    "completed": false,
+    "period": 0,
+    "clock": 0.0,
+    "fighters": [
+     {
+      "id": "4705658",
+      "name": "Alex Pereira",
+      "winner": false,
+      "record": "13-4-0"
+     },
+     {
+      "id": "4217395",
+      "name": "Sergei Pavlovich",
+      "winner": false,
+      "record": "21-3-0"
+     }
+    ]
+   },
+   {
+    "event_id": "600061401",
+    "event": "UFC 335: Oliveira vs. Lopes",
+    "bout_id": "401913649",
+    "date": "2026-12-13",
+    "start": "2026-12-13T02:00Z",
+    "order": 12,
+    "weight_class": "Lightweight",
+    "sched_rounds": 5,
+    "completed": false,
+    "period": 0,
+    "clock": 0.0,
+    "fighters": [
+     {
+      "id": "2504169",
+      "name": "Charles Oliveira",
+      "winner": false,
+      "record": "37-11-0"
+     },
+     {
+      "id": "4881999",
+      "name": "Diego Lopes",
+      "winner": false,
+      "record": "28-8-0"
+     }
+    ]
+   }
+  ]
+ },
+ "context_at": "2026-12-12T22:55:44.570474+00:00",
+ "content": "ced61e0527ab214b3a5d61bb90ec066bfec743a1",
+ "project_at": "2026-12-18T13:09:33.248846+00:00",
+ "last_run": "2026-12-12T22:55:44.570474+00:00",
+ "opt": {
+  "157887": {
+   "hash": "7d536d1bb77294027446348393a7de0ef26c59bd",
+   "rates": {
+    "45249297": [
+     16.875,
+     -30.361
+    ],
+    "45249285": [
+     19.625,
+     -29.81
+    ],
+    "45249294": [
+     22.25,
+     -25.953
+    ],
+    "45249300": [
+     19.375,
+     -25.716
+    ],
+    "45249287": [
+     26.0,
+     -17.162
+    ],
+    "45249303": [
+     26.25,
+     -14.185
+    ],
+    "45249293": [
+     28.625,
+     -8.318
+    ],
+    "45249282": [
+     27.5,
+     -6.02
+    ],
+    "45249291": [
+     27.75,
+     -0.195
+    ],
+    "45249280": [
+     44.125,
+     -31.736
+    ],
+    "45249299": [
+     29.0,
+     15.517
+    ],
+    "45249288": [
+     26.5,
+     15.753
+    ],
+    "45249279": [
+     38.25,
+     -15.42
+    ],
+    "45249278": [
+     37.875,
+     -8.455
+    ],
+    "45249289": [
+     21.875,
+     20.794
+    ],
+    "45249298": [
+     21.125,
+     20.323
+    ],
+    "45249281": [
+     30.875,
+     6.736
+    ],
+    "45249290": [
+     20.25,
+     19.822
+    ],
+    "45249283": [
+     15.0,
+     14.705
+    ],
+    "45249292": [
+     15.125,
+     14.87
+    ],
+    "45249302": [
+     14.5,
+     14.281
+    ],
+    "45249286": [
+     14.125,
+     13.948
+    ],
+    "45249301": [
+     16.375,
+     16.225
+    ],
+    "45249295": [
+     16.25,
+     16.098
+    ],
+    "45249284": [
+     11.5,
+     11.378
+    ],
+    "45249296": [
+     13.0,
+     12.881
+    ]
+   },
+   "at": "2026-12-12T14:58:00.575156+00:00"
+  }
+ },
+ "rebuild_ewma_s": 0.039,
+ "backfill": {
+  "bouts": 13,
+  "complete": 13,
+  "pending": 0,
+  "calls": 5
+ },
+ "audit_at": "2026-12-12T15:09:22.635492+00:00"
+}

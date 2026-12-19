@@ -1,0 +1,2982 @@
+{
+ "groups": {},
+ "empty_polls": 6,
+ "lobby_at": "2026-12-15T16:36:45.063664+00:00",
+ "project_at": "2026-12-18T13:09:33.248846+00:00",
+ "rebuild_ewma_s": 0.222,
+ "backfill": {
+  "events": 47,
+  "complete": 45,
+  "pending": 2,
+  "calls": 5
+ },
+ "audit_at": "2026-12-12T14:59:03.457523+00:00",
+ "last_group_seen_at": "2026-12-12T22:45:08.161215+00:00",
+ "salaries_at": "2026-12-12T22:45:08.161215+00:00",
+ "context": {
+  "event_id": "401909147",
+  "event_name": "PGA Tour Q-School presented by Korn Ferry",
+  "tour": "PGA TOUR",
+  "course": "TPC Sawgrass (Dye's Valley Course)",
+  "start_date": "2026-12-10",
+  "par": 70,
+  "hole_pars": [
+   5,
+   3,
+   4,
+   4,
+   3,
+   4,
+   4,
+   4,
+   4,
+   4,
+   3,
+   4,
+   4,
+   3,
+   4,
+   5,
+   4,
+   4
+  ],
+  "status": "in",
+  "round": 1,
+  "field": {
+   "cole hammer": {
+    "golfer_id": "10047",
+    "name": "Cole Hammer",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T13:35Z",
+    "wd": false,
+    "live_fp": 53.5,
+    "progress": 0.75
+   },
+   "davis riley": {
+    "golfer_id": "10058",
+    "name": "Davis Riley",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T15:25Z",
+    "wd": false,
+    "live_fp": 45.0,
+    "progress": 0.75
+   },
+   "corey pereira": {
+    "golfer_id": "10138",
+    "name": "Corey Pereira",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T14:55Z",
+    "wd": false,
+    "live_fp": 31.5,
+    "progress": 0.75
+   },
+   "julian suri": {
+    "golfer_id": "10195",
+    "name": "Julian Suri",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T13:55Z",
+    "wd": false,
+    "live_fp": 28.0,
+    "progress": 0.75
+   },
+   "esteban jaramillo": {
+    "golfer_id": "10411",
+    "name": "Esteban Jaramillo",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T14:05Z",
+    "wd": false,
+    "live_fp": 24.0,
+    "progress": 0.75
+   },
+   "frankie capan": {
+    "golfer_id": "10469",
+    "name": "Frankie Capan III",
+    "wave_r1": "",
+    "tee_r1": "2026-12-10T13:25Z",
+    "wd": false,
+    "live_fp": null,
+    "progress": null
+   },
+   "hayden springer": {
+    "golfer_id": "10562",
+    "name": "Hayden Springer",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T13:35Z",
+    "wd": false,
+    "live_fp": 27.0,
+    "progress": 0.75
+   },
+   "aaron wise": {
+    "golfer_id": "10577",
+    "name": "Aaron Wise",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T13:45Z",
+    "wd": false,
+    "live_fp": null,
+    "progress": null
+   },
+   "jeremy paul": {
+    "golfer_id": "10588",
+    "name": "Jeremy Paul",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T14:55Z",
+    "wd": false,
+    "live_fp": 32.5,
+    "progress": 0.75
+   },
+   "matthieu pavon": {
+    "golfer_id": "10596",
+    "name": "Matthieu Pavon",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T13:45Z",
+    "wd": false,
+    "live_fp": 31.5,
+    "progress": 0.75
+   },
+   "thomas rosenmueller": {
+    "golfer_id": "10793",
+    "name": "Thomas Rosenmueller",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T15:05Z",
+    "wd": false,
+    "live_fp": 41.0,
+    "progress": 0.75
+   },
+   "cam davis": {
+    "golfer_id": "10863",
+    "name": "Cam Davis",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T15:05Z",
+    "wd": false,
+    "live_fp": 30.0,
+    "progress": 0.75
+   },
+   "trevor cone": {
+    "golfer_id": "10933",
+    "name": "Trevor Cone",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T14:35Z",
+    "wd": false,
+    "live_fp": 31.0,
+    "progress": 0.75
+   },
+   "jimmy stanger": {
+    "golfer_id": "10990",
+    "name": "Jimmy Stanger",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T13:45Z",
+    "wd": false,
+    "live_fp": 38.5,
+    "progress": 0.75
+   },
+   "will cannon": {
+    "golfer_id": "10996",
+    "name": "Will Cannon",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T14:45Z",
+    "wd": false,
+    "live_fp": 27.5,
+    "progress": 0.75
+   },
+   "mason andersen": {
+    "golfer_id": "11096",
+    "name": "Mason Andersen",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T15:05Z",
+    "wd": false,
+    "live_fp": 14.0,
+    "progress": 0.5
+   },
+   "kyle westmoreland": {
+    "golfer_id": "11105",
+    "name": "Kyle Westmoreland",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T15:05Z",
+    "wd": false,
+    "live_fp": 30.0,
+    "progress": 0.75
+   },
+   "drew nesbitt": {
+    "golfer_id": "11214",
+    "name": "Drew Nesbitt",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T14:15Z",
+    "wd": false,
+    "live_fp": 27.0,
+    "progress": 0.75
+   },
+   "greyson sigg": {
+    "golfer_id": "11333",
+    "name": "Greyson Sigg",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T13:25Z",
+    "wd": false,
+    "live_fp": 51.0,
+    "progress": 0.75
+   },
+   "harrison endycott": {
+    "golfer_id": "11342",
+    "name": "Harrison Endycott",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T13:45Z",
+    "wd": false,
+    "live_fp": 29.5,
+    "progress": 0.75
+   },
+   "max mcgreevy": {
+    "golfer_id": "11383",
+    "name": "Max McGreevy",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T14:45Z",
+    "wd": false,
+    "live_fp": 33.5,
+    "progress": 0.75
+   },
+   "rico hoey": {
+    "golfer_id": "11385",
+    "name": "Rico Hoey",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T13:55Z",
+    "wd": false,
+    "live_fp": 59.5,
+    "progress": 0.75
+   },
+   "hank lebioda": {
+    "golfer_id": "11387",
+    "name": "Hank Lebioda",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T14:05Z",
+    "wd": false,
+    "live_fp": 37.5,
+    "progress": 0.75
+   },
+   "aaron baddeley": {
+    "golfer_id": "16",
+    "name": "Aaron Baddeley",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T13:35Z",
+    "wd": false,
+    "live_fp": 21.0,
+    "progress": 0.75
+   },
+   "bronson burgoon": {
+    "golfer_id": "1626",
+    "name": "Bronson Burgoon",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T14:55Z",
+    "wd": false,
+    "live_fp": 42.0,
+    "progress": 0.75
+   },
+   "brice garnett": {
+    "golfer_id": "2283",
+    "name": "Brice Garnett",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T13:25Z",
+    "wd": false,
+    "live_fp": 29.0,
+    "progress": 0.75
+   },
+   "chris kirk": {
+    "golfer_id": "3449",
+    "name": "Chris Kirk",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T13:55Z",
+    "wd": false,
+    "live_fp": 14.0,
+    "progress": 0.5
+   },
+   "rafael campos": {
+    "golfer_id": "3683",
+    "name": "Rafael Campos",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T14:15Z",
+    "wd": false,
+    "live_fp": 31.5,
+    "progress": 0.75
+   },
+   "kevin tway": {
+    "golfer_id": "3793",
+    "name": "Kevin Tway",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T13:15Z",
+    "wd": false,
+    "live_fp": 27.5,
+    "progress": 0.75
+   },
+   "patton kizzire": {
+    "golfer_id": "3980",
+    "name": "Patton Kizzire",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T13:45Z",
+    "wd": false,
+    "live_fp": 30.5,
+    "progress": 0.75
+   },
+   "ryo ishikawa": {
+    "golfer_id": "4047",
+    "name": "Ryo Ishikawa",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T14:35Z",
+    "wd": false,
+    "live_fp": 31.0,
+    "progress": 0.75
+   },
+   "sy noh": {
+    "golfer_id": "4267",
+    "name": "S.Y. Noh",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T13:45Z",
+    "wd": false,
+    "live_fp": 11.0,
+    "progress": 0.5
+   },
+   "noah goodwin": {
+    "golfer_id": "4339409",
+    "name": "Noah Goodwin",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T13:55Z",
+    "wd": false,
+    "live_fp": 44.5,
+    "progress": 0.75
+   },
+   "alejandro tosti": {
+    "golfer_id": "4358081",
+    "name": "Alejandro Tosti",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T13:15Z",
+    "wd": false,
+    "live_fp": 22.5,
+    "progress": 0.75
+   },
+   "patrick fishburn": {
+    "golfer_id": "4358083",
+    "name": "Patrick Fishburn",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T14:25Z",
+    "wd": false,
+    "live_fp": 22.0,
+    "progress": 0.75
+   },
+   "john vanderlaan": {
+    "golfer_id": "4361934",
+    "name": "John VanDerLaan",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T13:55Z",
+    "wd": false,
+    "live_fp": 37.0,
+    "progress": 0.75
+   },
+   "joey savoie": {
+    "golfer_id": "4364735",
+    "name": "Joey Savoie",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T13:15Z",
+    "wd": false,
+    "live_fp": 44.0,
+    "progress": 0.75
+   },
+   "taylor montgomery": {
+    "golfer_id": "4372851",
+    "name": "Taylor Montgomery",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T13:35Z",
+    "wd": false,
+    "live_fp": 39.5,
+    "progress": 0.75
+   },
+   "tim widing": {
+    "golfer_id": "4375973",
+    "name": "Tim Widing",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T15:25Z",
+    "wd": false,
+    "live_fp": 39.5,
+    "progress": 0.75
+   },
+   "pontus nyholm": {
+    "golfer_id": "4375977",
+    "name": "Pontus Nyholm",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T13:45Z",
+    "wd": false,
+    "live_fp": 34.5,
+    "progress": 0.75
+   },
+   "vince whaley": {
+    "golfer_id": "4408315",
+    "name": "Vince Whaley",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T14:55Z",
+    "wd": false,
+    "live_fp": 47.5,
+    "progress": 0.75
+   },
+   "jeffrey kang": {
+    "golfer_id": "4408318",
+    "name": "Jeffrey Kang",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T14:15Z",
+    "wd": false,
+    "live_fp": 15.0,
+    "progress": 0.5
+   },
+   "danny walker": {
+    "golfer_id": "4408319",
+    "name": "Danny Walker",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T13:35Z",
+    "wd": false,
+    "live_fp": 37.0,
+    "progress": 0.75
+   },
+   "takumi kanaya": {
+    "golfer_id": "4410612",
+    "name": "Takumi Kanaya",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T14:35Z",
+    "wd": false,
+    "live_fp": 39.5,
+    "progress": 0.75
+   },
+   "dylan wu": {
+    "golfer_id": "4423323",
+    "name": "Dylan Wu",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T13:55Z",
+    "wd": false,
+    "live_fp": 39.5,
+    "progress": 0.75
+   },
+   "michael feagles": {
+    "golfer_id": "4426180",
+    "name": "Michael Feagles",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T13:35Z",
+    "wd": false,
+    "live_fp": 27.0,
+    "progress": 0.75
+   },
+   "patrick flavin": {
+    "golfer_id": "4426186",
+    "name": "Patrick Flavin",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T14:25Z",
+    "wd": false,
+    "live_fp": 28.0,
+    "progress": 0.75
+   },
+   "will gordon": {
+    "golfer_id": "4565482",
+    "name": "Will Gordon",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T14:25Z",
+    "wd": false,
+    "live_fp": 37.0,
+    "progress": 0.75
+   },
+   "nicolo galletti": {
+    "golfer_id": "4570136",
+    "name": "Nicolo Galletti",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T14:05Z",
+    "wd": false,
+    "live_fp": 40.0,
+    "progress": 0.75
+   },
+   "jinichiro kozuma": {
+    "golfer_id": "4594413",
+    "name": "Jinichiro Kozuma",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T13:25Z",
+    "wd": false,
+    "live_fp": 36.0,
+    "progress": 0.75
+   },
+   "chandler blanchet": {
+    "golfer_id": "4618114",
+    "name": "Chandler Blanchet",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T13:25Z",
+    "wd": false,
+    "live_fp": 36.0,
+    "progress": 0.75
+   },
+   "tyson alexander": {
+    "golfer_id": "4633",
+    "name": "Tyson Alexander",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T14:55Z",
+    "wd": false,
+    "live_fp": 28.5,
+    "progress": 0.75
+   },
+   "ben martin": {
+    "golfer_id": "4638",
+    "name": "Ben Martin",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T14:05Z",
+    "wd": false,
+    "live_fp": 37.0,
+    "progress": 0.75
+   },
+   "daniel wetterich": {
+    "golfer_id": "4643749",
+    "name": "Daniel Wetterich",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T14:45Z",
+    "wd": false,
+    "live_fp": 29.5,
+    "progress": 0.75
+   },
+   "james nicholas": {
+    "golfer_id": "4683800",
+    "name": "James Nicholas",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T14:45Z",
+    "wd": false,
+    "live_fp": 19.0,
+    "progress": 0.75
+   },
+   "travis trace": {
+    "golfer_id": "4683965",
+    "name": "Travis Trace",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T13:55Z",
+    "wd": false,
+    "live_fp": 49.5,
+    "progress": 0.75
+   },
+   "john pak": {
+    "golfer_id": "4691933",
+    "name": "John Pak",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T14:05Z",
+    "wd": false,
+    "live_fp": 49.5,
+    "progress": 0.75
+   },
+   "parker coody": {
+    "golfer_id": "4697379",
+    "name": "Parker Coody",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T14:45Z",
+    "wd": false,
+    "live_fp": 20.0,
+    "progress": 0.75
+   },
+   "jesper svensson": {
+    "golfer_id": "4699329",
+    "name": "Jesper Svensson",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T14:45Z",
+    "wd": false,
+    "live_fp": 23.0,
+    "progress": 0.75
+   },
+   "sanghun shin": {
+    "golfer_id": "4700155",
+    "name": "Sanghun Shin",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T13:55Z",
+    "wd": false,
+    "live_fp": 29.5,
+    "progress": 0.75
+   },
+   "abel gallegos": {
+    "golfer_id": "4701571",
+    "name": "Abel Gallegos",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T14:55Z",
+    "wd": false,
+    "live_fp": 21.0,
+    "progress": 0.75
+   },
+   "quade cummins": {
+    "golfer_id": "4708134",
+    "name": "Quade Cummins",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T13:15Z",
+    "wd": false,
+    "live_fp": 25.5,
+    "progress": 0.75
+   },
+   "cameron tankersley": {
+    "golfer_id": "4832045",
+    "name": "Cameron Tankersley",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T15:25Z",
+    "wd": false,
+    "live_fp": 25.0,
+    "progress": 0.75
+   },
+   "harry higgs": {
+    "golfer_id": "4844",
+    "name": "Harry Higgs",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T14:25Z",
+    "wd": false,
+    "live_fp": 30.5,
+    "progress": 0.75
+   },
+   "chris korte": {
+    "golfer_id": "4870467",
+    "name": "Chris Korte",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T14:05Z",
+    "wd": false,
+    "live_fp": 25.0,
+    "progress": 0.75
+   },
+   "brandon hoelzer": {
+    "golfer_id": "4904292",
+    "name": "Brandon Hoelzer",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T13:25Z",
+    "wd": false,
+    "live_fp": 44.5,
+    "progress": 0.75
+   },
+   "jay card": {
+    "golfer_id": "4904295",
+    "name": "Jay Card III",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T14:05Z",
+    "wd": false,
+    "live_fp": 27.0,
+    "progress": 0.75
+   },
+   "etienne papineau": {
+    "golfer_id": "4918119",
+    "name": "\u00c9tienne Papineau",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T14:15Z",
+    "wd": false,
+    "live_fp": 26.5,
+    "progress": 0.75
+   },
+   "mitchell meissner": {
+    "golfer_id": "4935264",
+    "name": "Mitchell Meissner",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T15:05Z",
+    "wd": false,
+    "live_fp": 36.0,
+    "progress": 0.75
+   },
+   "kevin velo": {
+    "golfer_id": "5007595",
+    "name": "Kevin Velo",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T13:45Z",
+    "wd": false,
+    "live_fp": 29.5,
+    "progress": 0.75
+   },
+   "logan mcallister": {
+    "golfer_id": "5007905",
+    "name": "Logan McAllister",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T15:15Z",
+    "wd": false,
+    "live_fp": 33.0,
+    "progress": 0.75
+   },
+   "blaine hale": {
+    "golfer_id": "5027435",
+    "name": "Blaine Hale Jr.",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T14:45Z",
+    "wd": false,
+    "live_fp": 15.0,
+    "progress": 0.75
+   },
+   "santiago de la fuente": {
+    "golfer_id": "5044433",
+    "name": "Santiago de la Fuente",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T14:25Z",
+    "wd": false,
+    "live_fp": 30.0,
+    "progress": 0.75
+   },
+   "christiaan maas": {
+    "golfer_id": "5070143",
+    "name": "Christiaan Maas",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T13:25Z",
+    "wd": false,
+    "live_fp": 22.5,
+    "progress": 0.75
+   },
+   "trent phillips": {
+    "golfer_id": "5075306",
+    "name": "Trent Phillips",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T14:35Z",
+    "wd": false,
+    "live_fp": 37.0,
+    "progress": 0.75
+   },
+   "kensei hirata": {
+    "golfer_id": "5075548",
+    "name": "Kensei Hirata",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T14:35Z",
+    "wd": false,
+    "live_fp": 34.0,
+    "progress": 0.75
+   },
+   "aj ewart": {
+    "golfer_id": "5075652",
+    "name": "A.J. Ewart",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T14:35Z",
+    "wd": false,
+    "live_fp": 41.5,
+    "progress": 0.75
+   },
+   "andrew beckler": {
+    "golfer_id": "5076005",
+    "name": "Andrew Beckler",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T13:45Z",
+    "wd": false,
+    "live_fp": 22.0,
+    "progress": 0.75
+   },
+   "adrien dumont de chassart": {
+    "golfer_id": "5076011",
+    "name": "Adrien Dumont de Chassart",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T15:15Z",
+    "wd": false,
+    "live_fp": 49.5,
+    "progress": 0.75
+   },
+   "nathan petronzio": {
+    "golfer_id": "5078202",
+    "name": "Nathan Petronzio",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T13:15Z",
+    "wd": false,
+    "live_fp": 18.5,
+    "progress": 0.75
+   },
+   "yuta sugiura": {
+    "golfer_id": "5109769",
+    "name": "Yuta Sugiura",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T14:25Z",
+    "wd": false,
+    "live_fp": 15.0,
+    "progress": 0.75
+   },
+   "davis chatfield": {
+    "golfer_id": "5113338",
+    "name": "Davis Chatfield",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T13:55Z",
+    "wd": false,
+    "live_fp": 21.0,
+    "progress": 0.75
+   },
+   "brendon jelley": {
+    "golfer_id": "5113382",
+    "name": "Brendon Jelley",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T14:05Z",
+    "wd": false,
+    "live_fp": 37.0,
+    "progress": 0.75
+   },
+   "joey vrzich": {
+    "golfer_id": "5125010",
+    "name": "Joey Vrzich",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T15:25Z",
+    "wd": false,
+    "live_fp": 26.0,
+    "progress": 0.75
+   },
+   "ben carr": {
+    "golfer_id": "5132256",
+    "name": "Ben Carr",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T15:05Z",
+    "wd": false,
+    "live_fp": 21.5,
+    "progress": 0.75
+   },
+   "nick gabrelcik": {
+    "golfer_id": "5136186",
+    "name": "Nick Gabrelcik",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T14:55Z",
+    "wd": false,
+    "live_fp": 36.5,
+    "progress": 0.75
+   },
+   "gordon sargent": {
+    "golfer_id": "5139663",
+    "name": "Gordon Sargent",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T14:35Z",
+    "wd": false,
+    "live_fp": 15.0,
+    "progress": 0.5
+   },
+   "ryan cole": {
+    "golfer_id": "5144000",
+    "name": "Ryan Cole",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T14:35Z",
+    "wd": false,
+    "live_fp": 35.0,
+    "progress": 0.75
+   },
+   "yusaku hosono": {
+    "golfer_id": "5145590",
+    "name": "Yusaku Hosono",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T14:15Z",
+    "wd": false,
+    "live_fp": 34.0,
+    "progress": 0.75
+   },
+   "chad sewell": {
+    "golfer_id": "5147936",
+    "name": "Chad Sewell",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T15:15Z",
+    "wd": false,
+    "live_fp": 27.5,
+    "progress": 0.75
+   },
+   "caleb vanarragon": {
+    "golfer_id": "5154188",
+    "name": "Caleb VanArragon",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T13:25Z",
+    "wd": false,
+    "live_fp": 36.0,
+    "progress": 0.75
+   },
+   "derek hitchner": {
+    "golfer_id": "5154191",
+    "name": "Derek Hitchner",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T13:25Z",
+    "wd": false,
+    "live_fp": 21.0,
+    "progress": 0.75
+   },
+   "ford clegg": {
+    "golfer_id": "5174454",
+    "name": "Ford Clegg",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T13:45Z",
+    "wd": false,
+    "live_fp": 18.5,
+    "progress": 0.75
+   },
+   "mark goetz": {
+    "golfer_id": "5191436",
+    "name": "Mark Goetz",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T15:15Z",
+    "wd": false,
+    "live_fp": 10.0,
+    "progress": 0.75
+   },
+   "brandon berry": {
+    "golfer_id": "5196947",
+    "name": "Brandon Berry",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T13:15Z",
+    "wd": false,
+    "live_fp": 22.0,
+    "progress": 0.75
+   },
+   "felipe alvarez": {
+    "golfer_id": "5196948",
+    "name": "Felipe Alvarez",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T14:55Z",
+    "wd": false,
+    "live_fp": 20.5,
+    "progress": 0.75
+   },
+   "jackson van paris": {
+    "golfer_id": "5203535",
+    "name": "Jackson Van Paris",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T15:05Z",
+    "wd": false,
+    "live_fp": 39.5,
+    "progress": 0.75
+   },
+   "neal shipley": {
+    "golfer_id": "5209442",
+    "name": "Neal Shipley",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T14:35Z",
+    "wd": false,
+    "live_fp": 12.0,
+    "progress": 0.5
+   },
+   "jackson buchanan": {
+    "golfer_id": "5215038",
+    "name": "Jackson Buchanan",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T14:15Z",
+    "wd": false,
+    "live_fp": 23.5,
+    "progress": 0.75
+   },
+   "luke clanton": {
+    "golfer_id": "5215039",
+    "name": "Luke Clanton",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T14:05Z",
+    "wd": false,
+    "live_fp": 31.0,
+    "progress": 0.75
+   },
+   "wells williams": {
+    "golfer_id": "5215041",
+    "name": "Wells Williams",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T14:45Z",
+    "wd": false,
+    "live_fp": 17.0,
+    "progress": 0.75
+   },
+   "jake holbrook": {
+    "golfer_id": "5216650",
+    "name": "Jake Holbrook",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T14:55Z",
+    "wd": false,
+    "live_fp": 15.0,
+    "progress": 0.75
+   },
+   "john marshall butler": {
+    "golfer_id": "5218150",
+    "name": "John Marshall Butler",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T13:15Z",
+    "wd": false,
+    "live_fp": 41.0,
+    "progress": 0.75
+   },
+   "barend botha": {
+    "golfer_id": "5221288",
+    "name": "Barend Botha",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T13:15Z",
+    "wd": false,
+    "live_fp": 22.0,
+    "progress": 0.75
+   },
+   "jack lundin": {
+    "golfer_id": "5223194",
+    "name": "Jack Lundin",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T14:25Z",
+    "wd": false,
+    "live_fp": 24.0,
+    "progress": 0.75
+   },
+   "thomas ponder": {
+    "golfer_id": "5234018",
+    "name": "Thomas Ponder",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T15:15Z",
+    "wd": false,
+    "live_fp": 47.0,
+    "progress": 0.75
+   },
+   "owen stamper": {
+    "golfer_id": "5258822",
+    "name": "Owen Stamper",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T13:45Z",
+    "wd": false,
+    "live_fp": 25.0,
+    "progress": 0.75
+   },
+   "matthew watkins": {
+    "golfer_id": "5268628",
+    "name": "Matthew Watkins",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T15:05Z",
+    "wd": false,
+    "live_fp": 42.0,
+    "progress": 0.75
+   },
+   "patrick sheehan": {
+    "golfer_id": "5270693",
+    "name": "Patrick Sheehan",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T14:35Z",
+    "wd": false,
+    "live_fp": 35.0,
+    "progress": 0.75
+   },
+   "robbie higgins": {
+    "golfer_id": "5277550",
+    "name": "Robbie Higgins",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T14:15Z",
+    "wd": false,
+    "live_fp": 25.0,
+    "progress": 0.75
+   },
+   "bryan lee": {
+    "golfer_id": "5289813",
+    "name": "Bryan Lee",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T14:45Z",
+    "wd": false,
+    "live_fp": 40.0,
+    "progress": 0.75
+   },
+   "sebastian moss": {
+    "golfer_id": "5289820",
+    "name": "Sebastian Moss",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T15:05Z",
+    "wd": false,
+    "live_fp": 30.0,
+    "progress": 0.75
+   },
+   "frankie harris": {
+    "golfer_id": "5289828",
+    "name": "Frankie Harris",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T14:45Z",
+    "wd": false,
+    "live_fp": 28.5,
+    "progress": 0.75
+   },
+   "drew goodman": {
+    "golfer_id": "5291810",
+    "name": "Drew Goodman",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T14:15Z",
+    "wd": false,
+    "live_fp": 39.5,
+    "progress": 0.75
+   },
+   "charlie nikitas": {
+    "golfer_id": "5291812",
+    "name": "Charlie Nikitas",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T15:25Z",
+    "wd": false,
+    "live_fp": 27.0,
+    "progress": 0.75
+   },
+   "sangha park": {
+    "golfer_id": "5293151",
+    "name": "Sangha Park",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T13:55Z",
+    "wd": false,
+    "live_fp": 29.5,
+    "progress": 0.75
+   },
+   "filip jakubcik": {
+    "golfer_id": "5293234",
+    "name": "Filip Jakubcik",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T15:15Z",
+    "wd": false,
+    "live_fp": 40.0,
+    "progress": 0.75
+   },
+   "anthony delisanti": {
+    "golfer_id": "5294238",
+    "name": "Anthony Delisanti",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T14:15Z",
+    "wd": false,
+    "live_fp": 37.0,
+    "progress": 0.75
+   },
+   "carson bacha": {
+    "golfer_id": "5296630",
+    "name": "Carson Bacha",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T13:35Z",
+    "wd": false,
+    "live_fp": 39.0,
+    "progress": 0.75
+   },
+   "brett roberts": {
+    "golfer_id": "5310546",
+    "name": "Brett Roberts",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T15:15Z",
+    "wd": false,
+    "live_fp": 34.5,
+    "progress": 0.75
+   },
+   "charlie crockett": {
+    "golfer_id": "5317179",
+    "name": "Charlie Crockett",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T14:55Z",
+    "wd": false,
+    "live_fp": 27.5,
+    "progress": 0.75
+   },
+   "jake peacock": {
+    "golfer_id": "5326067",
+    "name": "Jake Peacock",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T14:25Z",
+    "wd": false,
+    "live_fp": 26.0,
+    "progress": 0.75
+   },
+   "quentin debove": {
+    "golfer_id": "5327842",
+    "name": "Quentin Debove",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T13:25Z",
+    "wd": false,
+    "live_fp": 34.5,
+    "progress": 0.75
+   },
+   "alex price": {
+    "golfer_id": "5344444",
+    "name": "Alex Price",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T13:55Z",
+    "wd": false,
+    "live_fp": 17.0,
+    "progress": 0.75
+   },
+   "seungtaek oh": {
+    "golfer_id": "5350271",
+    "name": "Seungtaek Oh",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T14:55Z",
+    "wd": false,
+    "live_fp": 20.0,
+    "progress": 0.75
+   },
+   "william sides": {
+    "golfer_id": "5351630",
+    "name": "William Sides",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T13:35Z",
+    "wd": false,
+    "live_fp": 32.5,
+    "progress": 0.75
+   },
+   "luke potter": {
+    "golfer_id": "5362051",
+    "name": "Luke Potter",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T15:05Z",
+    "wd": false,
+    "live_fp": 44.5,
+    "progress": 0.75
+   },
+   "jase summy": {
+    "golfer_id": "5362052",
+    "name": "Jase Summy",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T14:25Z",
+    "wd": false,
+    "live_fp": 28.5,
+    "progress": 0.75
+   },
+   "ryan voois": {
+    "golfer_id": "5364557",
+    "name": "Ryan Voois",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T15:15Z",
+    "wd": false,
+    "live_fp": 42.0,
+    "progress": 0.75
+   },
+   "justin biwer": {
+    "golfer_id": "5369407",
+    "name": "Justin Biwer",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T15:05Z",
+    "wd": false,
+    "live_fp": 37.5,
+    "progress": 0.75
+   },
+   "daniel svard": {
+    "golfer_id": "5404309",
+    "name": "Daniel Sv\u00e4rd",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T13:15Z",
+    "wd": false,
+    "live_fp": 30.0,
+    "progress": 0.75
+   },
+   "seonghyeon an": {
+    "golfer_id": "5454888",
+    "name": "Seonghyeon An",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T14:55Z",
+    "wd": false,
+    "live_fp": 26.5,
+    "progress": 0.75
+   },
+   "ethan evans": {
+    "golfer_id": "5482070",
+    "name": "Ethan Evans",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T13:25Z",
+    "wd": false,
+    "live_fp": 12.0,
+    "progress": 0.75
+   },
+   "william love": {
+    "golfer_id": "5482071",
+    "name": "William Love",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T14:15Z",
+    "wd": false,
+    "live_fp": 33.5,
+    "progress": 0.75
+   },
+   "mesa falleur": {
+    "golfer_id": "5482072",
+    "name": "Mesa Falleur",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T14:45Z",
+    "wd": false,
+    "live_fp": 21.0,
+    "progress": 0.75
+   },
+   "ian simon": {
+    "golfer_id": "5482073",
+    "name": "Ian Simon",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T13:35Z",
+    "wd": false,
+    "live_fp": 31.5,
+    "progress": 0.75
+   },
+   "alejandro alonso": {
+    "golfer_id": "5482074",
+    "name": "Alejandro Alonso",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T13:35Z",
+    "wd": false,
+    "live_fp": 29.0,
+    "progress": 0.75
+   },
+   "jackson chandler": {
+    "golfer_id": "5482075",
+    "name": "Jackson Chandler",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T14:05Z",
+    "wd": false,
+    "live_fp": 34.5,
+    "progress": 0.75
+   },
+   "ethan tseng": {
+    "golfer_id": "5482076",
+    "name": "Ethan Tseng",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T14:25Z",
+    "wd": false,
+    "live_fp": 21.0,
+    "progress": 0.75
+   },
+   "paul chang": {
+    "golfer_id": "5482077",
+    "name": "Paul Chang",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T15:15Z",
+    "wd": false,
+    "live_fp": 32.0,
+    "progress": 0.75
+   },
+   "adam hadwin": {
+    "golfer_id": "5548",
+    "name": "Adam Hadwin",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T14:05Z",
+    "wd": false,
+    "live_fp": 28.5,
+    "progress": 0.75
+   },
+   "henrik norlander": {
+    "golfer_id": "5573",
+    "name": "Henrik Norlander",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T14:15Z",
+    "wd": false,
+    "live_fp": 27.5,
+    "progress": 0.75
+   },
+   "peter malnati": {
+    "golfer_id": "5692",
+    "name": "Peter Malnati",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T13:15Z",
+    "wd": false,
+    "live_fp": 35.0,
+    "progress": 0.75
+   },
+   "chan kim": {
+    "golfer_id": "5724",
+    "name": "Chan Kim",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T14:35Z",
+    "wd": false,
+    "live_fp": 36.0,
+    "progress": 0.75
+   },
+   "tommy cocha": {
+    "golfer_id": "5878",
+    "name": "Tommy Cocha",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T13:15Z",
+    "wd": false,
+    "live_fp": 37.0,
+    "progress": 0.75
+   },
+   "joseph bramlett": {
+    "golfer_id": "5902",
+    "name": "Joseph Bramlett",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T15:25Z",
+    "wd": false,
+    "live_fp": 27.0,
+    "progress": 0.75
+   },
+   "bryan bigley": {
+    "golfer_id": "5960",
+    "name": "Bryan Bigley",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T13:35Z",
+    "wd": false,
+    "live_fp": 15.0,
+    "progress": 0.75
+   },
+   "adam long": {
+    "golfer_id": "6015",
+    "name": "Adam Long",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T13:35Z",
+    "wd": false,
+    "live_fp": 23.0,
+    "progress": 0.75
+   },
+   "luke guthrie": {
+    "golfer_id": "6066",
+    "name": "Luke Guthrie",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T13:45Z",
+    "wd": false,
+    "live_fp": 24.5,
+    "progress": 0.75
+   },
+   "roger sloan": {
+    "golfer_id": "6090",
+    "name": "Roger Sloan",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T14:05Z",
+    "wd": false,
+    "live_fp": 32.0,
+    "progress": 0.75
+   },
+   "sanghee lee": {
+    "golfer_id": "6734",
+    "name": "Sanghee Lee",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T13:25Z",
+    "wd": false,
+    "live_fp": 14.0,
+    "progress": 0.75
+   },
+   "kh lee": {
+    "golfer_id": "7083",
+    "name": "K.H. Lee",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T14:25Z",
+    "wd": false,
+    "live_fp": 27.5,
+    "progress": 0.75
+   },
+   "jorge fernandez valdes": {
+    "golfer_id": "7156",
+    "name": "Jorge Fern\u00e1ndez Vald\u00e9s",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T15:15Z",
+    "wd": false,
+    "live_fp": 31.0,
+    "progress": 0.75
+   },
+   "zack fischer": {
+    "golfer_id": "7158",
+    "name": "Zack Fischer",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T13:15Z",
+    "wd": false,
+    "live_fp": 13.0,
+    "progress": 0.75
+   },
+   "chez reavie": {
+    "golfer_id": "769",
+    "name": "Chez Reavie",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T15:15Z",
+    "wd": false,
+    "live_fp": 14.0,
+    "progress": 0.5
+   },
+   "adam svensson": {
+    "golfer_id": "9127",
+    "name": "Adam Svensson",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T14:45Z",
+    "wd": false,
+    "live_fp": 49.5,
+    "progress": 0.75
+   },
+   "justin lower": {
+    "golfer_id": "9144",
+    "name": "Justin Lower",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T14:35Z",
+    "wd": false,
+    "live_fp": 33.5,
+    "progress": 0.75
+   },
+   "robby shelton": {
+    "golfer_id": "9531",
+    "name": "Robby Shelton",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T15:15Z",
+    "wd": false,
+    "live_fp": 23.0,
+    "progress": 0.75
+   },
+   "tyler duncan": {
+    "golfer_id": "9569",
+    "name": "Tyler Duncan",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T14:15Z",
+    "wd": false,
+    "live_fp": 22.0,
+    "progress": 0.75
+   },
+   "paul peterson": {
+    "golfer_id": "9600",
+    "name": "Paul Peterson",
+    "wave_r1": "AM",
+    "tee_r1": "2026-12-10T13:55Z",
+    "wd": false,
+    "live_fp": 28.5,
+    "progress": 0.75
+   },
+   "carl yuan": {
+    "golfer_id": "9951",
+    "name": "Carl Yuan",
+    "wave_r1": "PM",
+    "tee_r1": "2026-12-10T15:05Z",
+    "wd": false,
+    "live_fp": 41.0,
+    "progress": 0.75
+   }
+  },
+  "state": {
+   "10047": {
+    "done": {
+     "1": 67.0,
+     "2": 71.0,
+     "3": 62.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "10058": {
+    "done": {
+     "1": 67.0,
+     "2": 65.0,
+     "3": 72.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "10138": {
+    "done": {
+     "1": 73.0,
+     "2": 69.0,
+     "3": 68.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "10195": {
+    "done": {
+     "1": 68.0,
+     "2": 74.0,
+     "3": 70.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "10411": {
+    "done": {
+     "1": 74.0,
+     "2": 74.0,
+     "3": 68.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "10562": {
+    "done": {
+     "1": 70.0,
+     "2": 70.0,
+     "3": 70.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "10588": {
+    "done": {
+     "1": 69.0,
+     "2": 68.0,
+     "3": 72.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "10596": {
+    "done": {
+     "1": 67.0,
+     "2": 71.0,
+     "3": 72.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "10793": {
+    "done": {
+     "1": 67.0,
+     "2": 71.0,
+     "3": 67.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "10863": {
+    "done": {
+     "1": 74.0,
+     "2": 66.0,
+     "3": 73.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "10933": {
+    "done": {
+     "1": 71.0,
+     "2": 68.0,
+     "3": 70.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "10990": {
+    "done": {
+     "1": 69.0,
+     "2": 71.0,
+     "3": 66.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "10996": {
+    "done": {
+     "1": 69.0,
+     "2": 72.0,
+     "3": 70.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "11096": {
+    "done": {
+     "1": 72.0,
+     "2": 72.0
+    },
+    "cur": null,
+    "cut": false
+   },
+   "11105": {
+    "done": {
+     "1": 71.0,
+     "2": 68.0,
+     "3": 71.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "11214": {
+    "done": {
+     "1": 72.0,
+     "2": 68.0,
+     "3": 73.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "11333": {
+    "done": {
+     "1": 71.0,
+     "2": 66.0,
+     "3": 64.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "11342": {
+    "done": {
+     "1": 70.0,
+     "2": 70.0,
+     "3": 69.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "11383": {
+    "done": {
+     "1": 67.0,
+     "2": 71.0,
+     "3": 70.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "11385": {
+    "done": {
+     "1": 68.0,
+     "2": 65.0,
+     "3": 64.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "11387": {
+    "done": {
+     "1": 72.0,
+     "2": 66.0,
+     "3": 69.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "16": {
+    "done": {
+     "1": 72.0,
+     "2": 73.0,
+     "3": 71.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "1626": {
+    "done": {
+     "1": 69.0,
+     "2": 66.0,
+     "3": 69.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "2283": {
+    "done": {
+     "1": 69.0,
+     "2": 69.0,
+     "3": 73.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "3449": {
+    "done": {
+     "1": 74.0,
+     "2": 70.0
+    },
+    "cur": null,
+    "cut": false
+   },
+   "3683": {
+    "done": {
+     "1": 70.0,
+     "2": 73.0,
+     "3": 67.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "3793": {
+    "done": {
+     "1": 71.0,
+     "2": 69.0,
+     "3": 71.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "3980": {
+    "done": {
+     "1": 67.0,
+     "2": 74.0,
+     "3": 70.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "4047": {
+    "done": {
+     "1": 71.0,
+     "2": 69.0,
+     "3": 69.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "4267": {
+    "done": {
+     "1": 70.0,
+     "2": 77.0
+    },
+    "cur": null,
+    "cut": false
+   },
+   "4339409": {
+    "done": {
+     "1": 65.0,
+     "2": 70.0,
+     "3": 68.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "4358081": {
+    "done": {
+     "1": 71.0,
+     "2": 76.0,
+     "3": 69.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "4358083": {
+    "done": {
+     "1": 71.0,
+     "2": 70.0,
+     "3": 74.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "4361934": {
+    "done": {
+     "1": 68.0,
+     "2": 68.0,
+     "3": 70.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "4364735": {
+    "done": {
+     "1": 68.0,
+     "2": 73.0,
+     "3": 64.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "4372851": {
+    "done": {
+     "1": 67.0,
+     "2": 68.0,
+     "3": 70.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "4375973": {
+    "done": {
+     "1": 68.0,
+     "2": 69.0,
+     "3": 68.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "4375977": {
+    "done": {
+     "1": 66.0,
+     "2": 69.0,
+     "3": 75.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "4408315": {
+    "done": {
+     "1": 69.0,
+     "2": 72.0,
+     "3": 62.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "4408318": {
+    "done": {
+     "1": 70.0,
+     "2": 73.0
+    },
+    "cur": null,
+    "cut": false
+   },
+   "4408319": {
+    "done": {
+     "1": 70.0,
+     "2": 67.0,
+     "3": 69.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "4410612": {
+    "done": {
+     "1": 70.0,
+     "2": 70.0,
+     "3": 65.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "4423323": {
+    "done": {
+     "1": 66.0,
+     "2": 70.0,
+     "3": 69.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "4426180": {
+    "done": {
+     "1": 73.0,
+     "2": 72.0,
+     "3": 68.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "4426186": {
+    "done": {
+     "1": 71.0,
+     "2": 73.0,
+     "3": 68.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "4565482": {
+    "done": {
+     "1": 68.0,
+     "2": 70.0,
+     "3": 68.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "4570136": {
+    "done": {
+     "1": 72.0,
+     "2": 66.0,
+     "3": 68.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "4594413": {
+    "done": {
+     "1": 71.0,
+     "2": 69.0,
+     "3": 67.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "4618114": {
+    "done": {
+     "1": 71.0,
+     "2": 69.0,
+     "3": 67.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "4633": {
+    "done": {
+     "1": 71.0,
+     "2": 70.0,
+     "3": 69.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "4638": {
+    "done": {
+     "1": 67.0,
+     "2": 69.0,
+     "3": 70.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "4643749": {
+    "done": {
+     "1": 73.0,
+     "2": 72.0,
+     "3": 67.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "4683800": {
+    "done": {
+     "1": 76.0,
+     "2": 71.0,
+     "3": 71.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "4683965": {
+    "done": {
+     "1": 64.0,
+     "2": 68.0,
+     "3": 69.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "4691933": {
+    "done": {
+     "1": 64.0,
+     "2": 70.0,
+     "3": 67.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "4697379": {
+    "done": {
+     "1": 72.0,
+     "2": 74.0,
+     "3": 71.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "4699329": {
+    "done": {
+     "1": 70.0,
+     "2": 72.0,
+     "3": 72.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "4700155": {
+    "done": {
+     "1": 67.0,
+     "2": 74.0,
+     "3": 71.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "4701571": {
+    "done": {
+     "1": 71.0,
+     "2": 70.0,
+     "3": 75.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "4708134": {
+    "done": {
+     "1": 69.0,
+     "2": 73.0,
+     "3": 71.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "4832045": {
+    "done": {
+     "1": 70.0,
+     "2": 71.0,
+     "3": 71.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "4844": {
+    "done": {
+     "1": 70.0,
+     "2": 74.0,
+     "3": 67.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "4870467": {
+    "done": {
+     "1": 66.0,
+     "2": 80.0,
+     "3": 72.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "4904292": {
+    "done": {
+     "1": 69.0,
+     "2": 68.0,
+     "3": 66.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "4904295": {
+    "done": {
+     "1": 71.0,
+     "2": 74.0,
+     "3": 68.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "4918119": {
+    "done": {
+     "1": 71.0,
+     "2": 69.0,
+     "3": 72.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "4935264": {
+    "done": {
+     "1": 70.0,
+     "2": 71.0,
+     "3": 66.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5007595": {
+    "done": {
+     "1": 69.0,
+     "2": 70.0,
+     "3": 70.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5007905": {
+    "done": {
+     "1": 66.0,
+     "2": 72.0,
+     "3": 72.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5027435": {
+    "done": {
+     "1": 76.0,
+     "2": 75.0,
+     "3": 71.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5044433": {
+    "done": {
+     "1": 72.0,
+     "2": 70.0,
+     "3": 68.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5070143": {
+    "done": {
+     "1": 69.0,
+     "2": 76.0,
+     "3": 71.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5075306": {
+    "done": {
+     "1": 68.0,
+     "2": 69.0,
+     "3": 69.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5075548": {
+    "done": {
+     "1": 66.0,
+     "2": 73.0,
+     "3": 70.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5075652": {
+    "done": {
+     "1": 73.0,
+     "2": 65.0,
+     "3": 68.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5076005": {
+    "done": {
+     "1": 72.0,
+     "2": 72.0,
+     "3": 71.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5076011": {
+    "done": {
+     "1": 64.0,
+     "2": 70.0,
+     "3": 67.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5078202": {
+    "done": {
+     "1": 77.0,
+     "2": 69.0,
+     "3": 74.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5109769": {
+    "done": {
+     "1": 73.0,
+     "2": 78.0,
+     "3": 71.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5113338": {
+    "done": {
+     "1": 73.0,
+     "2": 73.0,
+     "3": 70.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5113382": {
+    "done": {
+     "1": 67.0,
+     "2": 70.0,
+     "3": 69.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5125010": {
+    "done": {
+     "1": 68.0,
+     "2": 76.0,
+     "3": 70.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5132256": {
+    "done": {
+     "1": 70.0,
+     "2": 69.0,
+     "3": 78.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5136186": {
+    "done": {
+     "1": 68.0,
+     "2": 73.0,
+     "3": 67.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5139663": {
+    "done": {
+     "1": 71.0,
+     "2": 72.0
+    },
+    "cur": null,
+    "cut": false
+   },
+   "5144000": {
+    "done": {
+     "1": 69.0,
+     "2": 72.0,
+     "3": 67.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5145590": {
+    "done": {
+     "1": 72.0,
+     "2": 71.0,
+     "3": 66.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5147936": {
+    "done": {
+     "1": 72.0,
+     "2": 69.0,
+     "3": 70.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5154188": {
+    "done": {
+     "1": 68.0,
+     "2": 71.0,
+     "3": 68.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5154191": {
+    "done": {
+     "1": 73.0,
+     "2": 71.0,
+     "3": 72.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5174454": {
+    "done": {
+     "1": 69.0,
+     "2": 79.0,
+     "3": 72.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5191436": {
+    "done": {
+     "1": 78.0,
+     "2": 76.0,
+     "3": 73.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5196947": {
+    "done": {
+     "1": 72.0,
+     "2": 78.0,
+     "3": 68.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5196948": {
+    "done": {
+     "1": 69.0,
+     "2": 75.0,
+     "3": 74.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5203535": {
+    "done": {
+     "1": 67.0,
+     "2": 69.0,
+     "3": 69.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5209442": {
+    "done": {
+     "1": 76.0,
+     "2": 70.0
+    },
+    "cur": null,
+    "cut": false
+   },
+   "5215038": {
+    "done": {
+     "1": 69.0,
+     "2": 73.0,
+     "3": 73.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5215039": {
+    "done": {
+     "1": 70.0,
+     "2": 71.0,
+     "3": 68.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5215041": {
+    "done": {
+     "1": 71.0,
+     "2": 71.0,
+     "3": 78.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5216650": {
+    "done": {
+     "1": 73.0,
+     "2": 73.0,
+     "3": 76.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5218150": {
+    "done": {
+     "1": 69.0,
+     "2": 65.0,
+     "3": 71.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5221288": {
+    "done": {
+     "1": 72.0,
+     "2": 71.0,
+     "3": 72.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5223194": {
+    "done": {
+     "1": 68.0,
+     "2": 77.0,
+     "3": 71.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5234018": {
+    "done": {
+     "1": 68.0,
+     "2": 66.0,
+     "3": 68.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5258822": {
+    "done": {
+     "1": 72.0,
+     "2": 70.0,
+     "3": 70.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5268628": {
+    "done": {
+     "1": 69.0,
+     "2": 66.0,
+     "3": 69.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5270693": {
+    "done": {
+     "1": 68.0,
+     "2": 72.0,
+     "3": 68.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5277550": {
+    "done": {
+     "1": 73.0,
+     "2": 74.0,
+     "3": 68.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5289813": {
+    "done": {
+     "1": 67.0,
+     "2": 67.0,
+     "3": 72.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5289820": {
+    "done": {
+     "1": 70.0,
+     "2": 72.0,
+     "3": 68.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5289828": {
+    "done": {
+     "1": 76.0,
+     "2": 67.0,
+     "3": 70.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5291810": {
+    "done": {
+     "1": 68.0,
+     "2": 68.0,
+     "3": 69.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5291812": {
+    "done": {
+     "1": 70.0,
+     "2": 68.0,
+     "3": 75.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5293151": {
+    "done": {
+     "1": 70.0,
+     "2": 69.0,
+     "3": 70.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5293234": {
+    "done": {
+     "1": 72.0,
+     "2": 69.0,
+     "3": 65.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5294238": {
+    "done": {
+     "1": 69.0,
+     "2": 67.0,
+     "3": 70.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5296630": {
+    "done": {
+     "1": 67.0,
+     "2": 73.0,
+     "3": 67.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5310546": {
+    "done": {
+     "1": 68.0,
+     "2": 69.0,
+     "3": 70.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5317179": {
+    "done": {
+     "1": 65.0,
+     "2": 73.0,
+     "3": 79.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5326067": {
+    "done": {
+     "1": 68.0,
+     "2": 74.0,
+     "3": 72.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5327842": {
+    "done": {
+     "1": 70.0,
+     "2": 67.0,
+     "3": 70.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5344444": {
+    "done": {
+     "1": 71.0,
+     "2": 75.0,
+     "3": 74.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5350271": {
+    "done": {
+     "1": 74.0,
+     "2": 70.0,
+     "3": 73.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5351630": {
+    "done": {
+     "1": 67.0,
+     "2": 71.0,
+     "3": 71.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5362051": {
+    "done": {
+     "1": 65.0,
+     "2": 69.0,
+     "3": 69.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5362052": {
+    "done": {
+     "1": 70.0,
+     "2": 69.0,
+     "3": 71.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5364557": {
+    "done": {
+     "1": 68.0,
+     "2": 69.0,
+     "3": 67.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5369407": {
+    "done": {
+     "1": 67.0,
+     "2": 68.0,
+     "3": 72.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5404309": {
+    "done": {
+     "1": 69.0,
+     "2": 72.0,
+     "3": 69.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5454888": {
+    "done": {
+     "1": 69.0,
+     "2": 71.0,
+     "3": 72.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5482070": {
+    "done": {
+     "1": 78.0,
+     "2": 76.0,
+     "3": 71.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5482071": {
+    "done": {
+     "1": 69.0,
+     "2": 71.0,
+     "3": 68.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5482072": {
+    "done": {
+     "1": 71.0,
+     "2": 73.0,
+     "3": 72.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5482073": {
+    "done": {
+     "1": 67.0,
+     "2": 71.0,
+     "3": 72.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5482074": {
+    "done": {
+     "1": 70.0,
+     "2": 73.0,
+     "3": 68.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5482075": {
+    "done": {
+     "1": 69.0,
+     "2": 70.0,
+     "3": 68.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5482076": {
+    "done": {
+     "1": 72.0,
+     "2": 71.0,
+     "3": 73.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5482077": {
+    "done": {
+     "1": 71.0,
+     "2": 66.0,
+     "3": 74.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5548": {
+    "done": {
+     "1": 71.0,
+     "2": 69.0,
+     "3": 70.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5573": {
+    "done": {
+     "1": 74.0,
+     "2": 73.0,
+     "3": 67.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5692": {
+    "done": {
+     "1": 66.0,
+     "2": 70.0,
+     "3": 72.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5724": {
+    "done": {
+     "1": 66.0,
+     "2": 70.0,
+     "3": 71.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5878": {
+    "done": {
+     "1": 69.0,
+     "2": 69.0,
+     "3": 68.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5902": {
+    "done": {
+     "1": 70.0,
+     "2": 70.0,
+     "3": 70.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "5960": {
+    "done": {
+     "1": 72.0,
+     "2": 75.0,
+     "3": 75.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "6015": {
+    "done": {
+     "1": 72.0,
+     "2": 72.0,
+     "3": 70.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "6066": {
+    "done": {
+     "1": 75.0,
+     "2": 69.0,
+     "3": 70.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "6090": {
+    "done": {
+     "1": 70.0,
+     "2": 69.0,
+     "3": 69.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "6734": {
+    "done": {
+     "1": 78.0,
+     "2": 74.0,
+     "3": 71.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "7083": {
+    "done": {
+     "1": 71.0,
+     "2": 71.0,
+     "3": 69.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "7156": {
+    "done": {
+     "1": 69.0,
+     "2": 71.0,
+     "3": 69.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "7158": {
+    "done": {
+     "1": 76.0,
+     "2": 74.0,
+     "3": 74.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "769": {
+    "done": {
+     "1": 70.0,
+     "2": 74.0
+    },
+    "cur": null,
+    "cut": false
+   },
+   "9127": {
+    "done": {
+     "1": 67.0,
+     "2": 69.0,
+     "3": 65.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "9144": {
+    "done": {
+     "1": 67.0,
+     "2": 70.0,
+     "3": 71.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "9531": {
+    "done": {
+     "1": 70.0,
+     "2": 70.0,
+     "3": 74.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "9569": {
+    "done": {
+     "1": 71.0,
+     "2": 71.0,
+     "3": 73.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "9600": {
+    "done": {
+     "1": 71.0,
+     "2": 69.0,
+     "3": 70.0
+    },
+    "cur": null,
+    "cut": null
+   },
+   "9951": {
+    "done": {
+     "1": 68.0,
+     "2": 71.0,
+     "3": 66.0
+    },
+    "cur": null,
+    "cut": null
+   }
+  },
+  "tee_times": [
+   "2026-12-10T13:15Z",
+   "2026-12-10T13:25Z",
+   "2026-12-10T13:35Z",
+   "2026-12-10T13:45Z",
+   "2026-12-10T13:55Z",
+   "2026-12-10T14:05Z",
+   "2026-12-10T14:15Z",
+   "2026-12-10T14:25Z",
+   "2026-12-10T14:35Z",
+   "2026-12-10T14:45Z",
+   "2026-12-10T14:55Z",
+   "2026-12-10T15:05Z",
+   "2026-12-10T15:15Z",
+   "2026-12-10T15:25Z",
+   "2026-12-11T13:15Z",
+   "2026-12-11T13:25Z",
+   "2026-12-11T13:35Z",
+   "2026-12-11T13:45Z",
+   "2026-12-11T13:55Z",
+   "2026-12-11T14:05Z",
+   "2026-12-11T14:15Z",
+   "2026-12-11T14:25Z",
+   "2026-12-11T14:35Z",
+   "2026-12-11T14:45Z",
+   "2026-12-11T14:55Z",
+   "2026-12-11T15:05Z",
+   "2026-12-11T15:15Z",
+   "2026-12-11T15:25Z",
+   "2026-12-12T14:43Z",
+   "2026-12-12T14:54Z",
+   "2026-12-12T15:05Z",
+   "2026-12-12T15:16Z",
+   "2026-12-12T15:27Z",
+   "2026-12-12T15:38Z",
+   "2026-12-12T15:49Z",
+   "2026-12-12T16:00Z",
+   "2026-12-12T16:11Z",
+   "2026-12-12T16:22Z",
+   "2026-12-12T16:33Z",
+   "2026-12-12T16:44Z",
+   "2026-12-12T16:55Z",
+   "2026-12-13T12:20Z",
+   "2026-12-13T12:31Z",
+   "2026-12-13T12:42Z",
+   "2026-12-13T12:53Z",
+   "2026-12-13T13:04Z",
+   "2026-12-13T13:15Z",
+   "2026-12-13T13:26Z",
+   "2026-12-13T13:37Z",
+   "2026-12-13T13:48Z",
+   "2026-12-13T13:59Z",
+   "2026-12-13T14:10Z",
+   "2026-12-13T14:21Z",
+   "2026-12-13T14:32Z"
+  ]
+ },
+ "context_at": "2026-12-12T22:45:08.161215+00:00",
+ "content": "b6dc24ae845e5e67404e258834bb88cdb68e0256",
+ "last_run": "2026-12-12T22:45:08.161215+00:00"
+}

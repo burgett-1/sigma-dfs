@@ -1,0 +1,1246 @@
+{
+ "date": "2026-12-18",
+ "updated_at": "2026-12-19T01:47:44.064466+00:00",
+ "source": "NBA.com Today's Lineups (confirmed/expected); otherwise Sigma projection",
+ "feed_ok_at": "2026-12-19T01:47:44.064466+00:00",
+ "teams": [
+  {
+   "team": "BKN",
+   "opp": "",
+   "home": false,
+   "start_utc": null,
+   "status": "confirmed",
+   "starters": [
+    {
+     "name": "Julius Randle",
+     "position": "PF",
+     "proj": 38.0,
+     "unexpected": ""
+    },
+    {
+     "name": "Trey Murphy III",
+     "position": "SG/SF",
+     "proj": 33.5,
+     "unexpected": ""
+    },
+    {
+     "name": "Day'Ron Sharpe",
+     "position": "C",
+     "proj": 32.7,
+     "unexpected": ""
+    },
+    {
+     "name": "Mikel Brown Jr.",
+     "position": "PG/SG",
+     "proj": 26.3,
+     "unexpected": ""
+    },
+    {
+     "name": "Danny Wolf",
+     "position": "SF/PF",
+     "proj": 21.3,
+     "unexpected": ""
+    }
+   ],
+   "out": [
+    "Nolan Traore",
+    "Egor Demin"
+   ],
+   "questionable": [],
+   "referees": [
+    "Courtney Kirkland",
+    "Ashley Moyer-Gleich",
+    "Suyash Mehta"
+   ]
+  },
+  {
+   "team": "BOS",
+   "opp": "",
+   "home": false,
+   "start_utc": null,
+   "status": "confirmed",
+   "starters": [
+    {
+     "name": "Jayson Tatum",
+     "position": "SF/PF",
+     "proj": 51.3,
+     "unexpected": ""
+    },
+    {
+     "name": "Paul George",
+     "position": "SF/PF",
+     "proj": 35.6,
+     "unexpected": ""
+    },
+    {
+     "name": "Derrick White",
+     "position": "PG",
+     "proj": 32.7,
+     "unexpected": ""
+    },
+    {
+     "name": "Neemias Queta",
+     "position": "C",
+     "proj": 29.5,
+     "unexpected": ""
+    },
+    {
+     "name": "Jordan Walsh",
+     "position": "SG",
+     "proj": 15.7,
+     "unexpected": ""
+    }
+   ],
+   "out": [
+    "Baylor Scheierman"
+   ],
+   "questionable": [],
+   "referees": [
+    "Tony Brothers",
+    "Jonathan Sterling",
+    "Matt Myers"
+   ]
+  },
+  {
+   "team": "CHA",
+   "opp": "",
+   "home": false,
+   "start_utc": null,
+   "status": "confirmed",
+   "starters": [
+    {
+     "name": "Brandon Miller",
+     "position": "SG/SF",
+     "proj": 36.6,
+     "unexpected": ""
+    },
+    {
+     "name": "Naz Reid",
+     "position": "PF/C",
+     "proj": 34.1,
+     "unexpected": ""
+    },
+    {
+     "name": "Moussa Diabate",
+     "position": "C",
+     "proj": 29.2,
+     "unexpected": ""
+    },
+    {
+     "name": "Grayson Allen",
+     "position": "SG",
+     "proj": 25.6,
+     "unexpected": ""
+    },
+    {
+     "name": "Dennis Schroder",
+     "position": "PG",
+     "proj": 20.3,
+     "unexpected": ""
+    }
+   ],
+   "out": [
+    "Kon Knueppel",
+    "Coby White"
+   ],
+   "questionable": [],
+   "referees": [
+    "Bill Kennedy",
+    "Mousa Dagher",
+    "Simone Jelks"
+   ]
+  },
+  {
+   "team": "CHI",
+   "opp": "",
+   "home": false,
+   "start_utc": null,
+   "status": "confirmed",
+   "starters": [
+    {
+     "name": "Josh Giddey",
+     "position": "PG",
+     "proj": 39.1,
+     "unexpected": ""
+    },
+    {
+     "name": "Norman Powell",
+     "position": "SG/SF",
+     "proj": 28.3,
+     "unexpected": ""
+    },
+    {
+     "name": "Matas Buzelis",
+     "position": "PF",
+     "proj": 28.0,
+     "unexpected": ""
+    },
+    {
+     "name": "Jalen Smith",
+     "position": "PF/C",
+     "proj": 26.3,
+     "unexpected": ""
+    },
+    {
+     "name": "Isaac Okoro",
+     "position": "SG/SF",
+     "proj": 16.2,
+     "unexpected": ""
+    }
+   ],
+   "out": [
+    "Caleb Wilson",
+    "Noa Essengue"
+   ],
+   "questionable": [
+    "Tre Jones"
+   ],
+   "referees": [
+    "JB DeRosa",
+    "Eric Dalen",
+    "Rodney Mott"
+   ],
+   "benched": [
+    "Buddy Hield"
+   ]
+  },
+  {
+   "team": "CLE",
+   "opp": "",
+   "home": false,
+   "start_utc": null,
+   "status": "confirmed",
+   "starters": [
+    {
+     "name": "Donovan Mitchell",
+     "position": "SG",
+     "proj": 44.2,
+     "unexpected": ""
+    },
+    {
+     "name": "James Harden",
+     "position": "PG",
+     "proj": 40.1,
+     "unexpected": ""
+    },
+    {
+     "name": "Evan Mobley",
+     "position": "PF/C",
+     "proj": 37.5,
+     "unexpected": ""
+    },
+    {
+     "name": "Jarrett Allen",
+     "position": "C",
+     "proj": 29.7,
+     "unexpected": ""
+    },
+    {
+     "name": "Sam Merrill",
+     "position": "SG",
+     "proj": 19.3,
+     "unexpected": ""
+    }
+   ],
+   "out": [
+    "Nae'Qwan Tomlin"
+   ],
+   "questionable": [],
+   "referees": [
+    "Mitchell Ervin",
+    "Kevin Cutler",
+    "Dannica Baroody"
+   ],
+   "benched": [
+    "Peyton Watson"
+   ]
+  },
+  {
+   "team": "DET",
+   "opp": "",
+   "home": false,
+   "start_utc": null,
+   "status": "confirmed",
+   "starters": [
+    {
+     "name": "Ausar Thompson",
+     "position": "PF",
+     "proj": 35.3,
+     "unexpected": ""
+    },
+    {
+     "name": "Daniss Jenkins",
+     "position": "PG/SG",
+     "proj": 29.1,
+     "unexpected": ""
+    },
+    {
+     "name": "Isaiah Joe",
+     "position": "SG/SF",
+     "proj": 27.7,
+     "unexpected": ""
+    },
+    {
+     "name": "John Collins",
+     "position": "PF/C",
+     "proj": 22.8,
+     "unexpected": ""
+    },
+    {
+     "name": "Duncan Robinson",
+     "position": "SG/SF",
+     "proj": 20.7,
+     "unexpected": ""
+    }
+   ],
+   "out": [
+    "Cade Cunningham",
+    "Paul Reed",
+    "Javonte Green",
+    "Taurean Prince"
+   ],
+   "questionable": [
+    "Jalen Duren"
+   ],
+   "referees": [
+    "Mitchell Ervin",
+    "Kevin Cutler",
+    "Dannica Baroody"
+   ],
+   "benched": [
+    "Jalen Duren"
+   ]
+  },
+  {
+   "team": "GSW",
+   "opp": "",
+   "home": false,
+   "start_utc": null,
+   "status": "confirmed",
+   "starters": [
+    {
+     "name": "Stephen Curry",
+     "position": "PG",
+     "proj": 47.2,
+     "unexpected": ""
+    },
+    {
+     "name": "Yaxel Lendeborg",
+     "position": "SF/PF",
+     "proj": 37.2,
+     "unexpected": ""
+    },
+    {
+     "name": "Brandin Podziemski",
+     "position": "PG/SG",
+     "proj": 34.3,
+     "unexpected": ""
+    },
+    {
+     "name": "Charles Bassey",
+     "position": "C",
+     "proj": 29.1,
+     "unexpected": ""
+    },
+    {
+     "name": "Gui Santos",
+     "position": "SF/PF",
+     "proj": 25.1,
+     "unexpected": ""
+    }
+   ],
+   "out": [
+    "Jimmy Butler",
+    "De'Anthony Melton",
+    "Draymond Green",
+    "Kristaps Porzingis",
+    "Moses Moody"
+   ],
+   "questionable": [],
+   "referees": [
+    "Ben Taylor",
+    "Nate Green",
+    "Jenna Schroeder"
+   ]
+  },
+  {
+   "team": "HOU",
+   "opp": "",
+   "home": false,
+   "start_utc": null,
+   "status": "confirmed",
+   "starters": [
+    {
+     "name": "Alperen Sengun",
+     "position": "PF/C",
+     "proj": 47.8,
+     "unexpected": ""
+    },
+    {
+     "name": "Kevin Durant",
+     "position": "SF",
+     "proj": 39.1,
+     "unexpected": ""
+    },
+    {
+     "name": "Amen Thompson",
+     "position": "PG/SG",
+     "proj": 37.0,
+     "unexpected": ""
+    },
+    {
+     "name": "Jabari Smith Jr.",
+     "position": "SF/PF",
+     "proj": 28.9,
+     "unexpected": ""
+    },
+    {
+     "name": "Fred VanVleet",
+     "position": "PG",
+     "proj": 25.0,
+     "unexpected": ""
+    }
+   ],
+   "out": [
+    "Steven Adams"
+   ],
+   "questionable": [],
+   "referees": [
+    "John Goble",
+    "Ray Acosta",
+    "Matt Kallio"
+   ]
+  },
+  {
+   "team": "LAC",
+   "opp": "",
+   "home": false,
+   "start_utc": null,
+   "status": "confirmed",
+   "starters": [
+    {
+     "name": "Brandon Ingram",
+     "position": "SG/SF",
+     "proj": 36.9,
+     "unexpected": ""
+    },
+    {
+     "name": "Darius Garland",
+     "position": "PG",
+     "proj": 37.5,
+     "unexpected": ""
+    },
+    {
+     "name": "Brook Lopez",
+     "position": "C",
+     "proj": 25.3,
+     "unexpected": ""
+    },
+    {
+     "name": "Isaiah Jackson",
+     "position": "C",
+     "proj": 29.8,
+     "unexpected": "starting"
+    },
+    {
+     "name": "Kobe Sanders",
+     "position": "SF/PF",
+     "proj": 18.8,
+     "unexpected": "starting"
+    }
+   ],
+   "out": [
+    "Aaron Gordon",
+    "Bradley Beal",
+    "Zeke Nnaji",
+    "Jordan Miller"
+   ],
+   "questionable": [
+    "Isaiah Jackson"
+   ],
+   "referees": [
+    "Nick Buchert",
+    "Natalie Sago",
+    "Scott Twardoski"
+   ]
+  },
+  {
+   "team": "LAL",
+   "opp": "",
+   "home": false,
+   "start_utc": null,
+   "status": "confirmed",
+   "starters": [
+    {
+     "name": "Luka Doncic",
+     "position": "PG",
+     "proj": 59.0,
+     "unexpected": ""
+    },
+    {
+     "name": "Austin Reaves",
+     "position": "PG/SG",
+     "proj": 40.7,
+     "unexpected": ""
+    },
+    {
+     "name": "Walker Kessler",
+     "position": "C",
+     "proj": 36.7,
+     "unexpected": ""
+    },
+    {
+     "name": "Jake LaRavia",
+     "position": "SF/PF",
+     "proj": 17.5,
+     "unexpected": ""
+    },
+    {
+     "name": "Matisse Thybulle",
+     "position": "SF/PF",
+     "proj": 18.5,
+     "unexpected": ""
+    }
+   ],
+   "out": [
+    "Bronny James"
+   ],
+   "questionable": [],
+   "referees": [
+    "Curtis Blair",
+    "Dedric Taylor",
+    "Intae Hwang"
+   ]
+  },
+  {
+   "team": "MEM",
+   "opp": "",
+   "home": false,
+   "start_utc": null,
+   "status": "confirmed",
+   "starters": [
+    {
+     "name": "Cedric Coward",
+     "position": "SG",
+     "proj": 37.1,
+     "unexpected": ""
+    },
+    {
+     "name": "Cam Spencer",
+     "position": "PG/SG",
+     "proj": 33.5,
+     "unexpected": ""
+    },
+    {
+     "name": "Zach Edey",
+     "position": "C",
+     "proj": 25.7,
+     "unexpected": ""
+    },
+    {
+     "name": "Kris Murray",
+     "position": "PF",
+     "proj": 16.9,
+     "unexpected": ""
+    },
+    {
+     "name": "Jaylen Wells",
+     "position": "SF",
+     "proj": 18.0,
+     "unexpected": ""
+    }
+   ],
+   "out": [
+    "Cameron Boozer",
+    "Ty Jerome",
+    "Quinten Post",
+    "Karim Lopez",
+    "Richie Saunders"
+   ],
+   "questionable": [],
+   "referees": [
+    "John Goble",
+    "Ray Acosta",
+    "Matt Kallio"
+   ]
+  },
+  {
+   "team": "MIA",
+   "opp": "",
+   "home": false,
+   "start_utc": null,
+   "status": "confirmed",
+   "starters": [
+    {
+     "name": "Giannis Antetokounmpo",
+     "position": "PF",
+     "proj": 61.9,
+     "unexpected": ""
+    },
+    {
+     "name": "Bam Adebayo",
+     "position": "C",
+     "proj": 46.6,
+     "unexpected": ""
+    },
+    {
+     "name": "Klay Thompson",
+     "position": "SG/SF",
+     "proj": 27.9,
+     "unexpected": ""
+    },
+    {
+     "name": "Pelle Larsson",
+     "position": "SF",
+     "proj": 23.2,
+     "unexpected": ""
+    },
+    {
+     "name": "Dru Smith",
+     "position": "PG",
+     "proj": 20.7,
+     "unexpected": "starting"
+    }
+   ],
+   "out": [
+    "Davion Mitchell",
+    "Andrew Wiggins"
+   ],
+   "questionable": [],
+   "referees": [
+    "Nick Buchert",
+    "Natalie Sago",
+    "Scott Twardoski"
+   ]
+  },
+  {
+   "team": "MIL",
+   "opp": "",
+   "home": false,
+   "start_utc": null,
+   "status": "confirmed",
+   "starters": [
+    {
+     "name": "Kel'el Ware",
+     "position": "PF/C",
+     "proj": 38.3,
+     "unexpected": ""
+    },
+    {
+     "name": "Ryan Rollins",
+     "position": "PG",
+     "proj": 33.8,
+     "unexpected": ""
+    },
+    {
+     "name": "Brayden Burries",
+     "position": "PG/SG",
+     "proj": 33.7,
+     "unexpected": "starting"
+    },
+    {
+     "name": "Kyle Kuzma",
+     "position": "PF",
+     "proj": 25.5,
+     "unexpected": ""
+    },
+    {
+     "name": "Ousmane Dieng",
+     "position": "SF/PF",
+     "proj": 25.7,
+     "unexpected": "starting"
+    }
+   ],
+   "out": [
+    "Tyler Herro",
+    "Jaime Jaquez Jr.",
+    "Myles Turner",
+    "Nate Ament",
+    "Caris LeVert"
+   ],
+   "questionable": [],
+   "referees": [
+    "Justin Van Duyne",
+    "Marat Kogut",
+    "Evan Scott"
+   ]
+  },
+  {
+   "team": "MIN",
+   "opp": "",
+   "home": false,
+   "start_utc": null,
+   "status": "confirmed",
+   "starters": [
+    {
+     "name": "LaMelo Ball",
+     "position": "PG",
+     "proj": 45.5,
+     "unexpected": ""
+    },
+    {
+     "name": "Ayo Dosunmu",
+     "position": "SG/SF",
+     "proj": 34.8,
+     "unexpected": ""
+    },
+    {
+     "name": "Jaden McDaniels",
+     "position": "SF/PF",
+     "proj": 33.6,
+     "unexpected": ""
+    },
+    {
+     "name": "Rudy Gobert",
+     "position": "C",
+     "proj": 30.8,
+     "unexpected": ""
+    },
+    {
+     "name": "Jonathan Kuminga",
+     "position": "SF/PF",
+     "proj": 29.5,
+     "unexpected": ""
+    }
+   ],
+   "out": [
+    "Anthony Edwards",
+    "Terrence Shannon Jr.",
+    "Joan Beringer",
+    "Donte DiVincenzo"
+   ],
+   "questionable": [],
+   "referees": [
+    "Curtis Blair",
+    "Dedric Taylor",
+    "Intae Hwang"
+   ]
+  },
+  {
+   "team": "NOP",
+   "opp": "",
+   "home": false,
+   "start_utc": null,
+   "status": "confirmed",
+   "starters": [
+    {
+     "name": "Zion Williamson",
+     "position": "PF",
+     "proj": 41.8,
+     "unexpected": ""
+    },
+    {
+     "name": "Michael Porter Jr.",
+     "position": "SF",
+     "proj": 39.1,
+     "unexpected": ""
+    },
+    {
+     "name": "Jeremiah Fears",
+     "position": "PG",
+     "proj": 35.0,
+     "unexpected": ""
+    },
+    {
+     "name": "Jalen Green",
+     "position": "PG/SG",
+     "proj": 30.3,
+     "unexpected": ""
+    },
+    {
+     "name": "Yves Missi",
+     "position": "C",
+     "proj": 21.4,
+     "unexpected": ""
+    }
+   ],
+   "out": [
+    "Bryce McGowens",
+    "Bennedict Mathurin",
+    "Karlo Matkovic"
+   ],
+   "questionable": [
+    "AJ Johnson"
+   ],
+   "referees": [
+    "Kevin Scott",
+    "CJ Washington",
+    "Nate Cearley"
+   ],
+   "benched": [
+    "Herbert Jones"
+   ]
+  },
+  {
+   "team": "NYK",
+   "opp": "",
+   "home": false,
+   "start_utc": null,
+   "status": "confirmed",
+   "starters": [
+    {
+     "name": "Karl-Anthony Towns",
+     "position": "C",
+     "proj": 51.4,
+     "unexpected": ""
+    },
+    {
+     "name": "Jalen Brunson",
+     "position": "PG",
+     "proj": 44.0,
+     "unexpected": ""
+    },
+    {
+     "name": "OG Anunoby",
+     "position": "PF",
+     "proj": 35.7,
+     "unexpected": ""
+    },
+    {
+     "name": "Josh Hart",
+     "position": "SG/SF",
+     "proj": 32.1,
+     "unexpected": ""
+    },
+    {
+     "name": "Mikal Bridges",
+     "position": "SF",
+     "proj": 26.5,
+     "unexpected": ""
+    }
+   ],
+   "out": [
+    "Landry Shamet",
+    "Miles McBride",
+    "Mohamed Diawara",
+    "Jordan Clarkson"
+   ],
+   "questionable": [],
+   "referees": [
+    "Zach Zarba",
+    "Eric Lewis",
+    "Robert Hussey"
+   ]
+  },
+  {
+   "team": "OKC",
+   "opp": "",
+   "home": false,
+   "start_utc": null,
+   "status": "confirmed",
+   "starters": [
+    {
+     "name": "Shai Gilgeous-Alexander",
+     "position": "PG",
+     "proj": 51.4,
+     "unexpected": ""
+    },
+    {
+     "name": "Ajay Mitchell",
+     "position": "PG/SF",
+     "proj": 31.5,
+     "unexpected": ""
+    },
+    {
+     "name": "Isaiah Hartenstein",
+     "position": "C",
+     "proj": 32.9,
+     "unexpected": ""
+    },
+    {
+     "name": "Jared McCain",
+     "position": "PG/SG",
+     "proj": 23.2,
+     "unexpected": ""
+    },
+    {
+     "name": "Kenrich Williams",
+     "position": "SF/PF",
+     "proj": 20.8,
+     "unexpected": "starting"
+    }
+   ],
+   "out": [
+    "Chet Holmgren",
+    "Alex Caruso",
+    "Jalen Williams",
+    "Cason Wallace",
+    "Thomas Sorber"
+   ],
+   "questionable": [
+    "Ajay Mitchell"
+   ],
+   "referees": [
+    "Bill Kennedy",
+    "Mousa Dagher",
+    "Simone Jelks"
+   ],
+   "benched": [
+    "Aday Mara"
+   ]
+  },
+  {
+   "team": "ORL",
+   "opp": "",
+   "home": false,
+   "start_utc": null,
+   "status": "confirmed",
+   "starters": [
+    {
+     "name": "Desmond Bane",
+     "position": "SG/SF",
+     "proj": 34.9,
+     "unexpected": ""
+    },
+    {
+     "name": "Jalen Suggs",
+     "position": "PG",
+     "proj": 36.0,
+     "unexpected": ""
+    },
+    {
+     "name": "Goga Bitadze",
+     "position": "C",
+     "proj": 30.8,
+     "unexpected": ""
+    },
+    {
+     "name": "Tristan da Silva",
+     "position": "SF/PF",
+     "proj": 24.7,
+     "unexpected": "starting"
+    },
+    {
+     "name": "Nikola Vucevic",
+     "position": "PF/C",
+     "proj": 31.6,
+     "unexpected": "starting"
+    }
+   ],
+   "out": [
+    "Franz Wagner",
+    "Paolo Banchero",
+    "Wendell Carter Jr.",
+    "Noah Penda",
+    "Izaiyah Nelson",
+    "Jonathan Isaac"
+   ],
+   "questionable": [],
+   "referees": [
+    "Courtney Kirkland",
+    "Ashley Moyer-Gleich",
+    "Suyash Mehta"
+   ]
+  },
+  {
+   "team": "PHX",
+   "opp": "",
+   "home": false,
+   "start_utc": null,
+   "status": "confirmed",
+   "starters": [
+    {
+     "name": "Devin Booker",
+     "position": "SG",
+     "proj": 42.8,
+     "unexpected": ""
+    },
+    {
+     "name": "Miles Bridges",
+     "position": "PF",
+     "proj": 32.5,
+     "unexpected": ""
+    },
+    {
+     "name": "Dillon Brooks",
+     "position": "SF/PF",
+     "proj": 32.6,
+     "unexpected": ""
+    },
+    {
+     "name": "Dejounte Murray",
+     "position": "PG",
+     "proj": 34.0,
+     "unexpected": ""
+    },
+    {
+     "name": "Khaman Maluach",
+     "position": "C",
+     "proj": 24.3,
+     "unexpected": ""
+    }
+   ],
+   "out": [
+    "Collin Gillespie",
+    "Mark Williams",
+    "Luke Kennard",
+    "Koa Peat"
+   ],
+   "questionable": [
+    "Dillon Brooks"
+   ],
+   "referees": [
+    "Justin Van Duyne",
+    "Marat Kogut",
+    "Evan Scott"
+   ]
+  },
+  {
+   "team": "SAC",
+   "opp": "",
+   "home": false,
+   "start_utc": null,
+   "status": "confirmed",
+   "starters": [
+    {
+     "name": "Darius Acuff Jr.",
+     "position": "PG/SG",
+     "proj": 38.8,
+     "unexpected": ""
+    },
+    {
+     "name": "Domantas Sabonis",
+     "position": "C",
+     "proj": 36.8,
+     "unexpected": ""
+    },
+    {
+     "name": "Zach LaVine",
+     "position": "SF",
+     "proj": 26.7,
+     "unexpected": ""
+    },
+    {
+     "name": "De'Andre Hunter",
+     "position": "SG",
+     "proj": 24.0,
+     "unexpected": ""
+    },
+    {
+     "name": "Precious Achiuwa",
+     "position": "PF/C",
+     "proj": 25.8,
+     "unexpected": "starting"
+    }
+   ],
+   "out": [
+    "Keegan Murray",
+    "Ben Simmons"
+   ],
+   "questionable": [],
+   "referees": [
+    "Kevin Scott",
+    "CJ Washington",
+    "Nate Cearley"
+   ]
+  },
+  {
+   "team": "SAS",
+   "opp": "",
+   "home": false,
+   "start_utc": null,
+   "status": "confirmed",
+   "starters": [
+    {
+     "name": "Victor Wembanyama",
+     "position": "C",
+     "proj": 67.2,
+     "unexpected": ""
+    },
+    {
+     "name": "Stephon Castle",
+     "position": "SG",
+     "proj": 41.6,
+     "unexpected": ""
+    },
+    {
+     "name": "Dylan Harper",
+     "position": "PG/SG",
+     "proj": 33.6,
+     "unexpected": ""
+    },
+    {
+     "name": "Devin Vassell",
+     "position": "SF/PF",
+     "proj": 24.8,
+     "unexpected": ""
+    },
+    {
+     "name": "Julian Champagnie",
+     "position": "SG/SF",
+     "proj": 21.3,
+     "unexpected": ""
+    }
+   ],
+   "out": [
+    "De'Aaron Fox",
+    "Keldon Johnson",
+    "Jayden Quaintance"
+   ],
+   "questionable": [],
+   "referees": [
+    "JB DeRosa",
+    "Eric Dalen",
+    "Rodney Mott"
+   ],
+   "benched": [
+    "Tobias Harris"
+   ]
+  },
+  {
+   "team": "TOR",
+   "opp": "",
+   "home": false,
+   "start_utc": null,
+   "status": "confirmed",
+   "starters": [
+    {
+     "name": "RJ Barrett",
+     "position": "SF",
+     "proj": 38.1,
+     "unexpected": ""
+    },
+    {
+     "name": "Immanuel Quickley",
+     "position": "PG",
+     "proj": 37.1,
+     "unexpected": ""
+    },
+    {
+     "name": "Jakob Poeltl",
+     "position": "C",
+     "proj": 30.5,
+     "unexpected": ""
+    },
+    {
+     "name": "Jamal Shead",
+     "position": "PG/SG",
+     "proj": 26.1,
+     "unexpected": "starting"
+    },
+    {
+     "name": "Allen Graves",
+     "position": "SF/PF",
+     "proj": 22.1,
+     "unexpected": ""
+    }
+   ],
+   "out": [
+    "Scottie Barnes",
+    "Kawhi Leonard",
+    "Jamison Battle",
+    "Trayce Jackson-Davis"
+   ],
+   "questionable": [
+    "Jakob Poeltl",
+    "Kevin McCullar Jr."
+   ],
+   "referees": [
+    "Ben Taylor",
+    "Nate Green",
+    "Jenna Schroeder"
+   ],
+   "benched": [
+    "Ja'Kobe Walter"
+   ]
+  },
+  {
+   "team": "UTA",
+   "opp": "",
+   "home": false,
+   "start_utc": null,
+   "status": "confirmed",
+   "starters": [
+    {
+     "name": "Keyonte George",
+     "position": "PG",
+     "proj": 36.1,
+     "unexpected": ""
+    },
+    {
+     "name": "Lauri Markkanen",
+     "position": "SF/PF",
+     "proj": 34.0,
+     "unexpected": ""
+    },
+    {
+     "name": "Ace Bailey",
+     "position": "SF",
+     "proj": 24.0,
+     "unexpected": ""
+    },
+    {
+     "name": "Jaxson Hayes",
+     "position": "C",
+     "proj": 22.7,
+     "unexpected": "starting"
+    },
+    {
+     "name": "Isaiah Collier",
+     "position": "PG",
+     "proj": 25.7,
+     "unexpected": "starting"
+    }
+   ],
+   "out": [
+    "Darryn Peterson",
+    "Josh Green"
+   ],
+   "questionable": [],
+   "referees": [
+    "Tony Brothers",
+    "Jonathan Sterling",
+    "Matt Myers"
+   ],
+   "benched": [
+    "Jusuf Nurkic",
+    "Jaren Jackson Jr."
+   ]
+  },
+  {
+   "team": "WAS",
+   "opp": "",
+   "home": false,
+   "start_utc": null,
+   "status": "confirmed",
+   "starters": [
+    {
+     "name": "Trae Young",
+     "position": "PG",
+     "proj": 39.9,
+     "unexpected": ""
+    },
+    {
+     "name": "AJ Dybantsa",
+     "position": "SF/PF",
+     "proj": 36.9,
+     "unexpected": ""
+    },
+    {
+     "name": "Kyshawn George",
+     "position": "SG",
+     "proj": 35.2,
+     "unexpected": ""
+    },
+    {
+     "name": "Will Riley",
+     "position": "PF",
+     "proj": 23.9,
+     "unexpected": "starting"
+    }
+   ],
+   "out": [
+    "Anthony Davis",
+    "Tristan Vukcevic",
+    "Justin Champagnie",
+    "Jamir Watkins"
+   ],
+   "questionable": [],
+   "referees": [
+    "Zach Zarba",
+    "Eric Lewis",
+    "Robert Hussey"
+   ]
+  }
+ ]
+}

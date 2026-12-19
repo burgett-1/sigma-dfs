@@ -1,0 +1,71 @@
+﻿Position,Name + ID,Name,ID,Roster Position,Salary,Game Info,TeamAbbrev,AvgPointsPerGame,Status,Starting
+PG,Cade Cunningham (45316773) (LOCKED),Cade Cunningham,45316773,CPT,16500,Final,DET,47,,
+PG,Tyrese Haliburton (45316743) (LOCKED),Tyrese Haliburton,45316743,CPT,14700,Final,IND,41.4,,
+PF,Ausar Thompson (45316744) (LOCKED),Ausar Thompson,45316744,CPT,13800,Final,DET,35,,Starter
+PF,Pascal Siakam (45316745) (LOCKED),Pascal Siakam,45316745,CPT,13500,Final,IND,37.3,,Starter
+SG/SF,Isaiah Joe (45316746) (LOCKED),Isaiah Joe,45316746,CPT,12000,Final,DET,25.7,,Starter
+PG/SG,Daniss Jenkins (45316747) (LOCKED),Daniss Jenkins,45316747,CPT,11400,Final,DET,28.2,,Starter
+C,Ivica Zubac (45316748) (LOCKED),Ivica Zubac,45316748,CPT,11100,Final,IND,28.9,,Starter
+PG,Cade Cunningham (45316738) (LOCKED),Cade Cunningham,45316738,UTIL,11000,Final,DET,47,,
+C,Jalen Duren (45316749) (LOCKED),Jalen Duren,45316749,CPT,10800,Final,DET,28.9,,
+PG/SG,Andrew Nembhard (45316750) (LOCKED),Andrew Nembhard,45316750,CPT,10500,Final,IND,29.6,,Starter
+PF/C,John Collins (45316751) (LOCKED),John Collins,45316751,CPT,9900,Final,DET,23.8,,Starter
+PG,Tyrese Haliburton (45316708) (LOCKED),Tyrese Haliburton,45316708,UTIL,9800,Final,IND,41.4,,
+C,Paul Reed (45316752) (LOCKED),Paul Reed,45316752,CPT,9600,Final,DET,27,,
+PF,Ausar Thompson (45316709) (LOCKED),Ausar Thompson,45316709,UTIL,9200,Final,DET,35,,Starter
+PF,Pascal Siakam (45316710) (LOCKED),Pascal Siakam,45316710,UTIL,9000,Final,IND,37.3,,Starter
+SG/SF,Duncan Robinson (45316753) (LOCKED),Duncan Robinson,45316753,CPT,9000,Final,DET,25.3,,Starter
+SG/SF,Kelly Oubre Jr. (45316754) (LOCKED),Kelly Oubre Jr.,45316754,CPT,8700,Final,IND,23.1,,
+SG/SF,Aaron Nesmith (45316755) (LOCKED),Aaron Nesmith,45316755,CPT,8400,Final,IND,22.7,,Starter
+SG/SF,Kevin Huerter (45316756) (LOCKED),Kevin Huerter,45316756,CPT,8100,Final,DET,21.3,,
+SG/SF,Isaiah Joe (45316711) (LOCKED),Isaiah Joe,45316711,UTIL,8000,Final,DET,25.7,,Starter
+PG/SG,Daniss Jenkins (45316712) (LOCKED),Daniss Jenkins,45316712,UTIL,7600,Final,DET,28.2,,Starter
+C,Ivica Zubac (45316713) (LOCKED),Ivica Zubac,45316713,UTIL,7400,Final,IND,28.9,,Starter
+C,Jalen Duren (45316714) (LOCKED),Jalen Duren,45316714,UTIL,7200,Final,DET,28.9,,
+PF,Javonte Green (45316757) (LOCKED),Javonte Green,45316757,CPT,7200,Final,DET,14.1,,
+PG/SG,Andrew Nembhard (45316715) (LOCKED),Andrew Nembhard,45316715,UTIL,7000,Final,IND,29.6,,Starter
+PG,T.J. McConnell (45316758) (LOCKED),T.J. McConnell,45316758,CPT,6900,Final,IND,18.4,,
+PF/C,John Collins (45316716) (LOCKED),John Collins,45316716,UTIL,6600,Final,DET,23.8,,Starter
+PF/C,Obi Toppin (45316759) (LOCKED),Obi Toppin,45316759,CPT,6600,Final,IND,19.5,,
+C,Paul Reed (45316717) (LOCKED),Paul Reed,45316717,UTIL,6400,Final,DET,27,,
+SG/SF,Duncan Robinson (45316718) (LOCKED),Duncan Robinson,45316718,UTIL,6000,Final,DET,25.3,,Starter
+SG/SF,Kelly Oubre Jr. (45316719) (LOCKED),Kelly Oubre Jr.,45316719,UTIL,5800,Final,IND,23.1,,
+SF/PF,Ronald Holland II (45316760) (LOCKED),Ronald Holland II,45316760,CPT,5700,Final,DET,15.6,,
+SG/SF,Aaron Nesmith (45316720) (LOCKED),Aaron Nesmith,45316720,UTIL,5600,Final,IND,22.7,,Starter
+SG/SF,Kevin Huerter (45316721) (LOCKED),Kevin Huerter,45316721,UTIL,5400,Final,DET,21.3,,
+C,Tolu Smith (45316761) (LOCKED),Tolu Smith,45316761,CPT,5100,Final,DET,8.5,,
+PF,Javonte Green (45316722) (LOCKED),Javonte Green,45316722,UTIL,4800,Final,DET,14.1,,
+PG,T.J. McConnell (45316723) (LOCKED),T.J. McConnell,45316723,UTIL,4600,Final,IND,18.4,,
+C,Jay Huff (45316762) (LOCKED),Jay Huff,45316762,CPT,4500,Final,IND,12.7,,
+PF/C,Obi Toppin (45316724) (LOCKED),Obi Toppin,45316724,UTIL,4400,Final,IND,19.5,,
+PG/SG,Braden Smith (45316763) (LOCKED),Braden Smith,45316763,CPT,3900,Final,IND,12.8,,Starter
+SF/PF,Ronald Holland II (45316725) (LOCKED),Ronald Holland II,45316725,UTIL,3800,Final,DET,15.6,,
+C,Tolu Smith (45316726) (LOCKED),Tolu Smith,45316726,UTIL,3400,Final,DET,8.5,,
+SF,Jalen Slawson (45316764) (LOCKED),Jalen Slawson,45316764,CPT,3300,Final,IND,13.5,,
+C,Jay Huff (45316727) (LOCKED),Jay Huff,45316727,UTIL,3000,Final,IND,12.7,,
+PG,EJ Harkless (45316765) (LOCKED),EJ Harkless,45316765,CPT,2700,Final,DET,10.7,,
+PG/SG,Braden Smith (45316728) (LOCKED),Braden Smith,45316728,UTIL,2600,Final,IND,12.8,,Starter
+SF,Jalen Slawson (45316729) (LOCKED),Jalen Slawson,45316729,UTIL,2200,Final,IND,13.5,,
+C,Larry Nance Jr. (45316766) (LOCKED),Larry Nance Jr.,45316766,CPT,2100,Final,IND,10.2,,
+PG,EJ Harkless (45316730) (LOCKED),EJ Harkless,45316730,UTIL,1800,Final,DET,10.7,,
+PG,Ebuka Okorie (45316767) (LOCKED),Ebuka Okorie,45316767,CPT,1500,Final,DET,6.7,,
+SF/PF,Jarace Walker (45316768) (LOCKED),Jarace Walker,45316768,CPT,1500,Final,IND,14.9,,
+C,Ugonna Onyenso (45316769) (LOCKED),Ugonna Onyenso,45316769,CPT,1500,Final,DET,0,,
+SF,Kobe Brown (45316770) (LOCKED),Kobe Brown,45316770,CPT,1500,Final,IND,6.9,,
+SG/SF,Chaz Lanier (45316771) (LOCKED),Chaz Lanier,45316771,CPT,1500,Final,DET,4.8,,
+PF/C,Isaac Jones (45316772) (LOCKED),Isaac Jones,45316772,CPT,1500,Final,DET,2.1,,
+PG,Quenton Jackson (45316774) (LOCKED),Quenton Jackson,45316774,CPT,1500,Final,IND,20.3,,
+SG/SF,Johnny Furphy (45316775) (LOCKED),Johnny Furphy,45316775,CPT,1500,Final,IND,0,,
+PG/SG,Ben Sheppard (45316776) (LOCKED),Ben Sheppard,45316776,CPT,1500,Final,IND,4.8,,
+PF,Taurean Prince (45316777) (LOCKED),Taurean Prince,45316777,CPT,1500,Final,DET,4.8,,
+C,Larry Nance Jr. (45316731) (LOCKED),Larry Nance Jr.,45316731,UTIL,1400,Final,IND,10.2,,
+PG,Ebuka Okorie (45316732) (LOCKED),Ebuka Okorie,45316732,UTIL,1000,Final,DET,6.7,,
+SF/PF,Jarace Walker (45316733) (LOCKED),Jarace Walker,45316733,UTIL,1000,Final,IND,14.9,,
+C,Ugonna Onyenso (45316734) (LOCKED),Ugonna Onyenso,45316734,UTIL,1000,Final,DET,0,,
+SF,Kobe Brown (45316735) (LOCKED),Kobe Brown,45316735,UTIL,1000,Final,IND,6.9,,
+SG/SF,Chaz Lanier (45316736) (LOCKED),Chaz Lanier,45316736,UTIL,1000,Final,DET,4.8,,
+PF/C,Isaac Jones (45316737) (LOCKED),Isaac Jones,45316737,UTIL,1000,Final,DET,2.1,,
+PG,Quenton Jackson (45316739) (LOCKED),Quenton Jackson,45316739,UTIL,1000,Final,IND,20.3,,
+SG/SF,Johnny Furphy (45316740) (LOCKED),Johnny Furphy,45316740,UTIL,1000,Final,IND,0,,
+PG/SG,Ben Sheppard (45316741) (LOCKED),Ben Sheppard,45316741,UTIL,1000,Final,IND,4.8,,
+PF,Taurean Prince (45316742) (LOCKED),Taurean Prince,45316742,UTIL,1000,Final,DET,4.8,,

@@ -1,0 +1,461 @@
+{
+ "date": "2026-12-18",
+ "teams": {
+  "CHA": {
+   "status": "confirmed",
+   "starters": [
+    "Brandon Miller",
+    "Grayson Allen",
+    "Dennis Schr\u00f6der",
+    "Naz Reid",
+    "Moussa Diabat\u00e9"
+   ],
+   "positions": [
+    "SG",
+    "SF",
+    "PG",
+    "PF",
+    "C"
+   ],
+   "game_id": "0022600384",
+   "source": "NBA.com"
+  },
+  "OKC": {
+   "status": "confirmed",
+   "starters": [
+    "Jared McCain",
+    "Ajay Mitchell",
+    "Shai Gilgeous-Alexander",
+    "Kenrich Williams",
+    "Isaiah Hartenstein"
+   ],
+   "positions": [
+    "SG",
+    "SF",
+    "PG",
+    "PF",
+    "C"
+   ],
+   "game_id": "0022600384",
+   "source": "NBA.com"
+  },
+  "WAS": {
+   "status": "confirmed",
+   "starters": [
+    "AJ Dybantsa",
+    "Will Riley",
+    "Trae Young",
+    "Kyshawn George",
+    "Alex Sarr"
+   ],
+   "positions": [
+    "SG",
+    "SF",
+    "PG",
+    "PF",
+    "C"
+   ],
+   "game_id": "0022600386",
+   "source": "NBA.com"
+  },
+  "NYK": {
+   "status": "confirmed",
+   "starters": [
+    "Mikal Bridges",
+    "Josh Hart",
+    "Jalen Brunson",
+    "OG Anunoby",
+    "Karl-Anthony Towns"
+   ],
+   "positions": [
+    "SG",
+    "SF",
+    "PG",
+    "PF",
+    "C"
+   ],
+   "game_id": "0022600386",
+   "source": "NBA.com"
+  },
+  "TOR": {
+   "status": "confirmed",
+   "starters": [
+    "Immanuel Quickley",
+    "RJ Barrett",
+    "Jamal Shead",
+    "Allen Graves",
+    "Jakob Poeltl"
+   ],
+   "positions": [
+    "SG",
+    "SF",
+    "PG",
+    "PF",
+    "C"
+   ],
+   "game_id": "0022600390",
+   "source": "NBA.com"
+  },
+  "GSW": {
+   "status": "confirmed",
+   "starters": [
+    "Brandin Podziemski",
+    "Gui Santos",
+    "Stephen Curry",
+    "Yaxel Lendeborg",
+    "Charles Bassey"
+   ],
+   "positions": [
+    "SG",
+    "SF",
+    "PG",
+    "PF",
+    "C"
+   ],
+   "game_id": "0022600390",
+   "source": "NBA.com"
+  },
+  "BOS": {
+   "status": "confirmed",
+   "starters": [
+    "Jordan Walsh",
+    "Paul George",
+    "Derrick White",
+    "Jayson Tatum",
+    "Neemias Queta"
+   ],
+   "positions": [
+    "SG",
+    "SF",
+    "PG",
+    "PF",
+    "C"
+   ],
+   "game_id": "0022600387",
+   "source": "NBA.com"
+  },
+  "UTA": {
+   "status": "confirmed",
+   "starters": [
+    "Isaiah Collier",
+    "Ace Bailey",
+    "Keyonte George",
+    "Lauri Markkanen",
+    "Jaxson Hayes"
+   ],
+   "positions": [
+    "SG",
+    "SF",
+    "PG",
+    "PF",
+    "C"
+   ],
+   "game_id": "0022600387",
+   "source": "NBA.com"
+  },
+  "BKN": {
+   "status": "confirmed",
+   "starters": [
+    "Danny Wolf",
+    "Trey Murphy III",
+    "Mikel Brown Jr.",
+    "Julius Randle",
+    "Day'Ron Sharpe"
+   ],
+   "positions": [
+    "SG",
+    "SF",
+    "PG",
+    "PF",
+    "C"
+   ],
+   "game_id": "0022600388",
+   "source": "NBA.com"
+  },
+  "ORL": {
+   "status": "confirmed",
+   "starters": [
+    "Desmond Bane",
+    "Tristan da Silva",
+    "Jalen Suggs",
+    "Nikola Vu\u010devi\u0107",
+    "Goga Bitadze"
+   ],
+   "positions": [
+    "SG",
+    "SF",
+    "PG",
+    "PF",
+    "C"
+   ],
+   "game_id": "0022600388",
+   "source": "NBA.com"
+  },
+  "DET": {
+   "status": "confirmed",
+   "starters": [
+    "Isaiah Joe",
+    "Duncan Robinson",
+    "Daniss Jenkins",
+    "Ausar Thompson",
+    "John Collins"
+   ],
+   "positions": [
+    "SG",
+    "SF",
+    "PG",
+    "PF",
+    "C"
+   ],
+   "game_id": "0022600389",
+   "source": "NBA.com"
+  },
+  "CLE": {
+   "status": "confirmed",
+   "starters": [
+    "Donovan Mitchell",
+    "Sam Merrill",
+    "James Harden",
+    "Evan Mobley",
+    "Jarrett Allen"
+   ],
+   "positions": [
+    "SG",
+    "SF",
+    "PG",
+    "PF",
+    "C"
+   ],
+   "game_id": "0022600389",
+   "source": "NBA.com"
+  },
+  "MIA": {
+   "status": "confirmed",
+   "starters": [
+    "Klay Thompson",
+    "Pelle Larsson",
+    "Dru Smith",
+    "Giannis Antetokounmpo",
+    "Bam Adebayo"
+   ],
+   "positions": [
+    "SG",
+    "SF",
+    "PG",
+    "PF",
+    "C"
+   ],
+   "game_id": "0022600385",
+   "source": "NBA.com"
+  },
+  "LAC": {
+   "status": "confirmed",
+   "starters": [
+    "Kobe Sanders",
+    "Brandon Ingram",
+    "Darius Garland",
+    "Isaiah Jackson",
+    "Brook Lopez"
+   ],
+   "positions": [
+    "SG",
+    "SF",
+    "PG",
+    "PF",
+    "C"
+   ],
+   "game_id": "0022600385",
+   "source": "NBA.com"
+  },
+  "MEM": {
+   "status": "confirmed",
+   "starters": [
+    "Cedric Coward",
+    "Jaylen Wells",
+    "Cam Spencer",
+    "Kris Murray",
+    "Zach Edey"
+   ],
+   "positions": [
+    "SG",
+    "SF",
+    "PG",
+    "PF",
+    "C"
+   ],
+   "game_id": "0022600391",
+   "source": "NBA.com"
+  },
+  "HOU": {
+   "status": "confirmed",
+   "starters": [
+    "Amen Thompson",
+    "Kevin Durant",
+    "Fred VanVleet",
+    "Jabari Smith Jr.",
+    "Alperen Sengun"
+   ],
+   "positions": [
+    "SG",
+    "SF",
+    "PG",
+    "PF",
+    "C"
+   ],
+   "game_id": "0022600391",
+   "source": "NBA.com"
+  },
+  "MIL": {
+   "status": "confirmed",
+   "starters": [
+    "Ryan Rollins",
+    "Ousmane Dieng",
+    "Brayden Burries",
+    "Kyle Kuzma",
+    "Kel'el Ware"
+   ],
+   "positions": [
+    "SG",
+    "SF",
+    "PG",
+    "PF",
+    "C"
+   ],
+   "game_id": "0022600392",
+   "source": "NBA.com"
+  },
+  "PHX": {
+   "status": "confirmed",
+   "starters": [
+    "Devin Booker",
+    "Dillon Brooks",
+    "Dejounte Murray",
+    "Miles Bridges",
+    "Khaman Maluach"
+   ],
+   "positions": [
+    "SG",
+    "SF",
+    "PG",
+    "PF",
+    "C"
+   ],
+   "game_id": "0022600392",
+   "source": "NBA.com"
+  },
+  "MIN": {
+   "status": "confirmed",
+   "starters": [
+    "Ayo Dosunmu",
+    "Jaden McDaniels",
+    "LaMelo Ball",
+    "Jonathan Kuminga",
+    "Rudy Gobert"
+   ],
+   "positions": [
+    "SG",
+    "SF",
+    "PG",
+    "PF",
+    "C"
+   ],
+   "game_id": "0022600393",
+   "source": "NBA.com"
+  },
+  "LAL": {
+   "status": "confirmed",
+   "starters": [
+    "Matisse Thybulle",
+    "Jake LaRavia",
+    "Luka Don\u010di\u0107",
+    "Austin Reaves",
+    "Walker Kessler"
+   ],
+   "positions": [
+    "SG",
+    "SF",
+    "PG",
+    "PF",
+    "C"
+   ],
+   "game_id": "0022600393",
+   "source": "NBA.com"
+  },
+  "NOP": {
+   "status": "confirmed",
+   "starters": [
+    "Jalen Green",
+    "Michael Porter Jr.",
+    "Jeremiah Fears",
+    "Zion Williamson",
+    "Yves Missi"
+   ],
+   "positions": [
+    "SG",
+    "SF",
+    "PG",
+    "PF",
+    "C"
+   ],
+   "game_id": "0022600394",
+   "source": "NBA.com"
+  },
+  "SAC": {
+   "status": "confirmed",
+   "starters": [
+    "Zach LaVine",
+    "Precious Achiuwa",
+    "Darius Acuff Jr.",
+    "De'Andre Hunter",
+    "Domantas Sabonis"
+   ],
+   "positions": [
+    "SG",
+    "SF",
+    "PG",
+    "PF",
+    "C"
+   ],
+   "game_id": "0022600394",
+   "source": "NBA.com"
+  },
+  "SAS": {
+   "status": "confirmed",
+   "starters": [
+    "Dylan Harper",
+    "Julian Champagnie",
+    "Stephon Castle",
+    "Devin Vassell",
+    "Victor Wembanyama"
+   ],
+   "positions": [
+    "SG",
+    "SF",
+    "PG",
+    "PF",
+    "C"
+   ],
+   "game_id": "0022600395",
+   "source": "NBA.com"
+  },
+  "CHI": {
+   "status": "confirmed",
+   "starters": [
+    "Norman Powell",
+    "Matas Buzelis",
+    "Josh Giddey",
+    "Isaac Okoro",
+    "Jalen Smith"
+   ],
+   "positions": [
+    "SG",
+    "SF",
+    "PG",
+    "PF",
+    "C"
+   ],
+   "game_id": "0022600395",
+   "source": "NBA.com"
+  }
+ }
+}

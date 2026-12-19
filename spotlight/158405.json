@@ -1,0 +1,158 @@
+{
+ "slate_id": 158405,
+ "updated_at": "2026-12-19T01:47:44.064466+00:00",
+ "kind": "showdown",
+ "games": 1,
+ "cards": [
+  {
+   "type": "same_situation",
+   "player": "Zach Edey",
+   "team": "MEM",
+   "salary": 6000,
+   "proj": 25.7,
+   "own": 27.6,
+   "headline": "Zach Edey without Ty Jerome",
+   "detail": "Averaged 29.6 DK pts in 18 games without them (vs 20.2 with). Hit 6x tonight's salary (36+ pts) in 6 of 18.",
+   "evidence": {
+    "games_without": 18,
+    "avg_without": 29.6,
+    "z": 2.52,
+    "avg_with": 20.2,
+    "hits_6x": 6,
+    "last_without": "2026-12-16"
+   },
+   "strength": 2.524,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Jahmai Mashack",
+   "team": "MEM",
+   "salary": 2000,
+   "proj": 4.8,
+   "own": 2.1,
+   "headline": "Jahmai Mashack fits the winning profile, and the field is light on him",
+   "detail": "On small slates (15 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 2%.",
+   "evidence": {
+    "suggested_exposure": 19.23,
+    "own": 2.1
+   },
+   "strength": 2.145,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Olivier-Maxence Prosper",
+   "team": "MEM",
+   "salary": 1000,
+   "proj": 2.5,
+   "own": 2.1,
+   "headline": "Olivier-Maxence Prosper fits the winning profile, and the field is light on him",
+   "detail": "On small slates (15 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 2%.",
+   "evidence": {
+    "suggested_exposure": 19.23,
+    "own": 2.1
+   },
+   "strength": 2.142,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Bogdan Bogdanovic",
+   "team": "HOU",
+   "salary": 1200,
+   "proj": 0.6,
+   "own": 0.5,
+   "headline": "Bogdan Bogdanovic fits the winning profile, and the field is light on him",
+   "detail": "On small slates (15 in the history), players ranked 16\u201325 in projected value appeared in 15% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 14.54,
+    "own": 0.5
+   },
+   "strength": 1.754,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Clint Capela",
+   "team": "HOU",
+   "salary": 1600,
+   "proj": 1.3,
+   "own": 0.6,
+   "headline": "Clint Capela fits the winning profile, and the field is light on him",
+   "detail": "On small slates (15 in the history), players ranked 16\u201325 in projected value appeared in 15% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 14.54,
+    "own": 0.6
+   },
+   "strength": 1.739,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Kris Murray",
+   "team": "MEM",
+   "salary": 5800,
+   "proj": 16.9,
+   "own": 6.0,
+   "headline": "Kris Murray fits the winning profile, and the field is light on him",
+   "detail": "On small slates (15 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 6%.",
+   "evidence": {
+    "suggested_exposure": 19.23,
+    "own": 6.0
+   },
+   "strength": 1.653,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Oscar Tshiebwe",
+   "team": "HOU",
+   "salary": 1000,
+   "proj": 2.6,
+   "own": 2.2,
+   "headline": "Oscar Tshiebwe fits the winning profile, and the field is light on him",
+   "detail": "On small slates (15 in the history), players ranked 16\u201325 in projected value appeared in 15% of the winning lineups. His projected ownership: 2%.",
+   "evidence": {
+    "suggested_exposure": 14.54,
+    "own": 2.2
+   },
+   "strength": 1.542,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Isaiah Stewart",
+   "team": "MEM",
+   "salary": 5000,
+   "proj": 15.9,
+   "own": 7.0,
+   "headline": "Isaiah Stewart fits the winning profile, and the field is light on him",
+   "detail": "On small slates (15 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 7%.",
+   "evidence": {
+    "suggested_exposure": 19.23,
+    "own": 7.0
+   },
+   "strength": 1.525,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Isaiah Crawford",
+   "team": "HOU",
+   "salary": 1000,
+   "proj": 0.0,
+   "own": 0.4,
+   "headline": "Isaiah Crawford fits the winning profile, and the field is light on him",
+   "detail": "On small slates (15 in the history), players ranked 26\u201340 in projected value appeared in 12% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 12.26,
+    "own": 0.4
+   },
+   "strength": 1.482,
+   "strong": false
+  }
+ ],
+ "size_bucket": "small",
+ "history_slates": 15
+}
