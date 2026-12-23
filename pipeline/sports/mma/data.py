@@ -262,6 +262,30 @@ def load_history(root: Path | None = None) -> pd.DataFrame:
 
 
 # ── odds ────────────────────────────────────────────────────────────────────
+def name_index(hist: pd.DataFrame) -> dict:
+    """norm_name -> [(fighter_id, latest weight class)] over the history (N4)."""
+    from ...names import norm_name
+    out: dict = {}
+    if hist is None or not len(hist):
+        return out
+    last = hist.sort_values("date").drop_duplicates("fighter_id", keep="last")
+    for n, f, wc in zip(last["name"], last["fighter_id"], last["weight_class"]):
+        out.setdefault(norm_name(str(n)), []).append((str(f), str(wc or "")))
+    return out
+
+
+def join_name(index: dict, name: str, weight_class: str = "") -> str:
+    """W4.6 N4 collision guard: a name with one history id joins; a name shared by
+    several ids joins only on a unique weight-class match, otherwise "" (the
+    fighter drops to low_history)."""
+    from ...names import norm_name
+    ids = index.get(norm_name(name)) or []
+    if len({f for f, _ in ids}) == 1:
+        return ids[0][0]
+    hit = {f for f, wc in ids if wc and weight_class and wc == weight_class}
+    return hit.pop() if len(hit) == 1 else ""
+
+
 def american_to_prob(odds) -> float | None:
     try:
         o = float(odds)

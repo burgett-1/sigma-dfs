@@ -7,6 +7,8 @@ import { HudStrip, ThemeToggle, EmptyState, StaleBanner, SlateOffline, LiveDot, 
 import REGISTRY from "./sports/registry.json";
 import { specFor, sportBase, sportsIndex, validateRegistry, detectEntriesSport, pickInitialSport, listedSport } from "./sports.js";
 import { LeverageRadar, PoolInsights, OwnershipLab, ModelAccuracy, PlayerOutcome } from "./insights.jsx";
+import { RulesCheckPanel } from "./rulescheck.jsx";
+import { effectiveAll } from "./rulescheck.js";
 import { QuantileBox, DivergingBar, BarList } from "./charts.jsx";
 import { quantileBox, realityCheck, synthSlate, freshness, validateContestHistory, sportsIndexOutcome, decodeBank, lineupHeaders, showTeamFilter } from "./datautil.js";
 import { useBrowserRun, BrowserRunPanel, RunSourceSwitch, OwnerPanel, OwnerChip } from "./runs.jsx";
@@ -132,10 +134,47 @@ function individualChips(p){
       {d.OddsSource?chip(d.OddsSource==="market"?"odds":d.OddsSource,d.OddsSource==="market"?GR:YE,"Win probability source"):null}
       {d.LowHistory?chip("low history",YE,"Fewer than 2 UFC fights: weight-class priors"):null}</span>;
   }
+  if(d.TrackType!=null){
+    if(d.Modelled===0)return chip("not modelled",MU,"Not in the Cup race model");
+    return <span>{chip(d.StartBasis==="grid"?"P"+Math.round(d.Start||0):"E[start] "+(d.Start!=null?d.Start.toFixed(1):"–"),MU,d.StartBasis==="grid"?"Official starting position":"Expected start (pre-qualifying)")}
+      {chip("Top-5 "+pc(d.PTop5),MU)}{d.PDNF!=null?chip("DNF "+pc(d.PDNF),d.PDNF>=0.15?RE:MU,"Chance of not finishing"):null}</span>;
+  }
   if(d.Modelled===0)return chip("not modelled",MU,"Thin data: no projection");
   return <span>{chip("Cut "+pc(d.PCut),d.PCut>=0.7?GR:d.PCut>=0.45?YE:RE,"Chance to make the cut")}
     {chip("Top-10 "+pc(d.PTop10),MU)}{chip("Win "+pc(d.PWin),MU)}
     {d.Wave?chip(d.Wave+(d.Tee?" "+fmtTee(d.Tee):""),MU,"Round 1 wave and tee time"):null}</span>;
+}
+// W4.7 NAS header: track type, race status, pre-qualifying, not modelled, ownership uncalibrated.
+// Critic C1: each DK group has its own race (slates.json `nas`); the chips follow the chosen slate,
+// falling back to meta.json (the next group to lock). Duels, the All-Star Open and the Clash are exhibitions.
+var NAS_PHASES=["posted","pre_qualifying","grid_set","locked","final","postponed"];
+function nasHeaderChips(meta,slate){
+  var sn=slate&&slate.nas?slate.nas:null;
+  var m=sn?{modelled:sn.modelled,note:sn.note,track_type:sn.track_type,race:sn.race_name,race_status:sn.race_status,grid_set:sn.grid_set,exhibition:sn.exhibition,laps:sn.laps}:(meta||{});
+  var ch=function(k,t,col,title){return <span key={k} className="chip" title={title||""} style={{background:alpha(col,14),color:col,alignSelf:"center"}}>{t}</span>;};
+  var ph=m.race_status&&NAS_PHASES.indexOf(m.race_status)>=0?m.race_status:null;
+  return [m.modelled===false?ch("nm",m.note&&m.note.indexOf("Not modelled")===0?m.note:"Not modelled (series)",YE,m.note||""):null,
+    m.race&&sn?ch("rn",m.race+(m.laps?" · "+m.laps+" laps":""),ACC,"The Cup race this DraftKings slate is modelled as"):null,
+    m.exhibition?ch("ex","exhibition",MU,"Non-points race (Duel, All-Star Open, Clash): its own field and laps"):null,
+    sn&&sn.entrants&&sn.field_size&&sn.entrants>sn.field_size&&!sn.grid_set?ch("fs","field not set: "+sn.entrants+" entrants for "+sn.field_size+" spots",YE,"Before the starting lineup posts, open entries race for the last spots: each driver's P(start) is in the Start column"):null,
+    m.track_type?ch("tt",m.track_type,ACC,m.race||""):null,
+    ph?ch("ph",{posted:"Posted",pre_qualifying:"Pre-qualifying",grid_set:"Grid set",locked:"Locked",final:"Final",postponed:"Postponed"}[ph],ph==="postponed"?RE:ph==="grid_set"?GR:MU,"Race status"):null,
+    m.grid_set===false&&ph==="pre_qualifying"?ch("pq","E[start]",YE,"Starts are expected values until the grid is set"):null,
+    ch("ou","Ownership uncalibrated",YE,"No NASCAR contest exports yet: projected ownership is model-only")];
+}
+function colVal(p,k){if(k.indexOf("nas.")===0)return p.nas?p.nas[k.slice(4)]:0;return p[k];}
+function nasCells(p,td){
+  var n=p.nas||{};var pc=function(x){return x==null||isNaN(x)?"—":(x*100).toFixed(1)+"%";};var f=function(x,d){return x==null||isNaN(x)?"—":x.toFixed(d);};
+  var ps=n.pStart!=null&&n.pStart<0.995?n.pStart:null;   // W4.4.2: an open entry that may not make the field
+  return [<td key="ns" style={td} className="num" title={n.basis==="grid"?"Official starting position":"Expected start (pre-qualifying)"+(ps!=null?". P(start) "+pc(ps)+": an open entry racing for the last spots":"")}>{n.start==null?"—":(n.basis==="grid"?n.start.toFixed(0):n.start.toFixed(1))}{ps!=null?<span style={{color:YE,fontSize:10,marginLeft:4}}>{"P(start) "+pc(ps)}</span>:null}</td>,
+    <td key="nw" style={td} className="num">{pc(n.pWin)}</td>,<td key="n5" style={td} className="num">{pc(n.pTop5)}</td>,
+    <td key="nl" style={td} className="num">{f(n.eLed,1)}</td>,<td key="nf" style={td} className="num">{f(n.eFast,1)}</td>,
+    <td key="nd" style={td} className="num">{pc(n.pDnf)}</td>,<td key="np" style={td} className="num">{f(n.pdUp,1)}</td>];
+}
+// W4.7 NAS: sortable pool fields from the slate CSV extras (null for other sports)
+function nasFields(d){
+  if(!d||d.TrackType==null||d.Bout!=null)return null;
+  return {start:d.Start,basis:d.StartBasis||"",pStart:d.PQual==null||d.PQual===""||isNaN(d.PQual)?null:Number(d.PQual),pWin:d.PWin,pTop5:d.PTop5,eLed:d.ELed,eFast:d.EFast,pDnf:d.PDNF,pdUp:d.PDUp,tt:d.TrackType,modelled:d.Modelled};
 }
 function fmtTee(iso){try{return new Date(iso).toLocaleTimeString([],{hour:"numeric",minute:"2-digit"});}catch(e){return "";}}
 // NHL: inferred line / power-play unit ("L1 · PP1") and a goalie's start probability
@@ -161,7 +200,7 @@ function w3Fields(c,w3i){
   var out=null;
   Object.keys(w3i).forEach(function(k){
     var j=w3i[k];if(j<0)return;var v=safeStr(c[j]).trim();if(v==="")return;
-    out=out||{};out[k]=/^(Bout|OddsSource|Wave|Tee)$/.test(k)?v:toFloat(v);
+    out=out||{};out[k]=/^(Bout|OddsSource|Wave|Tee|StartBasis|TrackType)$/.test(k)?v:toFloat(v);
   });
   return out;
 }
@@ -172,7 +211,9 @@ function parseProjections(text,sport){
   var hdr=splitLine(lines[0]),xi=function(k){var j=hdr.indexOf(k);return j<34?-1:j;};
   var iLine=xi("Line"),iPP=xi("PP"),iPS=xi("PStart"),iCpt=xi("CptOwn");
   // W3 individual sports (registry csv_extra): MMA bout probabilities, golf cut / finish odds
-  var W3K=["Bout","PWin","PKO","PSUB","PDEC","PR1","OddsSource","LowHistory","PCut","PTop10","PTop20","Wave","Tee","Modelled"],w3i={};
+  // W4.7 NAS: start (grid or E[start]), finish / dominator odds, DNF, PD upside, track type
+  var W3K=["Bout","PWin","PKO","PSUB","PDEC","PR1","OddsSource","LowHistory","PCut","PTop10","PTop20","Wave","Tee","Modelled",
+    "Start","StartBasis","PTop5","ELed","EFast","PDNF","PDUp","TrackType","PQual"],w3i={};
   W3K.forEach(function(k){w3i[k]=xi(k);});
   var players=[];
   for(var i=1;i<lines.length;i++){
@@ -205,7 +246,8 @@ function parseProjections(text,sport){
         line:iLine<0?"":safeStr(c[iLine]).trim(),pp_unit:iPP<0?"":safeStr(c[iPP]).trim(),
         pStart:iPS<0||safeStr(c[iPS]).trim()===""?null:toFloat(c[iPS]),
         cptOwn:iCpt<0||safeStr(c[iCpt]).trim()===""?null:toFloat(c[iCpt]),
-        ind:w3Fields(c,w3i)
+        ind:w3Fields(c,w3i),
+        nas:nasFields(w3Fields(c,w3i))
       });
     }
   }
@@ -987,6 +1029,9 @@ export default function App(){
   // DraftKings sport shown (NBA unless ?sport= / the saved choice names another the index lists)
   var spS=useState(initialSport);var spCode=spS[0];var setSpCode=spS[1];
   var sidxS=useState(null);var sportsList=sidxS[0];var setSportsList=sidxS[1];
+  // W4.5 self-invalidation: the registry's rules hash, recomputed once per load (Web Crypto)
+  var effS=useState(null);var rulesEff=effS[0];var setRulesEff=effS[1];
+  useEffect(function(){var live=true;effectiveAll(REGISTRY).then(function(e){if(live)setRulesEff(e);}).catch(function(){});return function(){live=false;};},[]);
   SPORT.code=spCode;SPORT.base=spCode==="NBA"?"":sportBase(REGISTRY,spCode);
   var isNBA=spCode==="NBA";
   var sportCfg=REGISTRY.sports[spCode]||REGISTRY.sports.NBA;
@@ -1455,13 +1500,17 @@ export default function App(){
   var showSwitch=REG_OK&&sportsList&&sportsList.length>1;
   var sportEntry=(sportsList||[]).find(function(x){return x.code===spCode;});
   var scoringVerified=meta&&meta.scoring&&meta.scoring.verified===false?false:sportEntry?sportEntry.scoring_verified:!isNBA?!!(sportCfg.scoring&&sportCfg.scoring.verified):true;
+  if(rulesEff&&rulesEff[spCode]&&rulesEff[spCode].status==="stale")scoringVerified=false;   // edited rules: unverified until re-checked
   var cols=[["name","Player"],["salary","Salary"]].concat(isNBA?[["minutes","Min"]]:[]).concat([["proj","Proj"],["range","Range",false,"p10–p90 whisker, p25–p75 box, median tick"],["own","Own%"]]);
   if(historyDoc&&!historyDoc.error&&(historyDoc.contests||[]).length>=3&&validateContestHistory(historyDoc).ok)cols.push(["histOwn","Hist. own",false,"Model ownership scaled by how that ownership range actually came in at DraftKings"]);
+  var isNAS=spCode==="NAS";
+  // W4.7 NAS: start, finish / dominator odds, DNF and place-differential upside (sortable)
+  if(isNAS)cols=cols.concat([["nas.start","Start",true,"Official start, or E[start] before qualifying"],["nas.pWin","P(win)"],["nas.pTop5","P(top 5)"],["nas.eLed","E[led]"],["nas.eFast","E[fastest]"],["nas.pDnf","P(DNF)"],["nas.pdUp","PD upside",true,"Expected positions gained (E[finish] vs start)"]]);
   cols=cols.concat([["optExp","Sugg Exp%"],["boom","Boom%"],["bust","Bust%"],["ceiling","Ceiling"],["floor","Floor"],["value","Value"],["lev","Leverage"]]);
   var settings=[["Field size",fieldSize,setFieldSize,false],["Payout to 1st (%)",firstPct,setFirstPct,true],["Entry fee ($)",entryFee,setEntryFee,true],["Max entries/person",maxEntries,setMaxEntries,false]];
 
 
-  var visPl=players.filter(function(p){return filterPos==="ALL"||(p.positions&&p.positions.length?p.positions.indexOf(filterPos)!==-1:p.pos===filterPos);}).slice().sort(function(a,b){var av=a[sortCol]||0;var bv=b[sortCol]||0;return(bv-av)*sortDir;});
+  var visPl=players.filter(function(p){return filterPos==="ALL"||(p.positions&&p.positions.length?p.positions.indexOf(filterPos)!==-1:p.pos===filterPos);}).slice().sort(function(a,b){var av=colVal(a,sortCol)||0;var bv=colVal(b,sortCol)||0;return(bv-av)*sortDir;});
   var bestTop1="—",bestWin="—",avgProj=0;
   if(filteredLineups.length){bestTop1=filteredLineups[0].live?(filteredLineups.reduce(function(a,l){return a+l.pWin;},0)).toFixed(2)+"%":Math.max.apply(null,filteredLineups.map(function(l){return l.pTop1;})).toFixed(2)+"%";bestWin=Math.max.apply(null,filteredLineups.map(function(l){return l.pWin;})).toFixed(4)+"%";avgProj=filteredLineups.reduce(function(a,l){return a+l.projTotal;},0)/filteredLineups.length;}
 
@@ -1524,6 +1573,7 @@ export default function App(){
           <td style={S.tblD} className={"num "+(flashMap[p.name]||"")}>{p.proj>0?<b>{p.proj.toFixed(2)}</b>:<span style={{color:RE}}>{"—"}</span>}</td>
           <td style={S.tblD}><QuantileBox box={box} min={0} max={poolBoxes.max}/></td>
           <td style={S.tblD} className="num"><span style={{color:p.own<10?GR:p.own>25?RE:TX}}>{p.own.toFixed(1)}{"%"}</span></td>
+          {isNAS?nasCells(p,S.tblD):null}
           {histCol?<td style={S.tblD} className="num" title={hist?"bucket "+hist.bucket+" · n="+hist.n+" player results":"too few contest results for this ownership range"}>{hist?<span style={{color:hist.adj>p.own?GR:RE}}>{hist.adj.toFixed(1)+"%"}</span>:<span style={{color:MU}}>{"—"}</span>}</td>:null}
           <td style={S.tblD} className="num" title="Share of historical winning lineups with this pre-game profile">{p.optExp!=null?<b>{p.optExp.toFixed(0)+"%"}</b>:"—"}</td>
           <td style={S.tblD} className="num"><span style={{color:GR}}>{p.boom>0?p.boom.toFixed(2)+"%":"—"}</span></td>
@@ -1770,14 +1820,15 @@ export default function App(){
     <div className="app">
       <a ref={downloadRef} style={{display:"none",position:"fixed",top:-9999,left:-9999}} aria-hidden="true">{"dl"}</a>
       <header className="app-header glass">
-        <div style={{display:"flex",alignItems:"baseline",gap:8}}>
+        <div style={{display:"flex",alignItems:"baseline",gap:8,flexWrap:"wrap",rowGap:6,minWidth:0,maxWidth:"100%"}}>
           <span className="logo" style={{fontSize:36}} aria-hidden="true">{"Σ"}</span>
           <span className="wordmark" style={{fontSize:26}}><span style={{color:OH}}>{"Sigma"}</span>{" "}<span style={{color:TX}}>{"DFS"}</span></span>
           {showSwitch?<span style={{alignSelf:"center",marginLeft:4,minWidth:0,maxWidth:"60vw"}}><SportSwitcher sports={sportsList} current={spCode} onPick={switchSport}/></span>
             :<span className="chip" style={{background:alpha(ACC,12),color:ACC,alignSelf:"center",marginLeft:4}}>{sportLabel}</span>}
           <ScoringBadge verified={scoringVerified}/>
           {!isNBA?((sportCfg.ui&&sportCfg.ui.badges)||[]).map(function(b){return <span key={b} className="chip" style={{background:alpha(YE,14),color:YE,alignSelf:"center"}}>{b}</span>;}):null}
-          {spCode==="MMA"?<span className="chip" title="DraftKings' opponent rule is unverified: lineups never pair a fighter with his opponent" style={{background:alpha(MU,14),color:MU,alignSelf:"center"}}>{"One fighter per bout"}</span>:null}
+          {spCode==="MMA"?<span className="chip" title="DK allows both fighters of a bout. Sims price the pair as strongly anticorrelated." style={{background:alpha(MU,14),color:MU,alignSelf:"center"}}>{"Opponent pairs allowed"}</span>:null}
+          {spCode==="NAS"?nasHeaderChips(meta,curSlate):null}
           {spCode==="GOLF"&&meta&&meta.modelled===false?<span className="chip" title={meta.note||""} style={{background:alpha(YE,14),color:YE,alignSelf:"center"}}>{"Not modelled (thin data)"}</span>:null}
           {spCode==="GOLF"?<span className="chip" title="Until the run window is extended (OA-1), golf projections are final by 02:00 ET the night before and live updates start at 08:00 ET" style={{background:alpha(MU,14),color:MU,alignSelf:"center"}}>{"Final 02:00 ET · live from 08:00 ET"}</span>:null}
           {spCode==="GOLF"&&meta&&meta.event?<span className="chip" title={meta.limits||""} style={{background:alpha(ACC,12),color:ACC,alignSelf:"center"}}>{meta.event}</span>:null}
@@ -1852,6 +1903,7 @@ export default function App(){
           {offline?null:singleContent}
           {activeTab==="ownership"?<ToolBoundary><OwnershipLab doc={historyDoc} players={players} sport={spCode}/></ToolBoundary>:null}
           {activeTab==="accuracy"?<ToolBoundary><ModelAccuracy audit={auditDoc} meta={meta}/></ToolBoundary>:null}
+          {activeTab==="accuracy"&&REG_OK?<ToolBoundary><RulesCheckPanel registry={REGISTRY} initialSport={spCode}/></ToolBoundary>:null}
           {activeTab==="starters"&&isNBA?startersContent:null}
           {activeTab==="patterns"&&isNBA?patternsContent:null}
           {activeTab==="exposures"&&!offline?<ExposuresTab suggested={players.reduce(function(m,p){if(p.optExp!=null)m[p.name]=p.optExp;return m;},{})} exposures={exposures} likedCount={likedCount} likedIds={likedIds} setLikedIds={setLikedIds} filteredLineups={filteredLineups}/>:null}

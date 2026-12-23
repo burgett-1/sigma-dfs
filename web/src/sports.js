@@ -84,6 +84,8 @@ function w3Errors(key, s) {
   if ("collect_only" in s && typeof s.collect_only !== "boolean") errs.push(`${key}: collect_only must be a bool`);
   for (const [kname, k] of Object.entries(s.kinds || {})) {
     if ("max_per_game" in k && !(isInt(k.max_per_game) && k.max_per_game >= 0)) errs.push(`${key}.${kname}: max_per_game must be a non-negative integer`);
+    if ("field_pair_rate" in k && !(typeof k.field_pair_rate === "number" && k.field_pair_rate >= 0 && k.field_pair_rate < 1)) errs.push(`${key}.${kname}: field_pair_rate must be a number in [0, 1)`);
+    if ("field_pair_source" in k && typeof k.field_pair_source !== "string") errs.push(`${key}.${kname}: field_pair_source must be a string`);
   }
   const tables = (s.scoring && s.scoring.tables) || {};
   for (const [tname, t] of Object.entries(tables)) {
@@ -108,6 +110,10 @@ function w3Errors(key, s) {
     }
     if ("tie_rule" in t && !["full", "average"].includes(t.tie_rule)) errs.push(`${key}: ${tname}.tie_rule must be full or average`);
   }
+  const sc = s.scoring || {};
+  if ("start_basis" in sc && sc.start_basis !== "official_lineup") errs.push(`${key}: scoring.start_basis must be official_lineup`);
+  if ("nuances" in sc && !(sc.nuances && typeof sc.nuances === "object" && !Array.isArray(sc.nuances)
+      && Object.values(sc.nuances).every((v) => typeof v === "string"))) errs.push(`${key}: scoring.nuances must map names to strings`);
   const cr = s.cut_rules;
   if (cr !== undefined && cr !== null) {
     const d = cr && cr.default;
@@ -175,6 +181,7 @@ export function specFor(reg, sport, kind) {
     aliases: s.position_aliases || {},
     maxPerGame: k.max_per_game || 0, simModel: s.sim_model || "copula",
     fieldGumbelT: (s.ownership && s.ownership.field_gumbel_t) || 1,
+    fieldPairRate: k.field_pair_rate || 0,   // W4.1 R3 (MMA): calibrated share of field lineups with an opponent pair
   };
 }
 
@@ -365,6 +372,10 @@ export function sportBase(reg, code) {
   return s ? (s.data_prefix || "") : "";
 }
 
+// Sports the site never shows (lead decision: CFB never appears on the site, even if
+// SIGMA_SPORTS names it; the Python checklist / verify CLI still cover it)
+export const SITE_HIDDEN = ["CFB"];
+
 // data/sports.json -> [{code, label, base, status, ...}] for the switcher. Absent,
 // empty or malformed -> NBA only (the switcher then hides and NBA runs as before).
 export function sportsIndex(doc, reg) {
@@ -374,6 +385,7 @@ export function sportsIndex(doc, reg) {
   const out = [];
   for (const s of doc.sports) {
     if (!s || typeof s !== "object" || typeof s.code !== "string" || !(s.code in known)) continue;
+    if (SITE_HIDDEN.includes(s.code)) continue;
     if (out.some((o) => o.code === s.code)) continue;
     out.push({
       code: s.code, label: typeof s.label === "string" ? s.label : known[s.code].label,

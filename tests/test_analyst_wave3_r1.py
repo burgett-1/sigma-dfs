@@ -213,7 +213,7 @@ def test_f3_lineup_legal_mma_pair_is_dk_legal_but_not_a_build():
     P = [{"id": 900 + i, "code": code, "salary": 8000, "team": "", "opp": "", "game": g}
          for i, g in enumerate([0, 0, 1, 2, 3, 4])]          # fighters 900/901 share bout 0
     assert slots.lineup_legal(P, sp, stack=False) is True     # DK allows opponent pairs
-    assert slots.lineup_legal(P, sp, stack=True) is False     # build preference: one per bout
+    assert slots.lineup_legal(P, sp, stack=True) is True      # W4.1 (OA-5): pairs allowed in builds too
     P2 = [dict(p, game=i) for i, p in enumerate(P)]
     assert slots.lineup_legal(P2, sp, stack=True) is True
     over = [dict(p, salary=8400) for p in P2]                 # 50,400 > cap even under DK-only rules

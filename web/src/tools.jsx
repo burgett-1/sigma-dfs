@@ -102,6 +102,10 @@ export function SlatePicker({ slates, current, onPick, fmtClock, sport }) {
             </div>
             <div style={{ display: "flex", gap: 6, flexWrap: "wrap", marginBottom: 8 }}>
               {s.size_bucket ? <span style={pill(ACC2)}>{s.size_bucket.toUpperCase() + " SLATE"}</span> : null}
+              {s.nas && s.nas.race_name ? <span style={pill(ACC)} title="The Cup race this slate is modelled as">{s.nas.race_name + (s.nas.laps ? " · " + s.nas.laps + " laps" : "")}</span> : null}
+              {s.nas && s.nas.exhibition ? <span style={pill(MU)} title="Non-points race (Duel, All-Star Open, Clash)">{"EXHIBITION"}</span> : null}
+              {s.nas && s.nas.entrants > s.nas.field_size && !s.nas.grid_set ? <span style={pill(YE)} title="Open entries race for the last spots until the starting lineup posts">{"FIELD NOT SET: " + s.nas.entrants + " FOR " + s.nas.field_size}</span> : null}
+              {s.nas && s.nas.modelled === false ? <span style={pill(YE)} title={s.nas.note || ""}>{(s.nas.note || "Not modelled").toUpperCase()}</span> : null}
               {s.lineups_file ? <span style={pill(s.lineups_phase === "exact" ? GR : YE)}>{s.lineups_phase === "exact" ? "EXACT LINEUPS" : "FAST LINEUPS"}</span> : <span style={pill(MU)}>{"NO SIMS YET"}</span>}
               {s.contest_locked ? <span style={pill(YE)}>{s.locked ? "ALL LOCKED" : "LOCKED · late swap open"}</span> : null}
             </div>

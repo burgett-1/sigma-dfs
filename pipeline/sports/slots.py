@@ -35,6 +35,7 @@ class SlotSpec:
     aliases: dict = field(default_factory=dict, compare=False, hash=False)   # e.g. NHL LW/RW -> W
     max_per_game: int = 0          # W3: e.g. MMA 1 = no fighter with his opponent (0 = no rule)
     team_sport: bool = True        # W3: false for MMA / GOLF (each player is his own "team")
+    field_pair_rate: float = 0.0   # W4.1 (OA-5 / R3): share of field lineups with an opponent pair (0 = no-pair field)
 
     @property
     def size(self) -> int:
@@ -106,6 +107,7 @@ def _spec_cached(sport: str, kind: str, reg_id: int) -> SlotSpec:
         stack_rules=dict(k.get("stack_rules") or {}), play_prob=dict(s.get("play_prob") or {}),
         aliases=dict(s.get("position_aliases") or {}),
         max_per_game=int(k.get("max_per_game", 0) or 0), team_sport=s.get("team_sport", True) is not False,
+        field_pair_rate=float(k.get("field_pair_rate", 0.0) or 0.0),
     )
 
 

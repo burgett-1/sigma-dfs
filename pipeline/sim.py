@@ -917,6 +917,8 @@ def sample_field(pool: SlatePool, n: int, rng: np.random.Generator, rules: dict)
     if pool.kind == "showdown":
         return _sample_field_showdown(pool, n, rng)
     spec = pool.spec
+    if spec.field_pair_rate > 0:
+        return _sample_field_pairs(pool, n, rng)
     size, cap, masks = spec.size, spec.cap, spec.masks
     field_min = SIM["field_min_salary"] if spec.sport == "NBA" else spec.field_min_salary
     w = np.log(pool.own / 100.0 + 1e-6)
@@ -940,6 +942,59 @@ def sample_field(pool: SlatePool, n: int, rng: np.random.Generator, rules: dict)
                 break
         if len(lu) == size and spent >= field_min and rules_ok(lu, pool, stack=False):
             out.append(tuple(sorted(lu)))
+    return out
+
+
+def _sample_field_pairs(pool: SlatePool, n: int, rng: np.random.Generator) -> list[tuple]:
+    """W4.1 R3 (MMA, only where the registry sets field_pair_rate): per field lineup,
+    u ~ U(0,1) from the field stream (kept until that lineup is filled, so the rate holds
+    whatever the rejection rates). u < rate: a lineup with one opponent pair (bout drawn by the
+    product of the two fighters' ownerships, both seeded, the rest filled one per bout);
+    otherwise today's ownership draw with the no-pair rule. Same algorithm as JS
+    engine.sampleField."""
+    spec = pool.spec
+    size, cap, masks, rate = spec.size, spec.cap, spec.masks, spec.field_pair_rate
+    field_min = spec.field_min_salary
+    w = np.log(pool.own / 100.0 + 1e-6)
+    min_cost = int(np.sort(pool.sal)[:size].sum() / size)
+    bouts = {}
+    for i in range(len(pool.game)):
+        bouts.setdefault(int(pool.game[i]), []).append(i)
+    pairs = [tuple(v) for _, v in sorted(bouts.items()) if len(v) == 2]
+    pw = np.array([max(pool.own[a], 1e-6) * max(pool.own[b], 1e-6) for a, b in pairs], dtype=float)
+    pw = pw / pw.sum() if len(pairs) else pw
+    out = []
+    tries = 0
+    paired = None                  # the branch is drawn once per field lineup and kept until it is filled
+    while len(out) < n and tries < n * 20:
+        tries += 1
+        if paired is None:
+            paired = len(pairs) > 0 and bool(rng.random() < rate)
+        lu, spent = [], 0
+        if paired:
+            a, b = pairs[int(rng.choice(len(pairs), p=pw))]
+            lu, spent = [int(a), int(b)], int(pool.sal[a] + pool.sal[b])
+        keys = w + rng.gumbel(size=len(w))
+        order = np.argsort(-keys)
+        for i in order:
+            if len(lu) == size:
+                break
+            if i in lu or (paired and int(pool.game[i]) in {int(pool.game[j]) for j in lu}):
+                continue
+            left = size - 1 - len(lu)
+            if spent + pool.sal[i] + left * min_cost > cap:
+                continue
+            if not can_fill(tuple(sorted([int(pool.code[j]) for j in lu] + [int(pool.code[i])])), masks):
+                continue
+            lu.append(int(i))
+            spent += int(pool.sal[i])
+        if len(lu) != size or spent < field_min or spent > cap or len(set(lu)) != size:
+            continue
+        n_pairs = size - len({int(pool.game[i]) for i in lu})
+        if n_pairs != (1 if paired else 0) or not rules_ok(lu, pool, stack=False):
+            continue
+        out.append(tuple(sorted(lu)))
+        paired = None
     return out
 
 

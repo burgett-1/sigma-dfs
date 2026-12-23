@@ -257,7 +257,7 @@ export function OwnershipLab({ doc, players, sport }) {
 // ── Model Accuracy ───────────────────────────────────────────────────────────
 export function ModelAccuracy({ audit, meta }) {
   if (!audit) return <div className="panel"><div className="skeleton" style={{ height: 160 }} /></div>;
-  if (audit.sport === "MMA" || audit.sport === "GOLF") return <IndividualAccuracy audit={audit} />;
+  if (audit.sport === "MMA" || audit.sport === "GOLF" || audit.sport === "NAS") return <IndividualAccuracy audit={audit} />;
   if (audit.sport && audit.sport !== "NBA") return <SportAccuracy audit={audit} />;
   if (audit.error || !audit.raw_model) return <EmptyState title="Accuracy report not available yet." text="The Mac publishes a backtest of the projection model (audit.json) after its nightly run." />;
   const rm = audit.raw_model || {}, dk = rm.dk_points || {}, mn = rm.minutes || {};
@@ -324,6 +324,9 @@ function SkaterEdge({ sk }) {
 // Accuracy for registry sports (nfl/audit.json): the keys that are present only;
 // NBA-only sections (minutes, factors) don't apply.
 // W3: MMA / GOLF backtests (mma/audit.json, golf/audit.json) as plain metric rows
+// Critic (Wave 4a), "Wording for the site", verbatim: shown under the NAS metric table.
+export const NAS_CARE_HEAD = "NASCAR model, first season: read with care.";
+export const NAS_CARE_TEXT = "Tested on 2023–26 Cup races (5,402 driver-races). Overall it beats a trailing-average baseline on DK-points error (about 3% lower, a thin margin), correlation, finish order, 20+ laps led and DNFs. It is closer to the baseline on road and short tracks, weaker than the baseline at ordering superspeedway finishes, and no better than a simple median at predicting fastest laps. The front-row drivers' scores may be less negatively linked in the sim than on track. Ownership is uncalibrated (no NASCAR contest data yet). Scoring is unverified until checked against DraftKings' rules.";
 function IndividualAccuracy({ audit }) {
   const sc = audit.scoring || {};
   const badge = sc.verified === false ? <span className="chip" style={{ background: alpha(YE, 14), color: YE }}>{"Scoring unverified"}</span> : null;
@@ -336,6 +339,17 @@ function IndividualAccuracy({ audit }) {
     add("Win log loss", f(audit.win.logloss, 3), "50/50 = " + f(audit.win.logloss_5050, 3));
     if (audit.method) add("Method log loss", f(audit.method.logloss, 3), "base rates " + f(audit.method.base_logloss, 3));
     if (audit.dk_points) add("DK pts RMSE", f(audit.dk_points.model.rmse, 1), "career mean " + f(audit.dk_points.career_mean.rmse, 1));
+  } else if (audit.sport === "NAS") {
+    // W4.4.7 walk-forward backtest (nas/audit.json): model vs trailing baselines
+    const o = audit.overall;
+    if (!o || !o.n) return <EmptyState title="Accuracy report not available yet." text={audit.note || "The weekly backtest has not run yet."} />;
+    add("DK pts RMSE", f(o.rmse, 2), "trailing mean " + f(o.rmse_base, 2) + " · n " + o.n);
+    add("DK pts corr.", f(o.corr, 3), "trailing mean " + f(o.corr_base, 3));
+    add("Finish rank corr.", f(o.finish_spearman, 3), "trailing avg finish " + f(o.finish_spearman_base, 3));
+    add("Led 20+ Brier", f(o.led20_brier, 4), "trailing rate " + f(o.led20_brier_base, 4));
+    add("Fastest laps MAE", f(o.fast_mae, 2), "trailing mean " + f(o.fast_mae_base, 2));
+    add("DNF Brier", f(o.dnf_brier, 4), "track-type rate " + f(o.dnf_brier_base, 4));
+    add("q10 / q50 / q90", [o.cov_q10, o.cov_q50, o.cov_q90].map((x) => f(x, 2)).join(" / "), "share below (target .10/.50/.90)");
   } else {
     if (!audit.round_score) return <EmptyState title="Accuracy report not available yet." text={audit.note || "The weekly backtest has not run yet."} />;
     add("Round RMSE", f(audit.round_score.model_rmse, 2), "trailing average " + f(audit.round_score.baseline_rmse, 2));
@@ -349,6 +363,8 @@ function IndividualAccuracy({ audit }) {
         <SectionHeader label="Model accuracy" title={(audit.sport || "") + " backtest"} sub={audit.method || ""} right={badge} />
         <div className="hud-strip" style={{ margin: 0, padding: 0 }}>{rows}</div>
         {audit.limits ? <div className="muted" style={{ fontSize: 12, marginTop: 8 }}>{audit.limits}</div> : null}
+        {audit.sport === "NAS" ? <div className="muted" data-testid="nas-read-with-care" style={{ fontSize: 12, marginTop: 8 }}>
+          <b>{NAS_CARE_HEAD}</b>{" " + NAS_CARE_TEXT}</div> : null}
         {audit.dk_points && typeof audit.dk_points === "string" ? <div className="muted" style={{ fontSize: 12 }}>{"DK points: " + audit.dk_points}</div> : null}
       </div>
     </div>

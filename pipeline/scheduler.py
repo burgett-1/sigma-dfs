@@ -39,6 +39,7 @@ DEFAULT_DURATION = {"lobby": 3.0, "salaries": 6.0, "context": 4.0, "project": 6.
 LIVE_LOCK_MIN = 60.0          # W3: golf live jobs rank like a lock within 3 h
 COLLECT_MIN = 360.0           # W3.3.7: collect-only sports poll every 6 h
 EWMA_ALPHA = 0.3
+SITE_HIDDEN = ("CFB",)        # never listed in sports.json (owner rule; W4a-B8); CFB may still collect to cache
 OVERDUE_FACTOR = 3.0
 NBA_LOCK_GUARD = timedelta(minutes=20)
 SPORT_LOCK_GUARD = timedelta(hours=3)
@@ -96,6 +97,9 @@ def make_runner(code: str, data_dir=None):
     if code == "GOLF":
         from .sports.golf.runner import GolfRunner
         return GolfRunner(data_dir)
+    if code == "NAS":
+        from .sports.nas.runner import NASRunner
+        return NASRunner(data_dir)
     return None
 
 
@@ -132,6 +136,10 @@ def cadence_row(cfg: dict, status: dict, now: datetime, in_season: bool) -> dict
     rows = {r["state"]: r for r in (cfg.get("cadence") or {}).get("rows") or []}
     if not in_season:
         return rows.get("off_season", {"lobby": 1440, "project": 1440})
+    # W4.4.8 (NAS): a runner that knows its race lifecycle names the row itself
+    # (pre_qualifying / grid_set / lock_lt_3h / in_progress / lock_24_144h)
+    if status.get("groups") and status.get("cadence_state") in rows:
+        return rows[status["cadence_state"]]
     nxt = status.get("next_lock")
     if status.get("groups") and nxt is not None:
         h = (nxt - now).total_seconds() / 3600.0
@@ -447,6 +455,8 @@ class Scheduler:
     def sports_doc(self, now: datetime) -> dict:
         out = [self._nba_entry(now)]
         for code in self.codes:
+            if code in SITE_HIDDEN:          # owner rule: CFB never on the site, even if SIGMA_SPORTS names it (B8)
+                continue
             cfg = sports.get(code)
             status = self.runners[code].status(now)
             season = in_season(code, status, now)
@@ -463,7 +473,8 @@ class Scheduler:
         n = len(meta.get("slates") or [])
         return {"code": "NBA", "label": "NBA", "base": "", "enabled": True,
                 "in_season": sports.in_season("NBA", now), "status": "live" if n else "no_slate", "slates": n,
-                "next_lock_utc": meta.get("next_lock_utc"), "season_note": "", "scoring_verified": True}
+                "next_lock_utc": meta.get("next_lock_utc"), "season_note": "",
+                "scoring_verified": bool((sports.get("NBA").get("scoring") or {}).get("verified"))}   # W4.5: effective
 
 
 def nba_next_lock(data_dir: Path) -> datetime | None:

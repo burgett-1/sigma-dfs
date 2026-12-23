@@ -1,0 +1,2226 @@
+{
+ "_note": "W4.5 / AC17 rules-hash vectors (Python and JS must agree); W4.1 / AC13 MMA DK-legal pair vectors (supersede the W3 build-mode 'pair illegal' vectors, which stay in conformance_w3.json and run under legacy_overlay_a6af804.json); AC21 NAS legality vectors. Fake ids only.",
+ "rules_hash": [
+  {
+   "value": 1.0,
+   "canonical": "1",
+   "sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+  },
+  {
+   "value": 1,
+   "canonical": "1",
+   "sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+  },
+  {
+   "value": -0.0,
+   "canonical": "0",
+   "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+  },
+  {
+   "value": 1e-07,
+   "canonical": "1e-7",
+   "sha256": "5b33e02f2c5103a05d32f6ba9cb058294452bfbf393967f68bb30c1bdcbbab22"
+  },
+  {
+   "value": 0.1,
+   "canonical": "0.1",
+   "sha256": "14be4b45f18e0d8c67b4f719b5144eee88497e413709d11d85b096d8e2346310"
+  },
+  {
+   "value": 1.5e+21,
+   "canonical": "1.5e+21",
+   "sha256": "2ce57edafd4986d7ab7ed401a2f64d50eb4482ba01766409ffb78316323910b8"
+  },
+  {
+   "value": 123456789.125,
+   "canonical": "123456789.125",
+   "sha256": "72d79d7af2f7e26d6e45629ca31068ce056c1ddb9bd27677ed2ca99499232098"
+  },
+  {
+   "value": 2.5e-05,
+   "canonical": "0.000025",
+   "sha256": "2d8a28589fc2fda11cb45ee6bb7beb24a343ad73cceef4d1744c0edeab1370e0"
+  },
+  {
+   "value": "é ü 中文  ",
+   "canonical": "\"é ü 中文  \"",
+   "sha256": "d96ec18a398378873602d6f4fbe7470a6e5cb88c1d7629e74de4a2b907163fca"
+  },
+  {
+   "value": true,
+   "canonical": "true",
+   "sha256": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b"
+  },
+  {
+   "value": null,
+   "canonical": "null",
+   "sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+  },
+  {
+   "value": [
+    1.0,
+    2.5
+   ],
+   "canonical": "[1,2.5]",
+   "sha256": "59241083b9b5b938d7d5af46a51e2d46d7dbcd4cc5144f96220ac197b68e30dc"
+  },
+  {
+   "value": {
+    "b": 1,
+    "a": {
+     "z": 0.25,
+     "y": [
+      1e-07
+     ]
+    }
+   },
+   "canonical": "{\"a\":{\"y\":[1e-7],\"z\":0.25},\"b\":1}",
+   "sha256": "bcec533328b40bf03134cfb3599212275cbd42c6ce6dfa5a0b79fce60c56f4d4"
+  }
+ ],
+ "mma_pairs": [
+  {
+   "name": "opponent pair allowed in builds (DK rule, OA-5)",
+   "slots": [
+    "F",
+    "F",
+    "F",
+    "F",
+    "F",
+    "F"
+   ],
+   "salaries": [
+    9000,
+    8800,
+    8000,
+    8000,
+    7800,
+    7400
+   ],
+   "bouts": [
+    "b1",
+    "b1",
+    "b2",
+    "b3",
+    "b4",
+    "b5"
+   ],
+   "legal": true
+  },
+  {
+   "name": "two opponent pairs allowed",
+   "salaries": [
+    9000,
+    8800,
+    8000,
+    8000,
+    7800,
+    7400
+   ],
+   "bouts": [
+    "b1",
+    "b1",
+    "b2",
+    "b2",
+    "b4",
+    "b5"
+   ],
+   "legal": true
+  },
+  {
+   "name": "over the cap",
+   "salaries": [
+    9500,
+    9400,
+    9000,
+    8000,
+    8000,
+    7400
+   ],
+   "bouts": [
+    "b1",
+    "b1",
+    "b2",
+    "b3",
+    "b4",
+    "b5"
+   ],
+   "legal": false
+  },
+  {
+   "name": "duplicate fighter",
+   "salaries": [
+    9000,
+    9000,
+    8000,
+    8000,
+    7800,
+    7400
+   ],
+   "ids": [
+    1,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "legal": false
+  }
+ ],
+ "nas_legality": [
+  {
+   "name": "6 unique drivers under the cap",
+   "ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "salaries": [
+    12500,
+    10000,
+    8000,
+    7000,
+    6500,
+    6000
+   ],
+   "legal": true
+  },
+  {
+   "name": "exactly the cap",
+   "ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "salaries": [
+    10000,
+    9000,
+    8500,
+    8000,
+    7500,
+    7000
+   ],
+   "legal": true
+  },
+  {
+   "name": "over the cap",
+   "ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "salaries": [
+    12500,
+    11000,
+    9000,
+    7000,
+    6500,
+    6000
+   ],
+   "legal": false
+  },
+  {
+   "name": "duplicate driver",
+   "ids": [
+    1,
+    1,
+    3,
+    4,
+    5,
+    6
+   ],
+   "salaries": [
+    8000,
+    8000,
+    8000,
+    8000,
+    8000,
+    8000
+   ],
+   "legal": false
+  },
+  {
+   "name": "five drivers",
+   "ids": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "salaries": [
+    9000,
+    9000,
+    9000,
+    9000,
+    9000
+   ],
+   "legal": false
+  },
+  {
+   "name": "teammates and any manufacturers: no team rules",
+   "ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "salaries": [
+    8000,
+    8000,
+    8000,
+    8000,
+    8000,
+    8000
+   ],
+   "teams": [
+    "T1",
+    "T1",
+    "T1",
+    "T1",
+    "T1",
+    "T1"
+   ],
+   "legal": true
+  }
+ ],
+ "registry_snapshot": {
+  "NBA": {
+   "hash": "8a50ae652c4374cafa7c80f619e7fc63caef93e44af07885181db351100fbaa6",
+   "rows": [
+    [
+     1,
+     "classic: roster slots",
+     "kinds.classic.slots",
+     "[{\"label\":\"PG\",\"pos\":[\"PG\"]},{\"label\":\"SG\",\"pos\":[\"SG\"]},{\"label\":\"SF\",\"pos\":[\"SF\"]},{\"label\":\"PF\",\"pos\":[\"PF\"]},{\"label\":\"C\",\"pos\":[\"C\"]},{\"label\":\"G\",\"pos\":[\"PG\",\"SG\"]},{\"label\":\"F\",\"pos\":[\"SF\",\"PF\"]},{\"label\":\"UTIL\",\"pos\":[\"PG\",\"SG\",\"SF\",\"PF\",\"C\"]}]"
+    ],
+    [
+     1,
+     "classic: salary cap",
+     "kinds.classic.cap",
+     "50000"
+    ],
+    [
+     1,
+     "classic: minimum teams",
+     "kinds.classic.min_teams",
+     "2"
+    ],
+    [
+     1,
+     "classic: minimum games",
+     "kinds.classic.min_games",
+     "2"
+    ],
+    [
+     1,
+     "classic: opponent rule (max per game / bout)",
+     "kinds.classic.max_per_game",
+     "none"
+    ],
+    [
+     1,
+     "showdown: roster slots",
+     "kinds.showdown.slots",
+     "[{\"label\":\"CPT\",\"mult\":1.5,\"pos\":\"*\"},{\"label\":\"UTIL\",\"pos\":\"*\"},{\"label\":\"UTIL\",\"pos\":\"*\"},{\"label\":\"UTIL\",\"pos\":\"*\"},{\"label\":\"UTIL\",\"pos\":\"*\"},{\"label\":\"UTIL\",\"pos\":\"*\"}]"
+    ],
+    [
+     1,
+     "showdown: salary cap",
+     "kinds.showdown.cap",
+     "50000"
+    ],
+    [
+     1,
+     "showdown: minimum teams",
+     "kinds.showdown.min_teams",
+     "2"
+    ],
+    [
+     1,
+     "showdown: minimum games",
+     "kinds.showdown.min_games",
+     "none"
+    ],
+    [
+     1,
+     "showdown: opponent rule (max per game / bout)",
+     "kinds.showdown.max_per_game",
+     "none"
+    ],
+    [
+     1,
+     "game type 70",
+     "game_types.70",
+     "{\"csv_ct\":70,\"kind\":\"classic\"}"
+    ],
+    [
+     1,
+     "game type 81",
+     "game_types.81",
+     "{\"csv_ct\":81,\"kind\":\"showdown\"}"
+    ],
+    [
+     2,
+     "classic: late swap",
+     "kinds.classic.late_swap",
+     "per_game"
+    ],
+    [
+     2,
+     "showdown: CPT multiplier (points and salary)",
+     "kinds.showdown.slots[0].mult",
+     "1.5"
+    ],
+    [
+     2,
+     "showdown: late swap",
+     "kinds.showdown.late_swap",
+     "none"
+    ],
+    [
+     3,
+     "player: pts",
+     "scoring.tables.player.per_stat.pts",
+     "1"
+    ],
+    [
+     3,
+     "player: fg3m",
+     "scoring.tables.player.per_stat.fg3m",
+     "0.5"
+    ],
+    [
+     3,
+     "player: reb",
+     "scoring.tables.player.per_stat.reb",
+     "1.25"
+    ],
+    [
+     3,
+     "player: ast",
+     "scoring.tables.player.per_stat.ast",
+     "1.5"
+    ],
+    [
+     3,
+     "player: stl",
+     "scoring.tables.player.per_stat.stl",
+     "2"
+    ],
+    [
+     3,
+     "player: blk",
+     "scoring.tables.player.per_stat.blk",
+     "2"
+    ],
+    [
+     3,
+     "player: tov",
+     "scoring.tables.player.per_stat.tov",
+     "-0.5"
+    ],
+    [
+     4,
+     "player: multi_cat 1",
+     "scoring.tables.player.multi_cat[0]",
+     "{\"gte\":10,\"min_count\":2,\"pts\":1.5,\"stats\":[\"pts\",\"reb\",\"ast\",\"stl\",\"blk\"]}"
+    ],
+    [
+     4,
+     "player: multi_cat 2",
+     "scoring.tables.player.multi_cat[1]",
+     "{\"gte\":10,\"min_count\":3,\"pts\":3,\"stats\":[\"pts\",\"reb\",\"ast\",\"stl\",\"blk\"]}"
+    ],
+    [
+     5,
+     "scoring: position_tables",
+     "scoring.position_tables",
+     "{}"
+    ],
+    [
+     5,
+     "scoring: default_table",
+     "scoring.default_table",
+     "player"
+    ],
+    [
+     6,
+     "player status map",
+     "status_map",
+     "{}"
+    ],
+    [
+     6,
+     "not playing",
+     "not_playing",
+     "[\"OUT\",\"DOUBTFUL\"]"
+    ],
+    [
+     6,
+     "play probability by status",
+     "play_prob",
+     "{\"\":1,\"PROBABLE\":0.97,\"QUESTIONABLE\":0.7}"
+    ]
+   ]
+  },
+  "NFL": {
+   "hash": "14fe5e71ad90ff0d2ee74f595e39761f986cc35d0067b12595903e4f77e8ca79",
+   "rows": [
+    [
+     1,
+     "classic: roster slots",
+     "kinds.classic.slots",
+     "[{\"label\":\"QB\",\"pos\":[\"QB\"]},{\"label\":\"RB\",\"pos\":[\"RB\"]},{\"label\":\"RB\",\"pos\":[\"RB\"]},{\"label\":\"WR\",\"pos\":[\"WR\"]},{\"label\":\"WR\",\"pos\":[\"WR\"]},{\"label\":\"WR\",\"pos\":[\"WR\"]},{\"label\":\"TE\",\"pos\":[\"TE\"]},{\"label\":\"FLEX\",\"pos\":[\"RB\",\"WR\",\"TE\"]},{\"label\":\"DST\",\"pos\":[\"DST\"]}]"
+    ],
+    [
+     1,
+     "classic: salary cap",
+     "kinds.classic.cap",
+     "50000"
+    ],
+    [
+     1,
+     "classic: minimum teams",
+     "kinds.classic.min_teams",
+     "2"
+    ],
+    [
+     1,
+     "classic: minimum games",
+     "kinds.classic.min_games",
+     "2"
+    ],
+    [
+     1,
+     "classic: opponent rule (max per game / bout)",
+     "kinds.classic.max_per_game",
+     "none"
+    ],
+    [
+     1,
+     "classic: lineup rules",
+     "kinds.classic.stack_rules",
+     "{\"bring_back_min\":0,\"no_dst_vs_qb\":true,\"qb_stack_min\":1}"
+    ],
+    [
+     1,
+     "showdown: roster slots",
+     "kinds.showdown.slots",
+     "[{\"label\":\"CPT\",\"mult\":1.5,\"pos\":\"*\"},{\"label\":\"FLEX\",\"pos\":\"*\"},{\"label\":\"FLEX\",\"pos\":\"*\"},{\"label\":\"FLEX\",\"pos\":\"*\"},{\"label\":\"FLEX\",\"pos\":\"*\"},{\"label\":\"FLEX\",\"pos\":\"*\"}]"
+    ],
+    [
+     1,
+     "showdown: salary cap",
+     "kinds.showdown.cap",
+     "50000"
+    ],
+    [
+     1,
+     "showdown: minimum teams",
+     "kinds.showdown.min_teams",
+     "2"
+    ],
+    [
+     1,
+     "showdown: minimum games",
+     "kinds.showdown.min_games",
+     "none"
+    ],
+    [
+     1,
+     "showdown: opponent rule (max per game / bout)",
+     "kinds.showdown.max_per_game",
+     "none"
+    ],
+    [
+     1,
+     "game type 1",
+     "game_types.1",
+     "{\"csv_ct\":21,\"kind\":\"classic\"}"
+    ],
+    [
+     1,
+     "game type 96",
+     "game_types.96",
+     "{\"csv_ct\":96,\"kind\":\"showdown\"}"
+    ],
+    [
+     2,
+     "classic: late swap",
+     "kinds.classic.late_swap",
+     "per_game"
+    ],
+    [
+     2,
+     "showdown: CPT multiplier (points and salary)",
+     "kinds.showdown.slots[0].mult",
+     "1.5"
+    ],
+    [
+     2,
+     "showdown: late swap",
+     "kinds.showdown.late_swap",
+     "none"
+    ],
+    [
+     3,
+     "offense: pass_yds",
+     "scoring.tables.offense.per_stat.pass_yds",
+     "0.04"
+    ],
+    [
+     3,
+     "offense: pass_td",
+     "scoring.tables.offense.per_stat.pass_td",
+     "4"
+    ],
+    [
+     3,
+     "offense: int",
+     "scoring.tables.offense.per_stat.int",
+     "-1"
+    ],
+    [
+     3,
+     "offense: rush_yds",
+     "scoring.tables.offense.per_stat.rush_yds",
+     "0.1"
+    ],
+    [
+     3,
+     "offense: rush_td",
+     "scoring.tables.offense.per_stat.rush_td",
+     "6"
+    ],
+    [
+     3,
+     "offense: rec",
+     "scoring.tables.offense.per_stat.rec",
+     "1"
+    ],
+    [
+     3,
+     "offense: rec_yds",
+     "scoring.tables.offense.per_stat.rec_yds",
+     "0.1"
+    ],
+    [
+     3,
+     "offense: rec_td",
+     "scoring.tables.offense.per_stat.rec_td",
+     "6"
+    ],
+    [
+     3,
+     "offense: fum_lost",
+     "scoring.tables.offense.per_stat.fum_lost",
+     "-1"
+    ],
+    [
+     3,
+     "offense: two_pt",
+     "scoring.tables.offense.per_stat.two_pt",
+     "2"
+    ],
+    [
+     3,
+     "offense: ret_td",
+     "scoring.tables.offense.per_stat.ret_td",
+     "6"
+    ],
+    [
+     3,
+     "offense: fum_rec_td",
+     "scoring.tables.offense.per_stat.fum_rec_td",
+     "6"
+    ],
+    [
+     3,
+     "dst: sack",
+     "scoring.tables.dst.per_stat.sack",
+     "1"
+    ],
+    [
+     3,
+     "dst: int",
+     "scoring.tables.dst.per_stat.int",
+     "2"
+    ],
+    [
+     3,
+     "dst: fum_rec",
+     "scoring.tables.dst.per_stat.fum_rec",
+     "2"
+    ],
+    [
+     3,
+     "dst: safety",
+     "scoring.tables.dst.per_stat.safety",
+     "2"
+    ],
+    [
+     3,
+     "dst: blocked_kick",
+     "scoring.tables.dst.per_stat.blocked_kick",
+     "2"
+    ],
+    [
+     3,
+     "dst: def_st_td",
+     "scoring.tables.dst.per_stat.def_st_td",
+     "6"
+    ],
+    [
+     3,
+     "dst: xp_return",
+     "scoring.tables.dst.per_stat.xp_return",
+     "2"
+    ],
+    [
+     3,
+     "k: xp",
+     "scoring.tables.k.per_stat.xp",
+     "1"
+    ],
+    [
+     3,
+     "k: fg_0_39",
+     "scoring.tables.k.per_stat.fg_0_39",
+     "3"
+    ],
+    [
+     3,
+     "k: fg_40_49",
+     "scoring.tables.k.per_stat.fg_40_49",
+     "4"
+    ],
+    [
+     3,
+     "k: fg_50p",
+     "scoring.tables.k.per_stat.fg_50p",
+     "5"
+    ],
+    [
+     4,
+     "offense: thresholds 1",
+     "scoring.tables.offense.thresholds[0]",
+     "{\"gte\":300,\"pts\":3,\"stat\":\"pass_yds\"}"
+    ],
+    [
+     4,
+     "offense: thresholds 2",
+     "scoring.tables.offense.thresholds[1]",
+     "{\"gte\":100,\"pts\":3,\"stat\":\"rush_yds\"}"
+    ],
+    [
+     4,
+     "offense: thresholds 3",
+     "scoring.tables.offense.thresholds[2]",
+     "{\"gte\":100,\"pts\":3,\"stat\":\"rec_yds\"}"
+    ],
+    [
+     5,
+     "dst: buckets 1",
+     "scoring.tables.dst.buckets[0]",
+     "{\"ranges\":[[0,0,10],[1,6,7],[7,13,4],[14,20,1],[21,27,0],[28,34,-1],[35,null,-4]],\"stat\":\"points_allowed\"}"
+    ],
+    [
+     5,
+     "scoring: position_tables",
+     "scoring.position_tables",
+     "{\"DST\":\"dst\",\"K\":\"k\"}"
+    ],
+    [
+     5,
+     "scoring: default_table",
+     "scoring.default_table",
+     "offense"
+    ],
+    [
+     6,
+     "k: note",
+     "scoring.tables.k.note",
+     "Kicker values unverified; misses carry no penalty until confirmed."
+    ],
+    [
+     6,
+     "player status map",
+     "status_map",
+     "{\"D\":\"DOUBTFUL\",\"IR\":\"OUT\",\"NA\":\"OUT\",\"O\":\"OUT\",\"OUT\":\"OUT\",\"PUP\":\"OUT\",\"Q\":\"QUESTIONABLE\",\"SUSP\":\"OUT\"}"
+    ],
+    [
+     6,
+     "not playing",
+     "not_playing",
+     "[\"OUT\",\"DOUBTFUL\"]"
+    ],
+    [
+     6,
+     "play probability by status",
+     "play_prob",
+     "{\"\":1,\"PROBABLE\":1,\"QUESTIONABLE\":0.85}"
+    ]
+   ]
+  },
+  "NHL": {
+   "hash": "3c6f6aeec56d5cdfea0d2fbc9e39a9452c19fc02e2a7824c166134a28437a499",
+   "rows": [
+    [
+     1,
+     "classic: roster slots",
+     "kinds.classic.slots",
+     "[{\"label\":\"C\",\"pos\":[\"C\"]},{\"label\":\"C\",\"pos\":[\"C\"]},{\"label\":\"W\",\"pos\":[\"W\"]},{\"label\":\"W\",\"pos\":[\"W\"]},{\"label\":\"W\",\"pos\":[\"W\"]},{\"label\":\"D\",\"pos\":[\"D\"]},{\"label\":\"D\",\"pos\":[\"D\"]},{\"label\":\"G\",\"pos\":[\"G\"]},{\"label\":\"UTIL\",\"pos\":[\"C\",\"W\",\"D\"]}]"
+    ],
+    [
+     1,
+     "classic: salary cap",
+     "kinds.classic.cap",
+     "50000"
+    ],
+    [
+     1,
+     "classic: minimum teams",
+     "kinds.classic.min_teams",
+     "3"
+    ],
+    [
+     1,
+     "classic: minimum games",
+     "kinds.classic.min_games",
+     "2"
+    ],
+    [
+     1,
+     "classic: opponent rule (max per game / bout)",
+     "kinds.classic.max_per_game",
+     "none"
+    ],
+    [
+     1,
+     "classic: lineup rules",
+     "kinds.classic.stack_rules",
+     "{\"line_stack_min\":0,\"no_goalie_vs_skaters\":true,\"secondary_stack_min\":0,\"team_stack_min\":3}"
+    ],
+    [
+     1,
+     "showdown: roster slots",
+     "kinds.showdown.slots",
+     "[{\"label\":\"CPT\",\"mult\":1.5,\"pos\":\"*\"},{\"label\":\"FLEX\",\"pos\":\"*\"},{\"label\":\"FLEX\",\"pos\":\"*\"},{\"label\":\"FLEX\",\"pos\":\"*\"},{\"label\":\"FLEX\",\"pos\":\"*\"},{\"label\":\"FLEX\",\"pos\":\"*\"}]"
+    ],
+    [
+     1,
+     "showdown: salary cap",
+     "kinds.showdown.cap",
+     "50000"
+    ],
+    [
+     1,
+     "showdown: minimum teams",
+     "kinds.showdown.min_teams",
+     "2"
+    ],
+    [
+     1,
+     "showdown: minimum games",
+     "kinds.showdown.min_games",
+     "none"
+    ],
+    [
+     1,
+     "showdown: opponent rule (max per game / bout)",
+     "kinds.showdown.max_per_game",
+     "none"
+    ],
+    [
+     1,
+     "game type 125",
+     "game_types.125",
+     "{\"csv_ct\":125,\"kind\":\"classic\"}"
+    ],
+    [
+     1,
+     "game type 127",
+     "game_types.127",
+     "{\"csv_ct\":127,\"kind\":\"showdown\"}"
+    ],
+    [
+     2,
+     "classic: late swap",
+     "kinds.classic.late_swap",
+     "per_game"
+    ],
+    [
+     2,
+     "showdown: CPT multiplier (points and salary)",
+     "kinds.showdown.slots[0].mult",
+     "1.5"
+    ],
+    [
+     2,
+     "showdown: late swap",
+     "kinds.showdown.late_swap",
+     "none"
+    ],
+    [
+     3,
+     "skater: g",
+     "scoring.tables.skater.per_stat.g",
+     "8.5"
+    ],
+    [
+     3,
+     "skater: a",
+     "scoring.tables.skater.per_stat.a",
+     "5"
+    ],
+    [
+     3,
+     "skater: sog",
+     "scoring.tables.skater.per_stat.sog",
+     "1.5"
+    ],
+    [
+     3,
+     "skater: blk",
+     "scoring.tables.skater.per_stat.blk",
+     "1.3"
+    ],
+    [
+     3,
+     "skater: sh_pts",
+     "scoring.tables.skater.per_stat.sh_pts",
+     "2"
+    ],
+    [
+     3,
+     "skater: so_g",
+     "scoring.tables.skater.per_stat.so_g",
+     "1.5"
+    ],
+    [
+     3,
+     "goalie: win",
+     "scoring.tables.goalie.per_stat.win",
+     "6"
+    ],
+    [
+     3,
+     "goalie: sv",
+     "scoring.tables.goalie.per_stat.sv",
+     "0.7"
+    ],
+    [
+     3,
+     "goalie: ga",
+     "scoring.tables.goalie.per_stat.ga",
+     "-3.5"
+    ],
+    [
+     3,
+     "goalie: otl",
+     "scoring.tables.goalie.per_stat.otl",
+     "2"
+    ],
+    [
+     3,
+     "goalie: shutout",
+     "scoring.tables.goalie.per_stat.shutout",
+     "4"
+    ],
+    [
+     4,
+     "skater: thresholds 1",
+     "scoring.tables.skater.thresholds[0]",
+     "{\"gte\":3,\"pts\":3,\"stat\":\"g\"}"
+    ],
+    [
+     4,
+     "skater: thresholds 2",
+     "scoring.tables.skater.thresholds[1]",
+     "{\"gte\":5,\"pts\":3,\"stat\":\"sog\"}"
+    ],
+    [
+     4,
+     "skater: thresholds 3",
+     "scoring.tables.skater.thresholds[2]",
+     "{\"gte\":3,\"pts\":3,\"stat\":\"blk\"}"
+    ],
+    [
+     4,
+     "skater: thresholds 4",
+     "scoring.tables.skater.thresholds[3]",
+     "{\"gte\":3,\"pts\":3,\"stat\":\"pts\"}"
+    ],
+    [
+     4,
+     "goalie: thresholds 1",
+     "scoring.tables.goalie.thresholds[0]",
+     "{\"gte\":35,\"pts\":3,\"stat\":\"sv\"}"
+    ],
+    [
+     5,
+     "scoring: position_tables",
+     "scoring.position_tables",
+     "{\"G\":\"goalie\"}"
+    ],
+    [
+     5,
+     "scoring: default_table",
+     "scoring.default_table",
+     "skater"
+    ],
+    [
+     6,
+     "scoring notes",
+     "scoring.notes",
+     "Unverified: shootout goals against are not GA; a shutout needs a full game; empty-net goals count only for the goalie in net."
+    ],
+    [
+     6,
+     "player status map",
+     "status_map",
+     "{\"DTD\":\"QUESTIONABLE\",\"IR\":\"OUT\",\"LTIR\":\"OUT\",\"NA\":\"OUT\",\"O\":\"OUT\",\"OUT\":\"OUT\",\"SUSP\":\"OUT\"}"
+    ],
+    [
+     6,
+     "not playing",
+     "not_playing",
+     "[\"OUT\"]"
+    ],
+    [
+     6,
+     "play probability by status",
+     "play_prob",
+     "{\"\":1,\"QUESTIONABLE\":0.85}"
+    ]
+   ]
+  },
+  "CFB": {
+   "hash": "71300806037436839c7c1dd3763e1f4769c2a3c3deb8f5fe1e9b05c22acc7303",
+   "rows": [
+    [
+     1,
+     "classic: roster slots",
+     "kinds.classic.slots",
+     "[{\"label\":\"QB\",\"pos\":[\"QB\"]},{\"label\":\"RB\",\"pos\":[\"RB\"]},{\"label\":\"RB\",\"pos\":[\"RB\"]},{\"label\":\"WR\",\"pos\":[\"WR\"]},{\"label\":\"WR\",\"pos\":[\"WR\"]},{\"label\":\"WR\",\"pos\":[\"WR\"]},{\"label\":\"FLEX\",\"pos\":[\"RB\",\"WR\"]},{\"label\":\"S-FLEX\",\"pos\":[\"QB\",\"RB\",\"WR\"]}]"
+    ],
+    [
+     1,
+     "classic: salary cap",
+     "kinds.classic.cap",
+     "50000"
+    ],
+    [
+     1,
+     "classic: minimum teams",
+     "kinds.classic.min_teams",
+     "2"
+    ],
+    [
+     1,
+     "classic: minimum games",
+     "kinds.classic.min_games",
+     "2"
+    ],
+    [
+     1,
+     "classic: opponent rule (max per game / bout)",
+     "kinds.classic.max_per_game",
+     "none"
+    ],
+    [
+     1,
+     "classic: lineup rules",
+     "kinds.classic.stack_rules",
+     "{\"qb_stack_each\":false,\"qb_stack_min\":1}"
+    ],
+    [
+     1,
+     "showdown: roster slots",
+     "kinds.showdown.slots",
+     "[{\"label\":\"CPT\",\"mult\":1.5,\"pos\":\"*\"},{\"label\":\"UTIL\",\"pos\":\"*\"},{\"label\":\"UTIL\",\"pos\":\"*\"},{\"label\":\"UTIL\",\"pos\":\"*\"},{\"label\":\"UTIL\",\"pos\":\"*\"},{\"label\":\"UTIL\",\"pos\":\"*\"}]"
+    ],
+    [
+     1,
+     "showdown: salary cap",
+     "kinds.showdown.cap",
+     "50000"
+    ],
+    [
+     1,
+     "showdown: minimum teams",
+     "kinds.showdown.min_teams",
+     "2"
+    ],
+    [
+     1,
+     "showdown: minimum games",
+     "kinds.showdown.min_games",
+     "none"
+    ],
+    [
+     1,
+     "showdown: opponent rule (max per game / bout)",
+     "kinds.showdown.max_per_game",
+     "none"
+    ],
+    [
+     1,
+     "game type 94",
+     "game_types.94",
+     "{\"csv_ct\":94,\"kind\":\"classic\"}"
+    ],
+    [
+     1,
+     "game type 95",
+     "game_types.95",
+     "{\"csv_ct\":95,\"kind\":\"showdown\"}"
+    ],
+    [
+     2,
+     "classic: late swap",
+     "kinds.classic.late_swap",
+     "per_game"
+    ],
+    [
+     2,
+     "showdown: CPT multiplier (points and salary)",
+     "kinds.showdown.slots[0].mult",
+     "1.5"
+    ],
+    [
+     2,
+     "showdown: late swap",
+     "kinds.showdown.late_swap",
+     "none"
+    ],
+    [
+     3,
+     "offense: pass_yds",
+     "scoring.tables.offense.per_stat.pass_yds",
+     "0.04"
+    ],
+    [
+     3,
+     "offense: pass_td",
+     "scoring.tables.offense.per_stat.pass_td",
+     "4"
+    ],
+    [
+     3,
+     "offense: int",
+     "scoring.tables.offense.per_stat.int",
+     "-1"
+    ],
+    [
+     3,
+     "offense: rush_yds",
+     "scoring.tables.offense.per_stat.rush_yds",
+     "0.1"
+    ],
+    [
+     3,
+     "offense: rush_td",
+     "scoring.tables.offense.per_stat.rush_td",
+     "6"
+    ],
+    [
+     3,
+     "offense: rec",
+     "scoring.tables.offense.per_stat.rec",
+     "1"
+    ],
+    [
+     3,
+     "offense: rec_yds",
+     "scoring.tables.offense.per_stat.rec_yds",
+     "0.1"
+    ],
+    [
+     3,
+     "offense: rec_td",
+     "scoring.tables.offense.per_stat.rec_td",
+     "6"
+    ],
+    [
+     3,
+     "offense: fum_lost",
+     "scoring.tables.offense.per_stat.fum_lost",
+     "-1"
+    ],
+    [
+     3,
+     "offense: two_pt",
+     "scoring.tables.offense.per_stat.two_pt",
+     "2"
+    ],
+    [
+     3,
+     "offense: ret_td",
+     "scoring.tables.offense.per_stat.ret_td",
+     "6"
+    ],
+    [
+     3,
+     "offense: fum_rec_td",
+     "scoring.tables.offense.per_stat.fum_rec_td",
+     "6"
+    ],
+    [
+     3,
+     "k: xp",
+     "scoring.tables.k.per_stat.xp",
+     "1"
+    ],
+    [
+     3,
+     "k: fg_0_39",
+     "scoring.tables.k.per_stat.fg_0_39",
+     "3"
+    ],
+    [
+     3,
+     "k: fg_40_49",
+     "scoring.tables.k.per_stat.fg_40_49",
+     "4"
+    ],
+    [
+     3,
+     "k: fg_50p",
+     "scoring.tables.k.per_stat.fg_50p",
+     "5"
+    ],
+    [
+     4,
+     "offense: thresholds 1",
+     "scoring.tables.offense.thresholds[0]",
+     "{\"gte\":300,\"pts\":3,\"stat\":\"pass_yds\"}"
+    ],
+    [
+     4,
+     "offense: thresholds 2",
+     "scoring.tables.offense.thresholds[1]",
+     "{\"gte\":100,\"pts\":3,\"stat\":\"rush_yds\"}"
+    ],
+    [
+     4,
+     "offense: thresholds 3",
+     "scoring.tables.offense.thresholds[2]",
+     "{\"gte\":100,\"pts\":3,\"stat\":\"rec_yds\"}"
+    ],
+    [
+     5,
+     "scoring: position_tables",
+     "scoring.position_tables",
+     "{\"K\":\"k\"}"
+    ],
+    [
+     5,
+     "scoring: default_table",
+     "scoring.default_table",
+     "offense"
+    ],
+    [
+     6,
+     "k: note",
+     "scoring.tables.k.note",
+     "Kicker values unverified; misses carry no penalty until confirmed."
+    ],
+    [
+     6,
+     "scoring notes",
+     "scoring.notes",
+     "2-point conversions are not in ESPN box scores (counted 0); kicker FG distances unknown (all 3 points)."
+    ],
+    [
+     6,
+     "player status map",
+     "status_map",
+     "{\"D\":\"DOUBTFUL\",\"IR\":\"OUT\",\"NA\":\"OUT\",\"O\":\"OUT\",\"OUT\":\"OUT\",\"Q\":\"QUESTIONABLE\",\"SUSP\":\"OUT\"}"
+    ],
+    [
+     6,
+     "not playing",
+     "not_playing",
+     "[\"OUT\",\"DOUBTFUL\"]"
+    ],
+    [
+     6,
+     "play probability by status",
+     "play_prob",
+     "{\"\":1,\"QUESTIONABLE\":0.8}"
+    ]
+   ]
+  },
+  "MLB": {
+   "hash": "c728032bb356dcda15f143f7023e926af951ce540283422b419e6ad28584de39",
+   "rows": [
+    [
+     1,
+     "classic: roster slots",
+     "kinds.classic.slots",
+     "[{\"label\":\"P\",\"pos\":[\"P\"]},{\"label\":\"P\",\"pos\":[\"P\"]},{\"label\":\"C\",\"pos\":[\"C\"]},{\"label\":\"1B\",\"pos\":[\"1B\"]},{\"label\":\"2B\",\"pos\":[\"2B\"]},{\"label\":\"3B\",\"pos\":[\"3B\"]},{\"label\":\"SS\",\"pos\":[\"SS\"]},{\"label\":\"OF\",\"pos\":[\"OF\"]},{\"label\":\"OF\",\"pos\":[\"OF\"]},{\"label\":\"OF\",\"pos\":[\"OF\"]}]"
+    ],
+    [
+     1,
+     "classic: salary cap",
+     "kinds.classic.cap",
+     "50000"
+    ],
+    [
+     1,
+     "classic: minimum teams",
+     "kinds.classic.min_teams",
+     "2"
+    ],
+    [
+     1,
+     "classic: minimum games",
+     "kinds.classic.min_games",
+     "2"
+    ],
+    [
+     1,
+     "classic: opponent rule (max per game / bout)",
+     "kinds.classic.max_per_game",
+     "none"
+    ],
+    [
+     2,
+     "classic: late swap",
+     "kinds.classic.late_swap",
+     "per_game"
+    ],
+    [
+     3,
+     "scoring table",
+     "scoring.tables",
+     "none"
+    ],
+    [
+     6,
+     "player status map",
+     "status_map",
+     "{}"
+    ],
+    [
+     6,
+     "not playing",
+     "not_playing",
+     "[\"OUT\"]"
+    ],
+    [
+     6,
+     "play probability by status",
+     "play_prob",
+     "{\"\":1}"
+    ]
+   ]
+  },
+  "GOLF": {
+   "hash": "b6c1b66cd7ca12f646e318047f5cae8d3d3504a283a9324dceaa4a31b9ce8d69",
+   "rows": [
+    [
+     1,
+     "classic: roster slots",
+     "kinds.classic.slots",
+     "[{\"label\":\"G\",\"pos\":[\"G\"]},{\"label\":\"G\",\"pos\":[\"G\"]},{\"label\":\"G\",\"pos\":[\"G\"]},{\"label\":\"G\",\"pos\":[\"G\"]},{\"label\":\"G\",\"pos\":[\"G\"]},{\"label\":\"G\",\"pos\":[\"G\"]}]"
+    ],
+    [
+     1,
+     "classic: salary cap",
+     "kinds.classic.cap",
+     "50000"
+    ],
+    [
+     1,
+     "classic: minimum teams",
+     "kinds.classic.min_teams",
+     "none"
+    ],
+    [
+     1,
+     "classic: minimum games",
+     "kinds.classic.min_games",
+     "none"
+    ],
+    [
+     1,
+     "classic: opponent rule (max per game / bout)",
+     "kinds.classic.max_per_game",
+     "none"
+    ],
+    [
+     1,
+     "single_round: roster slots",
+     "kinds.single_round.slots",
+     "[{\"label\":\"G\",\"pos\":[\"G\"]},{\"label\":\"G\",\"pos\":[\"G\"]},{\"label\":\"G\",\"pos\":[\"G\"]},{\"label\":\"G\",\"pos\":[\"G\"]},{\"label\":\"G\",\"pos\":[\"G\"]},{\"label\":\"G\",\"pos\":[\"G\"]}]"
+    ],
+    [
+     1,
+     "single_round: salary cap",
+     "kinds.single_round.cap",
+     "50000"
+    ],
+    [
+     1,
+     "single_round: minimum teams",
+     "kinds.single_round.min_teams",
+     "none"
+    ],
+    [
+     1,
+     "single_round: minimum games",
+     "kinds.single_round.min_games",
+     "none"
+    ],
+    [
+     1,
+     "single_round: opponent rule (max per game / bout)",
+     "kinds.single_round.max_per_game",
+     "none"
+    ],
+    [
+     1,
+     "game type 6",
+     "game_types.6",
+     "{\"csv_ct\":29,\"kind\":\"classic\"}"
+    ],
+    [
+     1,
+     "game type 86",
+     "game_types.86",
+     "{\"csv_ct\":86,\"kind\":\"single_round\"}"
+    ],
+    [
+     2,
+     "classic: late swap",
+     "kinds.classic.late_swap",
+     "none"
+    ],
+    [
+     2,
+     "single_round: late swap",
+     "kinds.single_round.late_swap",
+     "none"
+    ],
+    [
+     4,
+     "golfer: round_bonuses streak3",
+     "scoring.tables.golfer.round_bonuses.streak3",
+     "3"
+    ],
+    [
+     4,
+     "golfer: round_bonuses bogey_free",
+     "scoring.tables.golfer.round_bonuses.bogey_free",
+     "3"
+    ],
+    [
+     4,
+     "golfer: tournament_bonuses all_under_70",
+     "scoring.tables.golfer.tournament_bonuses.all_under_70",
+     "5"
+    ],
+    [
+     4,
+     "golfer_round: round_bonuses streak3",
+     "scoring.tables.golfer_round.round_bonuses.streak3",
+     "3"
+    ],
+    [
+     4,
+     "golfer_round: round_bonuses bogey_free",
+     "scoring.tables.golfer_round.round_bonuses.bogey_free",
+     "3"
+    ],
+    [
+     5,
+     "golfer: hole_outcomes dbl_eagle",
+     "scoring.tables.golfer.hole_outcomes.dbl_eagle",
+     "13"
+    ],
+    [
+     5,
+     "golfer: hole_outcomes eagle",
+     "scoring.tables.golfer.hole_outcomes.eagle",
+     "8"
+    ],
+    [
+     5,
+     "golfer: hole_outcomes birdie",
+     "scoring.tables.golfer.hole_outcomes.birdie",
+     "3"
+    ],
+    [
+     5,
+     "golfer: hole_outcomes par",
+     "scoring.tables.golfer.hole_outcomes.par",
+     "0.5"
+    ],
+    [
+     5,
+     "golfer: hole_outcomes bogey",
+     "scoring.tables.golfer.hole_outcomes.bogey",
+     "-0.5"
+    ],
+    [
+     5,
+     "golfer: hole_outcomes dbl_bogey",
+     "scoring.tables.golfer.hole_outcomes.dbl_bogey",
+     "-1"
+    ],
+    [
+     5,
+     "golfer: hole_outcomes hole_in_one",
+     "scoring.tables.golfer.hole_outcomes.hole_in_one",
+     "5"
+    ],
+    [
+     5,
+     "golfer: finish_points 1",
+     "scoring.tables.golfer.finish_points[0]",
+     "[1,1,30]"
+    ],
+    [
+     5,
+     "golfer: finish_points 2",
+     "scoring.tables.golfer.finish_points[1]",
+     "[2,2,20]"
+    ],
+    [
+     5,
+     "golfer: finish_points 3",
+     "scoring.tables.golfer.finish_points[2]",
+     "[3,3,18]"
+    ],
+    [
+     5,
+     "golfer: finish_points 4",
+     "scoring.tables.golfer.finish_points[3]",
+     "[4,4,16]"
+    ],
+    [
+     5,
+     "golfer: finish_points 5",
+     "scoring.tables.golfer.finish_points[4]",
+     "[5,5,14]"
+    ],
+    [
+     5,
+     "golfer: finish_points 6",
+     "scoring.tables.golfer.finish_points[5]",
+     "[6,6,12]"
+    ],
+    [
+     5,
+     "golfer: finish_points 7",
+     "scoring.tables.golfer.finish_points[6]",
+     "[7,7,10]"
+    ],
+    [
+     5,
+     "golfer: finish_points 8",
+     "scoring.tables.golfer.finish_points[7]",
+     "[8,8,9]"
+    ],
+    [
+     5,
+     "golfer: finish_points 9",
+     "scoring.tables.golfer.finish_points[8]",
+     "[9,9,8]"
+    ],
+    [
+     5,
+     "golfer: finish_points 10",
+     "scoring.tables.golfer.finish_points[9]",
+     "[10,10,7]"
+    ],
+    [
+     5,
+     "golfer: finish_points 11",
+     "scoring.tables.golfer.finish_points[10]",
+     "[11,15,6]"
+    ],
+    [
+     5,
+     "golfer: finish_points 12",
+     "scoring.tables.golfer.finish_points[11]",
+     "[16,20,5]"
+    ],
+    [
+     5,
+     "golfer: finish_points 13",
+     "scoring.tables.golfer.finish_points[12]",
+     "[21,25,4]"
+    ],
+    [
+     5,
+     "golfer: finish_points 14",
+     "scoring.tables.golfer.finish_points[13]",
+     "[26,30,3]"
+    ],
+    [
+     5,
+     "golfer: finish_points 15",
+     "scoring.tables.golfer.finish_points[14]",
+     "[31,40,2]"
+    ],
+    [
+     5,
+     "golfer: finish_points 16",
+     "scoring.tables.golfer.finish_points[15]",
+     "[41,50,1]"
+    ],
+    [
+     5,
+     "golfer: tie_rule",
+     "scoring.tables.golfer.tie_rule",
+     "full"
+    ],
+    [
+     5,
+     "golfer: made_cut_bonus",
+     "scoring.tables.golfer.made_cut_bonus",
+     "none"
+    ],
+    [
+     5,
+     "golfer_round: hole_outcomes dbl_eagle",
+     "scoring.tables.golfer_round.hole_outcomes.dbl_eagle",
+     "13"
+    ],
+    [
+     5,
+     "golfer_round: hole_outcomes eagle",
+     "scoring.tables.golfer_round.hole_outcomes.eagle",
+     "8"
+    ],
+    [
+     5,
+     "golfer_round: hole_outcomes birdie",
+     "scoring.tables.golfer_round.hole_outcomes.birdie",
+     "3"
+    ],
+    [
+     5,
+     "golfer_round: hole_outcomes par",
+     "scoring.tables.golfer_round.hole_outcomes.par",
+     "0.5"
+    ],
+    [
+     5,
+     "golfer_round: hole_outcomes bogey",
+     "scoring.tables.golfer_round.hole_outcomes.bogey",
+     "-0.5"
+    ],
+    [
+     5,
+     "golfer_round: hole_outcomes dbl_bogey",
+     "scoring.tables.golfer_round.hole_outcomes.dbl_bogey",
+     "-1"
+    ],
+    [
+     5,
+     "golfer_round: hole_outcomes hole_in_one",
+     "scoring.tables.golfer_round.hole_outcomes.hole_in_one",
+     "5"
+    ],
+    [
+     5,
+     "scoring: kind_tables",
+     "scoring.kind_tables",
+     "{\"single_round\":\"golfer_round\"}"
+    ],
+    [
+     5,
+     "scoring: default_table",
+     "scoring.default_table",
+     "golfer"
+    ],
+    [
+     6,
+     "scoring notes",
+     "scoring.notes",
+     "Unverified: finish points below 2nd, the tie rule (full vs average), no made-cut bonus, WD keeps holes played, single-round = holes + round bonuses only."
+    ],
+    [
+     6,
+     "player status map",
+     "status_map",
+     "{\"O\":\"OUT\",\"OUT\":\"OUT\",\"WD\":\"OUT\"}"
+    ],
+    [
+     6,
+     "not playing",
+     "not_playing",
+     "[\"OUT\"]"
+    ],
+    [
+     6,
+     "play probability by status",
+     "play_prob",
+     "{\"\":1}"
+    ]
+   ]
+  },
+  "MMA": {
+   "hash": "b40769dc1a890729a26ec4f3c53d220532bdf7c08e8397a6c4a974d031039944",
+   "rows": [
+    [
+     1,
+     "classic: roster slots",
+     "kinds.classic.slots",
+     "[{\"label\":\"F\",\"pos\":[\"F\"]},{\"label\":\"F\",\"pos\":[\"F\"]},{\"label\":\"F\",\"pos\":[\"F\"]},{\"label\":\"F\",\"pos\":[\"F\"]},{\"label\":\"F\",\"pos\":[\"F\"]},{\"label\":\"F\",\"pos\":[\"F\"]}]"
+    ],
+    [
+     1,
+     "classic: salary cap",
+     "kinds.classic.cap",
+     "50000"
+    ],
+    [
+     1,
+     "classic: minimum teams",
+     "kinds.classic.min_teams",
+     "none"
+    ],
+    [
+     1,
+     "classic: minimum games",
+     "kinds.classic.min_games",
+     "none"
+    ],
+    [
+     1,
+     "classic: opponent rule (max per game / bout)",
+     "kinds.classic.max_per_game",
+     "none"
+    ],
+    [
+     1,
+     "game type 168",
+     "game_types.168",
+     "{\"csv_ct\":168,\"kind\":\"classic\"}"
+    ],
+    [
+     2,
+     "classic: late swap",
+     "kinds.classic.late_swap",
+     "per_game"
+    ],
+    [
+     3,
+     "fighter: strikes",
+     "scoring.tables.fighter.per_stat.strikes",
+     "0.2"
+    ],
+    [
+     3,
+     "fighter: sig_strikes",
+     "scoring.tables.fighter.per_stat.sig_strikes",
+     "0.2"
+    ],
+    [
+     3,
+     "fighter: control_s",
+     "scoring.tables.fighter.per_stat.control_s",
+     "0.03"
+    ],
+    [
+     3,
+     "fighter: td",
+     "scoring.tables.fighter.per_stat.td",
+     "5"
+    ],
+    [
+     3,
+     "fighter: rev",
+     "scoring.tables.fighter.per_stat.rev",
+     "5"
+    ],
+    [
+     3,
+     "fighter: kd",
+     "scoring.tables.fighter.per_stat.kd",
+     "10"
+    ],
+    [
+     4,
+     "fighter: quick_win seconds",
+     "scoring.tables.fighter.quick_win.seconds",
+     "60"
+    ],
+    [
+     4,
+     "fighter: quick_win pts",
+     "scoring.tables.fighter.quick_win.pts",
+     "25"
+    ],
+    [
+     5,
+     "fighter: win_bonus r1",
+     "scoring.tables.fighter.win_bonus.r1",
+     "90"
+    ],
+    [
+     5,
+     "fighter: win_bonus r2",
+     "scoring.tables.fighter.win_bonus.r2",
+     "70"
+    ],
+    [
+     5,
+     "fighter: win_bonus r3",
+     "scoring.tables.fighter.win_bonus.r3",
+     "45"
+    ],
+    [
+     5,
+     "fighter: win_bonus r4",
+     "scoring.tables.fighter.win_bonus.r4",
+     "40"
+    ],
+    [
+     5,
+     "fighter: win_bonus r5",
+     "scoring.tables.fighter.win_bonus.r5",
+     "40"
+    ],
+    [
+     5,
+     "fighter: win_bonus decision",
+     "scoring.tables.fighter.win_bonus.decision",
+     "30"
+    ],
+    [
+     5,
+     "scoring: default_table",
+     "scoring.default_table",
+     "fighter"
+    ],
+    [
+     6,
+     "scoring notes",
+     "scoring.notes",
+     "Unverified: DQ wins counted as finishes, the quick-win clock is fight time, no-contest stats score with no bonus. Opponent pairs are allowed (DK rule; owner-confirmed OA-5, 2026-12-12)."
+    ],
+    [
+     6,
+     "player status map",
+     "status_map",
+     "{\"O\":\"OUT\",\"OUT\":\"OUT\"}"
+    ],
+    [
+     6,
+     "not playing",
+     "not_playing",
+     "[\"OUT\"]"
+    ],
+    [
+     6,
+     "play probability by status",
+     "play_prob",
+     "{\"\":1}"
+    ]
+   ]
+  },
+  "NAS": {
+   "hash": "15c11f46bed3deaf3b341399e3f743a93edf0a2f8b816e5ffc0aae2cc153872e",
+   "rows": [
+    [
+     1,
+     "classic: roster slots",
+     "kinds.classic.slots",
+     "[{\"label\":\"D\",\"pos\":[\"D\"]},{\"label\":\"D\",\"pos\":[\"D\"]},{\"label\":\"D\",\"pos\":[\"D\"]},{\"label\":\"D\",\"pos\":[\"D\"]},{\"label\":\"D\",\"pos\":[\"D\"]},{\"label\":\"D\",\"pos\":[\"D\"]}]"
+    ],
+    [
+     1,
+     "classic: salary cap",
+     "kinds.classic.cap",
+     "50000"
+    ],
+    [
+     1,
+     "classic: minimum teams",
+     "kinds.classic.min_teams",
+     "none"
+    ],
+    [
+     1,
+     "classic: minimum games",
+     "kinds.classic.min_games",
+     "none"
+    ],
+    [
+     1,
+     "classic: opponent rule (max per game / bout)",
+     "kinds.classic.max_per_game",
+     "none"
+    ],
+    [
+     1,
+     "game type 173",
+     "game_types.173",
+     "{\"csv_ct\":173,\"kind\":\"classic\"}"
+    ],
+    [
+     2,
+     "classic: late swap",
+     "kinds.classic.late_swap",
+     "none"
+    ],
+    [
+     3,
+     "driver: place_diff",
+     "scoring.tables.driver.per_stat.place_diff",
+     "1"
+    ],
+    [
+     3,
+     "driver: laps_led",
+     "scoring.tables.driver.per_stat.laps_led",
+     "0.25"
+    ],
+    [
+     3,
+     "driver: fastest_laps",
+     "scoring.tables.driver.per_stat.fastest_laps",
+     "0.45"
+    ],
+    [
+     5,
+     "driver: finish_points 1",
+     "scoring.tables.driver.finish_points[0]",
+     "[1,1,45]"
+    ],
+    [
+     5,
+     "driver: finish_points 2",
+     "scoring.tables.driver.finish_points[1]",
+     "[2,2,42]"
+    ],
+    [
+     5,
+     "driver: finish_points 3",
+     "scoring.tables.driver.finish_points[2]",
+     "[3,3,41]"
+    ],
+    [
+     5,
+     "driver: finish_points 4",
+     "scoring.tables.driver.finish_points[3]",
+     "[4,4,40]"
+    ],
+    [
+     5,
+     "driver: finish_points 5",
+     "scoring.tables.driver.finish_points[4]",
+     "[5,5,39]"
+    ],
+    [
+     5,
+     "driver: finish_points 6",
+     "scoring.tables.driver.finish_points[5]",
+     "[6,6,38]"
+    ],
+    [
+     5,
+     "driver: finish_points 7",
+     "scoring.tables.driver.finish_points[6]",
+     "[7,7,37]"
+    ],
+    [
+     5,
+     "driver: finish_points 8",
+     "scoring.tables.driver.finish_points[7]",
+     "[8,8,36]"
+    ],
+    [
+     5,
+     "driver: finish_points 9",
+     "scoring.tables.driver.finish_points[8]",
+     "[9,9,35]"
+    ],
+    [
+     5,
+     "driver: finish_points 10",
+     "scoring.tables.driver.finish_points[9]",
+     "[10,10,34]"
+    ],
+    [
+     5,
+     "driver: finish_points 11",
+     "scoring.tables.driver.finish_points[10]",
+     "[11,11,32]"
+    ],
+    [
+     5,
+     "driver: finish_points 12",
+     "scoring.tables.driver.finish_points[11]",
+     "[12,12,31]"
+    ],
+    [
+     5,
+     "driver: finish_points 13",
+     "scoring.tables.driver.finish_points[12]",
+     "[13,13,30]"
+    ],
+    [
+     5,
+     "driver: finish_points 14",
+     "scoring.tables.driver.finish_points[13]",
+     "[14,14,29]"
+    ],
+    [
+     5,
+     "driver: finish_points 15",
+     "scoring.tables.driver.finish_points[14]",
+     "[15,15,28]"
+    ],
+    [
+     5,
+     "driver: finish_points 16",
+     "scoring.tables.driver.finish_points[15]",
+     "[16,16,27]"
+    ],
+    [
+     5,
+     "driver: finish_points 17",
+     "scoring.tables.driver.finish_points[16]",
+     "[17,17,26]"
+    ],
+    [
+     5,
+     "driver: finish_points 18",
+     "scoring.tables.driver.finish_points[17]",
+     "[18,18,25]"
+    ],
+    [
+     5,
+     "driver: finish_points 19",
+     "scoring.tables.driver.finish_points[18]",
+     "[19,19,24]"
+    ],
+    [
+     5,
+     "driver: finish_points 20",
+     "scoring.tables.driver.finish_points[19]",
+     "[20,20,23]"
+    ],
+    [
+     5,
+     "driver: finish_points 21",
+     "scoring.tables.driver.finish_points[20]",
+     "[21,21,21]"
+    ],
+    [
+     5,
+     "driver: finish_points 22",
+     "scoring.tables.driver.finish_points[21]",
+     "[22,22,20]"
+    ],
+    [
+     5,
+     "driver: finish_points 23",
+     "scoring.tables.driver.finish_points[22]",
+     "[23,23,19]"
+    ],
+    [
+     5,
+     "driver: finish_points 24",
+     "scoring.tables.driver.finish_points[23]",
+     "[24,24,18]"
+    ],
+    [
+     5,
+     "driver: finish_points 25",
+     "scoring.tables.driver.finish_points[24]",
+     "[25,25,17]"
+    ],
+    [
+     5,
+     "driver: finish_points 26",
+     "scoring.tables.driver.finish_points[25]",
+     "[26,26,16]"
+    ],
+    [
+     5,
+     "driver: finish_points 27",
+     "scoring.tables.driver.finish_points[26]",
+     "[27,27,15]"
+    ],
+    [
+     5,
+     "driver: finish_points 28",
+     "scoring.tables.driver.finish_points[27]",
+     "[28,28,14]"
+    ],
+    [
+     5,
+     "driver: finish_points 29",
+     "scoring.tables.driver.finish_points[28]",
+     "[29,29,13]"
+    ],
+    [
+     5,
+     "driver: finish_points 30",
+     "scoring.tables.driver.finish_points[29]",
+     "[30,30,12]"
+    ],
+    [
+     5,
+     "driver: finish_points 31",
+     "scoring.tables.driver.finish_points[30]",
+     "[31,31,10]"
+    ],
+    [
+     5,
+     "driver: finish_points 32",
+     "scoring.tables.driver.finish_points[31]",
+     "[32,32,9]"
+    ],
+    [
+     5,
+     "driver: finish_points 33",
+     "scoring.tables.driver.finish_points[32]",
+     "[33,33,8]"
+    ],
+    [
+     5,
+     "driver: finish_points 34",
+     "scoring.tables.driver.finish_points[33]",
+     "[34,34,7]"
+    ],
+    [
+     5,
+     "driver: finish_points 35",
+     "scoring.tables.driver.finish_points[34]",
+     "[35,35,6]"
+    ],
+    [
+     5,
+     "driver: finish_points 36",
+     "scoring.tables.driver.finish_points[35]",
+     "[36,36,5]"
+    ],
+    [
+     5,
+     "driver: finish_points 37",
+     "scoring.tables.driver.finish_points[36]",
+     "[37,37,4]"
+    ],
+    [
+     5,
+     "driver: finish_points 38",
+     "scoring.tables.driver.finish_points[37]",
+     "[38,38,3]"
+    ],
+    [
+     5,
+     "driver: finish_points 39",
+     "scoring.tables.driver.finish_points[38]",
+     "[39,39,2]"
+    ],
+    [
+     5,
+     "driver: finish_points 40",
+     "scoring.tables.driver.finish_points[39]",
+     "[40,40,1]"
+    ],
+    [
+     5,
+     "scoring: default_table",
+     "scoring.default_table",
+     "driver"
+    ],
+    [
+     5,
+     "scoring: start_basis",
+     "scoring.start_basis",
+     "official_lineup"
+    ],
+    [
+     6,
+     "nuance: start_basis",
+     "scoring.nuances.start_basis",
+     "The official starting position counts, even when a driver drops to the rear (backup car, penalty)"
+    ],
+    [
+     6,
+     "nuance: dnf_dq",
+     "scoring.nuances.dnf_dq",
+     "A DNF scores its classified finishing position; a driver disqualified after the race scores his on-track finish (DK settles before post-race inspection)"
+    ],
+    [
+     6,
+     "nuance: laps_led",
+     "scoring.nuances.laps_led",
+     "Laps led at the line, caution laps included (they sum to the laps run)"
+    ],
+    [
+     6,
+     "nuance: fastest_laps",
+     "scoring.nuances.fastest_laps",
+     "NASCAR's loop-data fastest laps: green-flag laps, one driver per lap, without the restart lap after each caution"
+    ],
+    [
+     6,
+     "nuance: stage_points",
+     "scoring.nuances.stage_points",
+     "Stage points do not score on DK"
+    ],
+    [
+     6,
+     "nuance: rain_shortened",
+     "scoring.nuances.rain_shortened",
+     "A rain-shortened official race scores on its official results"
+    ],
+    [
+     6,
+     "nuance: finish_41_plus",
+     "scoring.nuances.finish_41_plus",
+     "41st or worse scores 0 finish points"
+    ],
+    [
+     6,
+     "scoring notes",
+     "scoring.notes",
+     "Unverified: finish points below 2nd, start basis, DNF/DQ placing, caution laps in laps led, the fastest-lap count, no stage points, rain-shortened races. Dev reconcile (2026-12-13, AC22): the DQ and fastest-lap rows below reproduce DK AvgPointsPerGame on the 2025 Sonoma CSV for 36/36 drivers within 1 pt (max gap 0.33) when every 2025 Cup race DK offered is a game (Clash, Duels, All-Star Open and Race included; starters only)."
+    ],
+    [
+     6,
+     "player status map",
+     "status_map",
+     "{\"O\":\"OUT\",\"OUT\":\"OUT\"}"
+    ],
+    [
+     6,
+     "not playing",
+     "not_playing",
+     "[\"OUT\"]"
+    ],
+    [
+     6,
+     "play probability by status",
+     "play_prob",
+     "{\"\":1}"
+    ]
+   ]
+  }
+ },
+ "_snapshot_note": "Python rulecheck rows per sport at build time; the JS test compares rows only while the sport's live hash equals the snapshot hash (a later corrections edit makes the snapshot stale, and the test says so)."
+}

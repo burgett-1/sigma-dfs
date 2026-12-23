@@ -68,10 +68,7 @@ def legal(ids, text=None) -> str | None:
         return "unknown id"
     if sum(int(rows[int(i)]["Salary"]) for i in ids) > 50000:
         return "cap"
-    bouts = [bout_of(text)[int(i)] for i in ids]
-    if len(set(bouts)) != 6:
-        return "fighter with his opponent"
-    return None
+    return None                                              # W4.1 (OA-5): DK allows opponent pairs
 
 
 def test_pairing_ownership_and_sources(runner):
@@ -112,8 +109,10 @@ def test_lineups_and_field_legal(runner, small):
     from pipeline.sports import slots
     b = runner.bank_for(H.CARD_DG)
     pool = sim.build_pool(runner.rows[H.CARD_DG], "classic", slots.spec("MMA", "classic"), bank=b)
-    field = sim.sample_field(pool, 300, np.random.default_rng(1), runner.rules())
-    assert len(field) >= 285
+    field = sim.sample_field(pool, 2000, np.random.default_rng(1), runner.rules())
+    assert len(field) >= 1900
+    rate = np.mean([len({int(pool.game[i]) for i in f}) < 6 for f in field])
+    assert 0.01 <= rate <= 0.05, rate                        # W4.1 R3: calibrated field pair rate
     spend = []
     for f in field:
         ids = [int(pool.ids[i]) for i in f]
@@ -192,10 +191,12 @@ def test_real_dk_bout_pairing_and_legality(small):
     rows = [{**p, "proj": 50.0 + (p["salary"] - 8000) / 100, "mean": 50.0, "std_dev": 25.0, "own": 600 / len(s.players),
              "q": None} for p in s.players]
     pool = sim.build_pool(rows, "classic", slots.spec("MMA", "classic"))
-    field = sim.sample_field(pool, 200, np.random.default_rng(2), {"max_per_game": 1})
+    field = sim.sample_field(pool, 2000, np.random.default_rng(2), {})
     game = {int(pool.ids[i]): int(pool.game[i]) for i in range(len(pool.ids))}
     for f in field:
         ids = [int(pool.ids[i]) for i in f]
-        assert len({game[i] for i in ids}) == 6 and int(pool.sal[list(f)].sum()) <= 50000
-    lus = sim.generate_lineups(pool, 30, {"max_per_game": 1, "min_salary": 47000}, {}, seed=2, exact=False)
-    assert lus and all(len({game[int(pool.ids[i])] for i in lu}) == 6 for lu in lus)  # builds: never pairs
+        assert len(set(ids)) == 6 and int(pool.sal[list(f)].sum()) <= 50000
+    rate = np.mean([len({game[int(pool.ids[i])] for i in f}) < 6 for f in field])
+    assert len(field) >= 1900 and 0.01 <= rate <= 0.05, rate   # W4.1 R3: calibrated field pair rate
+    lus = sim.generate_lineups(pool, 30, {"min_salary": 47000}, {}, seed=2, exact=False)
+    assert lus and all(len(set(lu)) == 6 and int(pool.sal[list(lu)].sum()) <= 50000 for lu in lus)  # builds: DK-legal, pairs allowed

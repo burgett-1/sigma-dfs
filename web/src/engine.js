@@ -503,8 +503,11 @@ export function sampleField(sim, players, kind, n, rng, spec) {
   const w = players.map((p) => Math.log(Math.max(p.own || 0.05, 0.05) / 100));
   const out = [];
   let tries = 0;
+  const pairState = spec && spec.fieldPairRate > 0 ? pairSetup(sim, players, spec) : null;
   while (out.length < n && tries < n * 30) {
     tries++;
+    if (pairState && pairState.paired === null) pairState.paired = pairState.pairs.length > 0 && rng() < spec.fieldPairRate;
+    if (pairState && pairState.paired) pairState.pick = pickPair(pairState, rng);
     const keys = w.map((x) => x + rng.gumbel());
     const order = keys.map((_, i) => i).filter((i) => sim.mu[i] > 0).sort((x, y) => keys[y] - keys[x]);
     if (kind === "showdown" && spec && spec.sport !== "NBA") {
@@ -532,6 +535,11 @@ export function sampleField(sim, players, kind, n, rng, spec) {
       continue;
     }
     const minCl = spec ? spec.fieldMinSalary : 48500;
+    if (spec && spec.fieldPairRate > 0) {   // W4.1 R3 (MMA): calibrated opponent pairs, same algorithm as sim.py _sample_field_pairs
+      const lu = pairFieldLineup(sim, players, slots, cap, minCl, order, rng, pairState);
+      if (lu) out.push(lu.map((p) => [p, 1]));
+      continue;
+    }
     const masks = slots.map((s) => s.mask), lu = []; let spent = 0;
     const minSal = Math.min(...players.map((p) => p.salary));
     for (const p of order) {
@@ -543,6 +551,43 @@ export function sampleField(sim, players, kind, n, rng, spec) {
     if (lu.length === size && spent >= minCl && rulesOk(lu, sim, { stack: false })) out.push(lu.map((p) => [p, 1]));
   }
   return out;
+}
+
+// W4.1 R3: bouts (two fighters sharing a game) and their ownership-product weights
+function pairSetup(sim, players, spec) {
+  const byGame = new Map();
+  for (let i = 0; i < players.length; i++) { if (!(sim.mu[i] > 0)) continue; const g = sim.game[i]; if (!byGame.has(g)) byGame.set(g, []); byGame.get(g).push(i); }
+  const pairs = [...byGame.entries()].sort((a, b) => a[0] - b[0]).map(([, v]) => v).filter((v) => v.length === 2);
+  const own = (i) => Math.max(players[i].own || 0, 1e-6);
+  const pw = pairs.map(([a, b]) => own(a) * own(b)), tot = pw.reduce((x, y) => x + y, 0);
+  return { pairs, cum: pw.map(((s) => (x) => (s += x / tot))(0)), paired: null, pick: null };
+}
+function pickPair(st, rng) {
+  const u = rng(); let k = 0;
+  while (k < st.cum.length - 1 && st.cum[k] < u) k++;
+  return st.pairs[k];
+}
+// One field lineup: in the pair branch both fighters of the drawn bout are seeded and
+// the rest are one per bout; otherwise the ownership draw must hold no pair (today's rule).
+// The branch is kept until a lineup is accepted, so the rate holds whatever the rejections.
+function pairFieldLineup(sim, players, slots, cap, minCl, order, rng, st) {
+  const size = slots.length, masks = slots.map((s) => s.mask);
+  const minSal = Math.min(...players.map((p) => p.salary));
+  const paired = st.paired;
+  const lu = paired ? st.pick.slice() : [];
+  let spent = lu.reduce((s, p) => s + players[p].salary, 0);
+  for (const p of order) {
+    if (lu.length === size) break;
+    if (lu.includes(p) || (paired && lu.some((q) => sim.game[q] === sim.game[p]))) continue;
+    if (spent + players[p].salary + (size - 1 - lu.length) * minSal > cap) continue;
+    if (!canAssign(lu.concat([p]).map((q) => sim.code[q]), masks)) continue;
+    lu.push(p); spent += players[p].salary;
+  }
+  if (lu.length !== size || spent < minCl || spent > cap || new Set(lu).size !== size) return null;
+  const nPairs = size - new Set(lu.map((p) => sim.game[p])).size;
+  if (nPairs !== (paired ? 1 : 0) || !rulesOk(lu, sim, { stack: false })) return null;
+  st.paired = null;
+  return lu;
 }
 
 // Registry-sport showdown lineup that spends like the public (same algorithm as
