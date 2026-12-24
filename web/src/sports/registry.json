@@ -44,7 +44,9 @@
               { "stats": ["pts", "reb", "ast", "stl", "blk"], "gte": 10, "min_count": 3, "pts": 3.0 }
             ]
           }
-        }
+        },
+        "verified_at": "2026-12-12 (pre-existing owner verification)",
+        "verified_hash": "8a50ae652c4374cafa7c80f619e7fc63caef93e44af07885181db351100fbaa6"
       },
       "corr": { "model": "game_team", "default": { "team": 0.02, "opp": 0.05 } },
       "ownership": { "coef": { "value": 1.55, "proj": 0.85, "bump": 2.0, "q": -0.5 }, "cap": 80 },
@@ -1065,13 +1067,14 @@
           "cap": 50000, "positions": ["F"],
           "slots": [ { "label": "F", "pos": ["F"] }, { "label": "F", "pos": ["F"] }, { "label": "F", "pos": ["F"] },
                      { "label": "F", "pos": ["F"] }, { "label": "F", "pos": ["F"] }, { "label": "F", "pos": ["F"] } ],
-          "late_swap": "per_game", "enforce_rules": true, "max_per_game": 1, "field_min_salary": 48000, "pool_min_salary": 47000
+          "late_swap": "per_game", "enforce_rules": true, "field_min_salary": 48000, "pool_min_salary": 47000,
+          "field_pair_rate": 0.025, "field_pair_source": "owner export 674/27,233 (2025-07-13)"
         }
       },
       "scoring": {
         "id": "mma-v1", "source": "RotoWire / DK MMA scoring (P3-1.2; DK page returned 403)", "as_of": "2026-12-06", "verified": false,
         "default_table": "fighter",
-        "notes": "Unverified: DQ wins counted as finishes, the quick-win clock is fight time, no-contest stats score with no bonus, the opponent rule (max one fighter per bout).",
+        "notes": "Unverified: DQ wins counted as finishes, the quick-win clock is fight time, no-contest stats score with no bonus. Opponent pairs are allowed (DK rule; owner-confirmed OA-5, 2026-12-12).",
         "tables": {
           "fighter": {
             "per_stat": { "strikes": 0.2, "sig_strikes": 0.2, "control_s": 0.03, "td": 5, "rev": 5, "kd": 10 },
@@ -1098,12 +1101,14 @@
               "tools": ["pool", "lineups", "lateswap", "single", "exposures", "ownership", "accuracy"] }
     },
     "NAS": {
-      "code": "NAS", "label": "NASCAR", "dk_sport": "NAS", "enabled": false, "data_prefix": "nas/", "team_sport": false,
+      "code": "NAS", "label": "NASCAR", "dk_sport": "NAS", "enabled": true, "data_prefix": "nas/", "team_sport": false,
+      "sim_model": "bank",
+      "csv_extra": ["Start", "StartBasis", "PWin", "PTop5", "PTop10", "ELed", "EFast", "PDNF", "PDUp", "TrackType", "Modelled", "PQual"],
       "season": { "windows": [["02-01", "11-15"]], "note_off": "Returns in February" },
       "lobby": { "window": "lookahead", "lookahead_hours": 120, "keep_after_start_hours": 8,
                  "skip_words": ["tiers", "snake", "pick6", "in-game", "best ball", "arcade", "single stat"] },
       "game_types": { "173": { "kind": "classic", "csv_ct": 173 } },
-      "position_source": "roster", "use_csv_status": true, "status_map": {}, "play_prob": { "": 1.0 }, "not_playing": ["OUT"],
+      "position_source": "roster", "use_csv_status": true, "status_map": { "O": "OUT", "OUT": "OUT" }, "play_prob": { "": 1.0 }, "not_playing": ["OUT"],
       "kinds": {
         "classic": {
           "cap": 50000, "positions": ["D"],
@@ -1112,9 +1117,53 @@
           "late_swap": "none", "enforce_rules": true, "field_min_salary": 48000, "pool_min_salary": 47000
         }
       },
-      "scoring": { "id": "nas-draft", "source": "Stokastic (2026-06-17); DK Network (2020)", "as_of": "2026-11-26", "verified": false, "tables": null },
-      "corr": { "model": "game_team", "default": { "team": 0.0, "opp": 0.0 } },
-      "ui": { "pos_colors": { "D": "#fb923c" } }
+      "scoring": {
+        "id": "nas-v1", "source": "Stokastic (2026-06-17); DK Network (2020); finish table below 2nd from the standard DK NASCAR table (unverified)",
+        "as_of": "2026-12-12", "verified": false, "default_table": "driver", "start_basis": "official_lineup",
+        "notes": "Unverified: finish points below 2nd, start basis, DNF/DQ placing, caution laps in laps led, the fastest-lap count, no stage points, rain-shortened races. Dev reconcile (2026-12-13, AC22): the DQ and fastest-lap rows below reproduce DK AvgPointsPerGame on the 2025 Sonoma CSV for 36/36 drivers within 1 pt (max gap 0.33) when every 2025 Cup race DK offered is a game (Clash, Duels, All-Star Open and Race included; starters only).",
+        "nuances": {
+          "start_basis": "The official starting position counts, even when a driver drops to the rear (backup car, penalty)",
+          "dnf_dq": "A DNF scores its classified finishing position; a driver disqualified after the race scores his on-track finish (DK settles before post-race inspection)",
+          "laps_led": "Laps led at the line, caution laps included (they sum to the laps run)",
+          "fastest_laps": "NASCAR's loop-data fastest laps: green-flag laps, one driver per lap, without the restart lap after each caution",
+          "stage_points": "Stage points do not score on DK",
+          "rain_shortened": "A rain-shortened official race scores on its official results",
+          "finish_41_plus": "41st or worse scores 0 finish points"
+        },
+        "tables": {
+          "driver": {
+            "per_stat": { "place_diff": 1, "laps_led": 0.25, "fastest_laps": 0.45 },
+            "finish_points": [[1, 1, 45], [2, 2, 42], [3, 3, 41], [4, 4, 40], [5, 5, 39], [6, 6, 38], [7, 7, 37], [8, 8, 36], [9, 9, 35], [10, 10, 34], [11, 11, 32], [12, 12, 31], [13, 13, 30], [14, 14, 29], [15, 15, 28], [16, 16, 27], [17, 17, 26], [18, 18, 25], [19, 19, 24], [20, 20, 23], [21, 21, 21], [22, 22, 20], [23, 23, 19], [24, 24, 18], [25, 25, 17], [26, 26, 16], [27, 27, 15], [28, 28, 14], [29, 29, 13], [30, 30, 12], [31, 31, 10], [32, 32, 9], [33, 33, 8], [34, 34, 7], [35, 35, 6], [36, 36, 5], [37, 37, 4], [38, 38, 3], [39, 39, 2], [40, 40, 1]]
+          }
+        }
+      },
+      "ownership": { "coef": { "value": 1.2, "proj": 1.0, "pd_upside": 0.6, "dominator_front5": 0.5, "salary_10k": 0.3 },
+                     "total": 600, "cap": 70, "calibrated": false },
+      "projection": { "S": 20000, "bank_K": 2000, "opt_sims": 800 },
+      "model": {
+        "note": "Dev calibration 2026-12-13 (W4.4.3): laps-led / fastest-lap concentration matched to the 2024-2026 HHI per track type; PL coefficients [theta, -log start, z practice, z qualifying, running-position form] fitted on 2022-2026 races; cautions, hazards and wrecks are re-estimated from history at run time. Round 2 (2026-12-13): fastest laps are the loop-data count (fast_frac = counted share of green laps per type) and lam_fast is re-matched to that HHI. Changes round (W4a-B2/B3): qualifying speed 0 = no time; non-starter rows dropped; coefs and blend refitted.",
+        "types": { "superspeedway": { "lam_lead": 0.7, "rho_lead": 0.0, "lam_fast": 0.27, "fast_frac": 0.9645 }, "intermediate": { "lam_lead": 1.0, "rho_lead": 0.6, "lam_fast": 0.66, "fast_frac": 0.9656 }, "short": { "lam_lead": 1.3, "rho_lead": 0.0, "lam_fast": 0.64, "fast_frac": 0.9778 }, "road": { "lam_lead": 1.3, "rho_lead": 0.6, "lam_fast": 0.77, "fast_frac": 0.9339 } },
+        "coefs": { "superspeedway": [0.4115, -0.0373, -0.0199, 0.0571, 0.1647], "intermediate": [0.4437, 0.1961, 0.1226, 0.0541, 0.1804], "short": [0.3976, 0.1653, 0.0967, 0.146, 0.2312], "road": [0.221, 0.3118, 0.1019, 0.0422, 0.0715] },
+        "q_coefs": [1.1661, 0.4623],
+        "blend": { "fp": [-7.1622, 0.7272, 0.5289], "led20": [1.9736, 1.4695, 0.435], "note": "W4a round 2: DK-points projection = fp[0] + fp[1] * sim mean + fp[2] * baseline (driver's trailing-10 DK points at the track type, shrunk to his trailing-10 overall); P(laps led >= 20) = logistic(led20 . [1, logit sim, logit baseline]). Fitted on the 2023-2026 walk-forward backtest rows; the backtest itself refits them on earlier races only." },
+        "p_short": { "a": -3.603, "b": 0.299, "feature": "forecast precipitation (mm) over the 4 h after the scheduled start", "fit": "Open-Meteo archive, 2023-2026 Cup points races (n 144, 5 shortened); weak" }
+      },
+      "corr": { "model": "bank" },
+      "cadence": {
+        "rows": [
+          { "state": "lock_lt_3h", "lobby": 10, "salaries": 5, "context": 10, "project": 10, "opt": 30 },
+          { "state": "grid_set", "lobby": 30, "salaries": 30, "context": 30, "project": 60, "opt": 120 },
+          { "state": "pre_qualifying", "lobby": 60, "salaries": 60, "context": 30, "project": 60, "opt": 240 },
+          { "state": "lock_3_24h", "lobby": 60, "salaries": 60, "context": 30, "project": 60, "opt": 240 },
+          { "state": "lock_24_144h", "lobby": 240, "salaries": 240, "context": 360, "project": 240, "opt": null },
+          { "state": "in_progress", "lobby": 60, "salaries": null, "context": 60, "project": null, "opt": null },
+          { "state": "no_group", "lobby": 360, "salaries": null, "context": null, "project": null, "opt": null },
+          { "state": "off_season", "lobby": 1440, "salaries": null, "context": null, "project": null, "opt": null }
+        ],
+        "history": 360, "audit": { "weekday": 1, "hour_et": 10 }
+      },
+      "ui": { "pos_colors": { "D": "#fb923c" }, "hide_columns": ["Team", "Opp", "Minutes", "FptsPerMin", "MinutesRestricted", "BatOrder"],
+              "tools": ["pool", "lineups", "single", "exposures", "ownership", "accuracy"] }
     }
   }
 }

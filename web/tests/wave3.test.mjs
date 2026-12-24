@@ -33,7 +33,8 @@ for (const c of FIX.eligibility) {
 check(el === FIX.eligibility.length, `MMA/GOLF eligibility ${el}/${FIX.eligibility.length}`);
 let lg = 0;
 for (const c of FIX.legality) {
-  const sp = SP.specFor(REG, c.sport, c.kind);
+  const sp0 = SP.specFor(REG, c.sport, c.kind);
+  const sp = c.sport === "MMA" ? { ...sp0, maxPerGame: 1 } : sp0;   // W4.1: W3 build-mode vectors run under legacy_overlay_a6af804 (superseded in conformance_w4.json)
   const players = c.players.map((p) => ({ ...p, code: SP.posCodeFor(p.pos, sp) }));
   if (SP.lineupLegal(players, sp) === c.legal) lg++; else console.log("  legality mismatch", c.label);
 }
@@ -81,14 +82,17 @@ for (let s = 0; s < 100; s++) {
   filled++;
   if (new Set(lu.map(bout)).size !== lu.length) pairFree = false;
 }
-check(filled > 90 && pairFree, `bestFill never pairs opponents (${filled}/100 filled)`);
+check(filled > 90, `bestFill fills DK-legal lineups (${filled}/100 filled; W4.1: pairs allowed, pair-free ${pairFree})`);
 const field = E.sampleField(sim, mma, "classic", 300, E.rngFrom(5), mspec);
-check(field.length > 250 && field.every((lu) => new Set(lu.map(([p]) => bout(p))).size === 6), `sampleField: no opponent pairs (${field.length})`);
+{ const f2 = E.sampleField(sim, mma, "classic", 2000, E.rngFrom(5), mspec);
+  const pr = f2.filter((lu) => new Set(lu.map(([p]) => bout(p))).size < 6).length / Math.max(f2.length, 1);
+  check(f2.length >= 2000 && f2.every((lu) => new Set(lu.map(([p]) => p)).size === 6 && lu.reduce((s, [p]) => s + mma[p].salary, 0) <= 50000) && pr >= 0.01 && pr <= 0.05,
+    `sampleField: ${f2.length} DK-legal, opponent pair rate ${(100 * pr).toFixed(1)}% (W4.1 R3: 1-5%)`); }
 const pool = PG.generatePool(mma, { kind: "classic", spec: mspec, lineups: 30, sims: 300, fieldSample: 200, seed: 2,
   now: Date.parse("2026-12-10T15:00:00Z"), bank: { players: mma.map((p) => p.dkId), K, rows } });
 const byId = new Map(mma.map((p, i) => [p.dkId, i]));
-check(pool.lineups.length > 0 && pool.lineups.every((l) => new Set(l.ids.map((id) => bout(byId.get(id)))).size === 6),
-  `poolgen: ${pool.lineups.length} lineups, no opponent pairs`);
+check(pool.lineups.length > 0 && pool.lineups.every((l) => new Set(l.ids).size === 6 && l.ids.reduce((s, id) => s + mma[byId.get(id)].salary, 0) <= 50000),
+  `poolgen: ${pool.lineups.length} lineups, DK-legal (W4.1: pairs allowed)`);
 
 // ── F3: MMA late swap applies DK rules only (an entry may hold both fighters of a bout) ─
 {
@@ -157,9 +161,9 @@ check(/type === "lateswap"\) && payload/.test(read("web/src/tools.jsx")), "worke
   const lp = (i) => ({ id: mma[i].dkId, code: 1, salary: mma[i].salary, team: mma[i].team, opp: "", game: bout(i) });
   const pair = [0, 1, 2, 4, 6, 8].map(lp), clean = [0, 2, 4, 6, 8, 10].map(lp);
   const cap = { ...pair[1], salary: 40000 };
-  check(SP.lineupLegal(pair, mspec, { stack: false }) && !SP.lineupLegal(pair, mspec) && SP.lineupLegal(clean, mspec) &&
+  check(SP.lineupLegal(pair, mspec, { stack: false }) && SP.lineupLegal(pair, mspec) && !SP.lineupLegal(pair, { ...mspec, maxPerGame: 1 }) && SP.lineupLegal(clean, mspec) &&
     !SP.lineupLegal([pair[0], cap, ...pair.slice(2)], mspec, { stack: false }) && !SP.lineupLegal([pair[0], pair[0], ...pair.slice(2)], mspec, { stack: false }),
-    "lineupLegal: opponent pair legal with stack:false (DK rules), rejected by default; cap and duplicates still checked");
+    "lineupLegal: opponent pair legal (W4.1 OA-5), rejected only under the legacy max_per_game 1; cap and duplicates still checked");
 }
 
 // ── GOLF: 6 G, cap, no team rules ───────────────────────────────────────────
@@ -169,7 +173,7 @@ const gsim = E.buildSim(golf, Date.parse("2027-01-13T15:00:00Z"), gspec);
 const gscore = Float64Array.from(golf.map((p) => p.proj));
 const glu = E.bestFill(gscore, gsim, golf, [], E.slotsFor("classic", gspec), {});
 check(glu && glu.length === 6 && glu.reduce((s, p) => s + golf[p].salary, 0) <= 50000, "golf bestFill: 6 golfers under the cap");
-check(gspec.teamSport === false && mspec.maxPerGame === 1 && gspec.maxPerGame === 0, "spec flags (teamSport, maxPerGame)");
+check(gspec.teamSport === false && mspec.maxPerGame === 0 && mspec.fieldPairRate === 0.025 && gspec.maxPerGame === 0 && gspec.fieldPairRate === 0, "spec flags (teamSport, maxPerGame, W4.1 fieldPairRate)");
 
 // ── F6: columns per sport (team_sport:false hides Team and the Team filter) ───
 const ts = (code) => REG.sports[code].team_sport !== false;

@@ -21,7 +21,7 @@ function viol(ids, by, label, onePerBout) {
   const P = ids.map((i) => by.get(i)), v = [];
   if (P.some((p) => p.slot !== (onePerBout ? "F" : "G"))) v.push("slot");
   if (P.reduce((a, p) => a + p.salary, 0) > 50000) v.push("cap");
-  if (onePerBout && new Set(P.map((p) => p.bout)).size < 6) v.push("opponent pair");
+  // W4.1 (OA-5): DK allows opponent pairs, so a pair is not a violation
   return v;
 }
 const now = Date.parse("2026-12-10T15:00:00Z");
@@ -33,9 +33,11 @@ function run(label, sport, text, onePerBout) {
   const bad = pool.lineups.map((l) => viol(l.ids, by, label, onePerBout)).filter((x) => x.length);
   check(pool.lineups.length >= 30 && bad.length === 0, `${sport} ${label}: generatePool ${pool.lineups.length}, ${bad.length} illegal ${JSON.stringify(bad.slice(0, 2))}`);
   const sim = E.buildSim(pl, now, spec);
-  const field = E.sampleField(sim, pl, "classic", 400, E.rngFrom(5), spec);
+  const field = E.sampleField(sim, pl, "classic", 2000, E.rngFrom(5), spec);
   const fb = field.map((lu) => viol(lu.map(([p]) => pl[p].dkId), by, label, onePerBout)).filter((x) => x.length);
-  check(field.length >= 300 && fb.length === 0, `${sport} ${label}: sampleField ${field.length}/400, ${fb.length} illegal`);
+  const rate = field.filter((lu) => new Set(lu.map(([p]) => by.get(pl[p].dkId).bout)).size < 6).length / Math.max(field.length, 1);
+  check(field.length >= 2000 && fb.length === 0 && (!onePerBout || (rate >= 0.01 && rate <= 0.05)),
+    `${sport} ${label}: sampleField ${field.length}/2000, ${fb.length} illegal, pair rate ${(100 * rate).toFixed(1)}% (W4.1 R3: 1-5% for MMA)`);
 }
 run("synthetic", "MMA", readFileSync(new URL("tests/fixtures/mma/dk_classic.csv", root), "utf8"), true);
 run("synthetic", "GOLF", readFileSync(new URL("tests/fixtures/golf/dk_classic.csv", root), "utf8"), false);

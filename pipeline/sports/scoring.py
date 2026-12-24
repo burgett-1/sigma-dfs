@@ -17,6 +17,8 @@ Wave 3 (individual sports):
   tournament_bonuses  {all_under_70}         GOLF: stat all_under_70 (0/1)
   finish_points       [[lo, hi, pts]]        GOLF: by finish position (stats finish_pos,
                                              finish_ties), tie_rule "full" | "average"
+Wave 4 (NAS): finish_points (no ties) + per_stat place_diff, a derived stat
+(start_pos - finish_pos) computed when the table weights it and it is absent.
 Missing stats count as 0. Results are rounded to 2 dp.
 """
 from __future__ import annotations
@@ -50,6 +52,8 @@ def _col(stats, k):
 def score(stats, table: dict):
     """DK points for one stat line (dict -> float) or many (DataFrame -> Series)."""
     frame = isinstance(stats, pd.DataFrame)
+    if "place_diff" in (table.get("per_stat") or {}) and "place_diff" not in stats:
+        stats = _with_place_diff(stats, frame)
     total = pd.Series(0.0, index=stats.index) if frame else 0.0
     for k, w in (table.get("per_stat") or {}).items():
         total = total + _col(stats, k) * float(w)
@@ -80,6 +84,18 @@ def score(stats, table: dict):
     if frame:
         return total.round(2)
     return round(float(total), 2)
+
+
+def _with_place_diff(stats, frame: bool):
+    """W4.3 derived stat (NAS): place_diff = start_pos - finish_pos (negative when
+    a driver loses spots); 0 when either is missing."""
+    if frame:
+        out = stats.copy()
+        ok = (_col(stats, "start_pos") > 0) & (_col(stats, "finish_pos") > 0)
+        out["place_diff"] = (_col(stats, "start_pos") - _col(stats, "finish_pos")).where(ok, 0.0)
+        return out
+    st, fi = _col(stats, "start_pos"), _col(stats, "finish_pos")
+    return {**stats, "place_diff": (st - fi) if st > 0 and fi > 0 else 0.0}
 
 
 def finish_points(pos, ties, table: dict) -> float:

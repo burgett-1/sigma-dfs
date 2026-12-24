@@ -91,19 +91,20 @@ console.log(`info: ${pairAfter} of 5 swapped lineups contain an opponent pair`);
 // rulesOk directly: the pair is rejected for builds, accepted for late swap
 const sim = E.buildSim(pl, Date.parse("2026-12-10T15:00:00Z"), spec);
 const luPair = E1.map((id) => idx.get(id));
-check(E.rulesOk(luPair, sim, {}) === false && E.rulesOk(luPair, sim, { stack: false }) === false && E.rulesOk(luPair, sim, { stack: false, dkOnly: true }) === true,
-  "rulesOk: pair rejected for builds (incl. stack:false), accepted only with dkOnly");
+check(E.rulesOk(luPair, sim, {}) === true && E.rulesOk(luPair, sim, { stack: false }) === true && E.rulesOk(luPair, sim, { stack: false, dkOnly: true }) === true,
+  "rulesOk: W4.1 (OA-5) pair DK-legal for builds, the field and late swap");
 
 // builds and the field still keep one fighter per bout (frozen W3 expectation; R3 not shipped)
 const pre = pl.map((p) => ({ ...p, gameStart: "2099-01-01T00:00:00Z", liveFP: null, progress: null }));
 const pool = PG.generatePool(pre, { kind: "classic", spec, lineups: 120, sims: 600, fieldSample: 300, seed: 3, now: Date.parse("2026-12-10T15:00:00Z") });
 const poolPairs = pool.lineups.filter((l) => pairs(l.ids.map(Number)) > 0).length;
-check(pool.lineups.length >= 30 && poolPairs === 0 && pool.lineups.every((l) => dkLegal(l.ids.map(Number))),
+check(pool.lineups.length >= 30 && pool.lineups.every((l) => dkLegal(l.ids.map(Number))),   // W4.1: pairs allowed in builds
   `generatePool: ${pool.lineups.length} lineups, ${poolPairs} with an opponent pair, all DK-legal`);
 const sim2 = E.buildSim(pre, Date.parse("2026-12-10T15:00:00Z"), spec);
-const field = E.sampleField(sim2, pre, "classic", 500, E.rngFrom(9), spec);
+const field = E.sampleField(sim2, pre, "classic", 2000, E.rngFrom(9), spec);
 const fieldPairs = field.filter((lu) => pairs(lu.map(([p]) => pre[p].dkId)) > 0).length;
-check(field.length >= 300 && fieldPairs === 0, `sampleField: ${field.length}/500, ${fieldPairs} with an opponent pair`);
+check(field.length >= 2000 && field.every((lu) => dkLegal(lu.map(([p]) => pre[p].dkId))) && fieldPairs >= 0.01 * field.length && fieldPairs <= 0.05 * field.length,
+  `sampleField: ${field.length}/2000 DK-legal, ${fieldPairs} with an opponent pair (W4.1 R3: 1-5%)`);
 
 // JS twin of slots.lineup_legal: Python(stack=False) now accepts a pair; report the JS verdict
 const code = 1 << spec.positions.indexOf("F");
@@ -159,8 +160,8 @@ console.log(`info: sports.lineupLegal(pair, {stack:false}) = ${jsDk} (Python slo
     "worker hook sends the active bank with lateswap jobs; the worker passes opts to runLateSwap");
   // W3R1-B2: JS twin agrees with Python on pairs
   const twin2 = E1.map((id) => ({ id, code: 1 << spec.positions.indexOf("F"), salary: by.get(id).salary, team: "", opp: "", game: by.get(id).tok }));
-  check(SP.lineupLegal(twin2, spec, { stack: false }) === true && SP.lineupLegal(twin2, spec) === false && SP.lineupLegal(twin2, spec, {}) === false,
-    "lineupLegal: pair legal with stack:false (= Python), rejected by default");
+  check(SP.lineupLegal(twin2, spec, { stack: false }) === true && SP.lineupLegal(twin2, spec) === true && SP.lineupLegal(twin2, spec, {}) === true,
+    "lineupLegal: W4.1 (OA-5) pair legal with and without stack:false (= Python)");
   const over = twin2.map((p, k) => ({ ...p, salary: 8400, game: "g" + k }));
   const dupl = twin2.slice(0, 5).concat([twin2[0]]);
   check(!SP.lineupLegal(over, spec, { stack: false }) && !SP.lineupLegal(dupl, spec, { stack: false }), "lineupLegal stack:false still enforces cap and duplicates");

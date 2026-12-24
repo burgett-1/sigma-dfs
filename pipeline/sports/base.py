@@ -228,6 +228,12 @@ class SportRunner:
     def estimate(self, rows: list[dict], kind: str) -> None:
         raise NotImplementedError
 
+    def slate_rows(self, s, base_rows: dict) -> dict:
+        """The projected rows for one draft group, {dk_player_id: row}. Every
+        group shares `base_rows` unless a sport models groups separately (NAS:
+        one race per group, W4a Critic C1)."""
+        return base_rows
+
     def load_history(self) -> pd.DataFrame:
         raise NotImplementedError
 
@@ -383,8 +389,9 @@ class SportRunner:
             slate_meta = []
             for s in slates:
                 srows = []
+                src = self.slate_rows(s, base_rows)
                 for p in s.players:
-                    r = dict(base_rows[p["dk_player_id"]])
+                    r = dict(src[p["dk_player_id"]])
                     r.update(draftable_id=p["draftable_id"], cpt_id=p.get("cpt_id"), cpt_salary=p.get("cpt_salary"),
                              salary=p["salary"], position=p["position"])
                     r["value"] = round(r["proj"] / (r["salary"] / 1000.0), 3) if r["salary"] else 0.0

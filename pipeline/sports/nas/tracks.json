@@ -1,0 +1,265 @@
+{
+ "_header": [
+  "Hand-maintained NAS track table (W4.4.4). Aggregate, public facts only.",
+  "Ids, names and lengths come from the cf.nascar.com race lists 2022-2027 (length = scheduled distance / scheduled laps).",
+  "Type rules: superspeedway = Daytona (105), Talladega (82) and Atlanta (111; drafting since its 2022 reprofile);",
+  "road = road and street courses (Road America, Sonoma, Watkins Glen, the Charlotte and Indianapolis road courses, COTA, Chicago Street, San Diego Street, Mexico City);",
+  "short = ovals under 1.1 miles (Bristol incl. dirt, Martinsville, Richmond, Phoenix, Dover, New Hampshire, Iowa, North Wilkesboro, Bowman Gray, the Coliseum);",
+  "intermediate = every other oval. An unknown track id is typed intermediate with a health note.",
+  "lat/lon: approximate public track coordinates (for the Open-Meteo precipitation forecast)."
+ ],
+ "tracks": {
+  "4": {
+   "name": "Darlington Raceway",
+   "length_mi": 1.366,
+   "type": "intermediate",
+   "lat": 34.297,
+   "lon": -79.905
+  },
+  "14": {
+   "name": "Bristol Motor Speedway",
+   "length_mi": 0.533,
+   "type": "short",
+   "lat": 36.516,
+   "lon": -82.257
+  },
+  "22": {
+   "name": "Martinsville Speedway",
+   "length_mi": 0.525,
+   "type": "short",
+   "lat": 36.634,
+   "lon": -79.851
+  },
+  "26": {
+   "name": "Richmond Raceway",
+   "length_mi": 0.75,
+   "type": "short",
+   "lat": 37.592,
+   "lon": -77.419
+  },
+  "34": {
+   "name": "Road America",
+   "length_mi": 4.032,
+   "type": "road",
+   "lat": 43.797,
+   "lon": -87.99
+  },
+  "38": {
+   "name": "Auto Club Speedway",
+   "length_mi": 2.0,
+   "type": "intermediate",
+   "lat": 34.089,
+   "lon": -117.5
+  },
+  "39": {
+   "name": "Chicagoland Speedway",
+   "length_mi": 1.498,
+   "type": "intermediate",
+   "lat": 41.475,
+   "lon": -88.057
+  },
+  "40": {
+   "name": "Homestead-Miami Speedway",
+   "length_mi": 1.5,
+   "type": "intermediate",
+   "lat": 25.452,
+   "lon": -80.409
+  },
+  "41": {
+   "name": "Kansas Speedway",
+   "length_mi": 1.498,
+   "type": "intermediate",
+   "lat": 39.116,
+   "lon": -94.831
+  },
+  "42": {
+   "name": "Las Vegas Motor Speedway",
+   "length_mi": 1.498,
+   "type": "intermediate",
+   "lat": 36.272,
+   "lon": -115.011
+  },
+  "43": {
+   "name": "Texas Motor Speedway",
+   "length_mi": 1.5,
+   "type": "intermediate",
+   "lat": 33.037,
+   "lon": -97.282
+  },
+  "45": {
+   "name": "World Wide Technology Raceway",
+   "length_mi": 1.25,
+   "type": "intermediate",
+   "lat": 38.651,
+   "lon": -90.136
+  },
+  "52": {
+   "name": "Nashville Superspeedway",
+   "length_mi": 1.33,
+   "type": "intermediate",
+   "lat": 36.045,
+   "lon": -86.411
+  },
+  "75": {
+   "name": "Autódromo Hermanos Rodríguez",
+   "length_mi": 2.42,
+   "type": "road",
+   "lat": 19.404,
+   "lon": -99.091
+  },
+  "82": {
+   "name": "Talladega Superspeedway",
+   "length_mi": 2.66,
+   "type": "superspeedway",
+   "lat": 33.567,
+   "lon": -86.066
+  },
+  "84": {
+   "name": "Phoenix Raceway",
+   "length_mi": 1.0,
+   "type": "short",
+   "lat": 33.375,
+   "lon": -112.311
+  },
+  "99": {
+   "name": "Sonoma Raceway",
+   "length_mi": 1.99,
+   "type": "road",
+   "lat": 38.161,
+   "lon": -122.455
+  },
+  "103": {
+   "name": "Dover Motor Speedway",
+   "length_mi": 1.0,
+   "type": "short",
+   "lat": 39.19,
+   "lon": -75.53
+  },
+  "105": {
+   "name": "Daytona International Speedway",
+   "length_mi": 2.5,
+   "type": "superspeedway",
+   "lat": 29.186,
+   "lon": -81.07
+  },
+  "111": {
+   "name": "Atlanta Motor Speedway",
+   "length_mi": 1.538,
+   "type": "superspeedway",
+   "lat": 33.383,
+   "lon": -84.317
+  },
+  "123": {
+   "name": "Indianapolis Motor Speedway",
+   "length_mi": 2.5,
+   "type": "intermediate",
+   "lat": 39.795,
+   "lon": -86.235
+  },
+  "133": {
+   "name": "Michigan International Speedway",
+   "length_mi": 2.0,
+   "type": "intermediate",
+   "lat": 42.066,
+   "lon": -84.241
+  },
+  "138": {
+   "name": "New Hampshire Motor Speedway",
+   "length_mi": 1.058,
+   "type": "short",
+   "lat": 43.363,
+   "lon": -71.461
+  },
+  "157": {
+   "name": "Watkins Glen International",
+   "length_mi": 2.45,
+   "type": "road",
+   "lat": 42.337,
+   "lon": -76.927
+  },
+  "159": {
+   "name": "Bowman Gray Stadium",
+   "length_mi": 0.253,
+   "type": "short",
+   "lat": 36.086,
+   "lon": -80.257
+  },
+  "162": {
+   "name": "Charlotte Motor Speedway",
+   "length_mi": 1.5,
+   "type": "intermediate",
+   "lat": 35.352,
+   "lon": -80.683
+  },
+  "177": {
+   "name": "North Wilkesboro Speedway",
+   "length_mi": 0.625,
+   "type": "short",
+   "lat": 36.141,
+   "lon": -81.071
+  },
+  "198": {
+   "name": "Pocono Raceway",
+   "length_mi": 2.5,
+   "type": "intermediate",
+   "lat": 41.055,
+   "lon": -75.511
+  },
+  "206": {
+   "name": "Iowa Speedway",
+   "length_mi": 0.875,
+   "type": "short",
+   "lat": 41.678,
+   "lon": -93.016
+  },
+  "210": {
+   "name": "Charlotte Motor Speedway Road Course",
+   "length_mi": 2.32,
+   "type": "road",
+   "lat": 35.352,
+   "lon": -80.683
+  },
+  "211": {
+   "name": "Indianapolis Motor Speedway Road Course",
+   "length_mi": 2.439,
+   "type": "road",
+   "lat": 39.795,
+   "lon": -86.235
+  },
+  "214": {
+   "name": "Circuit of The Americas",
+   "length_mi": 3.41,
+   "type": "road",
+   "lat": 30.135,
+   "lon": -97.633
+  },
+  "216": {
+   "name": "Bristol Motor Speedway Dirt",
+   "length_mi": 0.502,
+   "type": "short",
+   "lat": 36.516,
+   "lon": -82.257
+  },
+  "217": {
+   "name": "Los Angeles Memorial Coliseum",
+   "length_mi": 0.25,
+   "type": "short",
+   "lat": 34.014,
+   "lon": -118.288
+  },
+  "218": {
+   "name": "Chicago Street Race",
+   "length_mi": 2.2,
+   "type": "road",
+   "lat": 41.876,
+   "lon": -87.619
+  },
+  "221": {
+   "name": "San Diego Street Course",
+   "length_mi": 3.4,
+   "type": "road",
+   "lat": 32.715,
+   "lon": -117.168
+  }
+ }
+}

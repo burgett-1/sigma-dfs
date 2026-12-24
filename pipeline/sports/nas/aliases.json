@@ -1,0 +1,9 @@
+{
+ "_header": "DK name -> NASCAR feed name (normalised by names.norm_name before matching). Add a row when a DK driver fails to join.",
+ "aliases": {
+  "Ricky Stenhouse Jr.": "Ricky Stenhouse Jr",
+  "Shane van Gisbergen": "Shane Van Gisbergen",
+  "John Hunter Nemechek": "John H. Nemechek",
+  "Daniel Suarez": "Daniel Suárez"
+ }
+}

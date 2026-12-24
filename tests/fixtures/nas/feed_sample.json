@@ -1,0 +1,431 @@
+{
+ "_note": "Trimmed NASCAR-format sample: field names as verified on the 2026 feeds; fake drivers, ids and teams.",
+ "weekend": {
+  "weekend_race": [
+   {
+    "race_id": 99801,
+    "race_name": "Sample 12",
+    "track_id": 41,
+    "track_name": "Kansas Speedway",
+    "race_date": "2026-06-01T15:00:00",
+    "scheduled_laps": 12,
+    "actual_laps": 12,
+    "number_of_cautions": 1,
+    "number_of_caution_laps": 2,
+    "results": [
+     {
+      "result_id": 0,
+      "finishing_position": 1,
+      "starting_position": 1,
+      "car_number": "1",
+      "driver_fullname": "Driver Aa",
+      "driver_id": 7001,
+      "team_id": 801,
+      "team_name": "Team 801",
+      "owner_id": 801,
+      "car_make": "Make",
+      "qualifying_speed": 169.0,
+      "laps_led": 7,
+      "laps_completed": 12,
+      "finishing_status": "Running",
+      "disqualified": false
+     },
+     {
+      "result_id": 1,
+      "finishing_position": 3,
+      "starting_position": 2,
+      "car_number": "2",
+      "driver_fullname": "Driver Ab",
+      "driver_id": 7002,
+      "team_id": 801,
+      "team_name": "Team 801",
+      "owner_id": 801,
+      "car_make": "Make",
+      "qualifying_speed": 168.0,
+      "laps_led": 0,
+      "laps_completed": 12,
+      "finishing_status": "Running",
+      "disqualified": false
+     },
+     {
+      "result_id": 2,
+      "finishing_position": 2,
+      "starting_position": 3,
+      "car_number": "3",
+      "driver_fullname": "Driver Ac",
+      "driver_id": 7003,
+      "team_id": 802,
+      "team_name": "Team 802",
+      "owner_id": 802,
+      "car_make": "Make",
+      "qualifying_speed": 167.0,
+      "laps_led": 5,
+      "laps_completed": 12,
+      "finishing_status": "Running",
+      "disqualified": false
+     },
+     {
+      "result_id": 3,
+      "finishing_position": 4,
+      "starting_position": 4,
+      "car_number": "4",
+      "driver_fullname": "Driver Ad",
+      "driver_id": 7004,
+      "team_id": 803,
+      "team_name": "Team 803",
+      "owner_id": 803,
+      "car_make": "Make",
+      "qualifying_speed": 166.0,
+      "laps_led": 0,
+      "laps_completed": 4,
+      "finishing_status": "Accident",
+      "disqualified": false
+     }
+    ],
+    "caution_segments": [
+     {
+      "start_lap": 5,
+      "end_lap": 6,
+      "reason": "Debris"
+     }
+    ],
+    "race_leaders": []
+   }
+  ],
+  "weekend_runs": [
+   {
+    "run_type": 1,
+    "run_name": "Practice",
+    "run_date": "2026-05-31T10:00:00",
+    "results": [
+     {
+      "driver_id": 7001,
+      "driver_name": "Driver Aa",
+      "best_lap_speed": 170
+     },
+     {
+      "driver_id": 7002,
+      "driver_name": "Driver Ab",
+      "best_lap_speed": 169
+     },
+     {
+      "driver_id": 7003,
+      "driver_name": "Driver Ac",
+      "best_lap_speed": 168
+     },
+     {
+      "driver_id": 7004,
+      "driver_name": "Driver Ad",
+      "best_lap_speed": 167
+     }
+    ]
+   }
+  ]
+ },
+ "laps": {
+  "laps": [
+   {
+    "Number": "1",
+    "FullName": "Driver Aa",
+    "NASCARDriverID": 7001,
+    "Laps": [
+     {
+      "Lap": 0,
+      "LapTime": null,
+      "RunningPos": 1
+     },
+     {
+      "Lap": 1,
+      "LapTime": 30.1,
+      "RunningPos": 1
+     },
+     {
+      "Lap": 2,
+      "LapTime": 30.0,
+      "RunningPos": 1
+     },
+     {
+      "Lap": 3,
+      "LapTime": 30.2,
+      "RunningPos": 1
+     },
+     {
+      "Lap": 4,
+      "LapTime": 30.3,
+      "RunningPos": 1
+     },
+     {
+      "Lap": 5,
+      "LapTime": 40,
+      "RunningPos": 1
+     },
+     {
+      "Lap": 6,
+      "LapTime": 41,
+      "RunningPos": 1
+     },
+     {
+      "Lap": 7,
+      "LapTime": 30.0,
+      "RunningPos": 1
+     },
+     {
+      "Lap": 8,
+      "LapTime": 29.9,
+      "RunningPos": 1
+     },
+     {
+      "Lap": 9,
+      "LapTime": 30.1,
+      "RunningPos": 1
+     },
+     {
+      "Lap": 10,
+      "LapTime": 30.0,
+      "RunningPos": 1
+     },
+     {
+      "Lap": 11,
+      "LapTime": 30.2,
+      "RunningPos": 1
+     },
+     {
+      "Lap": 12,
+      "LapTime": 30.1,
+      "RunningPos": 1
+     }
+    ]
+   },
+   {
+    "Number": "2",
+    "FullName": "Driver Ab",
+    "NASCARDriverID": 7002,
+    "Laps": [
+     {
+      "Lap": 0,
+      "LapTime": null,
+      "RunningPos": 2
+     },
+     {
+      "Lap": 1,
+      "LapTime": 30.3,
+      "RunningPos": 1
+     },
+     {
+      "Lap": 2,
+      "LapTime": 30.1,
+      "RunningPos": 1
+     },
+     {
+      "Lap": 3,
+      "LapTime": 30.0,
+      "RunningPos": 1
+     },
+     {
+      "Lap": 4,
+      "LapTime": 30.5,
+      "RunningPos": 1
+     },
+     {
+      "Lap": 5,
+      "LapTime": 40,
+      "RunningPos": 1
+     },
+     {
+      "Lap": 6,
+      "LapTime": 41,
+      "RunningPos": 1
+     },
+     {
+      "Lap": 7,
+      "LapTime": 30.2,
+      "RunningPos": 1
+     },
+     {
+      "Lap": 8,
+      "LapTime": 30.0,
+      "RunningPos": 1
+     },
+     {
+      "Lap": 9,
+      "LapTime": 29.8,
+      "RunningPos": 1
+     },
+     {
+      "Lap": 10,
+      "LapTime": 30.1,
+      "RunningPos": 1
+     },
+     {
+      "Lap": 11,
+      "LapTime": 30.3,
+      "RunningPos": 1
+     },
+     {
+      "Lap": 12,
+      "LapTime": 30.4,
+      "RunningPos": 1
+     }
+    ]
+   },
+   {
+    "Number": "3",
+    "FullName": "Driver Ac",
+    "NASCARDriverID": 7003,
+    "Laps": [
+     {
+      "Lap": 0,
+      "LapTime": null,
+      "RunningPos": 3
+     },
+     {
+      "Lap": 1,
+      "LapTime": 30.0,
+      "RunningPos": 1
+     },
+     {
+      "Lap": 2,
+      "LapTime": 30.4,
+      "RunningPos": 1
+     },
+     {
+      "Lap": 3,
+      "LapTime": 30.3,
+      "RunningPos": 1
+     },
+     {
+      "Lap": 4,
+      "LapTime": 30.1,
+      "RunningPos": 1
+     },
+     {
+      "Lap": 5,
+      "LapTime": 40,
+      "RunningPos": 1
+     },
+     {
+      "Lap": 6,
+      "LapTime": 41,
+      "RunningPos": 1
+     },
+     {
+      "Lap": 7,
+      "LapTime": 30.1,
+      "RunningPos": 1
+     },
+     {
+      "Lap": 8,
+      "LapTime": 30.1,
+      "RunningPos": 1
+     },
+     {
+      "Lap": 9,
+      "LapTime": 30.0,
+      "RunningPos": 1
+     },
+     {
+      "Lap": 10,
+      "LapTime": 29.9,
+      "RunningPos": 1
+     },
+     {
+      "Lap": 11,
+      "LapTime": 30.0,
+      "RunningPos": 1
+     },
+     {
+      "Lap": 12,
+      "LapTime": 30.0,
+      "RunningPos": 1
+     }
+    ]
+   },
+   {
+    "Number": "4",
+    "FullName": "Driver Ad",
+    "NASCARDriverID": 7004,
+    "Laps": [
+     {
+      "Lap": 0,
+      "LapTime": null,
+      "RunningPos": 4
+     },
+     {
+      "Lap": 1,
+      "LapTime": 30.2,
+      "RunningPos": 1
+     },
+     {
+      "Lap": 2,
+      "LapTime": 29.9,
+      "RunningPos": 1
+     },
+     {
+      "Lap": 3,
+      "LapTime": 30.4,
+      "RunningPos": 1
+     },
+     {
+      "Lap": 4,
+      "LapTime": 30.0,
+      "RunningPos": 1
+     }
+    ]
+   }
+  ],
+  "flags": [
+   {
+    "LapsCompleted": 0,
+    "FlagState": 8
+   },
+   {
+    "LapsCompleted": 1,
+    "FlagState": 1
+   },
+   {
+    "LapsCompleted": 2,
+    "FlagState": 1
+   },
+   {
+    "LapsCompleted": 3,
+    "FlagState": 1
+   },
+   {
+    "LapsCompleted": 4,
+    "FlagState": 1
+   },
+   {
+    "LapsCompleted": 5,
+    "FlagState": 2
+   },
+   {
+    "LapsCompleted": 6,
+    "FlagState": 2
+   },
+   {
+    "LapsCompleted": 7,
+    "FlagState": 1
+   },
+   {
+    "LapsCompleted": 8,
+    "FlagState": 1
+   },
+   {
+    "LapsCompleted": 9,
+    "FlagState": 1
+   },
+   {
+    "LapsCompleted": 10,
+    "FlagState": 1
+   },
+   {
+    "LapsCompleted": 11,
+    "FlagState": 1
+   },
+   {
+    "LapsCompleted": 12,
+    "FlagState": 1
+   }
+  ]
+ }
+}

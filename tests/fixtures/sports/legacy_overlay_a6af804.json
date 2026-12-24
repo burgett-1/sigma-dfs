@@ -1,0 +1,4 @@
+{"_note": "Pins the MMA behaviour of a6af804 (Wave 3: one fighter per bout, no-pair field) so the Wave 4a OA-5 change can be compared byte-for-byte (W4.1, W4.13 A7).",
+ "registry": {"sports": {"MMA": {
+   "kinds": {"classic": {"max_per_game": 1, "field_pair_rate": 0}},
+   "scoring": {"notes": "Unverified: DQ wins counted as finishes, the quick-win clock is fight time, no-contest stats score with no bonus, the opponent rule (max one fighter per bout)."}}}}}

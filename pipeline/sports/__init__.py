@@ -111,6 +111,10 @@ def _w3_errors(key: str, s: dict) -> list[str]:
         if "max_per_game" in k and not (isinstance(k["max_per_game"], int) and not isinstance(k["max_per_game"], bool)
                                         and k["max_per_game"] >= 0):
             errs.append(f"{key}.{kname}: max_per_game must be a non-negative integer")
+        if "field_pair_rate" in k and not (_num(k["field_pair_rate"]) and 0 <= k["field_pair_rate"] < 1):
+            errs.append(f"{key}.{kname}: field_pair_rate must be a number in [0, 1)")
+        if "field_pair_source" in k and not isinstance(k["field_pair_source"], str):
+            errs.append(f"{key}.{kname}: field_pair_source must be a string")
     for tname, t in (((s.get("scoring") or {}).get("tables")) or {}).items():
         if not isinstance(t, dict):
             errs.append(f"{key}: scoring table {tname} must be an object")
@@ -138,6 +142,12 @@ def _w3_errors(key: str, s: dict) -> list[str]:
                 errs.append(f"{key}: {tname}.finish_points must be ascending [lo, hi, pts] rows")
         if "tie_rule" in t and t["tie_rule"] not in ("full", "average"):
             errs.append(f"{key}: {tname}.tie_rule must be full or average")
+    sc = s.get("scoring") or {}
+    if "start_basis" in sc and sc["start_basis"] not in ("official_lineup",):
+        errs.append(f"{key}: scoring.start_basis must be official_lineup")
+    if "nuances" in sc and not (isinstance(sc["nuances"], dict)
+                                and all(isinstance(v, str) for v in sc["nuances"].values())):
+        errs.append(f"{key}: scoring.nuances must map names to strings")
     cr = s.get("cut_rules")
     if cr is not None:
         d = cr.get("default") if isinstance(cr, dict) else None
@@ -200,6 +210,14 @@ def load(path: Path | None = None, overlay: str | None = None) -> dict:
     errs = validate(reg)
     if errs:
         raise RegistryError("; ".join(errs))
+    # W4.5 self-invalidation: `scoring.verified` is effective everywhere the pipeline reads
+    # it (meta.scoring.verified, sports.json scoring_verified): true only while
+    # `verified_hash` equals the current rules hash (pipeline/sports/rulecheck.py)
+    from . import rulecheck
+    for s in reg["sports"].values():
+        sc = s.get("scoring")
+        if isinstance(sc, dict) and sc.get("verified"):
+            sc["verified"] = rulecheck.effective_verified_of(s)
     return reg
 
 

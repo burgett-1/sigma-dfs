@@ -127,9 +127,11 @@ def test_mma_lineups_field_greedy_legal(mma, monkeypatch):
     sp = slots.spec("MMA", "classic")
     monkeypatch.setitem(SIM, "portfolio_sims", 1000)
     pool = sim.build_pool([dict(x) for x in rows], "classic", sp, bank=r.bank_for(dg))
-    field = sim.sample_field(pool, 400, np.random.default_rng(2), r.rules())
-    fb = [six_violations([int(pool.ids[i]) for i in lu], f, "F", True) for lu in field]
-    assert len(field) >= 380 and not any(fb), [x for x in fb if x][:3]
+    field = sim.sample_field(pool, 2000, np.random.default_rng(2), r.rules())
+    fb = [six_violations([int(pool.ids[i]) for i in lu], f, "F", False) for lu in field]   # W4.1: DK-legal, pairs allowed
+    assert len(field) >= 1900 and not any(fb), [x for x in fb if x][:3]
+    rate = np.mean([len({f.by[int(pool.ids[i])]["bout"] for i in lu}) < 6 for lu in field])
+    assert 0.01 <= rate <= 0.05, rate                        # W4.1 R3: calibrated field pair rate
     sal = [sum(f.by[int(pool.ids[i])]["sal"] for i in lu) for lu in field]
     assert np.median(sal) >= 48_000
     none = 0
@@ -138,7 +140,7 @@ def test_mma_lineups_field_greedy_legal(mma, monkeypatch):
         if lu is None:
             none += 1
             continue
-        assert six_violations([int(pool.ids[i]) for i in lu], f, "F", True) == []
+        assert six_violations([int(pool.ids[i]) for i in lu], f, "F", False) == []   # W4.1: pairs allowed
     print('MMA greedy None:', none, 'of 150')
 
 
@@ -153,7 +155,7 @@ def test_mma_build_slate_lineups_fast_and_exact(mma, monkeypatch):
         res = sim.build_slate_lineups(rows, r.rules(), {}, n_lineups=100, sims=3000, field_size=300, exact=exact,
                                       kind="classic", spec=slots.spec("MMA", "classic"), bank=r.bank_for(M.CARD_DG))
         assert res["field_size"] >= 0.95 * 300
-        bad = [x for lu in res["lineups"] for x in six_violations(lu["ids"], f, "F", True)]
+        bad = [x for lu in res["lineups"] for x in six_violations(lu["ids"], f, "F", False)]   # W4.1: pairs allowed
         assert res["lineups"] and not bad, bad[:3]
 
 
@@ -172,7 +174,7 @@ def test_mma_ownership_and_opt(mma):
     ob = Counter()
     for x in r.rows[M.CARD_DG]:
         ob[f.by[x["draftable_id"]]["bout"]] += x["opt_pct"]
-    assert max(ob.values()) <= 100 + 1e-6                   # never both fighters of a bout
+    assert max(ob.values()) <= 200 + 1e-6                   # W4.1 (OA-5): both fighters of a bout allowed
 
 
 def test_mma_bank_anticorrelated(mma):

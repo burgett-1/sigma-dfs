@@ -362,7 +362,7 @@ def test_cfb_hand_cases(line, pts):
 def test_cfb_disabled_and_inert():
     from pipeline import sports
     assert sports.get("CFB")["enabled"] is False and "CFB" not in sports.enabled(env="")
-    assert sports.enabled(env="") == ["NBA", "NFL", "NHL", "GOLF", "MMA"]
+    assert sports.enabled(env="") == ["NBA", "NFL", "NHL", "GOLF", "MMA", "NAS"]   # W4.11 22(b): NAS enabled
 
 
 # ─────────────────────────────────────────────────────────────────────────────

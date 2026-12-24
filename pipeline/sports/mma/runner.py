@@ -21,7 +21,7 @@ import pandas as pd
 from ... import health
 from ...config import ET
 from ...names import norm_name
-from .. import bank as BK
+from .. import bank as BK, slots
 from ..base import SportRunner
 from ..nfl.runner import _iso
 from . import data as D
@@ -138,10 +138,10 @@ class MMARunner(SportRunner):
         pairs = pair_bouts(players, (self.ctx or {}).get("bouts") or [])
         # R1: fighters without an ESPN id (ESPN card missing or lagging) join history by name
         if hist is not None and len(hist):
-            last = hist.sort_values("date").drop_duplicates("fighter_id", keep="last")
-            by_name = {norm_name(str(n)): str(f) for n, f in zip(last["name"], last["fighter_id"])}
-            pairs = [tuple(({**x, "espn_id": by_name.get(norm_name(x["name"]), "")} if not x.get("espn_id") else x)
-                           for x in (a, b)) + (bt, odds) for a, b, bt, odds in pairs]
+            # N4: a name shared by several history ids needs a weight-class match, else low_history
+            idx = D.name_index(hist)
+            pairs = [tuple(({**x, "espn_id": D.join_name(idx, x["name"], (bt or {}).get("weight_class", ""))}
+                            if not x.get("espn_id") else x) for x in (a, b)) + (bt, odds) for a, b, bt, odds in pairs]
         # salary-implied k, refitted on bouts with both odds and salaries (W3.0)
         fit = [(a["salary"], b["salary"], o[0]) for a, b, bt, o in pairs if o is not None]
         self.odds_k = M.refit_k(fit) if len(fit) >= 3 else M.SALARY_K
@@ -211,7 +211,9 @@ class MMARunner(SportRunner):
 
     def rules(self) -> dict:
         r = super().rules()
-        return {**r, "max_per_game": 1}
+        # W4.1 (OA-5): registry-driven. DK allows opponent pairs; the legacy overlay pins max_per_game 1
+        mpg = slots.spec(self.sport, "classic").max_per_game
+        return {**r, "max_per_game": mpg} if mpg else r
 
     def extra_values(self, r: dict) -> list:
         f = lambda k: "" if r.get(k) is None else f"{float(r[k]):.4f}"   # noqa: E731
