@@ -32,7 +32,7 @@ import time
 from pathlib import Path
 from datetime import datetime, timezone
 
-from . import contest_reminders, contests, owner, patterns, run as runner
+from . import contest_reminders, contests, health, owner, patterns, run as runner
 from .config import DATA_DIR
 from .http import session
 
@@ -356,6 +356,7 @@ def main(argv=None) -> int:
     if args.should_run:
         return 0 if should_run(datetime.now(timezone.utc)) else 1
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
+    health.install_log_scrub()      # A4BR-1: urllib3 log lines never carry an odds key
     control = make_control()
     scheduler = make_scheduler()
     if control is not None:

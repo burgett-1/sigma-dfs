@@ -196,6 +196,14 @@ function sampleScoresFactor(sim, n, rng) {
 // the spec's lineup rules on a set of player indices (slot fit is checked
 // separately with canAssign): DraftKings' team/game minimums plus the registry
 // stack rules; `stack: false` keeps only what a public lineup must satisfy.
+// W4b (MLB) build preference: no hitter facing a pitcher of the same lineup
+function pitcherPrefOk(lu, sim) {
+  const spec = sim.spec, pb = spec.positions.includes("P") ? 1 << spec.positions.indexOf("P") : 0;
+  if (!pb || !sim.opp) return true;
+  const ps = lu.filter((p) => sim.code[p] & pb);
+  return !lu.some((p) => !(sim.code[p] & pb) && ps.some((k) => sim.team[p] === sim.opp[k]));
+}
+
 export function rulesOk(lu, sim, opts) {
   const spec = sim.spec;
   if (!spec || !spec.enforceRules) return true;
@@ -207,6 +215,8 @@ export function rulesOk(lu, sim, opts) {
     const c = {};
     for (const p of lu) { c[sim.game[p]] = (c[sim.game[p]] || 0) + 1; if (c[sim.game[p]] > spec.maxPerGame) return false; }
   }
+  // W4b (MLB): max N hitters (no P eligibility) per team is a DK rule: builds, field and late swap alike
+  if (spec.maxHittersPerTeam && !hittersOk(lu, sim)) return false;
   if (spec.teamSport === false) return true;
   if (new Set(lu.map((p) => sim.team[p])).size < spec.minTeams) return false;
   if (spec.slots.some((s) => s.mult)) return true;
@@ -219,9 +229,10 @@ export function rulesOk(lu, sim, opts) {
   if (sr.no_dst_vs_qb && dst && sim.opp) {
     for (const d of lu.filter((p) => sim.code[p] & dst)) if (qbs.some((q) => sim.opp[q] === sim.team[d])) return false;
   }
-  const g = bit("G");
+  const mlb = !!sr.mlb_pitcher_rules, g = mlb ? bit("P") : bit("G");   // W4b: P plays the goalie role (MLB)
   const skaters = lu.filter((p) => !(g && (sim.code[p] & g)));
-  if (sr.no_goalie_vs_skaters && g && sim.opp) {
+  const pref = mlb && opts && (opts.dkOnly || opts.stack === false);  // MLB: a build preference, not in late swap / field
+  if (sr.no_goalie_vs_skaters && g && sim.opp && !pref) {
     for (const k of lu.filter((p) => sim.code[p] & g)) if (skaters.some((p) => sim.team[p] === sim.opp[k])) return false;
   }
   if (opts && opts.stack === false) return true;
@@ -240,6 +251,20 @@ export function rulesOk(lu, sim, opts) {
     !(b && lu.filter((p) => (sim.code[p] & skill) && sim.team[p] === sim.opp[q]).length < b);
   if (sr.qb_stack_each === false) return !qbs.length || qbs.some(qbOk);
   for (const q of qbs) if (!qbOk(q)) return false;
+  return true;
+}
+
+// W4b (MLB): at most spec.maxHittersPerTeam non-pitchers per team (works on partial lineups)
+export function hittersOk(lu, sim) {
+  const spec = sim.spec, cap = spec && spec.maxHittersPerTeam;
+  if (!cap) return true;
+  const pb = spec.positions.includes("P") ? 1 << spec.positions.indexOf("P") : 0;
+  const c = {};
+  for (const p of lu) {
+    if (sim.code[p] & pb) continue;
+    c[sim.team[p]] = (c[sim.team[p]] || 0) + 1;
+    if (c[sim.team[p]] > cap) return false;
+  }
   return true;
 }
 
@@ -345,6 +370,11 @@ export function bestFill(score, sim, players, fixed, open, opts = {}) {
     const ruleOpts = { stack: opts.stack, dkOnly: opts.dkOnly };
     fopts = { ...opts, fullOk: (lu) => rulesOk(lu.concat(fixedP), sim, ruleOpts),
               seeds: opts.stack === false || fixedP.length ? null : stackSeeds(score, sim, avail) };
+    if (sim.spec.maxHittersPerTeam) {                                                        // W4b (MLB)
+      const prefs = sim.spec.stackRules && sim.spec.stackRules.mlb_pitcher_rules && sim.spec.stackRules.no_goalie_vs_skaters &&
+        !(opts.dkOnly || opts.stack === false);
+      fopts.partialOk = (lu) => hittersOk(lu.concat(fixedP), sim) && (!prefs || pitcherPrefOk(lu.concat(fixedP), sim));
+    }
   }
   const chosen = fillGeneric(score, sim, players, avail, open, budget, fopts);
   return chosen ? assignSlots(chosen, open, players, sim) : null;
@@ -373,7 +403,8 @@ function stackSeeds(score, sim, avail) {
 
 // team / line stack seeds: the best m skaters of each of the top groups (as sim.py)
 function groupSeeds(score, sim, avail, sr) {
-  const spec = sim.spec, gb = spec.positions.includes("G") ? 1 << spec.positions.indexOf("G") : 0;
+  const spec = sim.spec, gp = sr.mlb_pitcher_rules ? "P" : "G";            // W4b: P plays the goalie role (MLB)
+  const gb = spec.positions.includes(gp) ? 1 << spec.positions.indexOf(gp) : 0;
   const useLine = sr.line_stack_min && sim.line, m = useLine ? sr.line_stack_min : sr.team_stack_min;
   const groups = new Map();
   for (const p of avail) {
@@ -411,7 +442,7 @@ function fillGeneric(score, sim, players, avail, open, budget, opts) {
   const gameMax = opts.dkOnly ? 0 : (sim.spec && sim.spec.maxPerGame) || 0;
   const gameOk = (lu) => { if (!gameMax) return true; const c = {}; for (const p of lu) { c[sim.game[p]] = (c[sim.game[p]] || 0) + 1; if (c[sim.game[p]] > gameMax) return false; } return true; };
   const legal = (lu) => canAssign(lu.map((p) => sim.code[p]), masks) && teamCount(lu.concat(baseTeams)) <= teamMax &&
-    gameOk(lu) && (!fullOk || lu.length < n || fullOk(lu));
+    gameOk(lu) && (!opts.partialOk || opts.partialOk(lu)) && (!fullOk || lu.length < n || fullOk(lu));
   let best = null, bestV = -1;
   const starts = [[]].concat(opts.seeds || []);
   for (const seed of starts) for (const mode of ["value", "points"]) {
@@ -504,6 +535,7 @@ export function sampleField(sim, players, kind, n, rng, spec) {
   const out = [];
   let tries = 0;
   const pairState = spec && spec.fieldPairRate > 0 ? pairSetup(sim, players, spec) : null;
+  let tplState = null;
   while (out.length < n && tries < n * 30) {
     tries++;
     if (pairState && pairState.paired === null) pairState.paired = pairState.pairs.length > 0 && rng() < spec.fieldPairRate;
@@ -540,17 +572,101 @@ export function sampleField(sim, players, kind, n, rng, spec) {
       if (lu) out.push(lu.map((p) => [p, 1]));
       continue;
     }
+    if (spec && spec.fieldStackTemplates && sim.opp) {   // W4b B8 (MLB): same algorithm as sim.py _sample_field_templates
+      tplState = tplState || tplSetup(sim, players, spec);
+      if (!tplState.sigs.length) break;
+      if (tplState.cur === null || tplState.curTries >= TEMPLATE_MAX_TRIES) tplState.cur = tplPick(tplState, rng);
+      tplState.curTries++;
+      const lu = templateFieldLineup(sim, players, slots, cap, minCl, rng, tplState, keys);
+      if (lu) { out.push(lu.map((p) => [p, 1])); tplState.cur = null; }
+      continue;
+    }
     const masks = slots.map((s) => s.mask), lu = []; let spent = 0;
     const minSal = Math.min(...players.map((p) => p.salary));
     for (const p of order) {
       if (lu.length === size) break;
       if (spent + players[p].salary + (flex - lu.length) * minSal > cap) continue;
       if (!canAssign(lu.concat([p]).map((q) => sim.code[q]), masks)) continue;
+      if (spec && spec.maxHittersPerTeam && !hittersOk(lu.concat([p]), sim)) continue;   // W4b (MLB), as sim.py
       lu.push(p); spent += players[p].salary;
     }
     if (lu.length === size && spent >= minCl && rulesOk(lu, sim, { stack: false })) out.push(lu.map((p) => [p, 1]));
   }
   return out;
+}
+
+// W4b B8 (MLB): the stack-template field. A template ("5-2-1": hitters per team) is drawn from
+// the registry shares and kept until that lineup is filled; stack teams by their hitters' summed
+// ownership (Gumbel, without replacement); pitchers, each team's hitters and the singletons (one
+// per further team) are ownership-Gumbel picks under the cap and slot masks. Accepted only if the
+// signature matches, the lineup is DK-legal (stack:false) and spends >= the field minimum.
+const TEMPLATE_MAX_TRIES = 60;   // tries per drawn field template before it is redrawn (as sim.py)
+function tplSetup(sim, players, spec) {
+  const pb = 1 << spec.positions.indexOf("P");
+  const hitByTeam = new Map(), pit = [];
+  for (let i = 0; i < players.length; i++) {
+    if (!(sim.mu[i] > 0)) continue;
+    if (sim.code[i] & pb) { pit.push(i); continue; }
+    if (!hitByTeam.has(sim.team[i])) hitByTeam.set(sim.team[i], []);
+    hitByTeam.get(sim.team[i]).push(i);
+  }
+  const teams = [...hitByTeam.keys()].sort((a, b) => a - b);
+  const sizes = teams.map((t) => hitByTeam.get(t).length).sort((a, b) => b - a);
+  // only the templates this slate can hold (enough teams, each part <= that team's hitters)
+  const sigs = Object.keys(spec.fieldStackTemplates).sort().filter((k) => {
+    const v = k.split("-").map(Number);
+    return v.length <= sizes.length && v.every((x, j) => x <= sizes[j]);
+  });
+  const tot = sigs.reduce((a, k) => a + spec.fieldStackTemplates[k], 0);
+  let c = 0;
+  const cum = sigs.map((k) => (c += spec.fieldStackTemplates[k] / tot));
+  const tOwn = teams.map((t) => Math.log(Math.max(hitByTeam.get(t).reduce((a, i) => a + (players[i].own || 0), 0), 1e-4) / 100));
+  return { sigs, cum, pb, hitByTeam, pit, teams, tOwn, cur: null, curTries: 0 };
+}
+function tplPick(st, rng) {
+  const u = rng(); let k = 0;
+  while (k < st.cum.length - 1 && st.cum[k] < u) k++;
+  st.curTries = 0;
+  return st.sigs[k];
+}
+export function templateSignature(lu, sim) {
+  const pb = 1 << sim.spec.positions.indexOf("P"), cnt = new Map();
+  for (const p of lu) if (!(sim.code[p] & pb)) cnt.set(sim.team[p], (cnt.get(sim.team[p]) || 0) + 1);
+  return [...cnt.values()].sort((a, b) => b - a).join("-");
+}
+function templateFieldLineup(sim, players, slots, cap, minCl, rng, st, keys) {
+  const want = st.cur.split("-").map(Number), size = slots.length, masks = slots.map((s) => s.mask);
+  const minSal = Math.min(...players.map((p) => p.salary));
+  const lu = []; let spent = 0;
+  const take = (cands) => {
+    const ord = cands.slice().sort((x, y) => keys[y] - keys[x]);
+    for (const p of ord) {
+      if (lu.includes(p) || spent + players[p].salary + (size - 1 - lu.length) * minSal > cap) continue;
+      if (!canAssign(lu.concat([p]).map((q) => sim.code[q]), masks)) continue;
+      lu.push(p); spent += players[p].salary;
+      return true;
+    }
+    return false;
+  };
+  const nP = size - want.reduce((a, b) => a + b, 0);
+  for (let k = 0; k < nP; k++) if (!take(st.pit)) return null;
+  const tk = st.tOwn.map((x) => x + rng.gumbel());
+  const order = st.teams.map((t, j) => [t, tk[j]]).sort((a, b) => b[1] - a[1]).map(([t]) => t);
+  const used = new Set();
+  for (const k of want.filter((x) => x >= 2)) {
+    const t = order.find((u) => !used.has(u) && st.hitByTeam.get(u).length >= k);
+    if (t === undefined) return null;
+    used.add(t);
+    for (let j = 0; j < k; j++) if (!take(st.hitByTeam.get(t))) return null;
+  }
+  for (const _ of want.filter((x) => x === 1)) {
+    const c = order.filter((u) => !used.has(u)).flatMap((u) => st.hitByTeam.get(u));
+    if (!take(c)) return null;
+    used.add(sim.team[lu[lu.length - 1]]);
+  }
+  if (lu.length !== size || spent < minCl || spent > cap) return null;
+  if (templateSignature(lu, sim) !== st.cur || !rulesOk(lu, sim, { stack: false })) return null;
+  return lu;
 }
 
 // W4.1 R3: bouts (two fighters sharing a game) and their ownership-product weights

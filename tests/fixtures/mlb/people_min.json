@@ -1,0 +1,43 @@
+{
+"copyright": "Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt",
+"people": [
+{
+"id": 660271,
+"fullName": "Shohei Ohtani",
+"active": true,
+"primaryPosition": {
+"code": "Y",
+"name": "Two-Way Player",
+"type": "Two-Way Player",
+"abbreviation": "TWP"
+},
+"batSide": {
+"code": "L",
+"description": "Left"
+},
+"pitchHand": {
+"code": "R",
+"description": "Right"
+}
+},
+{
+"id": 592450,
+"fullName": "Aaron Judge",
+"active": true,
+"primaryPosition": {
+"code": "9",
+"name": "Outfielder",
+"type": "Outfielder",
+"abbreviation": "RF"
+},
+"batSide": {
+"code": "R",
+"description": "Right"
+},
+"pitchHand": {
+"code": "R",
+"description": "Right"
+}
+}
+]
+}

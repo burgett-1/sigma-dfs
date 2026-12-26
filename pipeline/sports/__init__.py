@@ -21,7 +21,8 @@ from ..config import ET, ROOT
 REGISTRY_PATH = ROOT / "web" / "src" / "sports" / "registry.json"
 # stack-rule keys a classic kind may carry (anything else is a validation error)
 STACK_RULES = {"qb_stack_min", "qb_stack_each", "no_dst_vs_qb", "bring_back_min",
-               "no_goalie_vs_skaters", "team_stack_min", "line_stack_min", "secondary_stack_min"}
+               "no_goalie_vs_skaters", "team_stack_min", "line_stack_min", "secondary_stack_min",
+               "mlb_pitcher_rules"}   # W4b (MLB): the "goalie" role is P, and no-hitter-vs-own-P is a build preference
 
 
 class RegistryError(ValueError):
@@ -115,6 +116,14 @@ def _w3_errors(key: str, s: dict) -> list[str]:
             errs.append(f"{key}.{kname}: field_pair_rate must be a number in [0, 1)")
         if "field_pair_source" in k and not isinstance(k["field_pair_source"], str):
             errs.append(f"{key}.{kname}: field_pair_source must be a string")
+        if "max_hitters_per_team" in k and not (isinstance(k["max_hitters_per_team"], int)
+                                                and not isinstance(k["max_hitters_per_team"], bool)
+                                                and k["max_hitters_per_team"] >= 0):
+            errs.append(f"{key}.{kname}: max_hitters_per_team must be a non-negative integer")   # W4b (MLB)
+    gtn = s.get("game_type_names")
+    if gtn is not None and not (isinstance(gtn, dict) and all(isinstance(n, str) and n and v in (s.get("kinds") or {})
+                                                              for n, v in gtn.items())):
+        errs.append(f"{key}: game_type_names must map game type names to kinds")                  # W4b (MLB)
     for tname, t in (((s.get("scoring") or {}).get("tables")) or {}).items():
         if not isinstance(t, dict):
             errs.append(f"{key}: scoring table {tname} must be an object")

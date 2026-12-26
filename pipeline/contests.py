@@ -536,11 +536,35 @@ def load_own_calibration() -> dict:
         return {}
 
 
+def private_write_allowed(path: Path) -> bool:
+    """Wave 4b LD-2 guard: a dev checkout never writes into the owner's real private
+    folder (~/SigmaDFS-Private). Allowed only when this code runs from the production
+    checkout (SIGMA_PROD_ROOT, default ~/sigma-dfs) or SIGMA_ALLOW_PRIVATE_WRITES=1.
+    Paths outside ~/SigmaDFS-Private (tests, scratch dirs) are always allowed.
+    A refusal writes nothing and leaves a health note."""
+    real_private = (Path.home() / "SigmaDFS-Private").resolve()
+    target = Path(path).expanduser().resolve()
+    if target != real_private and real_private not in target.parents:
+        return True
+    if os.environ.get("SIGMA_ALLOW_PRIVATE_WRITES") == "1":
+        return True
+    prod = Path(os.environ.get("SIGMA_PROD_ROOT") or Path.home() / "sigma-dfs").expanduser().resolve()
+    code_root = Path(__file__).resolve().parents[1]
+    if code_root == prod:
+        return True
+    from . import health
+    health.fail("private_guard", f"refused a private-folder write from a non-production checkout ({code_root})")
+    log.warning("private guard: refused write to %s (code root %s is not %s)", target, code_root, prod)
+    return False
+
+
 def snapshot(slate_id: int, day: str, rows: list[dict], sport: str = "NBA") -> None:
     """Keep the model's pre-lock projection/ownership for later comparison (private).
     NBA: projections/{day}/{id}.json (as always); other sports: projections/{sport}/{day}/."""
     base = SNAPSHOTS if sport == "NBA" else SNAPSHOTS / sport.lower()
     path = base / day / f"{slate_id}.json"
+    if not private_write_allowed(path):
+        return
     path.parent.mkdir(parents=True, exist_ok=True)
     players = {norm_name(r["name"]): [round(r["proj"], 2), round(r.get("own", 0.0), 2), r["salary"]]
                for r in rows if r.get("proj", 0) > 0}

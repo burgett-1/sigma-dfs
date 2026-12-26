@@ -25,6 +25,7 @@ per-position factor loadings instead of the two-scalar game/team model.
 """
 from __future__ import annotations
 
+import bisect
 import logging
 import math
 import multiprocessing as mp
@@ -265,10 +266,20 @@ def rules_ok(lu, pool: SlatePool, stack: bool = True, partial: bool = False) -> 
     spec = pool.spec
     if not spec.enforce_rules:
         return True
+    if spec.max_hitters_per_team and _MLB_FAST:     # W4b (MLB only, A4B-1 speed): the same rules, precomputed
+        fast = _mlb_rules(pool)
+        if fast is not None:
+            return _mlb_rules_ok(lu, pool, fast, stack, partial)
+    build = stack                              # W4b (MLB): build preferences also bind partial build lineups
     lu = [int(i) for i in lu]
     if spec.max_per_game:                      # W3: non-NBA specs only (NBA has no max_per_game)
         games = np.bincount(pool.game[lu])
         if games.max() > spec.max_per_game:
+            return False
+    if spec.max_hitters_per_team:              # W4b (MLB): a DK rule, so it applies with stack=False and partial too
+        pb = spec.bit("P")
+        hit = [int(pool.team[i]) for i in lu if not (int(pool.code[i]) & pb)]
+        if hit and max(hit.count(t) for t in set(hit)) > spec.max_hitters_per_team:
             return False
     if not spec.team_sport:
         return True
@@ -291,7 +302,7 @@ def rules_ok(lu, pool: SlatePool, stack: bool = True, partial: bool = False) -> 
         for d in (i for i in lu if pool.code[i] & dst):
             if any(int(pool.opp[q]) == int(pool.team[d]) for q in qbs):
                 return False
-    if HOCKEY_RULES & sr.keys() and not _skater_rules_ok(lu, pool, sr, stack):
+    if HOCKEY_RULES & sr.keys() and not _skater_rules_ok(lu, pool, sr, stack, build):
         return False
     if not stack:
         return True
@@ -303,6 +314,60 @@ def rules_ok(lu, pool: SlatePool, stack: bool = True, partial: bool = False) -> 
         if not _qb_ok(q, lu, pool, m, b, catch, skill):
             return False
     return True
+
+
+_MLB_FAST = True                    # tests switch it off to compare with the generic path
+_MLB_FAST_KEYS = {"no_goalie_vs_skaters", "team_stack_min", "mlb_pitcher_rules"}
+
+
+def _mlb_rules(pool: SlatePool) -> dict | None:
+    """W4b (MLB, A4B-1): python lists for `_mlb_rules_ok`, built once per pool. None (use the
+    generic path) unless the stack rules are exactly MLB's kind (P-vs-hitters, team stack)."""
+    f = pool.__dict__.get("_mlb_rules_cache")
+    if f is None:
+        spec = pool.spec
+        sr = spec.stack_rules or {}
+        ok = (spec.team_sport and not spec.showdown and spec.bit("P") and sr.get("mlb_pitcher_rules")
+              and set(sr) <= _MLB_FAST_KEYS)
+        pb = spec.bit("P")
+        f = {"ok": bool(ok), "team": pool.team.tolist(), "game": pool.game.tolist(),
+             "hit": ((pool.code & pb) == 0).tolist() if pb else None,
+             "opp": pool.opp.tolist() if pool.opp is not None else None,
+             "gvs": bool(sr.get("no_goalie_vs_skaters")), "ts": int(sr.get("team_stack_min", 0))}
+        pool.__dict__["_mlb_rules_cache"] = f
+    return f if f["ok"] else None
+
+
+def _mlb_rules_ok(lu, pool: SlatePool, f: dict, stack: bool, partial: bool) -> bool:
+    """`rules_ok` for MLB with the same result (tests/test_mlb_sim.py compares the two on
+    random full and partial lineups): games, <= N hitters per team, teams, P vs own hitters
+    (a build rule), the hitter team stack."""
+    spec = pool.spec
+    team, hit = f["team"], f["hit"]
+    lu = [int(i) for i in lu]
+    if spec.max_per_game:
+        gc: dict[int, int] = {}
+        for i in lu:
+            gc[f["game"][i]] = gc.get(f["game"][i], 0) + 1
+        if max(gc.values()) > spec.max_per_game:
+            return False
+    cnt: dict[int, int] = {}
+    for i in lu:
+        if hit[i]:
+            cnt[team[i]] = cnt.get(team[i], 0) + 1
+    if cnt and max(cnt.values()) > spec.max_hitters_per_team:
+        return False
+    if not partial:
+        if len({team[i] for i in lu}) < spec.min_teams or len({f["game"][i] for i in lu}) < spec.min_games:
+            return False
+    if f["gvs"] and f["opp"] is not None and stack:      # build = stack, also for partial build lineups
+        opp = f["opp"]
+        for i in lu:
+            if not hit[i] and opp[i] in cnt:
+                return False
+    if partial or not stack:
+        return True
+    return not f["ts"] or (max(cnt.values()) if cnt else 0) >= f["ts"]
 
 
 def _qb_ok(q, lu, pool, m, b, catch, skill) -> bool:
@@ -317,13 +382,14 @@ def _qb_ok(q, lu, pool, m, b, catch, skill) -> bool:
 HOCKEY_RULES = {"no_goalie_vs_skaters", "team_stack_min", "line_stack_min", "secondary_stack_min"}
 
 
-def _skater_rules_ok(lu: list[int], pool: SlatePool, sr: dict, stack: bool) -> bool:
+def _skater_rules_ok(lu: list[int], pool: SlatePool, sr: dict, stack: bool, build: bool | None = None) -> bool:
     """Generic skater/goalie rules (NHL): no skater facing his lineup's goalie, and
     team / line / secondary stacks of skaters (stack=False: only the first)."""
-    g = pool.spec.bit("G")
+    mlb = bool(sr.get("mlb_pitcher_rules"))          # W4b: P plays the goalie role; the rule is a build preference
+    g = pool.spec.bit("P") if mlb else pool.spec.bit("G")
     goalies = [i for i in lu if pool.code[i] & g]
     skaters = [i for i in lu if not (pool.code[i] & g)]
-    if sr.get("no_goalie_vs_skaters") and pool.opp is not None:
+    if sr.get("no_goalie_vs_skaters") and pool.opp is not None and (not mlb or (stack if build is None else build)):
         for k in goalies:
             if any(int(pool.team[j]) == int(pool.opp[k]) for j in skaters):
                 return False
@@ -472,7 +538,7 @@ def _stack_seeds(score: np.ndarray, pool: SlatePool, n_qb: int = 4) -> list[list
 
 def _group_seeds(score: np.ndarray, pool: SlatePool, sr: dict, n_groups: int = 4) -> list[list[int]]:
     """Seeds for team / line stacks: the best m skaters of each of the top groups."""
-    g = pool.spec.bit("G")
+    g = pool.spec.bit("P") if sr.get("mlb_pitcher_rules") else pool.spec.bit("G")
     sk = np.nonzero((pool.code & g) == 0)[0] if g else np.arange(len(score))
     ls, ts = int(sr.get("line_stack_min", 0)), int(sr.get("team_stack_min", 0))
     key, m = (pool.line, ls) if ls and pool.line is not None else (pool.team, ts)
@@ -589,6 +655,8 @@ def _pair_swaps(lu: list[int], score: np.ndarray, pool: SlatePool, max_team: int
                 rule_ok=None) -> bool:
     """Try replacing two lineup players with the best affordable legal pair.
     Mutates lu; returns True if it improved."""
+    if pool.spec.max_hitters_per_team and _MLB_FAST:
+        return _pair_swaps_mlb(lu, score, pool, max_team, k, rule_ok)
     sal, code, team = pool.sal, pool.code, pool.team
     size, cap, masks = pool.spec.size, pool.spec.cap, pool.spec.masks
     spent = int(sal[lu].sum())
@@ -622,6 +690,8 @@ def _pair_swaps(lu: list[int], score: np.ndarray, pool: SlatePool, max_team: int
                         break
                     continue
                 ci, cj = int(cand[i]), int(cand[j])
+                if sal[ci] + sal[cj] > budget:      # A4BR-2: the -1.0 placeholder of a pair that doesn't fit
+                    continue
                 if not can_fill(tuple(sorted(rest + [int(code[ci]), int(code[cj])])), masks):
                     continue
                 counts: dict[int, int] = {}
@@ -641,9 +711,143 @@ def _pair_swaps(lu: list[int], score: np.ndarray, pool: SlatePool, max_team: int
                 break
     if best is None:
         return False
+    return _apply_pair(lu, best, pool, max_team, rule_ok)
+
+
+def _apply_pair(lu: list[int], best: tuple, pool: SlatePool, max_team: int, rule_ok) -> bool:
+    """A4BR-2: the explicit last check before a pair swap is taken: the new lineup is under the
+    cap, fills the slots, keeps the team limit and passes rule_ok (when given). The search
+    already checks all of these, so on real slates this never refuses (gates zero-diff)."""
     a, b, ci, cj = best
+    trial = list(lu)
+    trial[a], trial[b] = ci, cj
+    sal, code, team = pool.sal, pool.code, pool.team
+    counts: dict[int, int] = {}
+    for j in trial:
+        counts[int(team[j])] = counts.get(int(team[j]), 0) + 1
+    if (int(sal[trial].sum()) > pool.spec.cap or len(set(trial)) != len(trial) or max(counts.values()) > max_team
+            or not can_fill(tuple(sorted(int(code[j]) for j in trial)), pool.spec.masks)
+            or (rule_ok is not None and not rule_ok(trial))):
+        return False
     lu[a], lu[b] = ci, cj
     return True
+
+
+def _pair_swaps_mlb(lu: list[int], score: np.ndarray, pool: SlatePool, max_team: int, k: int = 24,
+                    rule_ok=None) -> bool:
+    """W4b (MLB only, A4B-1 speed): `_pair_swaps` with the same result, faster.
+    - A lineup pair is skipped before the sorts when even the two best outside players whose
+      salary leaves room for a partner (sal <= budget - the cheapest outside salary) can't beat
+      it by best_gain; the plain check (tot.max() - base <= best_gain) would skip it too.
+    - The scan of the 60 best pair totals is the same order, with the i >= j entries and the
+      cut at the first total within best_gain found by numpy instead of one by one; the team
+      counts of the 8 kept players are counted once per lineup pair.
+    tests/test_mlb_sim.py compares it with `_pair_swaps` on random draws."""
+    sal, code, team = pool.sal, pool.code, pool.team
+    size, cap, masks = pool.spec.size, pool.spec.cap, pool.spec.masks
+    spent = int(sal[lu].sum())
+    in_lu = np.zeros(len(score), dtype=bool)
+    in_lu[lu] = True
+    best = None
+    best_gain = 1e-6
+    oi = np.nonzero(~in_lu)[0]
+    if len(oi) < 2:
+        return False
+    o_sal = sal[oi]
+    srt = np.argsort(o_sal, kind="stable")
+    s_sal = o_sal[srt].tolist()
+    t1 = t2 = -np.inf
+    top = []
+    for v in score[oi][srt].tolist():             # the best two outside players up to each salary
+        if v > t1:
+            t1, t2 = v, t1
+        elif v > t2:
+            t2 = v
+        top.append(t1 + t2)
+    cheapest = s_sal[0]
+    codes = [int(code[j]) for j in lu]
+    teams = [int(team[j]) for j in lu]
+    nl = oi                                       # outside players, ascending index (= np.nonzero(ok) order)
+    nl_sal = sal[nl]
+    memo: dict = {}
+    for a in range(size):
+        for b in range(a + 1, size):
+            pa, pb = lu[a], lu[b]
+            budget = cap - spent + sal[pa] + sal[pb]
+            base = score[pa] + score[pb]
+            n_ok = bisect.bisect_right(s_sal, budget - cheapest)
+            if n_ok < 2 or top[n_ok - 1] - base <= best_gain:
+                continue
+            hit = memo.get(budget)                # the candidates and pair totals depend only on the budget
+            if hit is None:
+                cand = nl[nl_sal <= budget]
+                if len(cand) < 2:
+                    hit = memo[budget] = (None,)
+                else:
+                    cand = cand[np.argsort(-score[cand])][:k]
+                    sc = score[cand]
+                    sc_sal = sal[cand]
+                    tot = sc[:, None] + sc[None, :]
+                    fits = (sc_sal[:, None] + sc_sal[None, :]) <= budget
+                    np.fill_diagonal(fits, False)
+                    tot = np.where(fits, tot, -1.0)
+                    hit = memo[budget] = (cand, tot, tot.max(), None)
+            if hit[0] is None:
+                continue
+            cand, tot, tmax, flat = hit
+            n = len(cand)
+            if tmax - base <= best_gain:
+                continue
+            if flat is None:
+                flat = np.argsort(-tot, axis=None)[:60]
+                memo[budget] = (cand, tot, tmax, flat)
+            gain = tot.ravel()[flat] - base
+            low = np.nonzero(gain <= best_gain)[0]
+            if len(low):
+                flat = flat[:low[0]]
+            ii, jj = np.divmod(flat, n)
+            keep = ii < jj
+            if not keep.any():
+                continue
+            ii, jj = ii[keep], jj[keep]
+            # the slot fit, by position code pair (the same can_fill answer, asked once per code pair)
+            rest = [codes[kk] for kk in range(size) if kk not in (a, b)]
+            cc = code[cand]
+            ci_code, cj_code = cc[ii].tolist(), cc[jj].tolist()
+            fit_memo: dict = {}
+            # the team cap on the 8 kept players plus the pair
+            counts: dict[int, int] = {}
+            for kk in range(size):
+                if kk not in (a, b):
+                    counts[teams[kk]] = counts.get(teams[kk], 0) + 1
+            rest_max = max(counts.values())
+            tc = team[cand]
+            ti_l, tj_l = tc[ii].tolist(), tc[jj].tolist()
+            for q in range(len(ii)):
+                key = (ci_code[q], cj_code[q])
+                fit = fit_memo.get(key)
+                if fit is None:
+                    fit = fit_memo[key] = can_fill(tuple(sorted(rest + [key[0], key[1]])), masks)
+                if not fit:
+                    continue
+                ti, tj = ti_l[q], tj_l[q]
+                same = ti == tj
+                if max(rest_max, counts.get(ti, 0) + 1 + same, counts.get(tj, 0) + 1 + same) > max_team:
+                    continue
+                i, j = int(ii[q]), int(jj[q])
+                ci, cj = int(cand[i]), int(cand[j])
+                if sal[ci] + sal[cj] > budget:      # A4BR-2: the -1.0 placeholder of a pair that doesn't fit
+                    continue
+                if rule_ok is not None:
+                    trial = list(lu)
+                    trial[a], trial[b] = ci, cj
+                    if not rule_ok(trial):
+                        continue
+                best, best_gain = (a, b, ci, cj), tot[i, j] - base
+                break
+    if best is None:
+        return False
+    return _apply_pair(lu, best, pool, max_team, rule_ok)
 
 
 # Hall's theorem: 8 players fit DK's 8 slots iff, for every set U of positions,
@@ -715,6 +919,12 @@ def exact_lineup(score: np.ndarray, pool: SlatePool, rules: dict, start: tuple |
             idx = np.nonzero(pool.team[cand] == t)[0]
             if len(idx) > size - 1:
                 row(idx, np.ones(len(idx)), 0, size - 1)
+    if spec.enforce_rules and spec.max_hitters_per_team:     # W4b (MLB): <= N non-pitchers per team
+        hit = (pool.code[cand] & spec.bit("P")) == 0
+        for t in set(pool.team[cand].tolist()):
+            idx = np.nonzero((pool.team[cand] == t) & hit)[0]
+            if len(idx) > spec.max_hitters_per_team:
+                row(idx, np.ones(len(idx)), 0, spec.max_hitters_per_team)
     if spec.enforce_rules and spec.stack_rules:
         _stack_rows(row, cand, pool, highspy.kHighsInf)
     extra = _group_rows(h, row, cand, pool, highspy) if spec.enforce_rules else 0
@@ -746,7 +956,7 @@ def _group_rows(h, row, cand: np.ndarray, pool: SlatePool, highspy) -> int:
     if spec.min_teams >= 3:
         for t in sorted(set(team.tolist())):
             groups.append((np.nonzero(team == t)[0], 1, "teams"))
-    g = spec.bit("G")
+    g = spec.bit("P") if sr.get("mlb_pitcher_rules") else spec.bit("G")
     skater = (pool.code[cand] & g) == 0 if g else np.ones(n, dtype=bool)
     for keyname, kind, key in (("team_stack_min", "stack", team), ("secondary_stack_min", "second", team),
                                ("line_stack_min", "line", pool.line[cand] if pool.line is not None else None)):
@@ -800,8 +1010,9 @@ def _stack_rows(row, cand: np.ndarray, pool: SlatePool, inf: float) -> None:
     code, team = pool.code[cand], pool.team[cand]
     opp = pool.opp[cand] if pool.opp is not None else np.full(len(cand), -1)
     m, b = int(sr.get("qb_stack_min", 0)), int(sr.get("bring_back_min", 0))
-    if sr.get("no_goalie_vs_skaters") and spec.bit("G"):
-        g = spec.bit("G")
+    gb = spec.bit("P") if sr.get("mlb_pitcher_rules") else spec.bit("G")
+    if sr.get("no_goalie_vs_skaters") and gb:
+        g = gb
         for k in np.nonzero(code & g)[0]:
             for j in np.nonzero(((code & g) == 0) & (team == opp[k]))[0]:
                 row([k, j], [1.0, 1.0], 0, 1)
@@ -919,6 +1130,9 @@ def sample_field(pool: SlatePool, n: int, rng: np.random.Generator, rules: dict)
     spec = pool.spec
     if spec.field_pair_rate > 0:
         return _sample_field_pairs(pool, n, rng)
+    tpl = _field_templates(spec.sport)
+    if tpl and pool.opp is not None:
+        return _sample_field_templates(pool, n, rng, tpl)
     size, cap, masks = spec.size, spec.cap, spec.masks
     field_min = SIM["field_min_salary"] if spec.sport == "NBA" else spec.field_min_salary
     w = np.log(pool.own / 100.0 + 1e-6)
@@ -936,6 +1150,8 @@ def sample_field(pool: SlatePool, n: int, rng: np.random.Generator, rules: dict)
                 continue
             if not can_fill(tuple(sorted([int(pool.code[j]) for j in lu] + [int(pool.code[i])])), masks):
                 continue
+            if spec.max_hitters_per_team and not rules_ok(lu + [int(i)], pool, stack=False, partial=True):
+                continue                       # W4b (MLB): skip a 6th hitter from one team instead of rejecting the lineup
             lu.append(int(i))
             spent += int(pool.sal[i])
             if len(lu) == size:
@@ -995,6 +1211,108 @@ def _sample_field_pairs(pool: SlatePool, n: int, rng: np.random.Generator) -> li
             continue
         out.append(tuple(sorted(lu)))
         paired = None
+    return out
+
+
+def _field_templates(sport: str) -> dict | None:
+    """W4b (MLB): registry field_stack_templates {signature: share}, e.g. "5-2-1" (hitters per team)."""
+    from . import sports
+    try:
+        return sports.get(sport).get("field_stack_templates") or None
+    except KeyError:
+        return None
+
+
+def template_signature(lu, pool: SlatePool) -> str:
+    """Hitters per team, largest first ("5-2-1"); pitchers (the P bit) are not counted."""
+    pb = pool.spec.bit("P")
+    cnt: dict[int, int] = {}
+    for i in lu:
+        if not (int(pool.code[i]) & pb):
+            cnt[int(pool.team[i])] = cnt.get(int(pool.team[i]), 0) + 1
+    return "-".join(str(c) for c in sorted(cnt.values(), reverse=True))
+
+
+TEMPLATE_MAX_TRIES = 60    # W4b: tries per drawn field template before it is redrawn
+
+
+def _sample_field_templates(pool: SlatePool, n: int, rng: np.random.Generator, templates: dict) -> list[tuple]:
+    """W4b (MLB, W4.14.5 field): per field lineup a stack template is drawn from the registry
+    shares (the owner-export frequencies) and kept until that lineup is filled, so the shares
+    hold whatever the rejection rates. Teams for the stack parts (>= 2) are drawn by their
+    hitters' summed ownership (Gumbel, without replacement); each team's hitters, the two
+    pitchers and the singletons (one per further team) are ownership-weighted Gumbel picks
+    under the cap, the slot masks and the DK rules. Accepted only if the lineup's signature
+    equals the template, it is legal (DK rules, stack=False) and spends >= field_min."""
+    spec = pool.spec
+    size, cap, masks = spec.size, spec.cap, spec.masks
+    field_min = spec.field_min_salary
+    pb = spec.bit("P")
+    w = np.log(pool.own / 100.0 + 1e-6)
+    pit = np.array([bool(int(c) & pb) for c in pool.code])
+    hit_by_team: dict[int, list[int]] = {}
+    for i in np.flatnonzero(~pit):
+        hit_by_team.setdefault(int(pool.team[i]), []).append(int(i))
+    teams = sorted(hit_by_team)
+    sizes = sorted((len(v) for v in hit_by_team.values()), reverse=True)
+    parts = {k: [int(x) for x in k.split("-")] for k in templates}
+    # only the templates this slate can hold (enough teams, each part <= that team's hitters)
+    sigs = sorted(k for k, v in parts.items() if len(v) <= len(sizes) and all(a <= b for a, b in zip(v, sizes)))
+    if not sigs:
+        return []
+    pw = np.array([float(templates[k]) for k in sigs])
+    pw = pw / pw.sum()
+    t_own = np.log(np.array([pool.own[hit_by_team[t]].sum() for t in teams]) / 100.0 + 1e-6)
+    min_cost = int(np.sort(pool.sal)[:size].sum() / size)
+    out, tries, cur, cur_tries = [], 0, None, 0
+    while len(out) < n and tries < n * 20:
+        tries += 1
+        if cur is None or cur_tries >= TEMPLATE_MAX_TRIES:      # a template that will not fill is redrawn
+            cur, cur_tries = sigs[int(rng.choice(len(sigs), p=pw))], 0
+        cur_tries += 1
+        want = parts[cur]
+        lu, spent = [], 0
+
+        def take(cands) -> bool:
+            nonlocal spent
+            keys = w[cands] + rng.gumbel(size=len(cands))
+            for i in np.asarray(cands)[np.argsort(-keys)]:
+                i = int(i)
+                left = size - 1 - len(lu)
+                if i in lu or spent + pool.sal[i] + left * min_cost > cap:
+                    continue
+                if not can_fill(tuple(sorted([int(pool.code[j]) for j in lu] + [int(pool.code[i])])), masks):
+                    continue
+                lu.append(i)
+                spent += int(pool.sal[i])
+                return True
+            return False
+
+        ok = all(take(np.flatnonzero(pit)) for _ in range(size - sum(want)))
+        tk = t_own + rng.gumbel(size=len(teams))
+        order = [teams[j] for j in np.argsort(-tk)]
+        used: set[int] = set()
+        for k in (x for x in want if x >= 2):
+            if not ok:
+                break
+            t = next((t for t in order if t not in used and len(hit_by_team[t]) >= k), None)
+            if t is None:
+                ok = False
+                break
+            used.add(t)
+            ok = all(take(hit_by_team[t]) for _ in range(k))
+        for _ in (x for x in want if x == 1):
+            if not ok:
+                break
+            ok = take([i for t in order if t not in used for i in hit_by_team[t]])
+            if ok:
+                used.add(int(pool.team[lu[-1]]))
+        if not ok or len(lu) != size or spent < field_min or spent > cap:
+            continue
+        if template_signature(lu, pool) != cur or not rules_ok(lu, pool, stack=False):
+            continue
+        out.append(tuple(sorted(lu)))
+        cur = None
     return out
 
 

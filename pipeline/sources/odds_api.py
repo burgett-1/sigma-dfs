@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import logging
 import math
+import re
 from statistics import NormalDist
 
 from ..http import session
@@ -34,9 +35,33 @@ _N = NormalDist()
 last_usage: dict = {}
 
 
+_KEY_RE = re.compile(r"(api_?key=)[^&\s'\"]*", re.IGNORECASE)
+
+
+def redact(text, *keys) -> str:
+    """Security (Wave 4b, A4B-4): requests' HTTPError / ConnectionError text holds the request
+    URL, and the URL holds the key (apiKey=...). Every apiKey value, and any literal key
+    given, becomes ***, so error text can go to health, logs and published JSON."""
+    s = str(text)
+    for k in keys:
+        if k:
+            s = s.replace(str(k), "***")
+    return _KEY_RE.sub(r"\1***", s)
+
+
+class OddsAPIError(RuntimeError):
+    """A failed Odds API request; the message is redacted (no key)."""
+
+
 def _get(path: str, key: str, **params):
-    r = session().get(f"{BASE}{path}", params={"apiKey": key, **params}, timeout=20)
-    r.raise_for_status()
+    err = None
+    try:
+        r = session().get(f"{BASE}{path}", params={"apiKey": key, **params}, timeout=20)
+        r.raise_for_status()
+    except Exception as e:  # noqa: BLE001  (the same failure, re-raised without the key)
+        err = OddsAPIError(redact(e, key))
+    if err is not None:     # raised outside the except, so no __context__ / __cause__ holds the original
+        raise err from None
     last_usage.update({"remaining": r.headers.get("x-requests-remaining"),
                        "used": r.headers.get("x-requests-used")})
     return r.json()

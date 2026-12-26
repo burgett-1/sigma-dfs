@@ -48,7 +48,7 @@ def refresh(state: dict, now: datetime, teams: set[str], due) -> dict:
             state["odds_lines_at"] = now.isoformat()
             health.ok("Sharp lines (The Odds API)", f"{len(games)} games; credits left {odds_api.last_usage.get('remaining')}")
         except Exception as e:  # noqa: BLE001
-            health.fail("Sharp lines (The Odds API)", e)
+            health.fail("Sharp lines (The Odds API)", odds_api.redact(e, key))
     if cache.get("games") and due(state, "odds_props_at", now, _minutes_env("ODDS_PROPS_MINUTES", 10)):
         props, n = {}, 0
         for g in cache["games"]:
@@ -58,7 +58,7 @@ def refresh(state: dict, now: datetime, teams: set[str], due) -> dict:
                     props[nk] = v
                 n += 1
             except Exception as e:  # noqa: BLE001
-                log.info("props for %s unavailable: %s", g.get("event_id"), e)
+                log.info("props for %s unavailable: %s", g.get("event_id"), odds_api.redact(e, key))
         if n:
             cache["props"] = props
             state["odds_props_at"] = now.isoformat()

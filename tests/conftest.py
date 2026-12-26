@@ -23,7 +23,7 @@ for _name, _sub in (("SIGMA_PRIVATE_DIR", "private"), ("SIGMA_DATA_DIR", "data")
     (TEST_ROOT / _sub).mkdir(parents=True, exist_ok=True)
     os.environ[_name] = str(TEST_ROOT / _sub)
 SECRET_ENV = ("CONTROL_TOPIC", "NTFY_TOPIC", "NTFY_TOKEN", "NTFY_SERVER", "X_BEARER_TOKEN", "ODDS_API_KEY",
-              "SIGMA_DK_USERNAME")
+              "SIGMA_DK_USERNAME", "SIGMA_ODDS_KEY_MLB", "SIGMA_ODDS_KEY_INDIVIDUAL")
 for _name in SECRET_ENV:
     os.environ.pop(_name, None)
 # other sports stay off unless a test turns them on (no scheduler, no NFL network in NBA tests)

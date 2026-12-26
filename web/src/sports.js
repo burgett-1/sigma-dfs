@@ -5,7 +5,8 @@
 // fixture tests/fixtures/sports/conformance.json checks that both agree.
 
 export const STACK_RULES = ["qb_stack_min", "qb_stack_each", "no_dst_vs_qb", "bring_back_min",
-  "no_goalie_vs_skaters", "team_stack_min", "line_stack_min", "secondary_stack_min"];
+  "no_goalie_vs_skaters", "team_stack_min", "line_stack_min", "secondary_stack_min",
+  "mlb_pitcher_rules"];   // W4b (MLB): the "goalie" role is P, and no-hitter-vs-own-P is a build preference
 const TITLE = (s) => (s ? s.charAt(0) + s.slice(1).toLowerCase() : "");
 
 // ── validation (same rules, same order, as pipeline.sports.validate) ─────────
@@ -86,7 +87,12 @@ function w3Errors(key, s) {
     if ("max_per_game" in k && !(isInt(k.max_per_game) && k.max_per_game >= 0)) errs.push(`${key}.${kname}: max_per_game must be a non-negative integer`);
     if ("field_pair_rate" in k && !(typeof k.field_pair_rate === "number" && k.field_pair_rate >= 0 && k.field_pair_rate < 1)) errs.push(`${key}.${kname}: field_pair_rate must be a number in [0, 1)`);
     if ("field_pair_source" in k && typeof k.field_pair_source !== "string") errs.push(`${key}.${kname}: field_pair_source must be a string`);
+    if ("max_hitters_per_team" in k && !(isInt(k.max_hitters_per_team) && k.max_hitters_per_team >= 0)) errs.push(`${key}.${kname}: max_hitters_per_team must be a non-negative integer`);   // W4b (MLB)
   }
+  const gtn = s.game_type_names;
+  if (gtn !== undefined && gtn !== null && !(typeof gtn === "object" && !Array.isArray(gtn) &&
+      Object.entries(gtn).every(([n, v]) => typeof n === "string" && n && Object.prototype.hasOwnProperty.call(s.kinds || {}, v))))
+    errs.push(`${key}: game_type_names must map game type names to kinds`);   // W4b (MLB)
   const tables = (s.scoring && s.scoring.tables) || {};
   for (const [tname, t] of Object.entries(tables)) {
     if (!t || typeof t !== "object" || Array.isArray(t)) { errs.push(`${key}: scoring table ${tname} must be an object`); continue; }
@@ -182,6 +188,9 @@ export function specFor(reg, sport, kind) {
     maxPerGame: k.max_per_game || 0, simModel: s.sim_model || "copula",
     fieldGumbelT: (s.ownership && s.ownership.field_gumbel_t) || 1,
     fieldPairRate: k.field_pair_rate || 0,   // W4.1 R3 (MMA): calibrated share of field lineups with an opponent pair
+    maxHittersPerTeam: k.max_hitters_per_team || 0,   // W4b (MLB DK rule): non-pitchers per team
+    ...(s.field_stack_templates && (kind || "classic") === "classic"
+      ? { fieldStackTemplates: s.field_stack_templates } : {}),   // W4b B8 (MLB): stack-template field, as sim.py
   };
 }
 
@@ -250,6 +259,10 @@ export function lineupLegal(players, spec, opts = {}) {
     const gc = {};
     for (const p of players) { gc[p.game] = (gc[p.game] || 0) + 1; if (gc[p.game] > spec.maxPerGame) return false; }
   }
+  if (spec.maxHittersPerTeam) {   // W4b (MLB): a DK rule, checked with stack:false too (as slots.lineup_legal)
+    const pb = spec.positions.includes("P") ? 1 << spec.positions.indexOf("P") : 0, hc = {};
+    for (const p of players) { if (p.code & pb) continue; hc[p.team] = (hc[p.team] || 0) + 1; if (hc[p.team] > spec.maxHittersPerTeam) return false; }
+  }
   if (spec.teamSport === false) return true;
   if (new Set(players.map((p) => p.team)).size < spec.minTeams) return false;
   if (spec.slots.some((s) => s.mult)) return true;
@@ -262,9 +275,9 @@ export function lineupLegal(players, spec, opts = {}) {
   if (sr.no_dst_vs_qb && dst) {
     for (const d of players.filter((p) => p.code & dst)) if (qbs.some((q) => q.opp === d.team)) return false;
   }
-  const g = bit("G");
+  const mlb = !!sr.mlb_pitcher_rules, g = mlb ? bit("P") : bit("G");
   const goalies = players.filter((p) => g && (p.code & g)), skaters = players.filter((p) => !(g && (p.code & g)));
-  if (sr.no_goalie_vs_skaters && goalies.some((k) => skaters.some((p) => p.team === k.opp))) return false;
+  if (sr.no_goalie_vs_skaters && (opts.stack !== false || !mlb) && goalies.some((k) => skaters.some((p) => p.team === k.opp))) return false;
   if (opts.stack === false) return true;
   const ts = sr.team_stack_min || 0, ls = sr.line_stack_min || 0, ss = sr.secondary_stack_min || 0;
   if (ts || ss) {

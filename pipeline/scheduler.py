@@ -100,6 +100,9 @@ def make_runner(code: str, data_dir=None):
     if code == "NAS":
         from .sports.nas.runner import NASRunner
         return NASRunner(data_dir)
+    if code == "MLB":
+        from .sports.mlb.runner import MLBRunner
+        return MLBRunner(data_dir)
     return None
 
 
@@ -209,7 +212,9 @@ class Scheduler:
             jobs.append(Job(code, "project", row.get("project"), lock_min))
             if season and status.get("groups") and row.get("opt") is not None:
                 jobs += [Job(code, "opt", row.get("opt"), lock_min, dg) for dg in runner.opt_candidates(now)]
-            if season:
+            # C4B-1 (Wave 4b): a runner may ask for history chunks before its season (MLB: from
+            # 02-15 while the prior-season history is under 95%); other runners have no hook
+            if season or getattr(runner, "history_off_season", lambda _now: False)(now):
                 jobs.append(Job(code, "history", cad.get("history", 360), lock_min))
             # golf live: during play windows even while a single-round group is still upcoming
             live_cad = row.get("live") or next((r.get("live") for r in (cad.get("rows") or [])

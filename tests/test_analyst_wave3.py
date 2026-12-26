@@ -174,7 +174,10 @@ def test_mma_ownership_and_opt(mma):
     ob = Counter()
     for x in r.rows[M.CARD_DG]:
         ob[f.by[x["draftable_id"]]["bout"]] += x["opt_pct"]
-    assert max(ob.values()) <= 200 + 1e-6                   # W4.1 (OA-5): both fighters of a bout allowed
+    # W4.1 (OA-5): both fighters of a bout are allowed, but one of them wins each scenario, so the
+    # pair is rarely optimal together (LD-4: was "<= 200", which no bout can exceed)
+    assert max(x["opt_pct"] for x in r.rows[M.CARD_DG]) <= 100 + 1e-6
+    assert max(ob.values()) <= 120, max(ob.values())
 
 
 def test_mma_bank_anticorrelated(mma):

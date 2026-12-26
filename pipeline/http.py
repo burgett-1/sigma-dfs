@@ -8,9 +8,11 @@ import requests
 from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
 
+from . import health
 from .config import HTTP_TIMEOUT, USER_AGENT
 
 log = logging.getLogger(__name__)
+health.install_log_scrub()          # A4BR-1: no odds key from urllib3's retry/debug lines in any log
 _session: requests.Session | None = None
 
 

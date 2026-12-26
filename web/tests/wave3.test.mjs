@@ -74,15 +74,17 @@ const X = E.sampleScores(sim, 300, E.rngFrom(4));
 let exclusive = true;
 for (let s = 0; s < 300; s++) for (let i = 0; i < P; i += 2) if ((X[s * P + i] >= 60) === (X[s * P + i + 1] >= 60)) exclusive = false;
 check(exclusive, "bank sampling keeps whole rows (one winner per bout)");
-let pairFree = true, filled = 0;
+let pairFree = true, filled = 0, legal = 0;
 for (let s = 0; s < 100; s++) {
   const score = Float64Array.from(X.subarray(s * P, (s + 1) * P));
   const lu = E.bestFill(score, sim, mma, [], E.slotsFor("classic", mspec), {});
   if (!lu) continue;
   filled++;
+  // LD-4 (Critic 4a follow-up 4): DK-legal = 6 distinct fighters within the $50,000 cap (pairs allowed, W4.1)
+  if (lu.length === 6 && new Set(lu).size === 6 && lu.reduce((t, i) => t + mma[i].salary, 0) <= 50000) legal++;
   if (new Set(lu.map(bout)).size !== lu.length) pairFree = false;
 }
-check(filled > 90, `bestFill fills DK-legal lineups (${filled}/100 filled; W4.1: pairs allowed, pair-free ${pairFree})`);
+check(filled > 90 && legal === filled, `bestFill fills DK-legal lineups (${filled}/100 filled, ${legal} legal; W4.1: pairs allowed, pair-free ${pairFree})`);
 const field = E.sampleField(sim, mma, "classic", 300, E.rngFrom(5), mspec);
 { const f2 = E.sampleField(sim, mma, "classic", 2000, E.rngFrom(5), mspec);
   const pr = f2.filter((lu) => new Set(lu.map(([p]) => bout(p))).size < 6).length / Math.max(f2.length, 1);
