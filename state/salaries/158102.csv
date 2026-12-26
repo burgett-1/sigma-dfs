@@ -1,0 +1,73 @@
+﻿Position,Name + ID,Name,ID,Roster Position,Salary,Game Info,TeamAbbrev,AvgPointsPerGame,Status,Starting
+PF/C,Alperen Sengun (45273704) (LOCKED),Alperen Sengun,45273704,CPT,17400,Final,HOU,48.6,,Starter
+SF,Kevin Durant (45273705) (LOCKED),Kevin Durant,45273705,CPT,14400,Final,HOU,35,,Starter
+PG,Darius Garland (45273706) (LOCKED),Darius Garland,45273706,CPT,14100,Final,LAC,33.5,,Starter
+PG/SG,Amen Thompson (45273707) (LOCKED),Amen Thompson,45273707,CPT,13800,Final,HOU,32.8,,Starter
+SG,Brandon Ingram (45273708) (LOCKED),Brandon Ingram,45273708,CPT,13500,Final,LAC,35.9,,Starter
+PG,Fred VanVleet (45273709) (LOCKED),Fred VanVleet,45273709,CPT,12300,Final,HOU,29.4,,Starter
+PF/C,Alperen Sengun (45273668) (LOCKED),Alperen Sengun,45273668,UTIL,11600,Final,HOU,48.6,,Starter
+SF/PF,Jabari Smith Jr. (45273710) (LOCKED),Jabari Smith Jr.,45273710,CPT,11400,Final,HOU,30.4,,Starter
+C,Brook Lopez (45273711) (LOCKED),Brook Lopez,45273711,CPT,10500,Final,LAC,26.7,,Starter
+SF,Kevin Durant (45273669) (LOCKED),Kevin Durant,45273669,UTIL,9600,Final,HOU,35,,Starter
+PF,Rui Hachimura (45273712) (LOCKED),Rui Hachimura,45273712,CPT,9600,Final,LAC,27.4,,Starter
+PG,Darius Garland (45273670) (LOCKED),Darius Garland,45273670,UTIL,9400,Final,LAC,33.5,,Starter
+PG/SG,Amen Thompson (45273671) (LOCKED),Amen Thompson,45273671,UTIL,9200,Final,HOU,32.8,,Starter
+SG,Brandon Ingram (45273672) (LOCKED),Brandon Ingram,45273672,UTIL,9000,Final,LAC,35.9,,Starter
+PG,Fred VanVleet (45273673) (LOCKED),Fred VanVleet,45273673,UTIL,8200,Final,HOU,29.4,,Starter
+SG/SF,Max Strus (45273713) (LOCKED),Max Strus,45273713,CPT,8100,Final,LAC,19.8,,
+SF/PF,Jabari Smith Jr. (45273674) (LOCKED),Jabari Smith Jr.,45273674,UTIL,7600,Final,HOU,30.4,,Starter
+SF/PF,Tari Eason (45273714) (LOCKED),Tari Eason,45273714,CPT,7500,Final,HOU,23.3,,
+SF,Derrick Jones Jr. (45273715) (LOCKED),Derrick Jones Jr.,45273715,CPT,7200,Final,LAC,22.4,,Starter
+C,Brook Lopez (45273675) (LOCKED),Brook Lopez,45273675,UTIL,7000,Final,LAC,26.7,,Starter
+PG/SG,Reed Sheppard (45273716) (LOCKED),Reed Sheppard,45273716,CPT,6600,Final,HOU,19.2,,
+PF,Rui Hachimura (45273676) (LOCKED),Rui Hachimura,45273676,UTIL,6400,Final,LAC,27.4,,Starter
+PG/SG,Kris Dunn (45273717) (LOCKED),Kris Dunn,45273717,CPT,6000,Final,LAC,21.6,,
+SG/SF,Max Strus (45273677) (LOCKED),Max Strus,45273677,UTIL,5400,Final,LAC,19.8,,
+PG/SG,Keaton Wagler (45273718) (LOCKED),Keaton Wagler,45273718,CPT,5400,Final,LAC,20.3,,
+PG,Bradley Beal (45273738) (LOCKED),Bradley Beal,45273738,CPT,5100,Final,LAC,0,,
+SF/PF,Tari Eason (45273678) (LOCKED),Tari Eason,45273678,UTIL,5000,Final,HOU,23.3,,
+SF,Derrick Jones Jr. (45273679) (LOCKED),Derrick Jones Jr.,45273679,UTIL,4800,Final,LAC,22.4,,Starter
+PG/SG,Marcus Smart (45273719) (LOCKED),Marcus Smart,45273719,CPT,4800,Final,HOU,15.7,,
+PG/SG,Reed Sheppard (45273680) (LOCKED),Reed Sheppard,45273680,UTIL,4400,Final,HOU,19.2,,
+C,Isaiah Jackson (45273720) (LOCKED),Isaiah Jackson,45273720,CPT,4200,Final,LAC,19.5,,
+PG/SG,Kris Dunn (45273681) (LOCKED),Kris Dunn,45273681,UTIL,4000,Final,LAC,21.6,,
+PG/SG,Keaton Wagler (45273682) (LOCKED),Keaton Wagler,45273682,UTIL,3600,Final,LAC,20.3,,
+SF/PF,Kobe Sanders (45273721) (LOCKED),Kobe Sanders,45273721,CPT,3600,Final,LAC,13.8,,
+PG,Bradley Beal (45273702) (LOCKED),Bradley Beal,45273702,UTIL,3400,Final,LAC,0,,
+PG/SG,Marcus Smart (45273683) (LOCKED),Marcus Smart,45273683,UTIL,3200,Final,HOU,15.7,,
+C,Clint Capela (45273722) (LOCKED),Clint Capela,45273722,CPT,3000,Final,HOU,13.4,,
+C,Isaiah Jackson (45273684) (LOCKED),Isaiah Jackson,45273684,UTIL,2800,Final,LAC,19.5,,
+SF/PF,Kobe Sanders (45273685) (LOCKED),Kobe Sanders,45273685,UTIL,2400,Final,LAC,13.8,,
+C,Steven Adams (45273723) (LOCKED),Steven Adams,45273723,CPT,2400,Final,HOU,11.5,,
+C,Clint Capela (45273686) (LOCKED),Clint Capela,45273686,UTIL,2000,Final,HOU,13.4,,
+C,Steven Adams (45273687) (LOCKED),Steven Adams,45273687,UTIL,1600,Final,HOU,11.5,,
+C,Baba Miller (45273724) (LOCKED),Baba Miller,45273724,CPT,1500,Final,LAC,8.8,,
+SG/SF,Bogdan Bogdanovic (45273725) (LOCKED),Bogdan Bogdanovic,45273725,CPT,1500,Final,HOU,9.4,,
+SF/PF,Julian Phillips (45273726) (LOCKED),Julian Phillips,45273726,CPT,1500,Final,HOU,0,,
+SF/PF,Gradey Dick (45273727) (LOCKED),Gradey Dick,45273727,CPT,1500,Final,LAC,12.2,,
+C,Yanic Konan Niederhauser (45273728) (LOCKED),Yanic Konan Niederhauser,45273728,CPT,1500,Final,LAC,9.2,,
+C,Oscar Tshiebwe (45273729) (LOCKED),Oscar Tshiebwe,45273729,CPT,1500,Final,HOU,8.4,,
+PG,Blake Wesley (45273730) (LOCKED),Blake Wesley,45273730,CPT,1500,Final,LAC,3.5,,
+PG,Quadir Copeland (45273731) (LOCKED),Quadir Copeland,45273731,CPT,1500,Final,HOU,0,,
+SF,Nick Martinelli (45273732) (LOCKED),Nick Martinelli,45273732,CPT,1500,Final,LAC,5,,
+SG,Cam Christie (45273733) (LOCKED),Cam Christie,45273733,CPT,1500,Final,LAC,2.6,,
+SF/PF,Isaiah Crawford (45273734) (LOCKED),Isaiah Crawford,45273734,CPT,1500,Final,HOU,4.6,,
+PG,Jalen Pickett (45273735) (LOCKED),Jalen Pickett,45273735,CPT,1500,Final,LAC,4.5,,
+SF/PF,Jae'Sean Tate (45273736) (LOCKED),Jae'Sean Tate,45273736,CPT,1500,Final,HOU,2.5,,
+PG/SG,Bruce Thornton (45273737) (LOCKED),Bruce Thornton,45273737,CPT,1500,Final,HOU,2.4,,
+PG,Jordan Miller (45273739) (LOCKED),Jordan Miller,45273739,CPT,1500,Final,LAC,0,,
+C,Baba Miller (45273688) (LOCKED),Baba Miller,45273688,UTIL,1000,Final,LAC,8.8,,
+SG/SF,Bogdan Bogdanovic (45273689) (LOCKED),Bogdan Bogdanovic,45273689,UTIL,1000,Final,HOU,9.4,,
+SF/PF,Julian Phillips (45273690) (LOCKED),Julian Phillips,45273690,UTIL,1000,Final,HOU,0,,
+SF/PF,Gradey Dick (45273691) (LOCKED),Gradey Dick,45273691,UTIL,1000,Final,LAC,12.2,,
+C,Yanic Konan Niederhauser (45273692) (LOCKED),Yanic Konan Niederhauser,45273692,UTIL,1000,Final,LAC,9.2,,
+C,Oscar Tshiebwe (45273693) (LOCKED),Oscar Tshiebwe,45273693,UTIL,1000,Final,HOU,8.4,,
+PG,Blake Wesley (45273694) (LOCKED),Blake Wesley,45273694,UTIL,1000,Final,LAC,3.5,,
+PG,Quadir Copeland (45273695) (LOCKED),Quadir Copeland,45273695,UTIL,1000,Final,HOU,0,,
+SF,Nick Martinelli (45273696) (LOCKED),Nick Martinelli,45273696,UTIL,1000,Final,LAC,5,,
+SG,Cam Christie (45273697) (LOCKED),Cam Christie,45273697,UTIL,1000,Final,LAC,2.6,,
+SF/PF,Isaiah Crawford (45273698) (LOCKED),Isaiah Crawford,45273698,UTIL,1000,Final,HOU,4.6,,
+PG,Jalen Pickett (45273699) (LOCKED),Jalen Pickett,45273699,UTIL,1000,Final,LAC,4.5,,
+SF/PF,Jae'Sean Tate (45273700) (LOCKED),Jae'Sean Tate,45273700,UTIL,1000,Final,HOU,2.5,,
+PG/SG,Bruce Thornton (45273701) (LOCKED),Bruce Thornton,45273701,UTIL,1000,Final,HOU,2.4,,
+PG,Jordan Miller (45273703) (LOCKED),Jordan Miller,45273703,UTIL,1000,Final,LAC,0,,

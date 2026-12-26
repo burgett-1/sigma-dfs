@@ -1,0 +1,78 @@
+{
+ "version": 1,
+ "updated_at": "2026-12-26T03:30:44.675120+00:00",
+ "sports": [
+  {
+   "code": "NBA",
+   "label": "NBA",
+   "base": "",
+   "enabled": true,
+   "in_season": true,
+   "status": "live",
+   "slates": 8,
+   "next_lock_utc": null,
+   "season_note": "",
+   "scoring_verified": true
+  },
+  {
+   "code": "NFL",
+   "label": "NFL",
+   "base": "nfl/",
+   "enabled": true,
+   "in_season": true,
+   "status": "live",
+   "slates": 24,
+   "next_lock_utc": "2026-12-26T21:30:00+00:00",
+   "season_note": "",
+   "scoring_verified": false
+  },
+  {
+   "code": "NHL",
+   "label": "NHL",
+   "base": "nhl/",
+   "enabled": true,
+   "in_season": true,
+   "status": "live",
+   "slates": 7,
+   "next_lock_utc": "2026-12-26T23:00:00+00:00",
+   "season_note": "",
+   "scoring_verified": false
+  },
+  {
+   "code": "GOLF",
+   "label": "PGA",
+   "base": "golf/",
+   "enabled": true,
+   "in_season": true,
+   "status": "no_slate",
+   "slates": 0,
+   "next_lock_utc": null,
+   "season_note": "",
+   "scoring_verified": false
+  },
+  {
+   "code": "MMA",
+   "label": "MMA",
+   "base": "mma/",
+   "enabled": true,
+   "in_season": true,
+   "status": "no_slate",
+   "slates": 0,
+   "next_lock_utc": null,
+   "season_note": "",
+   "scoring_verified": false
+  },
+  {
+   "code": "NAS",
+   "label": "NASCAR",
+   "base": "nas/",
+   "enabled": true,
+   "in_season": false,
+   "status": "off_season",
+   "slates": 0,
+   "next_lock_utc": null,
+   "season_note": "Returns in February",
+   "scoring_verified": false
+  }
+ ]
+}

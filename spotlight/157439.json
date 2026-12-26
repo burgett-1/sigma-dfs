@@ -1,0 +1,213 @@
+{
+ "slate_id": 157439,
+ "updated_at": "2026-11-30T07:13:43.466155+00:00",
+ "kind": "classic",
+ "games": 4,
+ "cards": [
+  {
+   "type": "same_situation",
+   "player": "Daniss Jenkins",
+   "team": "DET",
+   "salary": 6900,
+   "proj": 33.4,
+   "own": 12.3,
+   "headline": "Daniss Jenkins without Cade Cunningham",
+   "detail": "Averaged 35.4 DK pts in 21 games without them (vs 17.3 with). Hit 6x tonight's salary (41+ pts) in 5 of 21.",
+   "evidence": {
+    "games_without": 21,
+    "avg_without": 35.4,
+    "z": 8.13,
+    "avg_with": 17.3,
+    "hits_6x": 5,
+    "last_without": "2026-11-27"
+   },
+   "strength": 8.131,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Scoot Henderson",
+   "team": "POR",
+   "salary": 5000,
+   "proj": 23.0,
+   "own": 8.0,
+   "headline": "Scoot Henderson without Damian Lillard",
+   "detail": "Averaged 25.1 DK pts in 36 games without them (vs 16.1 with). Hit 6x tonight's salary (30+ pts) in 11 of 36.",
+   "evidence": {
+    "games_without": 36,
+    "avg_without": 25.1,
+    "z": 3.27,
+    "avg_with": 16.1,
+    "hits_6x": 11,
+    "last_without": "2026-11-27"
+   },
+   "strength": 3.265,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Derik Queen",
+   "team": "NOP",
+   "salary": 5400,
+   "proj": 24.9,
+   "own": 6.9,
+   "headline": "Derik Queen without Zion Williamson",
+   "detail": "Averaged 36.6 DK pts in 22 games without them (vs 26.5 with). Hit 6x tonight's salary (32+ pts) in 12 of 22.",
+   "evidence": {
+    "games_without": 22,
+    "avg_without": 36.6,
+    "z": 3.26,
+    "avg_with": 26.5,
+    "hits_6x": 12,
+    "last_without": "2026-11-21"
+   },
+   "strength": 3.257,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Paul Reed",
+   "team": "DET",
+   "salary": 5900,
+   "proj": 26.4,
+   "own": 6.7,
+   "headline": "Paul Reed without Cade Cunningham",
+   "detail": "Averaged 27.5 DK pts in 19 games without them (vs 17.9 with). Hit 6x tonight's salary (35+ pts) in 2 of 19.",
+   "evidence": {
+    "games_without": 19,
+    "avg_without": 27.5,
+    "z": 3.04,
+    "avg_with": 17.9,
+    "hits_6x": 2,
+    "last_without": "2026-11-27"
+   },
+   "strength": 3.036,
+   "strong": true
+  },
+  {
+   "type": "surprise_start",
+   "player": "Goga Bitadze",
+   "team": "ORL",
+   "salary": 3400,
+   "proj": 27.9,
+   "own": 80.0,
+   "headline": "Goga Bitadze is starting (1 starts in his last 10)",
+   "detail": "Projected 25 minutes now. Historically 4.8% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.1
+   },
+   "strength": 1.5,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "RayJ Dennis",
+   "team": "ATL",
+   "salary": 3000,
+   "proj": 1.6,
+   "own": 0.2,
+   "headline": "RayJ Dennis without CJ McCollum",
+   "detail": "Averaged 17.8 DK pts in 3 games without them (vs 7.9 with). Hit 6x tonight's salary (18+ pts) in 2 of 3.",
+   "evidence": {
+    "games_without": 3,
+    "avg_without": 17.8,
+    "z": 3.39,
+    "avg_with": 7.9,
+    "hits_6x": 2,
+    "last_without": "2026-11-20"
+   },
+   "strength": 3.388,
+   "strong": false
+  },
+  {
+   "type": "same_situation",
+   "player": "Miles McBride",
+   "team": "NYK",
+   "salary": 3700,
+   "proj": 6.8,
+   "own": 0.5,
+   "headline": "Miles McBride without Josh Hart",
+   "detail": "Averaged 24.4 DK pts in 13 games without them (vs 15.8 with). Hit 6x tonight's salary (22+ pts) in 8 of 13.",
+   "evidence": {
+    "games_without": 13,
+    "avg_without": 24.4,
+    "z": 3.0,
+    "avg_with": 15.8,
+    "hits_6x": 8,
+    "last_without": "2026-11-10"
+   },
+   "strength": 2.999,
+   "strong": false
+  },
+  {
+   "type": "same_situation",
+   "player": "Javonte Green",
+   "team": "DET",
+   "salary": 4000,
+   "proj": 20.5,
+   "own": 7.6,
+   "headline": "Javonte Green without Cade Cunningham",
+   "detail": "Averaged 20.1 DK pts in 21 games without them (vs 12.9 with). Hit 6x tonight's salary (24+ pts) in 7 of 21.",
+   "evidence": {
+    "games_without": 21,
+    "avg_without": 20.1,
+    "z": 2.75,
+    "avg_with": 12.9,
+    "hits_6x": 7,
+    "last_without": "2026-11-27"
+   },
+   "strength": 2.749,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Sidy Cissoko",
+   "team": "POR",
+   "salary": 4100,
+   "proj": 17.3,
+   "own": 3.7,
+   "headline": "Sidy Cissoko fits the winning profile, and the field is light on him",
+   "detail": "On medium slates (5 in the history), players ranked 26\u201340 in projected value with a rotation teammate out appeared in 12% of the winning lineups. His projected ownership: 4%.",
+   "evidence": {
+    "suggested_exposure": 12.15,
+    "own": 3.7
+   },
+   "strength": 1.056,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Kingston Flemings",
+   "team": "ATL",
+   "salary": 4500,
+   "proj": 18.9,
+   "own": 3.7,
+   "headline": "Kingston Flemings fits the winning profile, and the field is light on him",
+   "detail": "On medium slates (5 in the history), players ranked 26\u201340 in projected value with a rotation teammate out appeared in 12% of the winning lineups. His projected ownership: 4%.",
+   "evidence": {
+    "suggested_exposure": 12.15,
+    "own": 3.7
+   },
+   "strength": 1.052,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "EJ Harkless",
+   "team": "DET",
+   "salary": 3800,
+   "proj": 16.5,
+   "own": 3.8,
+   "headline": "EJ Harkless fits the winning profile, and the field is light on him",
+   "detail": "On medium slates (5 in the history), players ranked 26\u201340 in projected value with a rotation teammate out appeared in 12% of the winning lineups. His projected ownership: 4%.",
+   "evidence": {
+    "suggested_exposure": 12.15,
+    "own": 3.8
+   },
+   "strength": 1.046,
+   "strong": false
+  }
+ ],
+ "size_bucket": "medium",
+ "history_slates": 5
+}

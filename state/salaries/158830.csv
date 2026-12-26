@@ -1,0 +1,73 @@
+﻿Position,Name + ID,Name,ID,Roster Position,Salary,Game Info,TeamAbbrev,AvgPointsPerGame,Status,Starting
+C,Nikola Jokic (45489234) (LOCKED),Nikola Jokic,45489234,CPT,18600,In-Progress,DEN,54.2,,Starter
+PG,Stephen Curry (45489235) (LOCKED),Stephen Curry,45489235,CPT,15600,In-Progress,GSW,43.8,,Starter
+PG,Jamal Murray (45489236) (LOCKED),Jamal Murray,45489236,CPT,15000,In-Progress,DEN,45.1,,Starter
+PF,Yaxel Lendeborg (45489237) (LOCKED),Yaxel Lendeborg,45489237,CPT,14700,In-Progress,GSW,36.6,,Starter
+PG/SG,Brandin Podziemski (45489238) (LOCKED),Brandin Podziemski,45489238,CPT,12600,In-Progress,GSW,32.6,,Starter
+C,Nikola Jokic (45489198) (LOCKED),Nikola Jokic,45489198,UTIL,12400,In-Progress,DEN,54.2,,Starter
+PG,Stephen Curry (45489199) (LOCKED),Stephen Curry,45489199,UTIL,10400,In-Progress,GSW,43.8,,Starter
+C,Charles Bassey (45489239) (LOCKED),Charles Bassey,45489239,CPT,10200,In-Progress,GSW,22.2,,
+PG,Jamal Murray (45489200) (LOCKED),Jamal Murray,45489200,UTIL,10000,In-Progress,DEN,45.1,,Starter
+SF,Jimmy Butler (45489266) (LOCKED),Jimmy Butler,45489266,CPT,9900,In-Progress,GSW,0,OUT,
+PF,Yaxel Lendeborg (45489201) (LOCKED),Yaxel Lendeborg,45489201,UTIL,9800,In-Progress,GSW,36.6,,Starter
+PG/SG,De'Anthony Melton (45489240) (LOCKED),De'Anthony Melton,45489240,CPT,9600,In-Progress,GSW,23.9,Q,
+PF,Rui Hachimura (45489241) (LOCKED),Rui Hachimura,45489241,CPT,9000,In-Progress,DEN,26.8,OUT,
+SG/SF,Christian Braun (45489242) (LOCKED),Christian Braun,45489242,CPT,8700,In-Progress,DEN,25.4,,Starter
+PG/SG,Brandin Podziemski (45489202) (LOCKED),Brandin Podziemski,45489202,UTIL,8400,In-Progress,GSW,32.6,,Starter
+SG/SF,Cameron Johnson (45489243) (LOCKED),Cameron Johnson,45489243,CPT,8400,In-Progress,DEN,23.2,,Starter
+PF/C,Draymond Green (45489244) (LOCKED),Draymond Green,45489244,CPT,8100,In-Progress,GSW,21,,Starter
+SF,Gui Santos (45489245) (LOCKED),Gui Santos,45489245,CPT,7500,In-Progress,GSW,17.8,,Starter
+PF,Derrick Jones Jr. (45489246) (LOCKED),Derrick Jones Jr.,45489246,CPT,7200,In-Progress,DEN,22.3,,Starter
+PF/C,Trevon Brazile (45489267) (LOCKED),Trevon Brazile,45489267,CPT,6900,In-Progress,DEN,14.5,OUT,
+C,Charles Bassey (45489203) (LOCKED),Charles Bassey,45489203,UTIL,6800,In-Progress,GSW,22.2,,
+SF,Jimmy Butler (45489230) (LOCKED),Jimmy Butler,45489230,UTIL,6600,In-Progress,GSW,0,OUT,
+SG/SF,DeMar DeRozan (45489247) (LOCKED),DeMar DeRozan,45489247,CPT,6600,In-Progress,DEN,17.1,OUT,
+PG/SG,De'Anthony Melton (45489204) (LOCKED),De'Anthony Melton,45489204,UTIL,6400,In-Progress,GSW,23.9,Q,
+SG/SF,Julian Strawther (45489248) (LOCKED),Julian Strawther,45489248,CPT,6300,In-Progress,DEN,18.8,,
+PF,Rui Hachimura (45489205) (LOCKED),Rui Hachimura,45489205,UTIL,6000,In-Progress,DEN,26.8,OUT,
+PG,Brandon Williams (45489249) (LOCKED),Brandon Williams,45489249,CPT,6000,In-Progress,GSW,18.5,,
+SG/SF,Christian Braun (45489206) (LOCKED),Christian Braun,45489206,UTIL,5800,In-Progress,DEN,25.4,,Starter
+SG/SF,Gary Payton II (45489250) (LOCKED),Gary Payton II,45489250,CPT,5700,In-Progress,GSW,11.5,,
+SG/SF,Cameron Johnson (45489207) (LOCKED),Cameron Johnson,45489207,UTIL,5600,In-Progress,DEN,23.2,,Starter
+PF/C,Draymond Green (45489208) (LOCKED),Draymond Green,45489208,UTIL,5400,In-Progress,GSW,21,,Starter
+C,Marvin Bagley III (45489251) (LOCKED),Marvin Bagley III,45489251,CPT,5400,In-Progress,DEN,12.8,,
+PF/C,Al Horford (45489252) (LOCKED),Al Horford,45489252,CPT,5100,In-Progress,GSW,13.9,,
+SF,Gui Santos (45489209) (LOCKED),Gui Santos,45489209,UTIL,5000,In-Progress,GSW,17.8,,Starter
+PF,Derrick Jones Jr. (45489210) (LOCKED),Derrick Jones Jr.,45489210,UTIL,4800,In-Progress,DEN,22.3,,Starter
+PG,Kris Dunn (45489253) (LOCKED),Kris Dunn,45489253,CPT,4800,In-Progress,DEN,20.7,,
+PF/C,Trevon Brazile (45489231) (LOCKED),Trevon Brazile,45489231,UTIL,4600,In-Progress,DEN,14.5,OUT,
+SG/SF,Will Richard (45489254) (LOCKED),Will Richard,45489254,CPT,4500,In-Progress,GSW,12.4,,
+SG/SF,DeMar DeRozan (45489211) (LOCKED),DeMar DeRozan,45489211,UTIL,4400,In-Progress,DEN,17.1,OUT,
+SG/SF,Julian Strawther (45489212) (LOCKED),Julian Strawther,45489212,UTIL,4200,In-Progress,DEN,18.8,,
+SF/PF,Malevy Leons (45489255) (LOCKED),Malevy Leons,45489255,CPT,4200,In-Progress,GSW,4.5,,
+PG,Brandon Williams (45489213) (LOCKED),Brandon Williams,45489213,UTIL,4000,In-Progress,GSW,18.5,,
+SG/SF,Gary Payton II (45489214) (LOCKED),Gary Payton II,45489214,UTIL,3800,In-Progress,GSW,11.5,,
+C,Marvin Bagley III (45489215) (LOCKED),Marvin Bagley III,45489215,UTIL,3600,In-Progress,DEN,12.8,,
+SF/PF,Georges Niang (45489256) (LOCKED),Georges Niang,45489256,CPT,3600,In-Progress,GSW,12.7,,
+PF/C,Al Horford (45489216) (LOCKED),Al Horford,45489216,UTIL,3400,In-Progress,GSW,13.9,,
+PG,Kris Dunn (45489217) (LOCKED),Kris Dunn,45489217,UTIL,3200,In-Progress,DEN,20.7,,
+SG/SF,Will Richard (45489218) (LOCKED),Will Richard,45489218,UTIL,3000,In-Progress,GSW,12.4,,
+C,Graham Ike (45489257) (LOCKED),Graham Ike,45489257,CPT,3000,In-Progress,GSW,9.5,,
+SF/PF,Malevy Leons (45489219) (LOCKED),Malevy Leons,45489219,UTIL,2800,In-Progress,GSW,4.5,,
+SF/PF,Georges Niang (45489220) (LOCKED),Georges Niang,45489220,UTIL,2400,In-Progress,GSW,12.7,,
+PG,L.J. Cryer (45489258) (LOCKED),L.J. Cryer,45489258,CPT,2400,In-Progress,GSW,9.9,,
+C,Graham Ike (45489221) (LOCKED),Graham Ike,45489221,UTIL,2000,In-Progress,GSW,9.5,,
+PG,L.J. Cryer (45489222) (LOCKED),L.J. Cryer,45489222,UTIL,1600,In-Progress,GSW,9.9,,
+SF,Cam Whitmore (45489259) (LOCKED),Cam Whitmore,45489259,CPT,1500,In-Progress,DEN,8.7,,
+PG,Ryan Nembhard (45489260) (LOCKED),Ryan Nembhard,45489260,CPT,1500,In-Progress,DEN,9.3,,
+SG,Spencer Jones (45489261) (LOCKED),Spencer Jones,45489261,CPT,1500,In-Progress,DEN,8.1,OUT,
+SF,Alpha Diallo (45489262) (LOCKED),Alpha Diallo,45489262,CPT,1500,In-Progress,DEN,4.3,,
+SF,Bryce Hopkins (45489263) (LOCKED),Bryce Hopkins,45489263,CPT,1500,In-Progress,DEN,7.7,,
+PG,Tyus Jones (45489264) (LOCKED),Tyus Jones,45489264,CPT,1500,In-Progress,DEN,5.9,,
+C,DaRon Holmes II (45489265) (LOCKED),DaRon Holmes II,45489265,CPT,1500,In-Progress,DEN,2.3,,
+SG,Moses Moody (45489268) (LOCKED),Moses Moody,45489268,CPT,1500,In-Progress,GSW,0,OUT,
+C,Kristaps Porzingis (45489269) (LOCKED),Kristaps Porzingis,45489269,CPT,1500,In-Progress,GSW,0,OUT,
+SF,Cam Whitmore (45489223) (LOCKED),Cam Whitmore,45489223,UTIL,1000,In-Progress,DEN,8.7,,
+PG,Ryan Nembhard (45489224) (LOCKED),Ryan Nembhard,45489224,UTIL,1000,In-Progress,DEN,9.3,,
+SG,Spencer Jones (45489225) (LOCKED),Spencer Jones,45489225,UTIL,1000,In-Progress,DEN,8.1,OUT,
+SF,Alpha Diallo (45489226) (LOCKED),Alpha Diallo,45489226,UTIL,1000,In-Progress,DEN,4.3,,
+SF,Bryce Hopkins (45489227) (LOCKED),Bryce Hopkins,45489227,UTIL,1000,In-Progress,DEN,7.7,,
+PG,Tyus Jones (45489228) (LOCKED),Tyus Jones,45489228,UTIL,1000,In-Progress,DEN,5.9,,
+C,DaRon Holmes II (45489229) (LOCKED),DaRon Holmes II,45489229,UTIL,1000,In-Progress,DEN,2.3,,
+SG,Moses Moody (45489232) (LOCKED),Moses Moody,45489232,UTIL,1000,In-Progress,GSW,0,OUT,
+C,Kristaps Porzingis (45489233) (LOCKED),Kristaps Porzingis,45489233,UTIL,1000,In-Progress,GSW,0,OUT,

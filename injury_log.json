@@ -1,0 +1,3002 @@
+[
+ {
+  "key": "draymond green|GSW",
+  "name": "Draymond Green",
+  "team": "GSW",
+  "from": "",
+  "to": "OUT",
+  "reason": "Green (abdomen) will be available for Friday's game against the Nuggets, Brett Siegel of ClutchPoints.com reports.",
+  "source": "ESPN",
+  "at": "2026-12-26T04:06:22.238627+00:00"
+ },
+ {
+  "key": "bones hyland|MIN",
+  "name": "Bones Hyland",
+  "team": "MIN",
+  "from": "OUT",
+  "to": "QUESTIONABLE",
+  "reason": "Hyland (right ankle sprain) is out for Friday's game against the Thunder.",
+  "source": "ESPN",
+  "at": "2026-12-26T04:06:22.238627+00:00"
+ },
+ {
+  "key": "jaylen clark|MIN",
+  "name": "Jaylen Clark",
+  "team": "MIN",
+  "from": "OUT",
+  "to": "QUESTIONABLE",
+  "reason": "Clark (hamstring) won't return to Friday's game versus the Thunder. He finished with three points (1-6 FG, 1-5 3Pt), two rebounds, two assists and one steal over 16 minutes.",
+  "source": "ESPN",
+  "at": "2026-12-26T04:06:22.238627+00:00"
+ },
+ {
+  "key": "jonathan kuminga|MIN",
+  "name": "Jonathan Kuminga",
+  "team": "MIN",
+  "from": "OUT",
+  "to": "QUESTIONABLE",
+  "reason": "Kuminga (foot/heel) has been ruled out for Friday's game against the Thunder.",
+  "source": "ESPN",
+  "at": "2026-12-26T04:06:22.238627+00:00"
+ },
+ {
+  "key": "terrence shannon|MIN",
+  "name": "Terrence Shannon Jr.",
+  "team": "MIN",
+  "from": "OUT",
+  "to": "QUESTIONABLE",
+  "reason": "Shannon (wrist) has been ruled out for Friday's game against Oklahoma City.",
+  "source": "ESPN",
+  "at": "2026-12-26T04:06:22.238627+00:00"
+ },
+ {
+  "key": "jaylen clark|MIN",
+  "name": "Jaylen Clark",
+  "team": "MIN",
+  "from": "",
+  "to": "OUT",
+  "reason": "Clark (hamstring) won't return to Friday's game versus the Thunder. He finished with three points (1-6 FG, 1-5 3Pt), two rebounds, two assists and one steal over 16 minutes.",
+  "source": "ESPN",
+  "at": "2026-12-26T02:58:00.948578+00:00"
+ },
+ {
+  "key": "draymond green|GSW",
+  "name": "Draymond Green",
+  "team": "GSW",
+  "from": "OUT",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-26T02:30:46.518502+00:00"
+ },
+ {
+  "key": "stephen curry|GSW",
+  "name": "Stephen Curry",
+  "team": "GSW",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-26T02:30:46.518502+00:00"
+ },
+ {
+  "key": "donte divincenzo|MIN",
+  "name": "Donte DiVincenzo",
+  "team": "MIN",
+  "from": "OUT",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-25T23:42:13.531792+00:00"
+ },
+ {
+  "key": "lebron james|PHI",
+  "name": "LeBron James",
+  "team": "PHI",
+  "from": "PROBABLE",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-25T21:37:07.459271+00:00"
+ },
+ {
+  "key": "rui hachimura|DEN",
+  "name": "Rui Hachimura",
+  "team": "DEN",
+  "from": "",
+  "to": "OUT",
+  "reason": "Hachimura amassed 12 points (5-13 FG, 2-7 3Pt), six rebounds and two steals in 30 minutes during Wednesday's 132-110 win over the Lakers.",
+  "source": "ESPN",
+  "at": "2026-12-25T20:34:41.159647+00:00"
+ },
+ {
+  "key": "adem bona|PHI",
+  "name": "Adem Bona",
+  "team": "PHI",
+  "from": "PROBABLE",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-25T20:25:17.306338+00:00"
+ },
+ {
+  "key": "jonathan kuminga|MIN",
+  "name": "Jonathan Kuminga",
+  "team": "MIN",
+  "from": "QUESTIONABLE",
+  "to": "OUT",
+  "reason": "Kuminga (foot/heel) has been ruled out for Friday's game against the Thunder.",
+  "source": "ESPN",
+  "at": "2026-12-25T19:26:42.230488+00:00"
+ },
+ {
+  "key": "jordan clarkson|NYK",
+  "name": "Jordan Clarkson",
+  "team": "NYK",
+  "from": "OUT",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-25T15:05:01.622967+00:00"
+ },
+ {
+  "key": "demar derozan|DEN",
+  "name": "DeMar DeRozan",
+  "team": "DEN",
+  "from": "",
+  "to": "OUT",
+  "reason": "DeRozan will be away from the Nuggets while both sides work through a potential separation, Shams Charania of ESPN reports.",
+  "source": "ESPN",
+  "at": "2026-12-25T13:15:29.411345+00:00"
+ },
+ {
+  "key": "spencer jones|DEN",
+  "name": "Spencer Jones",
+  "team": "DEN",
+  "from": "",
+  "to": "OUT",
+  "reason": "Jones (thumb) has been ruled out for Friday's game against Golden State.",
+  "source": "ESPN",
+  "at": "2026-12-25T13:15:29.411345+00:00"
+ },
+ {
+  "key": "draymond green|GSW",
+  "name": "Draymond Green",
+  "team": "GSW",
+  "from": "",
+  "to": "OUT",
+  "reason": "Green (abdomen) is probable for Friday's game against the Nuggets.",
+  "source": "ESPN",
+  "at": "2026-12-25T13:15:29.411345+00:00"
+ },
+ {
+  "key": "stephen curry|GSW",
+  "name": "Stephen Curry",
+  "team": "GSW",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "reason": "Curry (elbow) is questionable for Friday's game against Denver.",
+  "source": "ESPN",
+  "at": "2026-12-25T13:15:29.411345+00:00"
+ },
+ {
+  "key": "luka doncic|LAL",
+  "name": "Luka Doncic",
+  "team": "LAL",
+  "from": "QUESTIONABLE",
+  "to": "OUT",
+  "reason": "Doncic (quadriceps) has been ruled out for Friday's game against the 76ers.",
+  "source": "ESPN",
+  "at": "2026-12-25T13:15:29.411345+00:00"
+ },
+ {
+  "key": "bones hyland|MIN",
+  "name": "Bones Hyland",
+  "team": "MIN",
+  "from": "",
+  "to": "OUT",
+  "reason": "Hyland (right ankle sprain) is out for Friday's game against the Thunder.",
+  "source": "ESPN",
+  "at": "2026-12-25T13:15:29.411345+00:00"
+ },
+ {
+  "key": "jonathan kuminga|MIN",
+  "name": "Jonathan Kuminga",
+  "team": "MIN",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "reason": "Kuminga (right foot / heel injury management) is questionable for Friday's game against the Thunder.",
+  "source": "ESPN",
+  "at": "2026-12-25T13:15:29.411345+00:00"
+ },
+ {
+  "key": "alex caruso|OKC",
+  "name": "Alex Caruso",
+  "team": "OKC",
+  "from": "OUT",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-25T13:15:29.411345+00:00"
+ },
+ {
+  "key": "adem bona|PHI",
+  "name": "Adem Bona",
+  "team": "PHI",
+  "from": "",
+  "to": "PROBABLE",
+  "reason": "Bona (hamstring) is probable for Friday's game against the Lakers.",
+  "source": "ESPN",
+  "at": "2026-12-25T13:15:29.411345+00:00"
+ },
+ {
+  "key": "lebron james|PHI",
+  "name": "LeBron James",
+  "team": "PHI",
+  "from": "OUT",
+  "to": "PROBABLE",
+  "reason": "James (back) is probable for Friday's game against the Lakers.",
+  "source": "ESPN",
+  "at": "2026-12-25T13:15:29.411345+00:00"
+ },
+ {
+  "key": "luka doncic|LAL",
+  "name": "Luka Doncic",
+  "team": "LAL",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "reason": "Doncic exited Wednesday's game against the Nuggets with a right quad contusion and will not return to.",
+  "source": "ESPN",
+  "at": "2026-12-24T05:27:36.892298+00:00"
+ },
+ {
+  "key": "charles bassey|GSW",
+  "name": "Charles Bassey",
+  "team": "GSW",
+  "from": "PROBABLE",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-24T03:06:14.217634+00:00"
+ },
+ {
+  "key": "draymond green|GSW",
+  "name": "Draymond Green",
+  "team": "GSW",
+  "from": "OUT",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-24T03:06:14.217634+00:00"
+ },
+ {
+  "key": "stephen curry|GSW",
+  "name": "Stephen Curry",
+  "team": "GSW",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-24T03:06:14.217634+00:00"
+ },
+ {
+  "key": "naji marshall|DAL",
+  "name": "Naji Marshall",
+  "team": "DAL",
+  "from": "QUESTIONABLE",
+  "to": "OUT",
+  "reason": "Marshall (right shoulder stinger) is questionable for Wednesday's game against the Kings.",
+  "source": "ESPN",
+  "at": "2026-12-24T02:57:49.804840+00:00"
+ },
+ {
+  "key": "bennett stirtz|OKC",
+  "name": "Bennett Stirtz",
+  "team": "OKC",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-24T02:36:28.264629+00:00"
+ },
+ {
+  "key": "bennett stirtz|OKC",
+  "name": "Bennett Stirtz",
+  "team": "OKC",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "reason": "Stirtz ended with 13 points (3-5 FG, 3-4 3Pt, 4-4 FT), two rebounds, five assists and one steal in 29 minutes during Sunday's 120-110 victory over the Hawks.",
+  "source": "ESPN",
+  "at": "2026-12-24T02:06:09.066379+00:00"
+ },
+ {
+  "key": "derrick white|BOS",
+  "name": "Derrick White",
+  "team": "BOS",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-24T02:02:11.368496+00:00"
+ },
+ {
+  "key": "coby white|CHA",
+  "name": "Coby White",
+  "team": "CHA",
+  "from": "OUT",
+  "to": "QUESTIONABLE",
+  "reason": "White won't return to Wednesday's game against the Magic due to a left groin injury.",
+  "source": "ESPN",
+  "at": "2026-12-24T01:50:57.706252+00:00"
+ },
+ {
+  "key": "derrick white|BOS",
+  "name": "Derrick White",
+  "team": "BOS",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "reason": "White exited to the locker room in the second quarter of Wednesday's game against Portland, Bobby Krivitsky of Forbes.com reports.",
+  "source": "ESPN",
+  "at": "2026-12-24T01:46:55.448261+00:00"
+ },
+ {
+  "key": "coby white|CHA",
+  "name": "Coby White",
+  "team": "CHA",
+  "from": "",
+  "to": "OUT",
+  "reason": "White won't return to Wednesday's game against the Magic due to a left groin injury.",
+  "source": "ESPN",
+  "at": "2026-12-24T01:40:43.248703+00:00"
+ },
+ {
+  "key": "grayson allen|CHA",
+  "name": "Grayson Allen",
+  "team": "CHA",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "reason": "Allen (undisclosed) started the second quarter of Wednesday's game against the Magic, per the broadcast.",
+  "source": "ESPN",
+  "at": "2026-12-24T01:40:43.248703+00:00"
+ },
+ {
+  "key": "adou thiero|LAL",
+  "name": "Adou Thiero",
+  "team": "LAL",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-24T01:40:43.248703+00:00"
+ },
+ {
+  "key": "coby white|CHA",
+  "name": "Coby White",
+  "team": "CHA",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-24T01:19:36.211462+00:00"
+ },
+ {
+  "key": "braden smith|IND",
+  "name": "Braden Smith",
+  "team": "IND",
+  "from": "QUESTIONABLE",
+  "to": "OUT",
+  "reason": "Smith (illness) is listed as questionable for Wednesday's game against the Suns.",
+  "source": "ESPN",
+  "at": "2026-12-24T01:19:36.211462+00:00"
+ },
+ {
+  "key": "ivica zubac|IND",
+  "name": "Ivica Zubac",
+  "team": "IND",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-24T01:19:36.211462+00:00"
+ },
+ {
+  "key": "johnny furphy|IND",
+  "name": "Johnny Furphy",
+  "team": "IND",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-24T01:19:36.211462+00:00"
+ },
+ {
+  "key": "kelly oubre|IND",
+  "name": "Kelly Oubre Jr.",
+  "team": "IND",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-24T01:19:36.211462+00:00"
+ },
+ {
+  "key": "tj mcconnell|IND",
+  "name": "T.J. McConnell",
+  "team": "IND",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-24T01:19:36.211462+00:00"
+ },
+ {
+  "key": "miles bridges|PHX",
+  "name": "Miles Bridges",
+  "team": "PHX",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-24T01:19:36.211462+00:00"
+ },
+ {
+  "key": "coby white|CHA",
+  "name": "Coby White",
+  "team": "CHA",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "reason": "White ended with 18 points (7-12 FG, 2-6 3Pt, 2-2 FT) and four assists in 25 minutes during Monday's 107-96 win over the 76ers.",
+  "source": "ESPN",
+  "at": "2026-12-24T00:51:18.950168+00:00"
+ },
+ {
+  "key": "tobi lawal|DAL",
+  "name": "Tobi Lawal",
+  "team": "DAL",
+  "from": "",
+  "to": "OUT",
+  "reason": "Lawal (ankle) has been ruled out for Wednesday's game against the Kings.",
+  "source": "ESPN",
+  "at": "2026-12-24T00:51:18.950168+00:00"
+ },
+ {
+  "key": "cedric coward|MEM",
+  "name": "Cedric Coward",
+  "team": "MEM",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-24T00:51:18.950168+00:00"
+ },
+ {
+  "key": "jaylen wells|MEM",
+  "name": "Jaylen Wells",
+  "team": "MEM",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-24T00:51:18.950168+00:00"
+ },
+ {
+  "key": "nate ament|MIL",
+  "name": "Nate Ament",
+  "team": "MIL",
+  "from": "QUESTIONABLE",
+  "to": "OUT",
+  "reason": "Ament (back) has been ruled out for Wednesday's meeting with Minnesota, Cameron Ezeir of CBS 58 News reports.",
+  "source": "ESPN",
+  "at": "2026-12-24T00:51:18.950168+00:00"
+ },
+ {
+  "key": "bones hyland|MIN",
+  "name": "Bones Hyland",
+  "team": "MIN",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-24T00:51:18.950168+00:00"
+ },
+ {
+  "key": "jakob poeltl|TOR",
+  "name": "Jakob Poeltl",
+  "team": "TOR",
+  "from": "QUESTIONABLE",
+  "to": "OUT",
+  "reason": "Poeltl (oblique) has been ruled out for Wednesday's game at Memphis, Vivek Jacob of the Raptors' official site reports.",
+  "source": "ESPN",
+  "at": "2026-12-24T00:51:18.950168+00:00"
+ },
+ {
+  "key": "jamison battle|TOR",
+  "name": "Jamison Battle",
+  "team": "TOR",
+  "from": "QUESTIONABLE",
+  "to": "OUT",
+  "reason": "Battle (ankle) is out for Wednesday's game in Memphis, Vivek Jacob of the Raptors' official site reports.",
+  "source": "ESPN",
+  "at": "2026-12-24T00:51:18.950168+00:00"
+ },
+ {
+  "key": "neemias queta|BOS",
+  "name": "Neemias Queta",
+  "team": "BOS",
+  "from": "PROBABLE",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-23T23:15:37.446662+00:00"
+ },
+ {
+  "key": "noa essengue|CHI",
+  "name": "Noa Essengue",
+  "team": "CHI",
+  "from": "DOUBTFUL",
+  "to": "OUT",
+  "reason": "Essengue (hip) has been ruled out for Wednesday's game at Miami.",
+  "source": "ESPN",
+  "at": "2026-12-23T23:15:37.446662+00:00"
+ },
+ {
+  "key": "patrick williams|CHI",
+  "name": "Patrick Williams",
+  "team": "CHI",
+  "from": "QUESTIONABLE",
+  "to": "OUT",
+  "reason": "Williams (hamstring) has been ruled out for Wednesday's game at Miami.",
+  "source": "ESPN",
+  "at": "2026-12-23T23:15:37.446662+00:00"
+ },
+ {
+  "key": "peyton watson|CLE",
+  "name": "Peyton Watson",
+  "team": "CLE",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-23T23:15:37.446662+00:00"
+ },
+ {
+  "key": "marcus smart|HOU",
+  "name": "Marcus Smart",
+  "team": "HOU",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-23T23:15:37.446662+00:00"
+ },
+ {
+  "key": "tari eason|HOU",
+  "name": "Tari Eason",
+  "team": "HOU",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-23T23:15:37.446662+00:00"
+ },
+ {
+  "key": "robert williams|POR",
+  "name": "Robert Williams",
+  "team": "POR",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-23T23:15:37.446662+00:00"
+ },
+ {
+  "key": "anthony davis|WAS",
+  "name": "Anthony Davis",
+  "team": "WAS",
+  "from": "QUESTIONABLE",
+  "to": "OUT",
+  "reason": "Davis (back) has been ruled out for Wednesday's game against Cleveland.",
+  "source": "ESPN",
+  "at": "2026-12-23T23:15:37.446662+00:00"
+ },
+ {
+  "key": "rayan rupert|PHI",
+  "name": "Rayan Rupert",
+  "team": "PHI",
+  "from": "PROBABLE",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-23T22:45:45.384780+00:00"
+ },
+ {
+  "key": "jalen brunson|NYK",
+  "name": "Jalen Brunson",
+  "team": "NYK",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-23T22:42:05.693401+00:00"
+ },
+ {
+  "key": "naji marshall|DAL",
+  "name": "Naji Marshall",
+  "team": "DAL",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "reason": "Marshall (right shoulder stinger) is questionable for Wednesday's game against the Kings.",
+  "source": "ESPN",
+  "at": "2026-12-23T20:03:30.423171+00:00"
+ },
+ {
+  "key": "charles bassey|GSW",
+  "name": "Charles Bassey",
+  "team": "GSW",
+  "from": "",
+  "to": "PROBABLE",
+  "reason": "Bassey (illness) is probable for Wednesday's game against the Clippers.",
+  "source": "ESPN",
+  "at": "2026-12-23T20:03:30.423171+00:00"
+ },
+ {
+  "key": "al horford|GSW",
+  "name": "Al Horford",
+  "team": "GSW",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-23T20:03:30.423171+00:00"
+ },
+ {
+  "key": "kelly oubre|IND",
+  "name": "Kelly Oubre Jr.",
+  "team": "IND",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "reason": "Oubre (illness) is questionable for Wednesday's game against the Suns.",
+  "source": "ESPN",
+  "at": "2026-12-23T20:03:30.423171+00:00"
+ },
+ {
+  "key": "jaylin williams|OKC",
+  "name": "Jaylin Williams",
+  "team": "OKC",
+  "from": "QUESTIONABLE",
+  "to": "OUT",
+  "reason": "Williams (illness) is out for Wednesday's game against the Pelicans, per Rylan Stiles of SI.com.",
+  "source": "ESPN",
+  "at": "2026-12-23T20:03:30.423171+00:00"
+ },
+ {
+  "key": "leaky black|SAC",
+  "name": "Leaky Black",
+  "team": "SAC",
+  "from": "DOUBTFUL",
+  "to": "OUT",
+  "reason": "Black (ankle) is listed as out for Wednesday's game against Dallas.",
+  "source": "ESPN",
+  "at": "2026-12-23T20:03:30.423171+00:00"
+ },
+ {
+  "key": "daeqwon plowden|SAC",
+  "name": "Daeqwon Plowden",
+  "team": "SAC",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-23T20:03:30.423171+00:00"
+ },
+ {
+  "key": "domantas sabonis|SAC",
+  "name": "Domantas Sabonis",
+  "team": "SAC",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-23T20:03:30.423171+00:00"
+ },
+ {
+  "key": "jaylen wells|MEM",
+  "name": "Jaylen Wells",
+  "team": "MEM",
+  "from": "DOUBTFUL",
+  "to": "QUESTIONABLE",
+  "reason": "Wells (neck) is now questionable for Wednesday's game against Toronto.",
+  "source": "ESPN",
+  "at": "2026-12-23T19:09:48.736331+00:00"
+ },
+ {
+  "key": "jamison battle|TOR",
+  "name": "Jamison Battle",
+  "team": "TOR",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "reason": "Battle (ankle) is questionable to play Wednesday against the Grizzlies, Vivek Jacob of the Raptors' official site reports.",
+  "source": "ESPN",
+  "at": "2026-12-23T19:09:48.736331+00:00"
+ },
+ {
+  "key": "ja morant|POR",
+  "name": "Ja Morant",
+  "team": "POR",
+  "from": "DOUBTFUL",
+  "to": "OUT",
+  "reason": "Morant (nose) is out for Wednesday's game against the Celtics.",
+  "source": "ESPN",
+  "at": "2026-12-23T18:28:27.190550+00:00"
+ },
+ {
+  "key": "zion williamson|NOP",
+  "name": "Zion Williamson",
+  "team": "NOP",
+  "from": "",
+  "to": "OUT",
+  "reason": "Williamson closed Sunday's 109-96 loss to the Spurs with 17 points (7-16 FG, 1-1 3Pt, 2-4 FT), four rebounds, three assists, two blocks and one steal in 40 minutes.",
+  "source": "ESPN",
+  "at": "2026-12-23T17:46:01.287641+00:00"
+ },
+ {
+  "key": "anthony davis|WAS",
+  "name": "Anthony Davis",
+  "team": "WAS",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "reason": "Davis (back) is listed as questionable for Wednesday's game against Cleveland.",
+  "source": "ESPN",
+  "at": "2026-12-23T17:40:34.477888+00:00"
+ },
+ {
+  "key": "jaylon tyson|CLE",
+  "name": "Jaylon Tyson",
+  "team": "CLE",
+  "from": "QUESTIONABLE",
+  "to": "OUT",
+  "reason": "Tyson is expected to miss at least the next 7-10 days while continuing treatment and rehabilitation of his right ankle.",
+  "source": "ESPN",
+  "at": "2026-12-23T17:34:26.865814+00:00"
+ },
+ {
+  "key": "jase richardson|ORL",
+  "name": "Jase Richardson",
+  "team": "ORL",
+  "from": "",
+  "to": "OUT",
+  "reason": "Richardson (concussion) has been ruled out for Wednesday's game against Charlotte.",
+  "source": "ESPN",
+  "at": "2026-12-23T17:31:02.810166+00:00"
+ },
+ {
+  "key": "miles bridges|PHX",
+  "name": "Miles Bridges",
+  "team": "PHX",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "reason": "Bridges (foot/ankle) is listed as questionable for Wednesday's game versus Indiana.",
+  "source": "ESPN",
+  "at": "2026-12-23T17:29:30.803848+00:00"
+ },
+ {
+  "key": "dayron sharpe|BKN",
+  "name": "Day'Ron Sharpe",
+  "team": "BKN",
+  "from": "OUT",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-23T17:22:00.688715+00:00"
+ },
+ {
+  "key": "mikel brown|BKN",
+  "name": "Mikel Brown Jr.",
+  "team": "BKN",
+  "from": "OUT",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-23T17:22:00.688715+00:00"
+ },
+ {
+  "key": "trey murphy|BKN",
+  "name": "Trey Murphy III",
+  "team": "BKN",
+  "from": "OUT",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-23T17:22:00.688715+00:00"
+ },
+ {
+  "key": "amari williams|BOS",
+  "name": "Amari Williams",
+  "team": "BOS",
+  "from": "",
+  "to": "OUT",
+  "reason": "Williams (teeth) will not play Wednesday against Portland following wisdom teeth extraction, John Karalis of Boston Sports Journal reports.",
+  "source": "ESPN",
+  "at": "2026-12-23T17:22:00.688715+00:00"
+ },
+ {
+  "key": "neemias queta|BOS",
+  "name": "Neemias Queta",
+  "team": "BOS",
+  "from": "OUT",
+  "to": "PROBABLE",
+  "reason": "Queta (right knee contusion) is listed as probable for Wednesday's game against Portland, per Taylor Snow of the Celtics' official site.",
+  "source": "ESPN",
+  "at": "2026-12-23T17:22:00.688715+00:00"
+ },
+ {
+  "key": "moussa diabate|CHA",
+  "name": "Moussa Diabate",
+  "team": "CHA",
+  "from": "",
+  "to": "OUT",
+  "reason": "Diabate (concussion) is out for Wednesday's game against the Magic.",
+  "source": "ESPN",
+  "at": "2026-12-23T17:22:00.688715+00:00"
+ },
+ {
+  "key": "noa essengue|CHI",
+  "name": "Noa Essengue",
+  "team": "CHI",
+  "from": "",
+  "to": "DOUBTFUL",
+  "reason": "Essengue (hip) has been downgraded to doubtful for Wednesday's game against the Heat.",
+  "source": "ESPN",
+  "at": "2026-12-23T17:22:00.688715+00:00"
+ },
+ {
+  "key": "patrick williams|CHI",
+  "name": "Patrick Williams",
+  "team": "CHI",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "reason": "Williams (hamstring) has been downgraded to questionable for Wednesday's game at Miami.",
+  "source": "ESPN",
+  "at": "2026-12-23T17:22:00.688715+00:00"
+ },
+ {
+  "key": "jaylon tyson|CLE",
+  "name": "Jaylon Tyson",
+  "team": "CLE",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "reason": "Tyson (ankle management) is questionable for Wednesday's game against the Wizards.",
+  "source": "ESPN",
+  "at": "2026-12-23T17:22:00.688715+00:00"
+ },
+ {
+  "key": "peyton watson|CLE",
+  "name": "Peyton Watson",
+  "team": "CLE",
+  "from": "OUT",
+  "to": "QUESTIONABLE",
+  "reason": "Watson (back) is listed as questionable for Wednesday's game against the Wizards.",
+  "source": "ESPN",
+  "at": "2026-12-23T17:22:00.688715+00:00"
+ },
+ {
+  "key": "al horford|GSW",
+  "name": "Al Horford",
+  "team": "GSW",
+  "from": "OUT",
+  "to": "QUESTIONABLE",
+  "reason": "Horford (back) is out for Tuesday's game against the Mavericks.",
+  "source": "ESPN",
+  "at": "2026-12-23T17:22:00.688715+00:00"
+ },
+ {
+  "key": "stephen curry|GSW",
+  "name": "Stephen Curry",
+  "team": "GSW",
+  "from": "OUT",
+  "to": "QUESTIONABLE",
+  "reason": "Curry (elbow) is out for Tuesday's game against the Mavericks, per Brett Siegel of ClutchPoints.com.",
+  "source": "ESPN",
+  "at": "2026-12-23T17:22:00.688715+00:00"
+ },
+ {
+  "key": "jabari smith|HOU",
+  "name": "Jabari Smith Jr.",
+  "team": "HOU",
+  "from": "QUESTIONABLE",
+  "to": "OUT",
+  "reason": "Smith (ankle) has been ruled out for Wednesday's game against the 76ers, Varun Shankar of the Houston Chronicle reports.",
+  "source": "ESPN",
+  "at": "2026-12-23T17:22:00.688715+00:00"
+ },
+ {
+  "key": "marcus smart|HOU",
+  "name": "Marcus Smart",
+  "team": "HOU",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "reason": "Smart (back) is questionable for Wednesday's game against the 76ers.",
+  "source": "ESPN",
+  "at": "2026-12-23T17:22:00.688715+00:00"
+ },
+ {
+  "key": "tari eason|HOU",
+  "name": "Tari Eason",
+  "team": "HOU",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "reason": "Eason (right big toe inflammation) is questionable for Wednesday's game against the 76ers.",
+  "source": "ESPN",
+  "at": "2026-12-23T17:22:00.688715+00:00"
+ },
+ {
+  "key": "steven adams|HOU",
+  "name": "Steven Adams",
+  "team": "HOU",
+  "from": "OUT",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-23T17:22:00.688715+00:00"
+ },
+ {
+  "key": "braden smith|IND",
+  "name": "Braden Smith",
+  "team": "IND",
+  "from": "OUT",
+  "to": "QUESTIONABLE",
+  "reason": "Smith (illness) is listed as questionable for Wednesday's game against the Suns.",
+  "source": "ESPN",
+  "at": "2026-12-23T17:22:00.688715+00:00"
+ },
+ {
+  "key": "ivica zubac|IND",
+  "name": "Ivica Zubac",
+  "team": "IND",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "reason": "Zubac is questionable to face the Suns on Wednesday due to left ankle soreness.",
+  "source": "ESPN",
+  "at": "2026-12-23T17:22:00.688715+00:00"
+ },
+ {
+  "key": "johnny furphy|IND",
+  "name": "Johnny Furphy",
+  "team": "IND",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "reason": "Furphy (knee) is listed as questionable for Wednesday's game against the Suns.",
+  "source": "ESPN",
+  "at": "2026-12-23T17:22:00.688715+00:00"
+ },
+ {
+  "key": "tj mcconnell|IND",
+  "name": "T.J. McConnell",
+  "team": "IND",
+  "from": "OUT",
+  "to": "QUESTIONABLE",
+  "reason": "McConnell (hamstring) is listed as questionable for Wednesday's game in Phoenix.",
+  "source": "ESPN",
+  "at": "2026-12-23T17:22:00.688715+00:00"
+ },
+ {
+  "key": "keaton wagler|LAC",
+  "name": "Keaton Wagler",
+  "team": "LAC",
+  "from": "",
+  "to": "OUT",
+  "reason": "Wagler (groin) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports.",
+  "source": "ESPN",
+  "at": "2026-12-23T17:22:00.688715+00:00"
+ },
+ {
+  "key": "darius garland|LAC",
+  "name": "Darius Garland",
+  "team": "LAC",
+  "from": "OUT",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-23T17:22:00.688715+00:00"
+ },
+ {
+  "key": "adou thiero|LAL",
+  "name": "Adou Thiero",
+  "team": "LAL",
+  "from": "OUT",
+  "to": "QUESTIONABLE",
+  "reason": "Thiero (face) is questionable for Wednesday's game versus the Nuggets.",
+  "source": "ESPN",
+  "at": "2026-12-23T17:22:00.688715+00:00"
+ },
+ {
+  "key": "jaylen wells|MEM",
+  "name": "Jaylen Wells",
+  "team": "MEM",
+  "from": "OUT",
+  "to": "DOUBTFUL",
+  "reason": "Wells (neck) is doubtful for Wednesday's game against the Raptors.",
+  "source": "ESPN",
+  "at": "2026-12-23T17:22:00.688715+00:00"
+ },
+ {
+  "key": "cedric coward|MEM",
+  "name": "Cedric Coward",
+  "team": "MEM",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "reason": "Coward (neck) is questionable for Wednesday's game against the Raptors.",
+  "source": "ESPN",
+  "at": "2026-12-23T17:22:00.688715+00:00"
+ },
+ {
+  "key": "nate ament|MIL",
+  "name": "Nate Ament",
+  "team": "MIL",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "reason": "Ament is questionable for Wednesday's game against the Timberwolves due to a lumbar spine spasm.",
+  "source": "ESPN",
+  "at": "2026-12-23T17:22:00.688715+00:00"
+ },
+ {
+  "key": "kyle kuzma|MIL",
+  "name": "Kyle Kuzma",
+  "team": "MIL",
+  "from": "OUT",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-23T17:22:00.688715+00:00"
+ },
+ {
+  "key": "terrence shannon|MIN",
+  "name": "Terrence Shannon Jr.",
+  "team": "MIN",
+  "from": "",
+  "to": "OUT",
+  "reason": "Shannon (wrist) is listed as questionable for Wednesday's game against the Bucks.",
+  "source": "ESPN",
+  "at": "2026-12-23T17:22:00.688715+00:00"
+ },
+ {
+  "key": "bones hyland|MIN",
+  "name": "Bones Hyland",
+  "team": "MIN",
+  "from": "OUT",
+  "to": "QUESTIONABLE",
+  "reason": "Hyland (ankle) is questionable for Wednesday's game in Milwaukee.",
+  "source": "ESPN",
+  "at": "2026-12-23T17:22:00.688715+00:00"
+ },
+ {
+  "key": "jalen brunson|NYK",
+  "name": "Jalen Brunson",
+  "team": "NYK",
+  "from": "OUT",
+  "to": "QUESTIONABLE",
+  "reason": "Brunson (wrist) is Ian Begley of SportsNet New York for Wednesday's game against the Jazz.",
+  "source": "ESPN",
+  "at": "2026-12-23T17:22:00.688715+00:00"
+ },
+ {
+  "key": "jaylin williams|OKC",
+  "name": "Jaylin Williams",
+  "team": "OKC",
+  "from": "OUT",
+  "to": "QUESTIONABLE",
+  "reason": "Williams (back) is out for Tuesday's game against the Pistons.",
+  "source": "ESPN",
+  "at": "2026-12-23T17:22:00.688715+00:00"
+ },
+ {
+  "key": "lebron james|PHI",
+  "name": "LeBron James",
+  "team": "PHI",
+  "from": "",
+  "to": "OUT",
+  "reason": "James (back) won't play in Wednesday's game against the Rockets.",
+  "source": "ESPN",
+  "at": "2026-12-23T17:22:00.688715+00:00"
+ },
+ {
+  "key": "rayan rupert|PHI",
+  "name": "Rayan Rupert",
+  "team": "PHI",
+  "from": "OUT",
+  "to": "PROBABLE",
+  "reason": "Rupert (personal) has been upgraded to probable for Wednesday's game against Houston.",
+  "source": "ESPN",
+  "at": "2026-12-23T17:22:00.688715+00:00"
+ },
+ {
+  "key": "ja morant|POR",
+  "name": "Ja Morant",
+  "team": "POR",
+  "from": "OUT",
+  "to": "DOUBTFUL",
+  "reason": "Morant (nose) is doubtful for Wednesday's game against the Celtics.",
+  "source": "ESPN",
+  "at": "2026-12-23T17:22:00.688715+00:00"
+ },
+ {
+  "key": "leaky black|SAC",
+  "name": "Leaky Black",
+  "team": "SAC",
+  "from": "",
+  "to": "DOUBTFUL",
+  "reason": "Black (ankle) is listed as doubtful for Wednesday's game against Dallas.",
+  "source": "ESPN",
+  "at": "2026-12-23T17:22:00.688715+00:00"
+ },
+ {
+  "key": "daeqwon plowden|SAC",
+  "name": "Daeqwon Plowden",
+  "team": "SAC",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "reason": "Plowden is questionable to play Wednesday against the Mavs due to left shoulder soreness.",
+  "source": "ESPN",
+  "at": "2026-12-23T17:22:00.688715+00:00"
+ },
+ {
+  "key": "domantas sabonis|SAC",
+  "name": "Domantas Sabonis",
+  "team": "SAC",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "reason": "Sabonis (thigh) is listed as questionable for Wednesday's game against Dallas.",
+  "source": "ESPN",
+  "at": "2026-12-23T17:22:00.688715+00:00"
+ },
+ {
+  "key": "maliq brown|SAS",
+  "name": "Maliq Brown",
+  "team": "SAS",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "reason": "Brown (back) scored eight points (3-3 FG, 2-2 3Pt) and added a rebound across 10 minutes off the bench in Saturday's 102-98 preseason loss to the Suns.",
+  "source": "ESPN",
+  "at": "2026-12-23T17:22:00.688715+00:00"
+ },
+ {
+  "key": "devin vassell|SAS",
+  "name": "Devin Vassell",
+  "team": "SAS",
+  "from": "OUT",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-23T17:22:00.688715+00:00"
+ },
+ {
+  "key": "victor wembanyama|SAS",
+  "name": "Victor Wembanyama",
+  "team": "SAS",
+  "from": "OUT",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-23T17:22:00.688715+00:00"
+ },
+ {
+  "key": "jakob poeltl|TOR",
+  "name": "Jakob Poeltl",
+  "team": "TOR",
+  "from": "OUT",
+  "to": "QUESTIONABLE",
+  "reason": "Poeltl (oblique) has been ruled out for Tuesday's game against the Wizards, Blake Murphy of Sportsnet.ca reports.",
+  "source": "ESPN",
+  "at": "2026-12-23T17:22:00.688715+00:00"
+ },
+ {
+  "key": "naji marshall|DAL",
+  "name": "Naji Marshall",
+  "team": "DAL",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-23T02:30:03.835784+00:00"
+ },
+ {
+  "key": "sergio de larrea|DAL",
+  "name": "Sergio de Larrea",
+  "team": "DAL",
+  "from": "OUT",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-23T02:30:03.835784+00:00"
+ },
+ {
+  "key": "charles bassey|GSW",
+  "name": "Charles Bassey",
+  "team": "GSW",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-23T02:30:03.835784+00:00"
+ },
+ {
+  "key": "gary payton|GSW",
+  "name": "Gary Payton II",
+  "team": "GSW",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-23T02:30:03.835784+00:00"
+ },
+ {
+  "key": "john collins|DET",
+  "name": "John Collins",
+  "team": "DET",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-23T00:12:21.877782+00:00"
+ },
+ {
+  "key": "jaylin williams|OKC",
+  "name": "Jaylin Williams",
+  "team": "OKC",
+  "from": "QUESTIONABLE",
+  "to": "OUT",
+  "reason": "Williams (back) is out for Tuesday's game against the Pistons.",
+  "source": "ESPN",
+  "at": "2026-12-23T00:12:21.877782+00:00"
+ },
+ {
+  "key": "jakob poeltl|TOR",
+  "name": "Jakob Poeltl",
+  "team": "TOR",
+  "from": "QUESTIONABLE",
+  "to": "OUT",
+  "reason": "Poeltl (oblique) has been ruled out for Tuesday's game against the Wizards, Blake Murphy of Sportsnet.ca reports.",
+  "source": "ESPN",
+  "at": "2026-12-22T23:29:26.655122+00:00"
+ },
+ {
+  "key": "tre johnson|WAS",
+  "name": "Tre Johnson",
+  "team": "WAS",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-22T23:29:26.655122+00:00"
+ },
+ {
+  "key": "al horford|GSW",
+  "name": "Al Horford",
+  "team": "GSW",
+  "from": "QUESTIONABLE",
+  "to": "OUT",
+  "reason": "Horford (back) is out for Tuesday's game against the Mavericks.",
+  "source": "ESPN",
+  "at": "2026-12-22T20:43:11.320295+00:00"
+ },
+ {
+  "key": "draymond green|GSW",
+  "name": "Draymond Green",
+  "team": "GSW",
+  "from": "QUESTIONABLE",
+  "to": "OUT",
+  "reason": "Green (left abdominal injury management) is out for Tuesday's game against the Mavericks.",
+  "source": "ESPN",
+  "at": "2026-12-22T20:43:11.320295+00:00"
+ },
+ {
+  "key": "stephen curry|GSW",
+  "name": "Stephen Curry",
+  "team": "GSW",
+  "from": "QUESTIONABLE",
+  "to": "OUT",
+  "reason": "Curry (elbow) is out for Tuesday's game against the Mavericks, per Brett Siegel of ClutchPoints.com.",
+  "source": "ESPN",
+  "at": "2026-12-22T20:43:11.320295+00:00"
+ },
+ {
+  "key": "charles bassey|GSW",
+  "name": "Charles Bassey",
+  "team": "GSW",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "reason": "Bassey ended Sunday's 116-101 victory over Milwaukee with 13 points (6-10 FG, 1-2 FT), 13 rebounds, three assists and one steal in 29 minutes.",
+  "source": "ESPN",
+  "at": "2026-12-22T20:43:11.320295+00:00"
+ },
+ {
+  "key": "john collins|DET",
+  "name": "John Collins",
+  "team": "DET",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "reason": "Collins (right hamstring soreness) is questionable for Tuesday's game against the Thunder.",
+  "source": "ESPN",
+  "at": "2026-12-22T20:08:09.142708+00:00"
+ },
+ {
+  "key": "will riley|WAS",
+  "name": "Will Riley",
+  "team": "WAS",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-22T20:08:09.142708+00:00"
+ },
+ {
+  "key": "naji marshall|DAL",
+  "name": "Naji Marshall",
+  "team": "DAL",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "reason": "Marshall (shoulder) is listed as questionable for Tuesday's game against the Warriors, Mike Curtis of The Dallas Morning News reports.",
+  "source": "ESPN",
+  "at": "2026-12-22T18:57:42.599371+00:00"
+ },
+ {
+  "key": "al horford|GSW",
+  "name": "Al Horford",
+  "team": "GSW",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "reason": "Horford (back) is questionable for Tuesday's game against the Mavericks.",
+  "source": "ESPN",
+  "at": "2026-12-22T18:57:42.599371+00:00"
+ },
+ {
+  "key": "draymond green|GSW",
+  "name": "Draymond Green",
+  "team": "GSW",
+  "from": "OUT",
+  "to": "QUESTIONABLE",
+  "reason": "Green (abdomen) is questionable for Tuesday's game against the Mavericks, Anthony Slater of ESPN.com reports.",
+  "source": "ESPN",
+  "at": "2026-12-22T18:57:42.599371+00:00"
+ },
+ {
+  "key": "gary payton|GSW",
+  "name": "Gary Payton II",
+  "team": "GSW",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "reason": "Payton is questionable for Tuesday's game against the Mavericks due to a left ankle sprain.",
+  "source": "ESPN",
+  "at": "2026-12-22T18:57:42.599371+00:00"
+ },
+ {
+  "key": "stephen curry|GSW",
+  "name": "Stephen Curry",
+  "team": "GSW",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "reason": "Curry (elbow) is questionable to face the Mavs on Tuesday.",
+  "source": "ESPN",
+  "at": "2026-12-22T18:57:42.599371+00:00"
+ },
+ {
+  "key": "jaylin williams|OKC",
+  "name": "Jaylin Williams",
+  "team": "OKC",
+  "from": "OUT",
+  "to": "QUESTIONABLE",
+  "reason": "Williams (back) is listed as questionable for Tuesday's game against the Pistons.",
+  "source": "ESPN",
+  "at": "2026-12-22T18:57:42.599371+00:00"
+ },
+ {
+  "key": "jakob poeltl|TOR",
+  "name": "Jakob Poeltl",
+  "team": "TOR",
+  "from": "OUT",
+  "to": "QUESTIONABLE",
+  "reason": "Poeltl (oblique) is questionable for Tuesday's game against the Wizards, Blake Murphy of Sportsnet.ca reports.",
+  "source": "ESPN",
+  "at": "2026-12-22T18:57:42.599371+00:00"
+ },
+ {
+  "key": "tre johnson|WAS",
+  "name": "Tre Johnson",
+  "team": "WAS",
+  "from": "OUT",
+  "to": "QUESTIONABLE",
+  "reason": "Johnson (knee) is listed as questionable for Tuesday's game against the Raptors.",
+  "source": "ESPN",
+  "at": "2026-12-22T18:57:42.599371+00:00"
+ },
+ {
+  "key": "will riley|WAS",
+  "name": "Will Riley",
+  "team": "WAS",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "reason": "Riley (toe) is listed as questionable for Tuesday's game against the Raptors.",
+  "source": "ESPN",
+  "at": "2026-12-22T18:57:42.599371+00:00"
+ },
+ {
+  "key": "jaylen wells|MEM",
+  "name": "Jaylen Wells",
+  "team": "MEM",
+  "from": "DOUBTFUL",
+  "to": "OUT",
+  "reason": "Wells (neck) did not return to Monday's 102-90 win over the Pelicans, finishing with seven points (3-4 FG, 1-2 3Pt), two rebounds and one turnover in 11 minutes.",
+  "source": "ESPN",
+  "at": "2026-12-22T04:54:12.371908+00:00"
+ },
+ {
+  "key": "jaylen wells|MEM",
+  "name": "Jaylen Wells",
+  "team": "MEM",
+  "from": "QUESTIONABLE",
+  "to": "DOUBTFUL",
+  "reason": "Wells is doubtful to return to Monday's game in New Orleans due to a neck injury.",
+  "source": "ESPN",
+  "at": "2026-12-22T03:02:13.425609+00:00"
+ },
+ {
+  "key": "tj mcconnell|IND",
+  "name": "T.J. McConnell",
+  "team": "IND",
+  "from": "QUESTIONABLE",
+  "to": "OUT",
+  "reason": "McConnell (hamstring) is out for Monday's meeting with the Lakers.",
+  "source": "ESPN",
+  "at": "2026-12-22T02:28:04.344534+00:00"
+ },
+ {
+  "key": "johnny furphy|IND",
+  "name": "Johnny Furphy",
+  "team": "IND",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-22T02:28:04.344534+00:00"
+ },
+ {
+  "key": "matisse thybulle|LAL",
+  "name": "Matisse Thybulle",
+  "team": "LAL",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-22T02:28:04.344534+00:00"
+ },
+ {
+  "key": "jaylen wells|MEM",
+  "name": "Jaylen Wells",
+  "team": "MEM",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "reason": "Wells finished with eight points (3-5 FG, 2-3 3Pt), four rebounds and three assists across 20 minutes in Saturday's 136-103 win over Milwaukee.",
+  "source": "ESPN",
+  "at": "2026-12-22T02:28:04.344534+00:00"
+ },
+ {
+  "key": "ja morant|POR",
+  "name": "Ja Morant",
+  "team": "POR",
+  "from": "",
+  "to": "OUT",
+  "reason": "Morant (nose) won't return to Monday's game versus the Nets.",
+  "source": "ESPN",
+  "at": "2026-12-22T02:28:04.344534+00:00"
+ },
+ {
+  "key": "robert williams|POR",
+  "name": "Robert Williams",
+  "team": "POR",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "reason": "Williams (knee) has been ruled out for the remainder of Monday's game against Brooklyn.",
+  "source": "ESPN",
+  "at": "2026-12-22T02:28:04.344534+00:00"
+ },
+ {
+  "key": "cameron boozer|MEM",
+  "name": "Cameron Boozer",
+  "team": "MEM",
+  "from": "OUT",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-22T00:40:10.774180+00:00"
+ },
+ {
+  "key": "isaiah stewart|MEM",
+  "name": "Isaiah Stewart",
+  "team": "MEM",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-22T00:40:10.774180+00:00"
+ },
+ {
+  "key": "michael porter|NOP",
+  "name": "Michael Porter Jr.",
+  "team": "NOP",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-22T00:40:10.774180+00:00"
+ },
+ {
+  "key": "trendon watford|NOP",
+  "name": "Trendon Watford",
+  "team": "NOP",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-22T00:40:10.774180+00:00"
+ },
+ {
+  "key": "egor demin|BKN",
+  "name": "Egor Demin",
+  "team": "BKN",
+  "from": "PROBABLE",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-22T00:12:06.275096+00:00"
+ },
+ {
+  "key": "peyton watson|CLE",
+  "name": "Peyton Watson",
+  "team": "CLE",
+  "from": "QUESTIONABLE",
+  "to": "OUT",
+  "reason": "Watson (back) has been ruled out for Monday's game against New York, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",
+  "source": "ESPN",
+  "at": "2026-12-22T00:12:06.275096+00:00"
+ },
+ {
+  "key": "terrence shannon|MIN",
+  "name": "Terrence Shannon Jr.",
+  "team": "MIN",
+  "from": "OUT",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-22T00:12:06.275096+00:00"
+ },
+ {
+  "key": "dayron sharpe|BKN",
+  "name": "Day'Ron Sharpe",
+  "team": "BKN",
+  "from": "DOUBTFUL",
+  "to": "OUT",
+  "reason": "Sharpe (hip) has been ruled out for Monday's game against the Trail Blazers.",
+  "source": "ESPN",
+  "at": "2026-12-21T23:22:30.395279+00:00"
+ },
+ {
+  "key": "nic claxton|CHI",
+  "name": "Nic Claxton",
+  "team": "CHI",
+  "from": "PROBABLE",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-21T23:22:30.395279+00:00"
+ },
+ {
+  "key": "noa essengue|CHI",
+  "name": "Noa Essengue",
+  "team": "CHI",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-21T23:22:30.395279+00:00"
+ },
+ {
+  "key": "andrew wiggins|MIA",
+  "name": "Andrew Wiggins",
+  "team": "MIA",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-21T23:22:30.395279+00:00"
+ },
+ {
+  "key": "dominick barlow|PHI",
+  "name": "Dominick Barlow",
+  "team": "PHI",
+  "from": "PROBABLE",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-21T23:22:30.395279+00:00"
+ },
+ {
+  "key": "jrue holiday|POR",
+  "name": "Jrue Holiday",
+  "team": "POR",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-21T23:22:30.395279+00:00"
+ },
+ {
+  "key": "braden smith|IND",
+  "name": "Braden Smith",
+  "team": "IND",
+  "from": "QUESTIONABLE",
+  "to": "OUT",
+  "reason": "Smith (illness) has been ruled out for Monday's game against the Lakers.",
+  "source": "ESPN",
+  "at": "2026-12-21T21:26:48.563359+00:00"
+ },
+ {
+  "key": "johnny furphy|IND",
+  "name": "Johnny Furphy",
+  "team": "IND",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "reason": "Furphy (left knee injury management) is listed as questionable for Monday's game against the Lakers.",
+  "source": "ESPN",
+  "at": "2026-12-21T21:26:48.563359+00:00"
+ },
+ {
+  "key": "tj mcconnell|IND",
+  "name": "T.J. McConnell",
+  "team": "IND",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "reason": "McConnell (hamstring) is questionable for Monday's game against the Lakers.",
+  "source": "ESPN",
+  "at": "2026-12-21T21:26:48.563359+00:00"
+ },
+ {
+  "key": "darius garland|LAC",
+  "name": "Darius Garland",
+  "team": "LAC",
+  "from": "",
+  "to": "OUT",
+  "reason": "Garland (rest) has been ruled out for Monday's game against the Nuggets.",
+  "source": "ESPN",
+  "at": "2026-12-21T21:26:48.563359+00:00"
+ },
+ {
+  "key": "isaiah jackson|LAC",
+  "name": "Isaiah Jackson",
+  "team": "LAC",
+  "from": "QUESTIONABLE",
+  "to": "OUT",
+  "reason": "Jackson (illness) has been ruled out for Monday's game against Denver.",
+  "source": "ESPN",
+  "at": "2026-12-21T21:26:48.563359+00:00"
+ },
+ {
+  "key": "aaron gordon|LAC",
+  "name": "Aaron Gordon",
+  "team": "LAC",
+  "from": "OUT",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-21T21:26:48.563359+00:00"
+ },
+ {
+  "key": "yanic konan niederhauser|LAC",
+  "name": "Yanic Konan Niederhauser",
+  "team": "LAC",
+  "from": "OUT",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-21T21:26:48.563359+00:00"
+ },
+ {
+  "key": "adou thiero|LAL",
+  "name": "Adou Thiero",
+  "team": "LAL",
+  "from": "QUESTIONABLE",
+  "to": "OUT",
+  "reason": "Thiero (face) is questionable for Monday's game against the Pacers, Thuc Nhi Nguyen of the Los Angeles Times reports.",
+  "source": "ESPN",
+  "at": "2026-12-21T21:26:48.563359+00:00"
+ },
+ {
+  "key": "isaiah stewart|MEM",
+  "name": "Isaiah Stewart",
+  "team": "MEM",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "reason": "Stewart (knee) is questionable for Monday's game against the Pelicans.",
+  "source": "ESPN",
+  "at": "2026-12-21T20:27:26.539236+00:00"
+ },
+ {
+  "key": "caris levert|MIL",
+  "name": "Caris LeVert",
+  "team": "MIL",
+  "from": "QUESTIONABLE",
+  "to": "OUT",
+  "reason": "LeVert (knee) has been ruled out for Monday's game against San Antonio due to left patellar tendinopathy.",
+  "source": "ESPN",
+  "at": "2026-12-21T20:27:26.539236+00:00"
+ },
+ {
+  "key": "kyle kuzma|MIL",
+  "name": "Kyle Kuzma",
+  "team": "MIL",
+  "from": "",
+  "to": "OUT",
+  "reason": "Kuzma (adductor injury management) has been ruled out for Monday's game at San Antonio.",
+  "source": "ESPN",
+  "at": "2026-12-21T20:27:26.539236+00:00"
+ },
+ {
+  "key": "tyler herro|MIL",
+  "name": "Tyler Herro",
+  "team": "MIL",
+  "from": "QUESTIONABLE",
+  "to": "OUT",
+  "reason": "Herro (back) has been ruled out for Monday's game against the Spurs.",
+  "source": "ESPN",
+  "at": "2026-12-21T20:27:26.539236+00:00"
+ },
+ {
+  "key": "nate ament|MIL",
+  "name": "Nate Ament",
+  "team": "MIL",
+  "from": "OUT",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-21T20:27:26.539236+00:00"
+ },
+ {
+  "key": "dillon brooks|PHX",
+  "name": "Dillon Brooks",
+  "team": "PHX",
+  "from": "QUESTIONABLE",
+  "to": "OUT",
+  "reason": "Brooks (knee) has been ruled out for Monday's game at Minnesota.",
+  "source": "ESPN",
+  "at": "2026-12-21T20:27:26.539236+00:00"
+ },
+ {
+  "key": "jordan goodwin|PHX",
+  "name": "Jordan Goodwin",
+  "team": "PHX",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-21T20:27:26.539236+00:00"
+ },
+ {
+  "key": "mikel brown|BKN",
+  "name": "Mikel Brown Jr.",
+  "team": "BKN",
+  "from": "",
+  "to": "OUT",
+  "reason": "Brown (back/rest) has been ruled out for Monday's game against the Trail Blazers.",
+  "source": "ESPN",
+  "at": "2026-12-21T19:09:28.480085+00:00"
+ },
+ {
+  "key": "trey murphy|BKN",
+  "name": "Trey Murphy III",
+  "team": "BKN",
+  "from": "",
+  "to": "OUT",
+  "reason": "Murphy (knees/rest) has been ruled out for Monday's game against the Trail Blazers.",
+  "source": "ESPN",
+  "at": "2026-12-21T19:09:28.480085+00:00"
+ },
+ {
+  "key": "dayron sharpe|BKN",
+  "name": "Day'Ron Sharpe",
+  "team": "BKN",
+  "from": "",
+  "to": "DOUBTFUL",
+  "reason": "Sharpe is listed as doubtful for Monday's game against Portland due to right hip impingement.",
+  "source": "ESPN",
+  "at": "2026-12-21T19:09:28.480085+00:00"
+ },
+ {
+  "key": "egor demin|BKN",
+  "name": "Egor Demin",
+  "team": "BKN",
+  "from": "",
+  "to": "PROBABLE",
+  "reason": "Demin is listed as probable for Monday's game against Portland due to a right hip contusion.",
+  "source": "ESPN",
+  "at": "2026-12-21T19:09:28.480085+00:00"
+ },
+ {
+  "key": "peyton watson|CLE",
+  "name": "Peyton Watson",
+  "team": "CLE",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "reason": "Watson is listed as questionable for Monday's game against the Knicks due to lower-back soreness.",
+  "source": "ESPN",
+  "at": "2026-12-21T19:09:28.480085+00:00"
+ },
+ {
+  "key": "bones hyland|MIN",
+  "name": "Bones Hyland",
+  "team": "MIN",
+  "from": "QUESTIONABLE",
+  "to": "OUT",
+  "reason": "Hyland (ankle) has been ruled out for Monday's game against the Suns.",
+  "source": "ESPN",
+  "at": "2026-12-21T19:09:28.480085+00:00"
+ },
+ {
+  "key": "michael porter|NOP",
+  "name": "Michael Porter Jr.",
+  "team": "NOP",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "reason": "Porter (illness) is questionable for Monday's game against the Grizzlies.",
+  "source": "ESPN",
+  "at": "2026-12-21T19:09:28.480085+00:00"
+ },
+ {
+  "key": "rayan rupert|PHI",
+  "name": "Rayan Rupert",
+  "team": "PHI",
+  "from": "DOUBTFUL",
+  "to": "OUT",
+  "reason": "Rupert (personal) has been ruled out for Monday's game against Charlotte.",
+  "source": "ESPN",
+  "at": "2026-12-21T19:09:28.480085+00:00"
+ },
+ {
+  "key": "jordan goodwin|PHX",
+  "name": "Jordan Goodwin",
+  "team": "PHX",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "reason": "Goodwin registered 12 points (4-7 FG, 4-6 3Pt), two rebounds, two assists, one block and two steals in 20 minutes during Sunday's 105-96 win over Memphis.",
+  "source": "ESPN",
+  "at": "2026-12-21T19:09:28.480085+00:00"
+ },
+ {
+  "key": "keegan murray|SAC",
+  "name": "Keegan Murray",
+  "team": "SAC",
+  "from": "QUESTIONABLE",
+  "to": "OUT",
+  "reason": "Murray (ankle) has been ruled out for Monday's game against the Magic.",
+  "source": "ESPN",
+  "at": "2026-12-21T19:09:28.480085+00:00"
+ },
+ {
+  "key": "devin vassell|SAS",
+  "name": "Devin Vassell",
+  "team": "SAS",
+  "from": "",
+  "to": "OUT",
+  "reason": "Vassell (hip) will not play in Monday's game against Milwaukee due to right hip tightness, Don Harris of News 4 San Antonio reports.",
+  "source": "ESPN",
+  "at": "2026-12-21T19:09:28.480085+00:00"
+ },
+ {
+  "key": "victor wembanyama|SAS",
+  "name": "Victor Wembanyama",
+  "team": "SAS",
+  "from": "",
+  "to": "OUT",
+  "reason": "Wembanyama (rest) has been ruled out for Monday's game against the Bucks, Don Harris of News 4 San Antonio reports.",
+  "source": "ESPN",
+  "at": "2026-12-21T19:09:28.480085+00:00"
+ },
+ {
+  "key": "aj johnson|NOP",
+  "name": "AJ Johnson",
+  "team": "NOP",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-21T17:27:42.536565+00:00"
+ },
+ {
+  "key": "noa essengue|CHI",
+  "name": "Noa Essengue",
+  "team": "CHI",
+  "from": "OUT",
+  "to": "QUESTIONABLE",
+  "reason": "Essengue (pelvis) is listed as questionable for Monday's game against Miami.",
+  "source": "ESPN",
+  "at": "2026-12-21T16:19:57.958821+00:00"
+ },
+ {
+  "key": "nic claxton|CHI",
+  "name": "Nic Claxton",
+  "team": "CHI",
+  "from": "",
+  "to": "PROBABLE",
+  "reason": "Claxton is probable for Monday's game against the Heat due to right groin soreness.",
+  "source": "ESPN",
+  "at": "2026-12-21T16:19:57.958821+00:00"
+ },
+ {
+  "key": "braden smith|IND",
+  "name": "Braden Smith",
+  "team": "IND",
+  "from": "OUT",
+  "to": "QUESTIONABLE",
+  "reason": "Smith (shoulder) is listed as out for Sunday's game versus the Clippers.",
+  "source": "ESPN",
+  "at": "2026-12-21T16:19:57.958821+00:00"
+ },
+ {
+  "key": "adou thiero|LAL",
+  "name": "Adou Thiero",
+  "team": "LAL",
+  "from": "OUT",
+  "to": "QUESTIONABLE",
+  "reason": "Thiero (face) is questionable for Monday's game against the Pacers, Thuc Nhi Nguyen of the Los Angeles Times reports.",
+  "source": "ESPN",
+  "at": "2026-12-21T16:19:57.958821+00:00"
+ },
+ {
+  "key": "matisse thybulle|LAL",
+  "name": "Matisse Thybulle",
+  "team": "LAL",
+  "from": "OUT",
+  "to": "QUESTIONABLE",
+  "reason": "Thybulle (knee) is questionable for Monday's game against the Pacers, Thuc Nhi Nguyen of the Los Angeles Times reports.",
+  "source": "ESPN",
+  "at": "2026-12-21T16:19:57.958821+00:00"
+ },
+ {
+  "key": "bronny james|LAL",
+  "name": "Bronny James",
+  "team": "LAL",
+  "from": "OUT",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-21T16:19:57.958821+00:00"
+ },
+ {
+  "key": "luka doncic|LAL",
+  "name": "Luka Doncic",
+  "team": "LAL",
+  "from": "OUT",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-21T16:19:57.958821+00:00"
+ },
+ {
+  "key": "andrew wiggins|MIA",
+  "name": "Andrew Wiggins",
+  "team": "MIA",
+  "from": "OUT",
+  "to": "QUESTIONABLE",
+  "reason": "Wiggins (back) has been ruled out for Sunday's game against the Kings.",
+  "source": "ESPN",
+  "at": "2026-12-21T16:19:57.958821+00:00"
+ },
+ {
+  "key": "caris levert|MIL",
+  "name": "Caris LeVert",
+  "team": "MIL",
+  "from": "OUT",
+  "to": "QUESTIONABLE",
+  "reason": "LeVert (knee) has been ruled out for Sunday's game against the Warriors.",
+  "source": "ESPN",
+  "at": "2026-12-21T16:19:57.958821+00:00"
+ },
+ {
+  "key": "tyler herro|MIL",
+  "name": "Tyler Herro",
+  "team": "MIL",
+  "from": "OUT",
+  "to": "QUESTIONABLE",
+  "reason": "Herro (back) is listed as out for Sunday's game against the Warriors.",
+  "source": "ESPN",
+  "at": "2026-12-21T16:19:57.958821+00:00"
+ },
+ {
+  "key": "bones hyland|MIN",
+  "name": "Bones Hyland",
+  "team": "MIN",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "reason": "Hyland is questionable for Monday's game against the Suns due to a right ankle sprain.",
+  "source": "ESPN",
+  "at": "2026-12-21T16:19:57.958821+00:00"
+ },
+ {
+  "key": "trendon watford|NOP",
+  "name": "Trendon Watford",
+  "team": "NOP",
+  "from": "OUT",
+  "to": "QUESTIONABLE",
+  "reason": "Watford (ankle) has been ruled out for Sunday's game against the Spurs, Jim Eichenhofer of the Pelicans' official site reports.",
+  "source": "ESPN",
+  "at": "2026-12-21T16:19:57.958821+00:00"
+ },
+ {
+  "key": "jalen brunson|NYK",
+  "name": "Jalen Brunson",
+  "team": "NYK",
+  "from": "",
+  "to": "OUT",
+  "reason": "Brunson (wrist) won't play in Monday's game against Cleveland, Stefan Bondy of The New York Post reports.",
+  "source": "ESPN",
+  "at": "2026-12-21T16:19:57.958821+00:00"
+ },
+ {
+  "key": "joel embiid|PHI",
+  "name": "Joel Embiid",
+  "team": "PHI",
+  "from": "",
+  "to": "OUT",
+  "reason": "Embiid will be re-evaluated in one week due to a left ankle sprain/bone bruise, Kris Rhim of ESPN reports.",
+  "source": "ESPN",
+  "at": "2026-12-21T16:19:57.958821+00:00"
+ },
+ {
+  "key": "rayan rupert|PHI",
+  "name": "Rayan Rupert",
+  "team": "PHI",
+  "from": "",
+  "to": "DOUBTFUL",
+  "reason": "Rupert (personal) is listed as doubtful for Monday's game versus Charlotte.",
+  "source": "ESPN",
+  "at": "2026-12-21T16:19:57.958821+00:00"
+ },
+ {
+  "key": "dominick barlow|PHI",
+  "name": "Dominick Barlow",
+  "team": "PHI",
+  "from": "",
+  "to": "PROBABLE",
+  "reason": "Barlow (illness) is probable for Monday's game against the Hornets.",
+  "source": "ESPN",
+  "at": "2026-12-21T16:19:57.958821+00:00"
+ },
+ {
+  "key": "dean wade|PHI",
+  "name": "Dean Wade",
+  "team": "PHI",
+  "from": "OUT",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-21T16:19:57.958821+00:00"
+ },
+ {
+  "key": "jaylen brown|PHI",
+  "name": "Jaylen Brown",
+  "team": "PHI",
+  "from": "OUT",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-21T16:19:57.958821+00:00"
+ },
+ {
+  "key": "dillon brooks|PHX",
+  "name": "Dillon Brooks",
+  "team": "PHX",
+  "from": "OUT",
+  "to": "QUESTIONABLE",
+  "reason": "Brooks (knee) is listed as out for Sunday's game in Memphis, Duane Rankin of The Arizona Republic reports.",
+  "source": "ESPN",
+  "at": "2026-12-21T16:19:57.958821+00:00"
+ },
+ {
+  "key": "jrue holiday|POR",
+  "name": "Jrue Holiday",
+  "team": "POR",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "reason": "Holiday is questionable for Monday's game against the Nets due to left shoulder soreness.",
+  "source": "ESPN",
+  "at": "2026-12-21T16:19:57.958821+00:00"
+ },
+ {
+  "key": "keegan murray|SAC",
+  "name": "Keegan Murray",
+  "team": "SAC",
+  "from": "OUT",
+  "to": "QUESTIONABLE",
+  "reason": "Murray (ankle) has been ruled out for Sunday's game against the Heat.",
+  "source": "ESPN",
+  "at": "2026-12-21T16:19:57.958821+00:00"
+ },
+ {
+  "key": "isaiah jackson|LAC",
+  "name": "Isaiah Jackson",
+  "team": "LAC",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "reason": "Jackson will not return to Sunday's game against the Pacers due to an illness, Tomer Azarly of ClutchPoints.com reports.",
+  "source": "ESPN",
+  "at": "2026-12-21T05:53:27.046904+00:00"
+ },
+ {
+  "key": "tobias harris|SAS",
+  "name": "Tobias Harris",
+  "team": "SAS",
+  "from": "OUT",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-21T04:43:17.216707+00:00"
+ },
+ {
+  "key": "braden smith|IND",
+  "name": "Braden Smith",
+  "team": "IND",
+  "from": "QUESTIONABLE",
+  "to": "OUT",
+  "reason": "Smith (shoulder) is listed as out for Sunday's game versus the Clippers.",
+  "source": "ESPN",
+  "at": "2026-12-21T03:21:27.352656+00:00"
+ },
+ {
+  "key": "johnny furphy|IND",
+  "name": "Johnny Furphy",
+  "team": "IND",
+  "from": "OUT",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-21T02:00:57.545714+00:00"
+ },
+ {
+  "key": "brandon ingram|LAC",
+  "name": "Brandon Ingram",
+  "team": "LAC",
+  "from": "PROBABLE",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-21T02:00:57.545714+00:00"
+ },
+ {
+  "key": "isaiah jackson|LAC",
+  "name": "Isaiah Jackson",
+  "team": "LAC",
+  "from": "PROBABLE",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-21T02:00:57.545714+00:00"
+ },
+ {
+  "key": "neemias queta|BOS",
+  "name": "Neemias Queta",
+  "team": "BOS",
+  "from": "QUESTIONABLE",
+  "to": "OUT",
+  "reason": "Queta (knee) is out for Sunday's game against the Pistons, Jack Simone of BostonSportsJournal.com reports.",
+  "source": "ESPN",
+  "at": "2026-12-21T00:37:45.635663+00:00"
+ },
+ {
+  "key": "javonte green|DET",
+  "name": "Javonte Green",
+  "team": "DET",
+  "from": "OUT",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-21T00:37:45.635663+00:00"
+ },
+ {
+  "key": "paul reed|DET",
+  "name": "Paul Reed",
+  "team": "DET",
+  "from": "OUT",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-21T00:37:45.635663+00:00"
+ },
+ {
+  "key": "deanthony melton|GSW",
+  "name": "De'Anthony Melton",
+  "team": "GSW",
+  "from": "QUESTIONABLE",
+  "to": "OUT",
+  "reason": "Melton (knee) is listed as out for Sunday's game versus Milwaukee.",
+  "source": "ESPN",
+  "at": "2026-12-21T00:37:45.635663+00:00"
+ },
+ {
+  "key": "gui santos|GSW",
+  "name": "Gui Santos",
+  "team": "GSW",
+  "from": "PROBABLE",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-21T00:37:45.635663+00:00"
+ },
+ {
+  "key": "stephen curry|GSW",
+  "name": "Stephen Curry",
+  "team": "GSW",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-21T00:37:45.635663+00:00"
+ },
+ {
+  "key": "jabari smith|HOU",
+  "name": "Jabari Smith Jr.",
+  "team": "HOU",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "reason": "Smith (ankle) won't return to Sunday's game versus Toronto, Adam Wexler of Sportstalk 790 Houston reports.",
+  "source": "ESPN",
+  "at": "2026-12-21T00:37:45.635663+00:00"
+ },
+ {
+  "key": "brandon ingram|LAC",
+  "name": "Brandon Ingram",
+  "team": "LAC",
+  "from": "QUESTIONABLE",
+  "to": "PROBABLE",
+  "reason": "Ingram (head) is listed as probable for Sunday's game versus Indiana, NBA writer Justin Russo reports.",
+  "source": "ESPN",
+  "at": "2026-12-21T00:37:45.635663+00:00"
+ },
+ {
+  "key": "isaiah jackson|LAC",
+  "name": "Isaiah Jackson",
+  "team": "LAC",
+  "from": "QUESTIONABLE",
+  "to": "PROBABLE",
+  "reason": "Jackson (head) has been upgraded to probable for Sunday's game against Indiana, NBA writer Justin Russo reports.",
+  "source": "ESPN",
+  "at": "2026-12-21T00:37:45.635663+00:00"
+ },
+ {
+  "key": "oliviermaxence prosper|MEM",
+  "name": "Olivier-Maxence Prosper",
+  "team": "MEM",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-21T00:37:45.635663+00:00"
+ },
+ {
+  "key": "andrew wiggins|MIA",
+  "name": "Andrew Wiggins",
+  "team": "MIA",
+  "from": "",
+  "to": "OUT",
+  "reason": "Wiggins (back) has been ruled out for Sunday's game against the Kings.",
+  "source": "ESPN",
+  "at": "2026-12-21T00:37:45.635663+00:00"
+ },
+ {
+  "key": "tyler herro|MIL",
+  "name": "Tyler Herro",
+  "team": "MIL",
+  "from": "",
+  "to": "OUT",
+  "reason": "Herro (back) is listed as out for Sunday's game against the Warriors.",
+  "source": "ESPN",
+  "at": "2026-12-21T00:37:45.635663+00:00"
+ },
+ {
+  "key": "trendon watford|NOP",
+  "name": "Trendon Watford",
+  "team": "NOP",
+  "from": "QUESTIONABLE",
+  "to": "OUT",
+  "reason": "Watford (ankle) has been ruled out for Sunday's game against the Spurs, Jim Eichenhofer of the Pelicans' official site reports.",
+  "source": "ESPN",
+  "at": "2026-12-21T00:37:45.635663+00:00"
+ },
+ {
+  "key": "bryce mcgowens|NOP",
+  "name": "Bryce McGowens",
+  "team": "NOP",
+  "from": "PROBABLE",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-21T00:37:45.635663+00:00"
+ },
+ {
+  "key": "jaylin williams|OKC",
+  "name": "Jaylin Williams",
+  "team": "OKC",
+  "from": "QUESTIONABLE",
+  "to": "OUT",
+  "reason": "Williams (back) is out for Sunday's game against the Hawks.",
+  "source": "ESPN",
+  "at": "2026-12-21T00:37:45.635663+00:00"
+ },
+ {
+  "key": "dillon brooks|PHX",
+  "name": "Dillon Brooks",
+  "team": "PHX",
+  "from": "DOUBTFUL",
+  "to": "OUT",
+  "reason": "Brooks (knee) is listed as out for Sunday's game in Memphis, Duane Rankin of The Arizona Republic reports.",
+  "source": "ESPN",
+  "at": "2026-12-21T00:37:45.635663+00:00"
+ },
+ {
+  "key": "luke kennard|PHX",
+  "name": "Luke Kennard",
+  "team": "PHX",
+  "from": "OUT",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-21T00:37:45.635663+00:00"
+ },
+ {
+  "key": "jalen duren|DET",
+  "name": "Jalen Duren",
+  "team": "DET",
+  "from": "QUESTIONABLE",
+  "to": "OUT",
+  "reason": "Duren (hamstring) has been ruled out for Sunday's game against the Celtics.",
+  "source": "ESPN",
+  "at": "2026-12-20T19:42:46.797728+00:00"
+ },
+ {
+  "key": "draymond green|GSW",
+  "name": "Draymond Green",
+  "team": "GSW",
+  "from": "QUESTIONABLE",
+  "to": "OUT",
+  "reason": "Green (abdomen) has been ruled out for Sunday's game against the Bucks.",
+  "source": "ESPN",
+  "at": "2026-12-20T19:42:46.797728+00:00"
+ },
+ {
+  "key": "gui santos|GSW",
+  "name": "Gui Santos",
+  "team": "GSW",
+  "from": "QUESTIONABLE",
+  "to": "PROBABLE",
+  "reason": "Santos (pelvis) has been upgraded to probable for Sunday's game against Milwaukee.",
+  "source": "ESPN",
+  "at": "2026-12-20T19:42:46.797728+00:00"
+ },
+ {
+  "key": "oliviermaxence prosper|MEM",
+  "name": "Olivier-Maxence Prosper",
+  "team": "MEM",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "reason": "Prosper (head) has been downgraded to questionable for Sunday's game against Phoenix.",
+  "source": "ESPN",
+  "at": "2026-12-20T19:42:46.797728+00:00"
+ },
+ {
+  "key": "jakob poeltl|TOR",
+  "name": "Jakob Poeltl",
+  "team": "TOR",
+  "from": "QUESTIONABLE",
+  "to": "OUT",
+  "reason": "Poeltl (oblique) is listed as out for Sunday's game versus the Rockets, Blake Murphy of Sportsnet.ca reports.",
+  "source": "ESPN",
+  "at": "2026-12-20T19:42:46.797728+00:00"
+ },
+ {
+  "key": "jamal shead|TOR",
+  "name": "Jamal Shead",
+  "team": "TOR",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-20T19:42:46.797728+00:00"
+ },
+ {
+  "key": "jamison battle|TOR",
+  "name": "Jamison Battle",
+  "team": "TOR",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-20T19:42:46.797728+00:00"
+ },
+ {
+  "key": "kevin mccullar|TOR",
+  "name": "Kevin McCullar Jr.",
+  "team": "TOR",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-20T19:42:46.797728+00:00"
+ },
+ {
+  "key": "tre johnson|WAS",
+  "name": "Tre Johnson",
+  "team": "WAS",
+  "from": "QUESTIONABLE",
+  "to": "OUT",
+  "reason": "Johnson (knee) has been ruled out for Sunday's game against the Nets.",
+  "source": "ESPN",
+  "at": "2026-12-20T19:42:46.797728+00:00"
+ },
+ {
+  "key": "anthony davis|WAS",
+  "name": "Anthony Davis",
+  "team": "WAS",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-20T19:42:46.797728+00:00"
+ },
+ {
+  "key": "andrew wiggins|MIA",
+  "name": "Andrew Wiggins",
+  "team": "MIA",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-20T18:28:30.468091+00:00"
+ },
+ {
+  "key": "davion mitchell|MIA",
+  "name": "Davion Mitchell",
+  "team": "MIA",
+  "from": "PROBABLE",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-20T18:28:30.468091+00:00"
+ },
+ {
+  "key": "caris levert|MIL",
+  "name": "Caris LeVert",
+  "team": "MIL",
+  "from": "QUESTIONABLE",
+  "to": "OUT",
+  "reason": "LeVert (knee) has been ruled out for Sunday's game against the Warriors.",
+  "source": "ESPN",
+  "at": "2026-12-20T18:28:30.468091+00:00"
+ },
+ {
+  "key": "nate ament|MIL",
+  "name": "Nate Ament",
+  "team": "MIL",
+  "from": "QUESTIONABLE",
+  "to": "OUT",
+  "reason": "Ament (back) has been ruled out for Sunday's game against Golden State.",
+  "source": "ESPN",
+  "at": "2026-12-20T18:28:30.468091+00:00"
+ },
+ {
+  "key": "egor demin|BKN",
+  "name": "Egor Demin",
+  "team": "BKN",
+  "from": "OUT",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-20T15:55:19.821106+00:00"
+ },
+ {
+  "key": "baylor scheierman|BOS",
+  "name": "Baylor Scheierman",
+  "team": "BOS",
+  "from": "OUT",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-20T15:55:19.821106+00:00"
+ },
+ {
+  "key": "deanthony melton|GSW",
+  "name": "De'Anthony Melton",
+  "team": "GSW",
+  "from": "OUT",
+  "to": "QUESTIONABLE",
+  "reason": "Melton (knee) is listed as questionable for Sunday's game against the Bucks.",
+  "source": "ESPN",
+  "at": "2026-12-20T15:55:19.821106+00:00"
+ },
+ {
+  "key": "draymond green|GSW",
+  "name": "Draymond Green",
+  "team": "GSW",
+  "from": "OUT",
+  "to": "QUESTIONABLE",
+  "reason": "Green (abdomen) is questionable to face the Bucks on Sunday.",
+  "source": "ESPN",
+  "at": "2026-12-20T15:55:19.821106+00:00"
+ },
+ {
+  "key": "gui santos|GSW",
+  "name": "Gui Santos",
+  "team": "GSW",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "reason": "Santos (pelvic contusion) is listed as questionable for Sunday's game versus Milwaukee.",
+  "source": "ESPN",
+  "at": "2026-12-20T15:55:19.821106+00:00"
+ },
+ {
+  "key": "stephen curry|GSW",
+  "name": "Stephen Curry",
+  "team": "GSW",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "reason": "Curry (elbow) is questionable for Sunday's game against the Bucks.",
+  "source": "ESPN",
+  "at": "2026-12-20T15:55:19.821106+00:00"
+ },
+ {
+  "key": "johnny furphy|IND",
+  "name": "Johnny Furphy",
+  "team": "IND",
+  "from": "",
+  "to": "OUT",
+  "reason": "Furphy (reconditioning) is listed as questionable for Sunday's game against the Clippers.",
+  "source": "ESPN",
+  "at": "2026-12-20T15:55:19.821106+00:00"
+ },
+ {
+  "key": "braden smith|IND",
+  "name": "Braden Smith",
+  "team": "IND",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "reason": "Smith (shoulder) is listed as questionable for Sunday's game against the Clippers.",
+  "source": "ESPN",
+  "at": "2026-12-20T15:55:19.821106+00:00"
+ },
+ {
+  "key": "yanic konan niederhauser|LAC",
+  "name": "Yanic Konan Niederhauser",
+  "team": "LAC",
+  "from": "",
+  "to": "OUT",
+  "reason": "Niederhauser (toe) is listed as questionable for Sunday's game against the Pacers.",
+  "source": "ESPN",
+  "at": "2026-12-20T15:55:19.821106+00:00"
+ },
+ {
+  "key": "zeke nnaji|LAC",
+  "name": "Zeke Nnaji",
+  "team": "LAC",
+  "from": "OUT",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-20T15:55:19.821106+00:00"
+ },
+ {
+  "key": "andrew wiggins|MIA",
+  "name": "Andrew Wiggins",
+  "team": "MIA",
+  "from": "OUT",
+  "to": "QUESTIONABLE",
+  "reason": "Wiggins (personal) is listed as questionable for Sunday's game versus Sacramento.",
+  "source": "ESPN",
+  "at": "2026-12-20T15:55:19.821106+00:00"
+ },
+ {
+  "key": "davion mitchell|MIA",
+  "name": "Davion Mitchell",
+  "team": "MIA",
+  "from": "OUT",
+  "to": "PROBABLE",
+  "reason": "Mitchell (hamstring) is probable for Sunday's game against the Kings.",
+  "source": "ESPN",
+  "at": "2026-12-20T15:55:19.821106+00:00"
+ },
+ {
+  "key": "caris levert|MIL",
+  "name": "Caris LeVert",
+  "team": "MIL",
+  "from": "OUT",
+  "to": "QUESTIONABLE",
+  "reason": "LeVert (knee) is questionable for Sunday's game versus the Warriors.",
+  "source": "ESPN",
+  "at": "2026-12-20T15:55:19.821106+00:00"
+ },
+ {
+  "key": "nate ament|MIL",
+  "name": "Nate Ament",
+  "team": "MIL",
+  "from": "OUT",
+  "to": "QUESTIONABLE",
+  "reason": "Ament (back) is questionable for Sunday's game against Golden State.",
+  "source": "ESPN",
+  "at": "2026-12-20T15:55:19.821106+00:00"
+ },
+ {
+  "key": "tyler herro|MIL",
+  "name": "Tyler Herro",
+  "team": "MIL",
+  "from": "OUT",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-20T15:55:19.821106+00:00"
+ },
+ {
+  "key": "trendon watford|NOP",
+  "name": "Trendon Watford",
+  "team": "NOP",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "reason": "Watford is questionable for Sunday's game against the Spurs due to a right ankle sprain.",
+  "source": "ESPN",
+  "at": "2026-12-20T15:55:19.821106+00:00"
+ },
+ {
+  "key": "bryce mcgowens|NOP",
+  "name": "Bryce McGowens",
+  "team": "NOP",
+  "from": "OUT",
+  "to": "PROBABLE",
+  "reason": "McGowens (illness) is probable to face the Spurs on Sunday.",
+  "source": "ESPN",
+  "at": "2026-12-20T15:55:19.821106+00:00"
+ },
+ {
+  "key": "ajay mitchell|OKC",
+  "name": "Ajay Mitchell",
+  "team": "OKC",
+  "from": "QUESTIONABLE",
+  "to": "OUT",
+  "reason": "The Thunder announced that Mitchell suffered a torn ACL and MCL in his left knee and will miss the remainder of the season, Shams Charania of ESPN reports.",
+  "source": "ESPN",
+  "at": "2026-12-20T15:55:19.821106+00:00"
+ },
+ {
+  "key": "dillon brooks|PHX",
+  "name": "Dillon Brooks",
+  "team": "PHX",
+  "from": "QUESTIONABLE",
+  "to": "DOUBTFUL",
+  "reason": "Brooks (knee) is listed as doubtful for Sunday's game against the Grizzlies.",
+  "source": "ESPN",
+  "at": "2026-12-20T15:55:19.821106+00:00"
+ },
+ {
+  "key": "tobias harris|SAS",
+  "name": "Tobias Harris",
+  "team": "SAS",
+  "from": "",
+  "to": "OUT",
+  "reason": "Harris (calf) has been ruled out for Sunday's game against the Pelicans, Carolina Teague reports.",
+  "source": "ESPN",
+  "at": "2026-12-20T15:55:19.821106+00:00"
+ },
+ {
+  "key": "jamal shead|TOR",
+  "name": "Jamal Shead",
+  "team": "TOR",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "reason": "Shead is questionable to play Saturday against the Rockets due to an illness.",
+  "source": "ESPN",
+  "at": "2026-12-20T15:55:19.821106+00:00"
+ },
+ {
+  "key": "jamison battle|TOR",
+  "name": "Jamison Battle",
+  "team": "TOR",
+  "from": "OUT",
+  "to": "QUESTIONABLE",
+  "reason": "Battle (back) is questionable for Sunday's game versus the Rockets.",
+  "source": "ESPN",
+  "at": "2026-12-20T15:55:19.821106+00:00"
+ },
+ {
+  "key": "anthony davis|WAS",
+  "name": "Anthony Davis",
+  "team": "WAS",
+  "from": "OUT",
+  "to": "QUESTIONABLE",
+  "reason": "Davis (back) is questionable for Sunday's game in Brooklyn.",
+  "source": "ESPN",
+  "at": "2026-12-20T15:55:19.821106+00:00"
+ },
+ {
+  "key": "tre johnson|WAS",
+  "name": "Tre Johnson",
+  "team": "WAS",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "reason": "Johnson is questionable for Sunday's game against the Nets with a right knee contusion.",
+  "source": "ESPN",
+  "at": "2026-12-20T15:55:19.821106+00:00"
+ },
+ {
+  "key": "goga bitadze|ORL",
+  "name": "Goga Bitadze",
+  "team": "ORL",
+  "from": "",
+  "to": "OUT",
+  "reason": "Bitadze exited Saturday's 99-91 loss to the Hawks with a left shoulder strain and did not return, finishing with four points (2-2 FG), 12 rebounds, one assist and two turnovers in 23 minutes.",
+  "source": "ESPN",
+  "at": "2026-12-20T03:38:14.186419+00:00"
+ },
+ {
+  "key": "josh giddey|CHI",
+  "name": "Josh Giddey",
+  "team": "CHI",
+  "from": "PROBABLE",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-20T01:31:57.457707+00:00"
+ },
+ {
+  "key": "patrick williams|CHI",
+  "name": "Patrick Williams",
+  "team": "CHI",
+  "from": "PROBABLE",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-20T01:31:57.457707+00:00"
+ },
+ {
+  "key": "adou thiero|LAL",
+  "name": "Adou Thiero",
+  "team": "LAL",
+  "from": "QUESTIONABLE",
+  "to": "OUT",
+  "reason": "Thiero (face) is out for Saturday's game against the Nuggets.",
+  "source": "ESPN",
+  "at": "2026-12-20T01:31:57.457707+00:00"
+ },
+ {
+  "key": "matisse thybulle|LAL",
+  "name": "Matisse Thybulle",
+  "team": "LAL",
+  "from": "QUESTIONABLE",
+  "to": "OUT",
+  "reason": "Thybulle (knee) has been ruled out for Saturday's game against the Nuggets, Ryan Ward of SI.com reports.",
+  "source": "ESPN",
+  "at": "2026-12-20T01:31:57.457707+00:00"
+ },
+ {
+  "key": "jalen smith|CHI",
+  "name": "Jalen Smith",
+  "team": "CHI",
+  "from": "DOUBTFUL",
+  "to": "OUT",
+  "reason": "Smith (calf) has been ruled out for Saturday's game against the Mavericks, K.C. Johnson of Chicago Sports Network reports.",
+  "source": "ESPN",
+  "at": "2026-12-19T23:30:14.197284+00:00"
+ },
+ {
+  "key": "noa essengue|CHI",
+  "name": "Noa Essengue",
+  "team": "CHI",
+  "from": "QUESTIONABLE",
+  "to": "OUT",
+  "reason": "Essengue (pelvic contusion) won't play in Saturday's game against the Mavericks, K.C. Johnson of Chicago Sports Network reports.",
+  "source": "ESPN",
+  "at": "2026-12-19T23:30:14.197284+00:00"
+ },
+ {
+  "key": "norman powell|CHI",
+  "name": "Norman Powell",
+  "team": "CHI",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-19T23:30:14.197284+00:00"
+ },
+ {
+  "key": "tre jones|CHI",
+  "name": "Tre Jones",
+  "team": "CHI",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-19T23:30:14.197284+00:00"
+ },
+ {
+  "key": "wendell carter|ORL",
+  "name": "Wendell Carter Jr.",
+  "team": "ORL",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-19T23:01:21.342883+00:00"
+ },
+ {
+  "key": "brandon miller|CHA",
+  "name": "Brandon Miller",
+  "team": "CHA",
+  "from": "PROBABLE",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-19T21:46:30.311723+00:00"
+ },
+ {
+  "key": "jrue holiday|POR",
+  "name": "Jrue Holiday",
+  "team": "POR",
+  "from": "OUT",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-19T21:46:30.311723+00:00"
+ },
+ {
+  "key": "yang hansen|POR",
+  "name": "Yang Hansen",
+  "team": "POR",
+  "from": "OUT",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-19T21:46:30.311723+00:00"
+ },
+ {
+  "key": "jalen smith|CHI",
+  "name": "Jalen Smith",
+  "team": "CHI",
+  "from": "",
+  "to": "DOUBTFUL",
+  "reason": "Smith (calf) is listed as doubtful for Saturday's game versus Dallas.",
+  "source": "ESPN",
+  "at": "2026-12-19T19:58:47.829082+00:00"
+ },
+ {
+  "key": "norman powell|CHI",
+  "name": "Norman Powell",
+  "team": "CHI",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "reason": "Powell (illness) is listed as questionable ahead of Saturday's game against the Mavericks.",
+  "source": "ESPN",
+  "at": "2026-12-19T19:58:47.829082+00:00"
+ },
+ {
+  "key": "tre jones|CHI",
+  "name": "Tre Jones",
+  "team": "CHI",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "reason": "Jones is questionable for Saturday's game against Dallas due to an illness.",
+  "source": "ESPN",
+  "at": "2026-12-19T19:58:47.829082+00:00"
+ },
+ {
+  "key": "josh giddey|CHI",
+  "name": "Josh Giddey",
+  "team": "CHI",
+  "from": "",
+  "to": "PROBABLE",
+  "reason": "Giddey (shoulder) is listed as probable for Saturday's game in Dallas.",
+  "source": "ESPN",
+  "at": "2026-12-19T19:58:47.829082+00:00"
+ },
+ {
+  "key": "patrick williams|CHI",
+  "name": "Patrick Williams",
+  "team": "CHI",
+  "from": "",
+  "to": "PROBABLE",
+  "reason": "Williams (hamstring) is listed as probable for Saturday's game against the Mavericks.",
+  "source": "ESPN",
+  "at": "2026-12-19T19:58:47.829082+00:00"
+ },
+ {
+  "key": "derrick jones|DEN",
+  "name": "Derrick Jones Jr.",
+  "team": "DEN",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-19T19:58:47.829082+00:00"
+ },
+ {
+  "key": "kris dunn|DEN",
+  "name": "Kris Dunn",
+  "team": "DEN",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-19T19:58:47.829082+00:00"
+ },
+ {
+  "key": "rui hachimura|DEN",
+  "name": "Rui Hachimura",
+  "team": "DEN",
+  "from": "QUESTIONABLE",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-19T19:58:47.829082+00:00"
+ },
+ {
+  "key": "luka doncic|LAL",
+  "name": "Luka Doncic",
+  "team": "LAL",
+  "from": "",
+  "to": "OUT",
+  "reason": "Doncic has been ruled out for Saturday's game against the Nuggets due to a right calf contusion, Dave McMenamin of ESPN.com reports.",
+  "source": "ESPN",
+  "at": "2026-12-19T19:58:47.829082+00:00"
+ },
+ {
+  "key": "adou thiero|LAL",
+  "name": "Adou Thiero",
+  "team": "LAL",
+  "from": "",
+  "to": "QUESTIONABLE",
+  "reason": "Thiero finished Friday's 131-116 victory over the Timberwolves with 11 points (3-3 FG, 5-8 FT), one rebound, one assist, one block and one steal over 19 minutes.",
+  "source": "ESPN",
+  "at": "2026-12-19T19:58:47.829082+00:00"
+ },
+ {
+  "key": "brandon miller|CHA",
+  "name": "Brandon Miller",
+  "team": "CHA",
+  "from": "QUESTIONABLE",
+  "to": "PROBABLE",
+  "reason": "Miller (concussion-like symptoms) is listed as probable for Saturday's game against the Trail Blazers.",
+  "source": "ESPN",
+  "at": "2026-12-19T18:46:19.870869+00:00"
+ },
+ {
+  "key": "aaron wiggins|ATL",
+  "name": "Aaron Wiggins",
+  "team": "ATL",
+  "from": "",
+  "to": "OUT",
+  "reason": "Wiggins (Achilles) won't play in Saturday's game against the Magic, Brad Rowland of the Locked On Podcast Network reports.",
+  "source": "ESPN",
+  "at": "2026-12-19T17:49:07.256546+00:00"
+ },
+ {
+  "key": "coby white|CHA",
+  "name": "Coby White",
+  "team": "CHA",
+  "from": "OUT",
+  "to": "",
+  "reason": "",
+  "source": "",
+  "at": "2026-12-19T17:49:07.256546+00:00"
+ },
+ {
+  "key": "noa essengue|CHI",
+  "name": "Noa Essengue",
+  "team": "CHI",
+  "from": "OUT",
+  "to": "QUESTIONABLE",
+  "reason": "Essengue (neck) is out for Friday's game against the Spurs.",
+  "source": "ESPN",
+  "at": "2026-12-19T17:49:07.256546+00:00"
+ }
+]

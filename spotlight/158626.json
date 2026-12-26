@@ -1,0 +1,178 @@
+{
+ "slate_id": 158626,
+ "updated_at": "2026-12-21T06:54:17.810604+00:00",
+ "kind": "showdown",
+ "games": 1,
+ "cards": [
+  {
+   "type": "same_situation",
+   "player": "Kyle Filipowski",
+   "team": "UTA",
+   "salary": 1000,
+   "proj": 5.6,
+   "own": 33.2,
+   "headline": "Kyle Filipowski without Darryn Peterson",
+   "detail": "Averaged 26.7 DK pts in 78 games without them (vs 10.9 with). Hit 6x tonight's salary (6+ pts) in 76 of 78.",
+   "evidence": {
+    "games_without": 78,
+    "avg_without": 26.7,
+    "z": 5.47,
+    "avg_with": 10.9,
+    "hits_6x": 76,
+    "last_without": "2026-12-16"
+   },
+   "strength": 5.466,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Isaiah Collier",
+   "team": "UTA",
+   "salary": 3000,
+   "proj": 6.9,
+   "own": 2.1,
+   "headline": "Isaiah Collier without Darryn Peterson",
+   "detail": "Averaged 27.2 DK pts in 61 games without them (vs 16.7 with). Hit 6x tonight's salary (18+ pts) in 45 of 61.",
+   "evidence": {
+    "games_without": 61,
+    "avg_without": 27.2,
+    "z": 4.14,
+    "avg_with": 16.7,
+    "hits_6x": 45,
+    "last_without": "2026-12-18"
+   },
+   "strength": 4.138,
+   "strong": true
+  },
+  {
+   "type": "winning_profile",
+   "player": "Mo Bamba",
+   "team": "UTA",
+   "salary": 1000,
+   "proj": 1.3,
+   "own": 0.7,
+   "headline": "Mo Bamba fits the winning profile, and the field is light on him",
+   "detail": "On small slates (16 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 19.29,
+    "own": 0.7
+   },
+   "strength": 2.326,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Josh Okogie",
+   "team": "UTA",
+   "salary": 2000,
+   "proj": 3.0,
+   "own": 0.9,
+   "headline": "Josh Okogie fits the winning profile, and the field is light on him",
+   "detail": "On small slates (16 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 19.29,
+    "own": 0.9
+   },
+   "strength": 2.304,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Svi Mykhailiuk",
+   "team": "UTA",
+   "salary": 3600,
+   "proj": 6.5,
+   "own": 1.3,
+   "headline": "Svi Mykhailiuk fits the winning profile, and the field is light on him",
+   "detail": "On small slates (16 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 19.29,
+    "own": 1.3
+   },
+   "strength": 2.248,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Jaylon Tyson",
+   "team": "CLE",
+   "salary": 3400,
+   "proj": 4.2,
+   "own": 0.7,
+   "headline": "Jaylon Tyson fits the winning profile, and the field is light on him",
+   "detail": "On small slates (16 in the history), players ranked 16\u201325 in projected value appeared in 14% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 13.94,
+    "own": 0.7
+   },
+   "strength": 1.651,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Norchad Omier",
+   "team": "CLE",
+   "salary": 1000,
+   "proj": 1.5,
+   "own": 0.8,
+   "headline": "Norchad Omier fits the winning profile, and the field is light on him",
+   "detail": "On small slates (16 in the history), players ranked 16\u201325 in projected value appeared in 14% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 13.94,
+    "own": 0.8
+   },
+   "strength": 1.647,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Khalifa Diop",
+   "team": "CLE",
+   "salary": 1000,
+   "proj": 0.1,
+   "own": 0.3,
+   "headline": "Khalifa Diop fits the winning profile, and the field is light on him",
+   "detail": "On small slates (16 in the history), players ranked 26\u201340 in projected value appeared in 13% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 13.3,
+    "own": 0.3
+   },
+   "strength": 1.624,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Zack Austin",
+   "team": "CLE",
+   "salary": 1000,
+   "proj": 0.2,
+   "own": 0.3,
+   "headline": "Zack Austin fits the winning profile, and the field is light on him",
+   "detail": "On small slates (16 in the history), players ranked 26\u201340 in projected value appeared in 13% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 13.3,
+    "own": 0.3
+   },
+   "strength": 1.622,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Craig Porter Jr.",
+   "team": "CLE",
+   "salary": 1800,
+   "proj": 0.8,
+   "own": 0.4,
+   "headline": "Craig Porter Jr. fits the winning profile, and the field is light on him",
+   "detail": "On small slates (16 in the history), players ranked 26\u201340 in projected value appeared in 13% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 13.3,
+    "own": 0.4
+   },
+   "strength": 1.614,
+   "strong": false
+  }
+ ],
+ "size_bucket": "small",
+ "history_slates": 16
+}

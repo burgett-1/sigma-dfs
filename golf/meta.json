@@ -1,0 +1,21 @@
+{
+ "updated_at": "2026-12-26T01:25:26.585989+00:00",
+ "date": "2026-12-25",
+ "sport": "GOLF",
+ "slates": [],
+ "message": "No PGA TOUR contest open on DraftKings in the next 5 days",
+ "scoring": {
+  "id": "golf-v1",
+  "verified": false
+ },
+ "sources": {
+  "DraftKings lobby": {
+   "ok": true,
+   "detail": "",
+   "at": "2026-12-26T01:25:34.906344+00:00"
+  }
+ },
+ "control": {
+  "auth": "hmac-v1"
+ }
+}

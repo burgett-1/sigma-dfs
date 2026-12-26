@@ -1,0 +1,69 @@
+﻿Position,Name + ID,Name,ID,Roster Position,Salary,Game Info,TeamAbbrev,AvgPointsPerGame,Status,Starting
+PF,Giannis Antetokounmpo (45489024) (LOCKED),Giannis Antetokounmpo,45489024,CPT,18000,Final,MIA,55.2,,Starter
+SF/PF,Jayson Tatum (45489025) (LOCKED),Jayson Tatum,45489025,CPT,16800,Final,BOS,50.6,,Starter
+C,Bam Adebayo (45489026) (LOCKED),Bam Adebayo,45489026,CPT,14700,Final,MIA,39.8,,Starter
+SF/PF,Paul George (45489027) (LOCKED),Paul George,45489027,CPT,14100,Final,BOS,34.6,,Starter
+PF,Giannis Antetokounmpo (45488990) (LOCKED),Giannis Antetokounmpo,45488990,UTIL,12000,Final,MIA,55.2,,Starter
+PG,Davion Mitchell (45489028) (LOCKED),Davion Mitchell,45489028,CPT,12000,Final,MIA,34.5,,Starter
+PG,Derrick White (45489029) (LOCKED),Derrick White,45489029,CPT,11400,Final,BOS,30,,Starter
+SF/PF,Jayson Tatum (45488991) (LOCKED),Jayson Tatum,45488991,UTIL,11200,Final,BOS,50.6,,Starter
+PG/SG,Payton Pritchard (45489030) (LOCKED),Payton Pritchard,45489030,CPT,10500,Final,BOS,25.3,,
+C,Neemias Queta (45489031) (LOCKED),Neemias Queta,45489031,CPT,9900,Final,BOS,26.3,,Starter
+C,Bam Adebayo (45488992) (LOCKED),Bam Adebayo,45488992,UTIL,9800,Final,MIA,39.8,,Starter
+SF/PF,Paul George (45488993) (LOCKED),Paul George,45488993,UTIL,9400,Final,BOS,34.6,,Starter
+SG/SF,Baylor Scheierman (45489032) (LOCKED),Baylor Scheierman,45489032,CPT,9000,Final,BOS,17.5,,
+C,Mitchell Robinson (45489033) (LOCKED),Mitchell Robinson,45489033,CPT,8700,Final,BOS,17.9,,
+SG/SF,Klay Thompson (45489034) (LOCKED),Klay Thompson,45489034,CPT,8100,Final,MIA,23.4,,Starter
+PG,Davion Mitchell (45488994) (LOCKED),Davion Mitchell,45488994,UTIL,8000,Final,MIA,34.5,,Starter
+PG,Derrick White (45488995) (LOCKED),Derrick White,45488995,UTIL,7600,Final,BOS,30,,Starter
+SG/SF,Pelle Larsson (45489035) (LOCKED),Pelle Larsson,45489035,CPT,7500,Final,MIA,21.3,,Starter
+PG/SG,Payton Pritchard (45488996) (LOCKED),Payton Pritchard,45488996,UTIL,7000,Final,BOS,25.3,,
+C,Neemias Queta (45488997) (LOCKED),Neemias Queta,45488997,UTIL,6600,Final,BOS,26.3,,Starter
+PG/SG,Ryan Conwell (45489036) (LOCKED),Ryan Conwell,45489036,CPT,6600,Final,MIA,14.9,,
+SG/SF,Baylor Scheierman (45488998) (LOCKED),Baylor Scheierman,45488998,UTIL,6000,Final,BOS,17.5,,
+SF/PF,Sam Hauser (45489037) (LOCKED),Sam Hauser,45489037,CPT,6000,Final,BOS,15.5,,
+C,Mitchell Robinson (45488999) (LOCKED),Mitchell Robinson,45488999,UTIL,5800,Final,BOS,17.9,,
+SG/SF,Klay Thompson (45489000) (LOCKED),Klay Thompson,45489000,UTIL,5400,Final,MIA,23.4,,Starter
+PF/C,Bobby Portis (45489038) (LOCKED),Bobby Portis,45489038,CPT,5400,Final,MIA,18,,
+C,Luka Garza (45489039) (LOCKED),Luka Garza,45489039,CPT,5100,Final,BOS,12.8,,
+SG/SF,Pelle Larsson (45489001) (LOCKED),Pelle Larsson,45489001,UTIL,5000,Final,MIA,21.3,,Starter
+SG,Jordan Walsh (45489040) (LOCKED),Jordan Walsh,45489040,CPT,4500,Final,BOS,12.1,,Starter
+PG/SG,Ryan Conwell (45489002) (LOCKED),Ryan Conwell,45489002,UTIL,4400,Final,MIA,14.9,,
+SF/PF,Andrew Wiggins (45489041) (LOCKED),Andrew Wiggins,45489041,CPT,4200,Final,MIA,16.6,,
+SF/PF,Sam Hauser (45489003) (LOCKED),Sam Hauser,45489003,UTIL,4000,Final,BOS,15.5,,
+PF/C,Bobby Portis (45489004) (LOCKED),Bobby Portis,45489004,UTIL,3600,Final,MIA,18,,
+PF/C,Nikola Jovic (45489042) (LOCKED),Nikola Jovic,45489042,CPT,3600,Final,MIA,13.6,,
+C,Luka Garza (45489005) (LOCKED),Luka Garza,45489005,UTIL,3400,Final,BOS,12.8,,
+SG,Jordan Walsh (45489006) (LOCKED),Jordan Walsh,45489006,UTIL,3000,Final,BOS,12.1,,Starter
+SG,Hugo Gonzalez (45489043) (LOCKED),Hugo Gonzalez,45489043,CPT,3000,Final,BOS,10.2,,
+SF/PF,Andrew Wiggins (45489007) (LOCKED),Andrew Wiggins,45489007,UTIL,2800,Final,MIA,16.6,,
+PF/C,Nikola Jovic (45489008) (LOCKED),Nikola Jovic,45489008,UTIL,2400,Final,MIA,13.6,,
+SG/SF,Myron Gardner (45489044) (LOCKED),Myron Gardner,45489044,CPT,2400,Final,MIA,7.9,,
+PG,Mike Conley (45489045) (LOCKED),Mike Conley,45489045,CPT,2100,Final,BOS,13.1,,
+SG,Hugo Gonzalez (45489009) (LOCKED),Hugo Gonzalez,45489009,UTIL,2000,Final,BOS,10.2,,
+PG,Dru Smith (45489046) (LOCKED),Dru Smith,45489046,CPT,1800,Final,MIA,8.7,,
+SG/SF,Myron Gardner (45489010) (LOCKED),Myron Gardner,45489010,UTIL,1600,Final,MIA,7.9,,
+SG/SF,Tim Hardaway Jr. (45489047) (LOCKED),Tim Hardaway Jr.,45489047,CPT,1500,Final,MIA,9.4,,
+C,Chris Cenac Jr. (45489048) (LOCKED),Chris Cenac Jr.,45489048,CPT,1500,Final,BOS,6.6,,
+SG/SF,Ron Harper Jr. (45489049) (LOCKED),Ron Harper Jr.,45489049,CPT,1500,Final,BOS,5.5,,
+C,Vladislav Goldin (45489050) (LOCKED),Vladislav Goldin,45489050,CPT,1500,Final,MIA,0,,
+SF,Dillon Mitchell (45489051) (LOCKED),Dillon Mitchell,45489051,CPT,1500,Final,BOS,3.8,,
+PG,Devin Carter (45489052) (LOCKED),Devin Carter,45489052,CPT,1500,Final,BOS,4,,
+SF,Keshad Johnson (45489053) (LOCKED),Keshad Johnson,45489053,CPT,1500,Final,MIA,1.5,,
+SF/PF,Simone Fontecchio (45489054) (LOCKED),Simone Fontecchio,45489054,CPT,1500,Final,MIA,7,,
+C,Nick Richards (45489055) (LOCKED),Nick Richards,45489055,CPT,1500,Final,MIA,3.2,,
+PG,Tre Donaldson (45489056) (LOCKED),Tre Donaldson,45489056,CPT,1500,Final,MIA,0.3,,
+C,Amari Williams (45489057) (LOCKED),Amari Williams,45489057,CPT,1500,Final,BOS,-0.5,,
+PG,Mike Conley (45489011) (LOCKED),Mike Conley,45489011,UTIL,1400,Final,BOS,13.1,,
+PG,Dru Smith (45489012) (LOCKED),Dru Smith,45489012,UTIL,1200,Final,MIA,8.7,,
+SG/SF,Tim Hardaway Jr. (45489013) (LOCKED),Tim Hardaway Jr.,45489013,UTIL,1000,Final,MIA,9.4,,
+C,Chris Cenac Jr. (45489014) (LOCKED),Chris Cenac Jr.,45489014,UTIL,1000,Final,BOS,6.6,,
+SG/SF,Ron Harper Jr. (45489015) (LOCKED),Ron Harper Jr.,45489015,UTIL,1000,Final,BOS,5.5,,
+C,Vladislav Goldin (45489016) (LOCKED),Vladislav Goldin,45489016,UTIL,1000,Final,MIA,0,,
+SF,Dillon Mitchell (45489017) (LOCKED),Dillon Mitchell,45489017,UTIL,1000,Final,BOS,3.8,,
+PG,Devin Carter (45489018) (LOCKED),Devin Carter,45489018,UTIL,1000,Final,BOS,4,,
+SF,Keshad Johnson (45489019) (LOCKED),Keshad Johnson,45489019,UTIL,1000,Final,MIA,1.5,,
+SF/PF,Simone Fontecchio (45489020) (LOCKED),Simone Fontecchio,45489020,UTIL,1000,Final,MIA,7,,
+C,Nick Richards (45489021) (LOCKED),Nick Richards,45489021,UTIL,1000,Final,MIA,3.2,,
+PG,Tre Donaldson (45489022) (LOCKED),Tre Donaldson,45489022,UTIL,1000,Final,MIA,0.3,,
+C,Amari Williams (45489023) (LOCKED),Amari Williams,45489023,UTIL,1000,Final,BOS,-0.5,,

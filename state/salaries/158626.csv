@@ -1,0 +1,71 @@
+﻿Position,Name + ID,Name,ID,Roster Position,Salary,Game Info,TeamAbbrev,AvgPointsPerGame,Status,Starting
+SG,Donovan Mitchell (45419595) (LOCKED),Donovan Mitchell,45419595,CPT,16800,Final,CLE,42.5,,Starter
+PG,James Harden (45419596) (LOCKED),James Harden,45419596,CPT,15300,Final,CLE,37.4,,Starter
+PF/C,Evan Mobley (45419597) (LOCKED),Evan Mobley,45419597,CPT,14100,Final,CLE,34.2,,Starter
+PG,Keyonte George (45419598) (LOCKED),Keyonte George,45419598,CPT,13500,Final,UTA,37.1,,Starter
+PG/SG,Darryn Peterson (45419627) (LOCKED),Darryn Peterson,45419627,CPT,12900,Final,UTA,30.5,,
+SF/PF,Lauri Markkanen (45419599) (LOCKED),Lauri Markkanen,45419599,CPT,12600,Final,UTA,31,,Starter
+C,Jarrett Allen (45419600) (LOCKED),Jarrett Allen,45419600,CPT,12000,Final,CLE,29.2,,Starter
+SG,Donovan Mitchell (45419560) (LOCKED),Donovan Mitchell,45419560,UTIL,11200,Final,CLE,42.5,,Starter
+SF,Ace Bailey (45419601) (LOCKED),Ace Bailey,45419601,CPT,11100,Final,UTA,28.1,,Starter
+C,Jusuf Nurkic (45419602) (LOCKED),Jusuf Nurkic,45419602,CPT,10500,Final,UTA,30.5,,Starter
+PG,James Harden (45419561) (LOCKED),James Harden,45419561,UTIL,10200,Final,CLE,37.4,,Starter
+PF,Brice Sensabaugh (45419603) (LOCKED),Brice Sensabaugh,45419603,CPT,9900,Final,UTA,21.8,,
+PF/C,Evan Mobley (45419562) (LOCKED),Evan Mobley,45419562,UTIL,9400,Final,CLE,34.2,,Starter
+PF/C,Jaren Jackson Jr. (45419604) (LOCKED),Jaren Jackson Jr.,45419604,CPT,9300,Final,UTA,26,,Starter
+PG,Keyonte George (45419563) (LOCKED),Keyonte George,45419563,UTIL,9000,Final,UTA,37.1,,Starter
+PG/SG,Darryn Peterson (45419592) (LOCKED),Darryn Peterson,45419592,UTIL,8600,Final,UTA,30.5,,
+SF/PF,Lauri Markkanen (45419564) (LOCKED),Lauri Markkanen,45419564,UTIL,8400,Final,UTA,31,,Starter
+SF/PF,Peyton Watson (45419605) (LOCKED),Peyton Watson,45419605,CPT,8400,Final,CLE,23.8,,
+C,Jarrett Allen (45419565) (LOCKED),Jarrett Allen,45419565,UTIL,8000,Final,CLE,29.2,,Starter
+SF,Ace Bailey (45419566) (LOCKED),Ace Bailey,45419566,UTIL,7400,Final,UTA,28.1,,Starter
+SG/SF,Sam Merrill (45419606) (LOCKED),Sam Merrill,45419606,CPT,7200,Final,CLE,18.3,,Starter
+C,Jusuf Nurkic (45419567) (LOCKED),Jusuf Nurkic,45419567,UTIL,7000,Final,UTA,30.5,,Starter
+PF,Brice Sensabaugh (45419568) (LOCKED),Brice Sensabaugh,45419568,UTIL,6600,Final,UTA,21.8,,
+SG/SF,Meleek Thomas (45419607) (LOCKED),Meleek Thomas,45419607,CPT,6600,Final,CLE,20.3,,
+C,Jaxson Hayes (45419608) (LOCKED),Jaxson Hayes,45419608,CPT,6300,Final,UTA,23.2,,
+PF/C,Jaren Jackson Jr. (45419569) (LOCKED),Jaren Jackson Jr.,45419569,UTIL,6200,Final,UTA,26,,Starter
+SF/PF,Peyton Watson (45419570) (LOCKED),Peyton Watson,45419570,UTIL,5600,Final,CLE,23.8,,
+SG/SF,Svi Mykhailiuk (45419609) (LOCKED),Svi Mykhailiuk,45419609,CPT,5400,Final,UTA,13.6,,
+PF,Jaylon Tyson (45419610) (LOCKED),Jaylon Tyson,45419610,CPT,5100,Final,CLE,15.2,,
+SG/SF,Sam Merrill (45419571) (LOCKED),Sam Merrill,45419571,UTIL,4800,Final,CLE,18.3,,Starter
+PG,Isaiah Collier (45419611) (LOCKED),Isaiah Collier,45419611,CPT,4500,Final,UTA,16.2,,
+SG/SF,Meleek Thomas (45419572) (LOCKED),Meleek Thomas,45419572,UTIL,4400,Final,CLE,20.3,,
+C,Jaxson Hayes (45419573) (LOCKED),Jaxson Hayes,45419573,UTIL,4200,Final,UTA,23.2,,
+PG/SG,Cam Thomas (45419612) (LOCKED),Cam Thomas,45419612,CPT,3900,Final,UTA,16.8,,
+SG/SF,Svi Mykhailiuk (45419574) (LOCKED),Svi Mykhailiuk,45419574,UTIL,3600,Final,UTA,13.6,,
+PF,Jaylon Tyson (45419575) (LOCKED),Jaylon Tyson,45419575,UTIL,3400,Final,CLE,15.2,,
+PG,Isaiah Collier (45419576) (LOCKED),Isaiah Collier,45419576,UTIL,3000,Final,UTA,16.2,,
+SF/PF,Josh Okogie (45419613) (LOCKED),Josh Okogie,45419613,CPT,3000,Final,UTA,10.3,,
+PG,Craig Porter Jr. (45419614) (LOCKED),Craig Porter Jr.,45419614,CPT,2700,Final,CLE,10,,
+PG/SG,Cam Thomas (45419577) (LOCKED),Cam Thomas,45419577,UTIL,2600,Final,UTA,16.8,,
+C,Thomas Bryant (45419615) (LOCKED),Thomas Bryant,45419615,CPT,2100,Final,CLE,14.8,,
+SF/PF,Josh Okogie (45419578) (LOCKED),Josh Okogie,45419578,UTIL,2000,Final,UTA,10.3,,
+PG,Craig Porter Jr. (45419579) (LOCKED),Craig Porter Jr.,45419579,UTIL,1800,Final,CLE,10,,
+SG/SF,Josh Green (45419628) (LOCKED),Josh Green,45419628,CPT,1800,Final,UTA,9.6,,
+PF,Zack Austin (45419616) (LOCKED),Zack Austin,45419616,CPT,1500,Final,CLE,4.4,,
+PF,Mario Hezonja (45419617) (LOCKED),Mario Hezonja,45419617,CPT,1500,Final,CLE,17.3,,
+C,Ernest Udeh Jr. (45419618) (LOCKED),Ernest Udeh Jr.,45419618,CPT,1500,Final,CLE,2.8,,
+SF/PF,Norchad Omier (45419619) (LOCKED),Norchad Omier,45419619,CPT,1500,Final,CLE,12,,
+PG,Tyrese Proctor (45419620) (LOCKED),Tyrese Proctor,45419620,CPT,1500,Final,CLE,14.6,,
+C,Jonas Aidoo (45419621) (LOCKED),Jonas Aidoo,45419621,CPT,1500,Final,UTA,1.3,,
+PF/C,Kyle Filipowski (45419622) (LOCKED),Kyle Filipowski,45419622,CPT,1500,Final,UTA,10.4,,
+C,Khalifa Diop (45419623) (LOCKED),Khalifa Diop,45419623,CPT,1500,Final,CLE,0.9,,
+SF,Harrison Ingram (45419624) (LOCKED),Harrison Ingram,45419624,CPT,1500,Final,UTA,0,,
+C,Mo Bamba (45419625) (LOCKED),Mo Bamba,45419625,CPT,1500,Final,UTA,18.4,,
+PG,Kobe Bufkin (45419626) (LOCKED),Kobe Bufkin,45419626,CPT,1500,Final,UTA,0,,
+SF/PF,Nae'Qwan Tomlin (45419629) (LOCKED),Nae'Qwan Tomlin,45419629,CPT,1500,Final,CLE,0,,
+C,Thomas Bryant (45419580) (LOCKED),Thomas Bryant,45419580,UTIL,1400,Final,CLE,14.8,,
+SG/SF,Josh Green (45419593) (LOCKED),Josh Green,45419593,UTIL,1200,Final,UTA,9.6,,
+PF,Zack Austin (45419581) (LOCKED),Zack Austin,45419581,UTIL,1000,Final,CLE,4.4,,
+PF,Mario Hezonja (45419582) (LOCKED),Mario Hezonja,45419582,UTIL,1000,Final,CLE,17.3,,
+C,Ernest Udeh Jr. (45419583) (LOCKED),Ernest Udeh Jr.,45419583,UTIL,1000,Final,CLE,2.8,,
+SF/PF,Norchad Omier (45419584) (LOCKED),Norchad Omier,45419584,UTIL,1000,Final,CLE,12,,
+PG,Tyrese Proctor (45419585) (LOCKED),Tyrese Proctor,45419585,UTIL,1000,Final,CLE,14.6,,
+C,Jonas Aidoo (45419586) (LOCKED),Jonas Aidoo,45419586,UTIL,1000,Final,UTA,1.3,,
+PF/C,Kyle Filipowski (45419587) (LOCKED),Kyle Filipowski,45419587,UTIL,1000,Final,UTA,10.4,,
+C,Khalifa Diop (45419588) (LOCKED),Khalifa Diop,45419588,UTIL,1000,Final,CLE,0.9,,
+SF,Harrison Ingram (45419589) (LOCKED),Harrison Ingram,45419589,UTIL,1000,Final,UTA,0,,
+C,Mo Bamba (45419590) (LOCKED),Mo Bamba,45419590,UTIL,1000,Final,UTA,18.4,,
+PG,Kobe Bufkin (45419591) (LOCKED),Kobe Bufkin,45419591,UTIL,1000,Final,UTA,0,,
+SF/PF,Nae'Qwan Tomlin (45419594) (LOCKED),Nae'Qwan Tomlin,45419594,UTIL,1000,Final,CLE,0,,

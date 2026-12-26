@@ -1,0 +1,195 @@
+{
+ "date": "2026-12-25",
+ "teams": {
+  "NYK": {
+   "status": "confirmed",
+   "starters": [
+    "Mikal Bridges",
+    "OG Anunoby",
+    "Jalen Brunson",
+    "Josh Hart",
+    "Karl-Anthony Towns"
+   ],
+   "positions": [
+    "SG",
+    "SF",
+    "PG",
+    "PF",
+    "C"
+   ],
+   "game_id": "0022600010",
+   "source": "NBA.com"
+  },
+  "SAS": {
+   "status": "confirmed",
+   "starters": [
+    "Stephon Castle",
+    "Julian Champagnie",
+    "Dylan Harper",
+    "Devin Vassell",
+    "Victor Wembanyama"
+   ],
+   "positions": [
+    "SG",
+    "SF",
+    "PG",
+    "PF",
+    "C"
+   ],
+   "game_id": "0022600010",
+   "source": "NBA.com"
+  },
+  "BOS": {
+   "status": "confirmed",
+   "starters": [
+    "Jordan Walsh",
+    "Paul George",
+    "Derrick White",
+    "Jayson Tatum",
+    "Neemias Queta"
+   ],
+   "positions": [
+    "SG",
+    "SF",
+    "PG",
+    "PF",
+    "C"
+   ],
+   "game_id": "0022600011",
+   "source": "NBA.com"
+  },
+  "MIA": {
+   "status": "confirmed",
+   "starters": [
+    "Klay Thompson",
+    "Pelle Larsson",
+    "Davion Mitchell",
+    "Giannis Antetokounmpo",
+    "Bam Adebayo"
+   ],
+   "positions": [
+    "SG",
+    "SF",
+    "PG",
+    "PF",
+    "C"
+   ],
+   "game_id": "0022600011",
+   "source": "NBA.com"
+  },
+  "LAL": {
+   "status": "confirmed",
+   "starters": [
+    "Quentin Grimes",
+    "Matisse Thybulle",
+    "Austin Reaves",
+    "Jake LaRavia",
+    "Walker Kessler"
+   ],
+   "positions": [
+    "SG",
+    "SF",
+    "PG",
+    "PF",
+    "C"
+   ],
+   "game_id": "0022600012",
+   "source": "NBA.com"
+  },
+  "PHI": {
+   "status": "confirmed",
+   "starters": [
+    "VJ Edgecombe",
+    "Jaylen Brown",
+    "Tyrese Maxey",
+    "LeBron James",
+    "Adem Bona"
+   ],
+   "positions": [
+    "SG",
+    "SF",
+    "PG",
+    "PF",
+    "C"
+   ],
+   "game_id": "0022600012",
+   "source": "NBA.com"
+  },
+  "MIN": {
+   "status": "confirmed",
+   "starters": [
+    "Ayo Dosunmu",
+    "Jaylen Clark",
+    "LaMelo Ball",
+    "Jaden McDaniels",
+    "Rudy Gobert"
+   ],
+   "positions": [
+    "SG",
+    "SF",
+    "PG",
+    "PF",
+    "C"
+   ],
+   "game_id": "0022600013",
+   "source": "NBA.com"
+  },
+  "OKC": {
+   "status": "confirmed",
+   "starters": [
+    "Jared McCain",
+    "Alex Caruso",
+    "Shai Gilgeous-Alexander",
+    "Kenrich Williams",
+    "Isaiah Hartenstein"
+   ],
+   "positions": [
+    "SG",
+    "SF",
+    "PG",
+    "PF",
+    "C"
+   ],
+   "game_id": "0022600013",
+   "source": "NBA.com"
+  },
+  "GSW": {
+   "status": "confirmed",
+   "starters": [
+    "Brandin Podziemski",
+    "Gui Santos",
+    "Stephen Curry",
+    "Yaxel Lendeborg",
+    "Draymond Green"
+   ],
+   "positions": [
+    "SG",
+    "SF",
+    "PG",
+    "PF",
+    "C"
+   ],
+   "game_id": "0022600014",
+   "source": "NBA.com"
+  },
+  "DEN": {
+   "status": "confirmed",
+   "starters": [
+    "Christian Braun",
+    "Derrick Jones Jr.",
+    "Jamal Murray",
+    "Cameron Johnson",
+    "Nikola Joki\u0107"
+   ],
+   "positions": [
+    "SG",
+    "SF",
+    "PG",
+    "PF",
+    "C"
+   ],
+   "game_id": "0022600014",
+   "source": "NBA.com"
+  }
+ }
+}

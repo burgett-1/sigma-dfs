@@ -1,0 +1,163 @@
+{
+ "date": "2026-12-25",
+ "calibration_used": true,
+ "nights": 80,
+ "player_games": 12507,
+ "raw_model": {
+  "player_games": 12507,
+  "nights": 80,
+  "dk_points": {
+   "bias": -0.156,
+   "mae": 7.237,
+   "corr": 0.807
+  },
+  "minutes": {
+   "bias": -0.056,
+   "mae": 4.877,
+   "corr": 0.864
+  },
+  "fppm": {
+   "bias": 0.007,
+   "mae": 0.186,
+   "corr": 0.519
+  },
+  "below_floor_pct": 28.0,
+  "above_ceiling_pct": 17.4,
+  "z_mean": -0.128,
+  "z_sd": 2.333,
+  "outcome_ratio_p10": 0.0,
+  "outcome_ratio_p90": 1.713,
+  "boom_calibration": [
+   {
+    "predicted": "0-5%",
+    "n": 11155,
+    "mean_pred": 0.5,
+    "actual": 1.8
+   },
+   {
+    "predicted": "5-15%",
+    "n": 886,
+    "mean_pred": 8.7,
+    "actual": 9.6
+   },
+   {
+    "predicted": "15-30%",
+    "n": 327,
+    "mean_pred": 21.3,
+    "actual": 18.3
+   },
+   {
+    "predicted": "30-50%",
+    "n": 129,
+    "mean_pred": 37.2,
+    "actual": 19.4
+   }
+  ],
+  "bust_calibration": [
+   {
+    "predicted": "15-30%",
+    "n": 105,
+    "mean_pred": 24.0,
+    "actual": 29.5
+   },
+   {
+    "predicted": "30-50%",
+    "n": 712,
+    "mean_pred": 42.3,
+    "actual": 46.5
+   },
+   {
+    "predicted": "50-101%",
+    "n": 11674,
+    "mean_pred": 86.3,
+    "actual": 80.7
+   }
+  ]
+ },
+ "distribution": {
+  "used": true,
+  "feats": [
+   "f_min_share",
+   "f_return",
+   "f_min_cv",
+   "f_total",
+   "f_bump"
+  ],
+  "selection": [
+   {
+    "features": [],
+    "pinball": 1.64034
+   },
+   {
+    "features": [
+     "f_min_share"
+    ],
+    "pinball": 1.63451
+   },
+   {
+    "features": [
+     "f_min_share",
+     "f_return"
+    ],
+    "pinball": 1.63154
+   },
+   {
+    "features": [
+     "f_min_share",
+     "f_return",
+     "f_min_cv"
+    ],
+    "pinball": 1.6298
+   },
+   {
+    "features": [
+     "f_min_share",
+     "f_return",
+     "f_min_cv",
+     "f_total"
+    ],
+    "pinball": 1.62835
+   },
+   {
+    "features": [
+     "f_min_share",
+     "f_return",
+     "f_min_cv",
+     "f_total",
+     "f_bump"
+    ],
+    "pinball": 1.62741
+   }
+  ],
+  "held_out": {
+   "pinball_level_only": 2.1814,
+   "pinball_with_facts": 2.1673,
+   "share_below": {
+    "0.01": 0.0101,
+    "0.025": 0.0245,
+    "0.05": 0.0509,
+    "0.1": 0.1037,
+    "0.15": 0.1508,
+    "0.2": 0.2024,
+    "0.25": 0.2511,
+    "0.3": 0.2979,
+    "0.35": 0.3499,
+    "0.4": 0.4013,
+    "0.45": 0.4493,
+    "0.5": 0.4996,
+    "0.55": 0.554,
+    "0.6": 0.6014,
+    "0.65": 0.6535,
+    "0.7": 0.7,
+    "0.75": 0.7493,
+    "0.8": 0.8006,
+    "0.85": 0.8484,
+    "0.9": 0.9004,
+    "0.95": 0.9481,
+    "0.975": 0.9752,
+    "0.99": 0.9895
+   }
+  },
+  "note": null
+ }
+}

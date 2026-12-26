@@ -1,0 +1,49 @@
+{
+ "version": 1,
+ "sport": "GOLF",
+ "generated_at": "2026-12-20T19:42:36.798179+00:00",
+ "method": "walk-forward by event, rounds before each event only; ESPN round scores",
+ "limits": "Free ESPN-based model (OA-3 DataGolf not approved): total strokes only, no strokes-gained categories or course fit; thin coverage of non-PGA-TOUR golfers; no per-hole data, so DK hole points are estimated and not backtested.",
+ "dk_points": "hole components estimated (no ESPN hole-by-hole data): not backtested",
+ "scoring": {
+  "id": "golf-v1",
+  "verified": false,
+  "source": "DK Network golf scoring (updated 2024-03-07); finish table below 2nd and tie rule unverified"
+ },
+ "round_score": {
+  "n": 16157,
+  "model_rmse": 2.85,
+  "baseline_rmse": 2.9225,
+  "zero_rmse": 2.8846,
+  "ratio": 0.9752
+ },
+ "coverage": {
+  "0.1": 0.0915,
+  "0.5": 0.5145,
+  "0.9": 0.8888
+ },
+ "made_cut": {
+  "n": 4284,
+  "brier": 0.2322,
+  "baseline_brier": 0.2409,
+  "ratio": 0.9639
+ },
+ "top10_logloss": 0.2997,
+ "win_logloss": 0.046,
+ "finish_spearman": {
+  "events": 44,
+  "model": 0.2549,
+  "baseline": 0.2392
+ },
+ "cut_line_mae": {
+  "events": 32,
+  "mae": 2.688,
+  "same_event_events": 0,
+  "mae_same_event": null,
+  "baseline_same_event_last_year": null,
+  "baseline_all_prior_cuts": 2.798,
+  "live_after_r1_mae": 0.656,
+  "blend_weight_on_sim": 0.25
+ },
+ "runtime_s": 849.7
+}

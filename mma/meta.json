@@ -1,0 +1,15 @@
+{
+ "updated_at": "2026-12-26T01:25:26.585989+00:00",
+ "date": "2026-12-25",
+ "sport": "MMA",
+ "slates": [],
+ "message": "No UFC card open on DraftKings in the next 7 days",
+ "scoring": {
+  "id": "mma-v1",
+  "verified": false
+ },
+ "sources": {},
+ "control": {
+  "auth": "hmac-v1"
+ }
+}

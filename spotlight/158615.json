@@ -1,0 +1,168 @@
+{
+ "slate_id": 158615,
+ "updated_at": "2026-12-21T06:54:17.810604+00:00",
+ "kind": "classic",
+ "games": 3,
+ "cards": [
+  {
+   "type": "surprise_start",
+   "player": "Jamal Shead",
+   "team": "TOR",
+   "salary": 4700,
+   "proj": 26.0,
+   "own": 23.4,
+   "headline": "Jamal Shead is starting (2 starts in his last 10)",
+   "detail": "Projected 33 minutes now. Historically 7.6% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.2
+   },
+   "strength": 1.5,
+   "strong": true
+  },
+  {
+   "type": "surprise_start",
+   "player": "Ryan Dunn",
+   "team": "PHX",
+   "salary": 3400,
+   "proj": 19.4,
+   "own": 17.6,
+   "headline": "Ryan Dunn is starting (0 starts in his last 10)",
+   "detail": "Projected 26 minutes now. Historically 7.6% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.0
+   },
+   "strength": 1.5,
+   "strong": true
+  },
+  {
+   "type": "winning_profile",
+   "player": "Kyle Anderson",
+   "team": "TOR",
+   "salary": 3000,
+   "proj": 0.3,
+   "own": 0.2,
+   "headline": "Kyle Anderson fits the winning profile, and the field is light on him",
+   "detail": "On small slates (16 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 15% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 15.17,
+    "own": 0.2
+   },
+   "strength": 1.868,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Drew Timme",
+   "team": "PHX",
+   "salary": 3000,
+   "proj": 0.5,
+   "own": 0.2,
+   "headline": "Drew Timme fits the winning profile, and the field is light on him",
+   "detail": "On small slates (16 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 15% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 15.17,
+    "own": 0.2
+   },
+   "strength": 1.868,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Rasheer Fleming",
+   "team": "PHX",
+   "salary": 3000,
+   "proj": 1.3,
+   "own": 0.3,
+   "headline": "Rasheer Fleming fits the winning profile, and the field is light on him",
+   "detail": "On small slates (16 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 15% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 15.17,
+    "own": 0.3
+   },
+   "strength": 1.862,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Jamaree Bouyea",
+   "team": "PHX",
+   "salary": 3200,
+   "proj": 3.2,
+   "own": 0.4,
+   "headline": "Jamaree Bouyea fits the winning profile, and the field is light on him",
+   "detail": "On small slates (16 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 15% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 15.17,
+    "own": 0.4
+   },
+   "strength": 1.852,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Nate Bittle",
+   "team": "TOR",
+   "salary": 3000,
+   "proj": 3.1,
+   "own": 0.4,
+   "headline": "Nate Bittle fits the winning profile, and the field is light on him",
+   "detail": "On small slates (16 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 15% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 15.17,
+    "own": 0.4
+   },
+   "strength": 1.851,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Pat Spencer",
+   "team": "PHX",
+   "salary": 3000,
+   "proj": 3.8,
+   "own": 0.4,
+   "headline": "Pat Spencer fits the winning profile, and the field is light on him",
+   "detail": "On small slates (16 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 15% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 15.17,
+    "own": 0.4
+   },
+   "strength": 1.845,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Alijah Martin",
+   "team": "TOR",
+   "salary": 3300,
+   "proj": 8.3,
+   "own": 1.0,
+   "headline": "Alijah Martin fits the winning profile, and the field is light on him",
+   "detail": "On small slates (16 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 15% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 15.17,
+    "own": 1.0
+   },
+   "strength": 1.766,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Malachi Smith",
+   "team": "TOR",
+   "salary": 3000,
+   "proj": 7.5,
+   "own": 1.0,
+   "headline": "Malachi Smith fits the winning profile, and the field is light on him",
+   "detail": "On small slates (16 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 15% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 15.17,
+    "own": 1.0
+   },
+   "strength": 1.766,
+   "strong": false
+  }
+ ],
+ "size_bucket": "small",
+ "history_slates": 16
+}

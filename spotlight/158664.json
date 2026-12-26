@@ -1,0 +1,495 @@
+{
+ "slate_id": 158664,
+ "updated_at": "2026-12-24T07:13:22.170319+00:00",
+ "kind": "classic",
+ "games": 3,
+ "cards": [
+  {
+   "type": "same_situation",
+   "player": "Bub Carrington",
+   "team": "WAS",
+   "salary": 3100,
+   "proj": 5.5,
+   "own": 0.2,
+   "headline": "Bub Carrington without Anthony Davis",
+   "detail": "Averaged 22.9 DK pts in 86 games without them (vs 9.1 with). Hit 6x tonight's salary (19+ pts) in 58 of 86.",
+   "evidence": {
+    "games_without": 86,
+    "avg_without": 22.9,
+    "z": 7.51,
+    "avg_with": 9.1,
+    "hits_6x": 58,
+    "last_without": "2026-12-18"
+   },
+   "strength": 7.512,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Paul Reed",
+   "team": "DET",
+   "salary": 5000,
+   "proj": 20.7,
+   "own": 1.6,
+   "headline": "Paul Reed without Jalen Duren",
+   "detail": "Averaged 30.4 DK pts in 33 games without them (vs 14.7 with). Hit 6x tonight's salary (30+ pts) in 17 of 33.",
+   "evidence": {
+    "games_without": 33,
+    "avg_without": 30.4,
+    "z": 7.22,
+    "avg_with": 14.7,
+    "hits_6x": 17,
+    "last_without": "2026-12-22"
+   },
+   "strength": 7.219,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Adem Bona",
+   "team": "PHI",
+   "salary": 3800,
+   "proj": 17.5,
+   "own": 1.9,
+   "headline": "Adem Bona without Joel Embiid, LeBron James",
+   "detail": "Averaged 17.4 DK pts in 45 games without them (vs 7.3 with). Hit 6x tonight's salary (23+ pts) in 11 of 45.",
+   "evidence": {
+    "games_without": 45,
+    "avg_without": 17.4,
+    "z": 6.63,
+    "avg_with": 7.3,
+    "hits_6x": 11,
+    "last_without": "2026-12-02"
+   },
+   "strength": 6.626,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Khris Middleton",
+   "team": "WAS",
+   "salary": 3000,
+   "proj": 14.6,
+   "own": 2.1,
+   "headline": "Khris Middleton without Anthony Davis",
+   "detail": "Averaged 21.0 DK pts in 36 games without them (vs 8.6 with). Hit 6x tonight's salary (18+ pts) in 19 of 36.",
+   "evidence": {
+    "games_without": 36,
+    "avg_without": 21.0,
+    "z": 6.22,
+    "avg_with": 8.6,
+    "hits_6x": 19,
+    "last_without": "2026-12-18"
+   },
+   "strength": 6.224,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Jericho Sims",
+   "team": "MIL",
+   "salary": 3400,
+   "proj": 3.6,
+   "own": 0.2,
+   "headline": "Jericho Sims without Tyler Herro, Nate Ament",
+   "detail": "Averaged 15.1 DK pts in 66 games without them (vs 4.5 with). Hit 6x tonight's salary (20+ pts) in 21 of 66.",
+   "evidence": {
+    "games_without": 66,
+    "avg_without": 15.1,
+    "z": 5.79,
+    "avg_with": 4.5,
+    "hits_6x": 21,
+    "last_without": "2026-04-12"
+   },
+   "strength": 5.794,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Anthony Gill",
+   "team": "WAS",
+   "salary": 3000,
+   "proj": 0.1,
+   "own": 0.1,
+   "headline": "Anthony Gill without Anthony Davis",
+   "detail": "Averaged 12.8 DK pts in 56 games without them (vs 2.9 with). Hit 6x tonight's salary (18+ pts) in 19 of 56.",
+   "evidence": {
+    "games_without": 56,
+    "avg_without": 12.8,
+    "z": 5.69,
+    "avg_with": 2.9,
+    "hits_6x": 19,
+    "last_without": "2026-11-28"
+   },
+   "strength": 5.689,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Kyle Filipowski",
+   "team": "UTA",
+   "salary": 3000,
+   "proj": 4.2,
+   "own": 0.2,
+   "headline": "Kyle Filipowski without Darryn Peterson",
+   "detail": "Averaged 26.7 DK pts in 78 games without them (vs 10.9 with). Hit 6x tonight's salary (18+ pts) in 56 of 78.",
+   "evidence": {
+    "games_without": 78,
+    "avg_without": 26.7,
+    "z": 5.47,
+    "avg_with": 10.9,
+    "hits_6x": 56,
+    "last_without": "2026-12-16"
+   },
+   "strength": 5.466,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Bilal Coulibaly",
+   "team": "WAS",
+   "salary": 3200,
+   "proj": 22.1,
+   "own": 14.3,
+   "headline": "Bilal Coulibaly without Anthony Davis",
+   "detail": "Averaged 24.8 DK pts in 60 games without them (vs 15.2 with). Hit 6x tonight's salary (19+ pts) in 44 of 60.",
+   "evidence": {
+    "games_without": 60,
+    "avg_without": 24.8,
+    "z": 5.43,
+    "avg_with": 15.2,
+    "hits_6x": 44,
+    "last_without": "2026-12-18"
+   },
+   "strength": 5.426,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Justin Edwards",
+   "team": "PHI",
+   "salary": 3000,
+   "proj": 1.2,
+   "own": 0.2,
+   "headline": "Justin Edwards without Joel Embiid, LeBron James",
+   "detail": "Averaged 15.3 DK pts in 45 games without them (vs 3.9 with). Hit 6x tonight's salary (18+ pts) in 15 of 45.",
+   "evidence": {
+    "games_without": 45,
+    "avg_without": 15.3,
+    "z": 5.31,
+    "avg_with": 3.9,
+    "hits_6x": 15,
+    "last_without": "2026-12-02"
+   },
+   "strength": 5.313,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Will Riley",
+   "team": "WAS",
+   "salary": 3300,
+   "proj": 19.2,
+   "own": 4.7,
+   "headline": "Will Riley without Anthony Davis",
+   "detail": "Averaged 18.1 DK pts in 78 games without them (vs 7.6 with). Hit 6x tonight's salary (20+ pts) in 28 of 78.",
+   "evidence": {
+    "games_without": 78,
+    "avg_without": 18.1,
+    "z": 5.08,
+    "avg_with": 7.6,
+    "hits_6x": 28,
+    "last_without": "2026-12-18"
+   },
+   "strength": 5.079,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Ryan Rollins",
+   "team": "MIL",
+   "salary": 6400,
+   "proj": 35.9,
+   "own": 9.9,
+   "headline": "Ryan Rollins without Tyler Herro, Nate Ament",
+   "detail": "Averaged 35.4 DK pts in 76 games without them (vs 24.4 with). Hit 6x tonight's salary (38+ pts) in 27 of 76.",
+   "evidence": {
+    "games_without": 76,
+    "avg_without": 35.4,
+    "z": 4.52,
+    "avg_with": 24.4,
+    "hits_6x": 27,
+    "last_without": "2026-12-20"
+   },
+   "strength": 4.518,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Tre Johnson",
+   "team": "WAS",
+   "salary": 3100,
+   "proj": 14.7,
+   "own": 2.0,
+   "headline": "Tre Johnson without Anthony Davis",
+   "detail": "Averaged 20.5 DK pts in 64 games without them (vs 11.7 with). Hit 6x tonight's salary (19+ pts) in 38 of 64.",
+   "evidence": {
+    "games_without": 64,
+    "avg_without": 20.5,
+    "z": 4.34,
+    "avg_with": 11.7,
+    "hits_6x": 38,
+    "last_without": "2026-12-18"
+   },
+   "strength": 4.335,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Daniss Jenkins",
+   "team": "DET",
+   "salary": 6000,
+   "proj": 32.8,
+   "own": 7.3,
+   "headline": "Daniss Jenkins without Jalen Duren",
+   "detail": "Averaged 28.4 DK pts in 38 games without them (vs 18.6 with). Hit 6x tonight's salary (36+ pts) in 9 of 38.",
+   "evidence": {
+    "games_without": 38,
+    "avg_without": 28.4,
+    "z": 4.3,
+    "avg_with": 18.6,
+    "hits_6x": 9,
+    "last_without": "2026-12-22"
+   },
+   "strength": 4.303,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Isaiah Collier",
+   "team": "UTA",
+   "salary": 3400,
+   "proj": 5.2,
+   "own": 0.2,
+   "headline": "Isaiah Collier without Darryn Peterson",
+   "detail": "Averaged 27.2 DK pts in 61 games without them (vs 16.7 with). Hit 6x tonight's salary (20+ pts) in 40 of 61.",
+   "evidence": {
+    "games_without": 61,
+    "avg_without": 27.2,
+    "z": 4.14,
+    "avg_with": 16.7,
+    "hits_6x": 40,
+    "last_without": "2026-12-18"
+   },
+   "strength": 4.138,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Kenrich Williams",
+   "team": "OKC",
+   "salary": 4900,
+   "proj": 26.5,
+   "own": 5.2,
+   "headline": "Kenrich Williams without Alex Caruso, Ajay Mitchell",
+   "detail": "Averaged 23.4 DK pts in 13 games without them (vs 11.0 with). Hit 6x tonight's salary (29+ pts) in 4 of 13.",
+   "evidence": {
+    "games_without": 13,
+    "avg_without": 23.4,
+    "z": 3.98,
+    "avg_with": 11.0,
+    "hits_6x": 4,
+    "last_without": "2026-12-22"
+   },
+   "strength": 3.984,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Derik Queen",
+   "team": "NOP",
+   "salary": 5000,
+   "proj": 25.3,
+   "own": 4.0,
+   "headline": "Derik Queen without Zion Williamson",
+   "detail": "Averaged 37.2 DK pts in 23 games without them (vs 26.2 with). Hit 6x tonight's salary (30+ pts) in 14 of 23.",
+   "evidence": {
+    "games_without": 23,
+    "avg_without": 37.2,
+    "z": 3.64,
+    "avg_with": 26.2,
+    "hits_6x": 14,
+    "last_without": "2026-11-29"
+   },
+   "strength": 3.643,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "AJ Green",
+   "team": "MIL",
+   "salary": 4200,
+   "proj": 9.4,
+   "own": 0.3,
+   "headline": "AJ Green without Tyler Herro, Nate Ament",
+   "detail": "Averaged 18.7 DK pts in 80 games without them (vs 11.8 with). Hit 6x tonight's salary (25+ pts) in 23 of 80.",
+   "evidence": {
+    "games_without": 80,
+    "avg_without": 18.7,
+    "z": 3.64,
+    "avg_with": 11.8,
+    "hits_6x": 23,
+    "last_without": "2026-12-20"
+   },
+   "strength": 3.641,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Josh Hart",
+   "team": "NYK",
+   "salary": 6000,
+   "proj": 31.1,
+   "own": 5.3,
+   "headline": "Josh Hart without Landry Shamet",
+   "detail": "Averaged 35.9 DK pts in 24 games without them (vs 28.9 with). Hit 6x tonight's salary (36+ pts) in 12 of 24.",
+   "evidence": {
+    "games_without": 24,
+    "avg_without": 35.9,
+    "z": 3.29,
+    "avg_with": 28.9,
+    "hits_6x": 12,
+    "last_without": "2026-12-21"
+   },
+   "strength": 3.287,
+   "strong": true
+  },
+  {
+   "type": "surprise_start",
+   "player": "Nic Claxton",
+   "team": "CHI",
+   "salary": 4900,
+   "proj": 26.1,
+   "own": 4.9,
+   "headline": "Nic Claxton is starting (2 starts in his last 10)",
+   "detail": "Projected 27 minutes now. Historically 7.1% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.2
+   },
+   "strength": 1.5,
+   "strong": true
+  },
+  {
+   "type": "surprise_start",
+   "player": "Ryan Kalkbrenner",
+   "team": "CHA",
+   "salary": 3400,
+   "proj": 21.4,
+   "own": 7.1,
+   "headline": "Ryan Kalkbrenner is starting (0 starts in his last 10)",
+   "detail": "Projected 23 minutes now. Historically 7.1% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.0
+   },
+   "strength": 1.5,
+   "strong": true
+  },
+  {
+   "type": "surprise_start",
+   "player": "Bryce McGowens",
+   "team": "NOP",
+   "salary": 3000,
+   "proj": 19.3,
+   "own": 7.1,
+   "headline": "Bryce McGowens is starting (2 starts in his last 10)",
+   "detail": "Projected 26 minutes now. Historically 7.1% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.2
+   },
+   "strength": 1.5,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Amen Thompson",
+   "team": "HOU",
+   "salary": 7400,
+   "proj": 34.8,
+   "own": 5.0,
+   "headline": "Amen Thompson without Jabari Smith Jr.",
+   "detail": "Averaged 45.6 DK pts in 4 games without them (vs 37.7 with). Hit 6x tonight's salary (44+ pts) in 2 of 4.",
+   "evidence": {
+    "games_without": 4,
+    "avg_without": 45.6,
+    "z": 3.19,
+    "avg_with": 37.7,
+    "hits_6x": 2,
+    "last_without": "2026-03-06"
+   },
+   "strength": 3.186,
+   "strong": false
+  },
+  {
+   "type": "same_situation",
+   "player": "Ousmane Dieng",
+   "team": "MIL",
+   "salary": 4300,
+   "proj": 18.4,
+   "own": 1.6,
+   "headline": "Ousmane Dieng without Tyler Herro, Nate Ament",
+   "detail": "Averaged 24.0 DK pts in 32 games without them (vs 12.5 with). Hit 6x tonight's salary (26+ pts) in 13 of 32.",
+   "evidence": {
+    "games_without": 32,
+    "avg_without": 24.0,
+    "z": 2.84,
+    "avg_with": 12.5,
+    "hits_6x": 13,
+    "last_without": "2026-12-20"
+   },
+   "strength": 2.841,
+   "strong": false
+  },
+  {
+   "type": "same_situation",
+   "player": "Mikal Bridges",
+   "team": "NYK",
+   "salary": 5600,
+   "proj": 27.3,
+   "own": 3.6,
+   "headline": "Mikal Bridges without Landry Shamet",
+   "detail": "Averaged 31.1 DK pts in 33 games without them (vs 26.2 with). Hit 6x tonight's salary (34+ pts) in 12 of 33.",
+   "evidence": {
+    "games_without": 33,
+    "avg_without": 31.1,
+    "z": 2.78,
+    "avg_with": 26.2,
+    "hits_6x": 12,
+    "last_without": "2026-12-21"
+   },
+   "strength": 2.781,
+   "strong": false
+  },
+  {
+   "type": "same_situation",
+   "player": "Tyrese Maxey",
+   "team": "PHI",
+   "salary": 8200,
+   "proj": 38.1,
+   "own": 6.5,
+   "headline": "Tyrese Maxey without Joel Embiid, LeBron James",
+   "detail": "Averaged 46.0 DK pts in 42 games without them (vs 37.8 with). Hit 6x tonight's salary (49+ pts) in 18 of 42.",
+   "evidence": {
+    "games_without": 42,
+    "avg_without": 46.0,
+    "z": 2.73,
+    "avg_with": 37.8,
+    "hits_6x": 18,
+    "last_without": "2026-12-02"
+   },
+   "strength": 2.729,
+   "strong": false
+  }
+ ],
+ "size_bucket": "small",
+ "history_slates": 18
+}

@@ -1,0 +1,193 @@
+{
+ "slate_id": 158244,
+ "updated_at": "2026-12-14T05:15:36.257574+00:00",
+ "kind": "showdown",
+ "games": 1,
+ "cards": [
+  {
+   "type": "same_situation",
+   "player": "Daeqwon Plowden",
+   "team": "SAC",
+   "salary": 1000,
+   "proj": 2.5,
+   "own": 2.0,
+   "headline": "Daeqwon Plowden without Keegan Murray",
+   "detail": "Averaged 17.6 DK pts in 32 games without them (vs 8.2 with). Hit 6x tonight's salary (6+ pts) in 28 of 32.",
+   "evidence": {
+    "games_without": 32,
+    "avg_without": 17.6,
+    "z": 3.47,
+    "avg_with": 8.2,
+    "hits_6x": 28,
+    "last_without": "2026-11-02"
+   },
+   "strength": 3.47,
+   "strong": true
+  },
+  {
+   "type": "surprise_start",
+   "player": "Leaky Black",
+   "team": "SAC",
+   "salary": 3200,
+   "proj": 18.5,
+   "own": 80.0,
+   "headline": "Leaky Black is starting (1 starts in his last 10)",
+   "detail": "Projected 26 minutes now. Historically 7.3% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.1
+   },
+   "strength": 1.5,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Dylan Cardwell",
+   "team": "SAC",
+   "salary": 2400,
+   "proj": 12.0,
+   "own": 39.2,
+   "headline": "Dylan Cardwell without Keegan Murray",
+   "detail": "Averaged 20.9 DK pts in 42 games without them (vs 14.1 with). Hit 6x tonight's salary (14+ pts) in 30 of 42.",
+   "evidence": {
+    "games_without": 42,
+    "avg_without": 20.9,
+    "z": 2.64,
+    "avg_with": 14.1,
+    "hits_6x": 30,
+    "last_without": "2026-11-06"
+   },
+   "strength": 2.645,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Trendon Watford",
+   "team": "NOP",
+   "salary": 1600,
+   "proj": 5.2,
+   "own": 4.5,
+   "headline": "Trendon Watford fits the winning profile, and the field is light on him",
+   "detail": "On small slates (13 in the history), players ranked 11\u201315 in projected value appeared in 23% of the winning lineups. His projected ownership: 4%.",
+   "evidence": {
+    "suggested_exposure": 22.96,
+    "own": 4.5
+   },
+   "strength": 2.312,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Gabe Vincent",
+   "team": "SAC",
+   "salary": 1400,
+   "proj": 2.8,
+   "own": 1.3,
+   "headline": "Gabe Vincent fits the winning profile, and the field is light on him",
+   "detail": "On small slates (13 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 18.73,
+    "own": 1.3
+   },
+   "strength": 2.185,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Malik Monk",
+   "team": "SAC",
+   "salary": 4200,
+   "proj": 8.6,
+   "own": 1.8,
+   "headline": "Malik Monk fits the winning profile, and the field is light on him",
+   "detail": "On small slates (13 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 2%.",
+   "evidence": {
+    "suggested_exposure": 18.73,
+    "own": 1.8
+   },
+   "strength": 2.111,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Emanuel Sharp",
+   "team": "SAC",
+   "salary": 2800,
+   "proj": 7.3,
+   "own": 3.0,
+   "headline": "Emanuel Sharp fits the winning profile, and the field is light on him",
+   "detail": "On small slates (13 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 3%.",
+   "evidence": {
+    "suggested_exposure": 18.73,
+    "own": 3.0
+   },
+   "strength": 1.969,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Malik Dia",
+   "team": "NOP",
+   "salary": 1000,
+   "proj": 0.2,
+   "own": 0.3,
+   "headline": "Malik Dia fits the winning profile, and the field is light on him",
+   "detail": "On small slates (13 in the history), players ranked 16\u201325 in projected value appeared in 14% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 13.83,
+    "own": 0.3
+   },
+   "strength": 1.691,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Julian Reese",
+   "team": "NOP",
+   "salary": 1000,
+   "proj": 0.3,
+   "own": 0.3,
+   "headline": "Julian Reese fits the winning profile, and the field is light on him",
+   "detail": "On small slates (13 in the history), players ranked 16\u201325 in projected value appeared in 14% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 13.83,
+    "own": 0.3
+   },
+   "strength": 1.689,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Bryce McGowens",
+   "team": "NOP",
+   "salary": 3600,
+   "proj": 5.4,
+   "own": 0.9,
+   "headline": "Bryce McGowens fits the winning profile, and the field is light on him",
+   "detail": "On small slates (13 in the history), players ranked 16\u201325 in projected value appeared in 14% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 13.83,
+    "own": 0.9
+   },
+   "strength": 1.614,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Zach LaVine",
+   "team": "SAC",
+   "salary": 8200,
+   "proj": 21.3,
+   "own": 6.4,
+   "headline": "Zach LaVine fits the winning profile, and the field is light on him",
+   "detail": "On small slates (13 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 6%.",
+   "evidence": {
+    "suggested_exposure": 18.73,
+    "own": 6.4
+   },
+   "strength": 1.547,
+   "strong": false
+  }
+ ],
+ "size_bucket": "small",
+ "history_slates": 13
+}

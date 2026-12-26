@@ -1,0 +1,198 @@
+{
+ "slate_id": 158672,
+ "updated_at": "2026-12-24T07:13:22.170319+00:00",
+ "kind": "showdown",
+ "games": 1,
+ "cards": [
+  {
+   "type": "same_situation",
+   "player": "Paul Reed",
+   "team": "DET",
+   "salary": 6200,
+   "proj": 20.7,
+   "own": 11.0,
+   "headline": "Paul Reed without Jalen Duren",
+   "detail": "Averaged 30.4 DK pts in 33 games without them (vs 14.7 with). Hit 6x tonight's salary (37+ pts) in 6 of 33.",
+   "evidence": {
+    "games_without": 33,
+    "avg_without": 30.4,
+    "z": 7.22,
+    "avg_with": 14.7,
+    "hits_6x": 6,
+    "last_without": "2026-12-22"
+   },
+   "strength": 7.219,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Daniss Jenkins",
+   "team": "DET",
+   "salary": 8200,
+   "proj": 32.8,
+   "own": 33.7,
+   "headline": "Daniss Jenkins without Jalen Duren",
+   "detail": "Averaged 28.4 DK pts in 38 games without them (vs 18.6 with). Hit 6x tonight's salary (49+ pts) in 1 of 38.",
+   "evidence": {
+    "games_without": 38,
+    "avg_without": 28.4,
+    "z": 4.3,
+    "avg_with": 18.6,
+    "hits_6x": 1,
+    "last_without": "2026-12-22"
+   },
+   "strength": 4.303,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Ausar Thompson",
+   "team": "DET",
+   "salary": 9600,
+   "proj": 38.3,
+   "own": 47.4,
+   "headline": "Ausar Thompson without Jalen Duren",
+   "detail": "Averaged 33.2 DK pts in 35 games without them (vs 27.7 with). Hit 6x tonight's salary (58+ pts) in 2 of 35.",
+   "evidence": {
+    "games_without": 35,
+    "avg_without": 33.2,
+    "z": 2.64,
+    "avg_with": 27.7,
+    "hits_6x": 2,
+    "last_without": "2026-12-22"
+   },
+   "strength": 2.64,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Isaac Jones",
+   "team": "DET",
+   "salary": 1000,
+   "proj": 0.1,
+   "own": 0.7,
+   "headline": "Isaac Jones fits the winning profile, and the field is light on him",
+   "detail": "On small slates (18 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 18% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 18.35,
+    "own": 0.7
+   },
+   "strength": 2.202,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "RayJ Dennis",
+   "team": "ATL",
+   "salary": 1000,
+   "proj": 1.1,
+   "own": 1.0,
+   "headline": "RayJ Dennis fits the winning profile, and the field is light on him",
+   "detail": "On small slates (18 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 18% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 18.35,
+    "own": 1.0
+   },
+   "strength": 2.169,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Javonte Green",
+   "team": "DET",
+   "salary": 4200,
+   "proj": 6.5,
+   "own": 1.8,
+   "headline": "Javonte Green fits the winning profile, and the field is light on him",
+   "detail": "On small slates (18 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 18% of the winning lineups. His projected ownership: 2%.",
+   "evidence": {
+    "suggested_exposure": 18.35,
+    "own": 1.8
+   },
+   "strength": 2.068,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Tolu Smith",
+   "team": "DET",
+   "salary": 2000,
+   "proj": 3.8,
+   "own": 1.8,
+   "headline": "Tolu Smith fits the winning profile, and the field is light on him",
+   "detail": "On small slates (18 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 18% of the winning lineups. His projected ownership: 2%.",
+   "evidence": {
+    "suggested_exposure": 18.35,
+    "own": 1.8
+   },
+   "strength": 2.067,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Jalen Wilson",
+   "team": "ATL",
+   "salary": 1000,
+   "proj": 2.1,
+   "own": 1.9,
+   "headline": "Jalen Wilson fits the winning profile, and the field is light on him",
+   "detail": "On small slates (18 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 18% of the winning lineups. His projected ownership: 2%.",
+   "evidence": {
+    "suggested_exposure": 18.35,
+    "own": 1.9
+   },
+   "strength": 2.058,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Ebuka Okorie",
+   "team": "DET",
+   "salary": 3000,
+   "proj": 6.8,
+   "own": 2.6,
+   "headline": "Ebuka Okorie fits the winning profile, and the field is light on him",
+   "detail": "On small slates (18 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 18% of the winning lineups. His projected ownership: 3%.",
+   "evidence": {
+    "suggested_exposure": 18.35,
+    "own": 2.6
+   },
+   "strength": 1.963,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Ronald Holland II",
+   "team": "DET",
+   "salary": 3800,
+   "proj": 12.0,
+   "own": 5.7,
+   "headline": "Ronald Holland II fits the winning profile, and the field is light on him",
+   "detail": "On small slates (18 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 18% of the winning lineups. His projected ownership: 6%.",
+   "evidence": {
+    "suggested_exposure": 18.35,
+    "own": 5.7
+   },
+   "strength": 1.578,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Corey Kispert",
+   "team": "ATL",
+   "salary": 5000,
+   "proj": 16.1,
+   "own": 7.8,
+   "headline": "Corey Kispert fits the winning profile, and the field is light on him",
+   "detail": "On small slates (18 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 18% of the winning lineups. His projected ownership: 8%.",
+   "evidence": {
+    "suggested_exposure": 18.35,
+    "own": 7.8
+   },
+   "strength": 1.314,
+   "strong": false
+  }
+ ],
+ "size_bucket": "small",
+ "history_slates": 18
+}

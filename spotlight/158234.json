@@ -1,0 +1,283 @@
+{
+ "slate_id": 158234,
+ "updated_at": "2026-12-14T05:15:36.257574+00:00",
+ "kind": "classic",
+ "games": 1,
+ "cards": [
+  {
+   "type": "same_situation",
+   "player": "Jordan Hawkins",
+   "team": "CHI",
+   "salary": 3400,
+   "proj": 6.0,
+   "own": 0.4,
+   "headline": "Jordan Hawkins without Norman Powell",
+   "detail": "Averaged 16.4 DK pts in 9 games without them (vs 2.4 with). Hit 6x tonight's salary (20+ pts) in 3 of 9.",
+   "evidence": {
+    "games_without": 9,
+    "avg_without": 16.4,
+    "z": 4.42,
+    "avg_with": 2.4,
+    "hits_6x": 3,
+    "last_without": "2026-12-07"
+   },
+   "strength": 4.425,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Aaron Nesmith",
+   "team": "IND",
+   "salary": 4800,
+   "proj": 20.9,
+   "own": 5.1,
+   "headline": "Aaron Nesmith without Tyrese Haliburton, Quenton Jackson",
+   "detail": "Averaged 26.7 DK pts in 19 games without them (vs 17.5 with). Hit 6x tonight's salary (29+ pts) in 9 of 19.",
+   "evidence": {
+    "games_without": 19,
+    "avg_without": 26.7,
+    "z": 3.76,
+    "avg_with": 17.5,
+    "hits_6x": 9,
+    "last_without": "2026-11-28"
+   },
+   "strength": 3.763,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Daeqwon Plowden",
+   "team": "SAC",
+   "salary": 3000,
+   "proj": 2.5,
+   "own": 0.3,
+   "headline": "Daeqwon Plowden without Keegan Murray",
+   "detail": "Averaged 17.6 DK pts in 32 games without them (vs 8.2 with). Hit 6x tonight's salary (18+ pts) in 17 of 32.",
+   "evidence": {
+    "games_without": 32,
+    "avg_without": 17.6,
+    "z": 3.47,
+    "avg_with": 8.2,
+    "hits_6x": 17,
+    "last_without": "2026-11-02"
+   },
+   "strength": 3.47,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Josh Giddey",
+   "team": "CHI",
+   "salary": 7300,
+   "proj": 42.4,
+   "own": 53.1,
+   "headline": "Josh Giddey without Norman Powell",
+   "detail": "Averaged 44.2 DK pts in 61 games without them (vs 31.2 with). Hit 6x tonight's salary (44+ pts) in 30 of 61.",
+   "evidence": {
+    "games_without": 61,
+    "avg_without": 44.2,
+    "z": 3.27,
+    "avg_with": 31.2,
+    "hits_6x": 30,
+    "last_without": "2026-12-03"
+   },
+   "strength": 3.272,
+   "strong": true
+  },
+  {
+   "type": "surprise_start",
+   "player": "Leaky Black",
+   "team": "SAC",
+   "salary": 3500,
+   "proj": 18.5,
+   "own": 9.2,
+   "headline": "Leaky Black is starting (1 starts in his last 10)",
+   "detail": "Projected 26 minutes now. Historically 7.3% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.1
+   },
+   "strength": 1.5,
+   "strong": true
+  },
+  {
+   "type": "surprise_start",
+   "player": "Harrison Barnes",
+   "team": "SAS",
+   "salary": 3000,
+   "proj": 13.2,
+   "own": 3.7,
+   "headline": "Harrison Barnes is starting (2 starts in his last 10)",
+   "detail": "Projected 21 minutes now. Historically 7.3% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.2
+   },
+   "strength": 1.5,
+   "strong": true
+  },
+  {
+   "type": "surprise_start",
+   "player": "Braden Smith",
+   "team": "IND",
+   "salary": 3400,
+   "proj": 18.7,
+   "own": 11.0,
+   "headline": "Braden Smith is starting (2 starts in his last 10)",
+   "detail": "Projected 20 minutes now. Historically 7.3% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.2
+   },
+   "strength": 1.5,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Dylan Cardwell",
+   "team": "SAC",
+   "salary": 3300,
+   "proj": 12.0,
+   "own": 1.9,
+   "headline": "Dylan Cardwell without Keegan Murray",
+   "detail": "Averaged 20.9 DK pts in 42 games without them (vs 14.1 with). Hit 6x tonight's salary (20+ pts) in 24 of 42.",
+   "evidence": {
+    "games_without": 42,
+    "avg_without": 20.9,
+    "z": 2.64,
+    "avg_with": 14.1,
+    "hits_6x": 24,
+    "last_without": "2026-11-06"
+   },
+   "strength": 2.645,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Tobe Awaka",
+   "team": "CHI",
+   "salary": 3000,
+   "proj": 0.3,
+   "own": 0.2,
+   "headline": "Tobe Awaka fits the winning profile, and the field is light on him",
+   "detail": "On small slates (13 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 15% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 14.56,
+    "own": 0.2
+   },
+   "strength": 1.791,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Ja'Kobi Gillespie",
+   "team": "SAS",
+   "salary": 3000,
+   "proj": 1.0,
+   "own": 0.2,
+   "headline": "Ja'Kobi Gillespie fits the winning profile, and the field is light on him",
+   "detail": "On small slates (13 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 15% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 14.56,
+    "own": 0.2
+   },
+   "strength": 1.789,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Kobe Brown",
+   "team": "IND",
+   "salary": 3000,
+   "proj": 1.5,
+   "own": 0.3,
+   "headline": "Kobe Brown fits the winning profile, and the field is light on him",
+   "detail": "On small slates (13 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 15% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 14.56,
+    "own": 0.3
+   },
+   "strength": 1.788,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Dailyn Swain",
+   "team": "CHI",
+   "salary": 3300,
+   "proj": 2.2,
+   "own": 0.3,
+   "headline": "Dailyn Swain fits the winning profile, and the field is light on him",
+   "detail": "On small slates (13 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 15% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 14.56,
+    "own": 0.3
+   },
+   "strength": 1.787,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Larry Nance Jr.",
+   "team": "IND",
+   "salary": 3100,
+   "proj": 2.3,
+   "own": 0.3,
+   "headline": "Larry Nance Jr. fits the winning profile, and the field is light on him",
+   "detail": "On small slates (13 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 15% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 14.56,
+    "own": 0.3
+   },
+   "strength": 1.786,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Gabe Vincent",
+   "team": "SAC",
+   "salary": 3100,
+   "proj": 2.8,
+   "own": 0.3,
+   "headline": "Gabe Vincent fits the winning profile, and the field is light on him",
+   "detail": "On small slates (13 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 15% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 14.56,
+    "own": 0.3
+   },
+   "strength": 1.784,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Jordan McLaughlin",
+   "team": "SAS",
+   "salary": 3300,
+   "proj": 3.7,
+   "own": 0.3,
+   "headline": "Jordan McLaughlin fits the winning profile, and the field is light on him",
+   "detail": "On small slates (13 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 15% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 14.56,
+    "own": 0.3
+   },
+   "strength": 1.78,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Jarace Walker",
+   "team": "IND",
+   "salary": 3000,
+   "proj": 3.8,
+   "own": 0.3,
+   "headline": "Jarace Walker fits the winning profile, and the field is light on him",
+   "detail": "On small slates (13 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 15% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 14.56,
+    "own": 0.3
+   },
+   "strength": 1.778,
+   "strong": false
+  }
+ ],
+ "size_bucket": "small",
+ "history_slates": 13
+}

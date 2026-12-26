@@ -1,0 +1,293 @@
+{
+ "slate_id": 158679,
+ "updated_at": "2026-12-26T05:05:35.529925+00:00",
+ "kind": "classic",
+ "games": 1,
+ "cards": [
+  {
+   "type": "same_situation",
+   "player": "Adem Bona",
+   "team": "PHI",
+   "salary": 3900,
+   "proj": 15.6,
+   "own": 2.7,
+   "headline": "Adem Bona without Joel Embiid",
+   "detail": "Averaged 17.3 DK pts in 50 games without them (vs 8.3 with). Hit 6x tonight's salary (23+ pts) in 11 of 50.",
+   "evidence": {
+    "games_without": 50,
+    "avg_without": 17.3,
+    "z": 6.64,
+    "avg_with": 8.3,
+    "hits_6x": 11,
+    "last_without": "2026-12-23"
+   },
+   "strength": 6.642,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Justin Edwards",
+   "team": "PHI",
+   "salary": 3000,
+   "proj": 0.3,
+   "own": 0.2,
+   "headline": "Justin Edwards without Joel Embiid",
+   "detail": "Averaged 15.0 DK pts in 47 games without them (vs 5.2 with). Hit 6x tonight's salary (18+ pts) in 15 of 47.",
+   "evidence": {
+    "games_without": 47,
+    "avg_without": 15.0,
+    "z": 5.57,
+    "avg_with": 5.2,
+    "hits_6x": 15,
+    "last_without": "2026-12-23"
+   },
+   "strength": 5.573,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Quentin Grimes",
+   "team": "LAL",
+   "salary": 5600,
+   "proj": 25.2,
+   "own": 6.9,
+   "headline": "Quentin Grimes without Luka Doncic",
+   "detail": "Averaged 35.8 DK pts in 5 games without them (vs 19.7 with). Hit 6x tonight's salary (34+ pts) in 3 of 5.",
+   "evidence": {
+    "games_without": 5,
+    "avg_without": 35.8,
+    "z": 3.52,
+    "avg_with": 19.7,
+    "hits_6x": 3,
+    "last_without": "2026-12-19"
+   },
+   "strength": 3.517,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Josh Hart",
+   "team": "NYK",
+   "salary": 5800,
+   "proj": 30.1,
+   "own": 12.3,
+   "headline": "Josh Hart without Landry Shamet",
+   "detail": "Averaged 35.9 DK pts in 25 games without them (vs 28.9 with). Hit 6x tonight's salary (35+ pts) in 13 of 25.",
+   "evidence": {
+    "games_without": 25,
+    "avg_without": 35.9,
+    "z": 3.35,
+    "avg_with": 28.9,
+    "hits_6x": 13,
+    "last_without": "2026-12-23"
+   },
+   "strength": 3.355,
+   "strong": true
+  },
+  {
+   "type": "surprise_start",
+   "player": "Jaylen Clark",
+   "team": "MIN",
+   "salary": 3200,
+   "proj": 11.8,
+   "own": 1.2,
+   "headline": "Jaylen Clark is starting (0 starts in his last 10)",
+   "detail": "Projected 19 minutes now. Historically 7.1% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.0
+   },
+   "strength": 1.5,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Mikal Bridges",
+   "team": "NYK",
+   "salary": 5300,
+   "proj": 27.8,
+   "own": 11.4,
+   "headline": "Mikal Bridges without Landry Shamet",
+   "detail": "Averaged 31.4 DK pts in 34 games without them (vs 26.2 with). Hit 6x tonight's salary (32+ pts) in 17 of 34.",
+   "evidence": {
+    "games_without": 34,
+    "avg_without": 31.4,
+    "z": 2.95,
+    "avg_with": 26.2,
+    "hits_6x": 17,
+    "last_without": "2026-12-23"
+   },
+   "strength": 2.95,
+   "strong": false
+  },
+  {
+   "type": "same_situation",
+   "player": "Collin Sexton",
+   "team": "LAL",
+   "salary": 4000,
+   "proj": 19.9,
+   "own": 7.1,
+   "headline": "Collin Sexton without Luka Doncic",
+   "detail": "Averaged 23.1 DK pts in 5 games without them (vs 15.7 with). Hit 6x tonight's salary (24+ pts) in 1 of 5.",
+   "evidence": {
+    "games_without": 5,
+    "avg_without": 23.1,
+    "z": 2.9,
+    "avg_with": 15.7,
+    "hits_6x": 1,
+    "last_without": "2026-12-19"
+   },
+   "strength": 2.901,
+   "strong": false
+  },
+  {
+   "type": "same_situation",
+   "player": "Charles Bassey",
+   "team": "GSW",
+   "salary": 5400,
+   "proj": 20.2,
+   "own": 2.9,
+   "headline": "Charles Bassey without Draymond Green",
+   "detail": "Averaged 28.8 DK pts in 9 games without them (vs 20.2 with). Hit 6x tonight's salary (32+ pts) in 3 of 9.",
+   "evidence": {
+    "games_without": 9,
+    "avg_without": 28.8,
+    "z": 2.71,
+    "avg_with": 20.2,
+    "hits_6x": 3,
+    "last_without": "2026-12-22"
+   },
+   "strength": 2.708,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Bobby Portis",
+   "team": "MIA",
+   "salary": 3600,
+   "proj": 19.2,
+   "own": 7.9,
+   "headline": "Bobby Portis fits the winning profile, and the field is light on him",
+   "detail": "On small slates (18 in the history), players ranked 7\u201310 in projected value appeared in 24% of the winning lineups. His projected ownership: 8%.",
+   "evidence": {
+    "suggested_exposure": 24.12,
+    "own": 7.9
+   },
+   "strength": 2.032,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Dalton Knecht",
+   "team": "NYK",
+   "salary": 3600,
+   "proj": 0.2,
+   "own": 0.2,
+   "headline": "Dalton Knecht fits the winning profile, and the field is light on him",
+   "detail": "On small slates (18 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 14% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 13.81,
+    "own": 0.2
+   },
+   "strength": 1.703,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Brooks Barnhizer",
+   "team": "OKC",
+   "salary": 3000,
+   "proj": 0.0,
+   "own": 0.2,
+   "headline": "Brooks Barnhizer fits the winning profile, and the field is light on him",
+   "detail": "On small slates (18 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 14% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 13.81,
+    "own": 0.2
+   },
+   "strength": 1.703,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Kevon Looney",
+   "team": "LAL",
+   "salary": 3000,
+   "proj": 0.1,
+   "own": 0.2,
+   "headline": "Kevon Looney fits the winning profile, and the field is light on him",
+   "detail": "On small slates (18 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 14% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 13.81,
+    "own": 0.2
+   },
+   "strength": 1.703,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Carson Cooper",
+   "team": "LAL",
+   "salary": 3000,
+   "proj": 0.1,
+   "own": 0.2,
+   "headline": "Carson Cooper fits the winning profile, and the field is light on him",
+   "detail": "On small slates (18 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 14% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 13.81,
+    "own": 0.2
+   },
+   "strength": 1.703,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Tyler Nickel",
+   "team": "NYK",
+   "salary": 3000,
+   "proj": 0.4,
+   "own": 0.2,
+   "headline": "Tyler Nickel fits the winning profile, and the field is light on him",
+   "detail": "On small slates (18 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 14% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 13.81,
+    "own": 0.2
+   },
+   "strength": 1.703,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Jaden Akins",
+   "team": "NYK",
+   "salary": 3000,
+   "proj": 0.1,
+   "own": 0.2,
+   "headline": "Jaden Akins fits the winning profile, and the field is light on him",
+   "detail": "On small slates (18 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 14% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 13.81,
+    "own": 0.2
+   },
+   "strength": 1.703,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Pacome Dadiet",
+   "team": "NYK",
+   "salary": 3400,
+   "proj": 0.9,
+   "own": 0.2,
+   "headline": "Pacome Dadiet fits the winning profile, and the field is light on him",
+   "detail": "On small slates (18 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 14% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 13.81,
+    "own": 0.2
+   },
+   "strength": 1.702,
+   "strong": false
+  }
+ ],
+ "size_bucket": "small",
+ "history_slates": 18
+}

@@ -1,0 +1,71 @@
+﻿Position,Name + ID,Name,ID,Roster Position,Salary,Game Info,TeamAbbrev,AvgPointsPerGame,Status,Starting
+C,Nikola Jokic (45152142) (LOCKED),Nikola Jokic,45152142,CPT,19200,Final,DEN,56.9,,Starter
+PG,Cade Cunningham (45152173) (LOCKED),Cade Cunningham,45152173,CPT,15600,Final,DET,47,,
+PG,Jamal Murray (45152143) (LOCKED),Jamal Murray,45152143,CPT,14700,Final,DEN,44.6,,
+C,Nikola Jokic (45152107) (LOCKED),Nikola Jokic,45152107,UTIL,12800,Final,DEN,56.9,,Starter
+PF,Ausar Thompson (45152144) (LOCKED),Ausar Thompson,45152144,CPT,12600,Final,DET,33.9,,Starter
+PG/SG,Daniss Jenkins (45152145) (LOCKED),Daniss Jenkins,45152145,CPT,12000,Final,DET,26.9,,Starter
+C,Jalen Duren (45152174) (LOCKED),Jalen Duren,45152174,CPT,10800,Final,DET,28.9,,
+SG/SF,Christian Braun (45152146) (LOCKED),Christian Braun,45152146,CPT,10500,Final,DEN,28.9,,
+PG,Cade Cunningham (45152138) (LOCKED),Cade Cunningham,45152138,UTIL,10400,Final,DET,47,,
+C,Paul Reed (45152147) (LOCKED),Paul Reed,45152147,CPT,10200,Final,DET,27.7,,
+SG/SF,Kevin Huerter (45152148) (LOCKED),Kevin Huerter,45152148,CPT,9900,Final,DET,21.3,,
+PG,Jamal Murray (45152108) (LOCKED),Jamal Murray,45152108,UTIL,9800,Final,DEN,44.6,,
+PF/C,Aaron Gordon (45152149) (LOCKED),Aaron Gordon,45152149,CPT,9600,Final,DEN,23.3,,
+SG/SF,Isaiah Joe (45152150) (LOCKED),Isaiah Joe,45152150,CPT,9300,Final,DET,25.4,,Starter
+PF/C,John Collins (45152151) (LOCKED),John Collins,45152151,CPT,9000,Final,DET,23.1,,Starter
+SG/SF,Cameron Johnson (45152152) (LOCKED),Cameron Johnson,45152152,CPT,8700,Final,DEN,23.9,,Starter
+PF,Ausar Thompson (45152109) (LOCKED),Ausar Thompson,45152109,UTIL,8400,Final,DET,33.9,,Starter
+SG/SF,Duncan Robinson (45152153) (LOCKED),Duncan Robinson,45152153,CPT,8400,Final,DET,26.5,,Starter
+PF,Javonte Green (45152154) (LOCKED),Javonte Green,45152154,CPT,8100,Final,DET,15.4,,
+PG/SG,Daniss Jenkins (45152110) (LOCKED),Daniss Jenkins,45152110,UTIL,8000,Final,DET,26.9,,Starter
+C,Jalen Duren (45152139) (LOCKED),Jalen Duren,45152139,UTIL,7200,Final,DET,28.9,,
+SG/SF,DeMar DeRozan (45152155) (LOCKED),DeMar DeRozan,45152155,CPT,7200,Final,DEN,16.6,,
+SG/SF,Christian Braun (45152111) (LOCKED),Christian Braun,45152111,UTIL,7000,Final,DEN,28.9,,
+C,Paul Reed (45152112) (LOCKED),Paul Reed,45152112,UTIL,6800,Final,DET,27.7,,
+SG/SF,Kevin Huerter (45152113) (LOCKED),Kevin Huerter,45152113,UTIL,6600,Final,DET,21.3,,
+SF/PF,Ronald Holland II (45152156) (LOCKED),Ronald Holland II,45152156,CPT,6600,Final,DET,15.7,,
+PF/C,Aaron Gordon (45152114) (LOCKED),Aaron Gordon,45152114,UTIL,6400,Final,DEN,23.3,,
+SG/SF,Isaiah Joe (45152115) (LOCKED),Isaiah Joe,45152115,UTIL,6200,Final,DET,25.4,,Starter
+PF/C,John Collins (45152116) (LOCKED),John Collins,45152116,UTIL,6000,Final,DET,23.1,,Starter
+PG,EJ Harkless (45152157) (LOCKED),EJ Harkless,45152157,CPT,6000,Final,DET,12.4,,
+SG/SF,Cameron Johnson (45152117) (LOCKED),Cameron Johnson,45152117,UTIL,5800,Final,DEN,23.9,,Starter
+SG/SF,Duncan Robinson (45152118) (LOCKED),Duncan Robinson,45152118,UTIL,5600,Final,DET,26.5,,Starter
+PF,Javonte Green (45152119) (LOCKED),Javonte Green,45152119,UTIL,5400,Final,DET,15.4,,
+C,Marvin Bagley III (45152158) (LOCKED),Marvin Bagley III,45152158,CPT,5400,Final,DEN,12.5,,
+SG/SF,DeMar DeRozan (45152120) (LOCKED),DeMar DeRozan,45152120,UTIL,4800,Final,DEN,16.6,,
+SF,Spencer Jones (45152159) (LOCKED),Spencer Jones,45152159,CPT,4500,Final,DEN,8.7,,
+SF/PF,Ronald Holland II (45152121) (LOCKED),Ronald Holland II,45152121,UTIL,4400,Final,DET,15.7,,
+SG/SF,Chaz Lanier (45152160) (LOCKED),Chaz Lanier,45152160,CPT,4200,Final,DET,6.2,,
+PG,EJ Harkless (45152122) (LOCKED),EJ Harkless,45152122,UTIL,4000,Final,DET,12.4,,
+C,Marvin Bagley III (45152123) (LOCKED),Marvin Bagley III,45152123,UTIL,3600,Final,DEN,12.5,,
+PG,Ryan Nembhard (45152161) (LOCKED),Ryan Nembhard,45152161,CPT,3600,Final,DEN,8.5,,Starter
+SF,Spencer Jones (45152124) (LOCKED),Spencer Jones,45152124,UTIL,3000,Final,DEN,8.7,,
+C,Tolu Smith (45152162) (LOCKED),Tolu Smith,45152162,CPT,3000,Final,DET,5.9,,
+SG/SF,Chaz Lanier (45152125) (LOCKED),Chaz Lanier,45152125,UTIL,2800,Final,DET,6.2,,
+PG,Ryan Nembhard (45152126) (LOCKED),Ryan Nembhard,45152126,UTIL,2400,Final,DEN,8.5,,Starter
+SG,Julian Strawther (45152163) (LOCKED),Julian Strawther,45152163,CPT,2400,Final,DEN,17.8,,Starter
+C,Tolu Smith (45152127) (LOCKED),Tolu Smith,45152127,UTIL,2000,Final,DET,5.9,,
+SG,Julian Strawther (45152128) (LOCKED),Julian Strawther,45152128,UTIL,1600,Final,DEN,17.8,,Starter
+PG,Tyus Jones (45152164) (LOCKED),Tyus Jones,45152164,CPT,1500,Final,DEN,7,,
+C,Ugonna Onyenso (45152165) (LOCKED),Ugonna Onyenso,45152165,CPT,1500,Final,DET,0,,
+SF,Cam Whitmore (45152166) (LOCKED),Cam Whitmore,45152166,CPT,1500,Final,DEN,8.7,,
+PF/C,Zeke Nnaji (45152167) (LOCKED),Zeke Nnaji,45152167,CPT,1500,Final,DEN,4.1,,
+SF,Alpha Diallo (45152168) (LOCKED),Alpha Diallo,45152168,CPT,1500,Final,DEN,3.2,,
+C,DaRon Holmes II (45152169) (LOCKED),DaRon Holmes II,45152169,CPT,1500,Final,DEN,1.9,,
+SF,Bryce Hopkins (45152170) (LOCKED),Bryce Hopkins,45152170,CPT,1500,Final,DEN,7.7,,
+PF/C,Trevon Brazile (45152171) (LOCKED),Trevon Brazile,45152171,CPT,1500,Final,DEN,13.9,,Starter
+PF/C,Isaac Jones (45152172) (LOCKED),Isaac Jones,45152172,CPT,1500,Final,DET,2.4,,
+PG,Ebuka Okorie (45152175) (LOCKED),Ebuka Okorie,45152175,CPT,1500,Final,DET,3.8,,
+PF,Taurean Prince (45152176) (LOCKED),Taurean Prince,45152176,CPT,1500,Final,DET,4.8,,
+PG,Tyus Jones (45152129) (LOCKED),Tyus Jones,45152129,UTIL,1000,Final,DEN,7,,
+C,Ugonna Onyenso (45152130) (LOCKED),Ugonna Onyenso,45152130,UTIL,1000,Final,DET,0,,
+SF,Cam Whitmore (45152131) (LOCKED),Cam Whitmore,45152131,UTIL,1000,Final,DEN,8.7,,
+PF/C,Zeke Nnaji (45152132) (LOCKED),Zeke Nnaji,45152132,UTIL,1000,Final,DEN,4.1,,
+SF,Alpha Diallo (45152133) (LOCKED),Alpha Diallo,45152133,UTIL,1000,Final,DEN,3.2,,
+C,DaRon Holmes II (45152134) (LOCKED),DaRon Holmes II,45152134,UTIL,1000,Final,DEN,1.9,,
+SF,Bryce Hopkins (45152135) (LOCKED),Bryce Hopkins,45152135,UTIL,1000,Final,DEN,7.7,,
+PF/C,Trevon Brazile (45152136) (LOCKED),Trevon Brazile,45152136,UTIL,1000,Final,DEN,13.9,,Starter
+PF/C,Isaac Jones (45152137) (LOCKED),Isaac Jones,45152137,UTIL,1000,Final,DET,2.4,,
+PG,Ebuka Okorie (45152140) (LOCKED),Ebuka Okorie,45152140,UTIL,1000,Final,DET,3.8,,
+PF,Taurean Prince (45152141) (LOCKED),Taurean Prince,45152141,UTIL,1000,Final,DET,4.8,,

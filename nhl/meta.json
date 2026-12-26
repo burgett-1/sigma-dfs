@@ -1,0 +1,103 @@
+{
+ "updated_at": "2026-12-26T04:49:00.463080+00:00",
+ "date": "2026-12-25",
+ "sport": "NHL",
+ "slates": [
+  {
+   "id": 158718,
+   "name": "Main",
+   "main": true
+  },
+  {
+   "id": 158722,
+   "name": "Late",
+   "main": false
+  },
+  {
+   "id": 158723,
+   "name": "VGK @ SJS",
+   "main": false
+  },
+  {
+   "id": 158717,
+   "name": "TBL @ FLA",
+   "main": false
+  }
+ ],
+ "players": 643,
+ "next_lock_utc": "2026-12-26T23:00:00+00:00",
+ "scoring": {
+  "id": "nhl-v1",
+  "verified": false,
+  "source": "DK Network NHL 101 (2025-09-30)",
+  "as_of": "2026-11-27"
+ },
+ "excluded_players": {},
+ "rules": {
+  "max_per_team": 8,
+  "max_per_game": 9,
+  "min_salary": 48000,
+  "min_salary_showdown": 44000,
+  "stack_rules": {
+   "no_goalie_vs_skaters": true,
+   "team_stack_min": 3,
+   "line_stack_min": 0,
+   "secondary_stack_min": 0
+  },
+  "field_min_salary": 48500
+ },
+ "changes_this_run": 0,
+ "attribution": "NHL web API (api-web.nhle.com), ESPN",
+ "join_rate": 0.726,
+ "history_rows": 6040,
+ "lines": {
+  "source": [
+   "toi_rank"
+  ],
+  "teams": 32
+ },
+ "correlation": {
+  "model": "factor",
+  "loadings": {
+   "C": {
+    "game": 0.15,
+    "team": 0.25,
+    "line": 0.45,
+    "pp": 0.25
+   },
+   "W": {
+    "game": 0.15,
+    "team": 0.25,
+    "line": 0.45,
+    "pp": 0.25
+   },
+   "D": {
+    "game": 0.12,
+    "team": 0.2,
+    "line": 0.25,
+    "pp": 0.3
+   },
+   "G": {
+    "game": -0.15,
+    "team": 0.25,
+    "opp:team": -0.45
+   }
+  }
+ },
+ "scoring_gaps": [],
+ "sources": {
+  "DraftKings salaries": {
+   "ok": false,
+   "detail": "group 158730 has no players yet (106 bytes)",
+   "at": "2026-12-26T04:49:02.316052+00:00"
+  },
+  "NHL lines": {
+   "ok": false,
+   "detail": "line / PP units from toi_rank for over 24 h (no shift charts)",
+   "at": "2026-12-26T04:49:03.239944+00:00"
+  }
+ },
+ "control": {
+  "auth": "hmac-v1"
+ }
+}

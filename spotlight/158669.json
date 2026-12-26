@@ -1,0 +1,273 @@
+{
+ "slate_id": 158669,
+ "updated_at": "2026-12-24T07:13:22.170319+00:00",
+ "kind": "classic",
+ "games": 3,
+ "cards": [
+  {
+   "type": "same_situation",
+   "player": "Jericho Sims",
+   "team": "MIL",
+   "salary": 3400,
+   "proj": 3.6,
+   "own": 0.3,
+   "headline": "Jericho Sims without Tyler Herro, Nate Ament",
+   "detail": "Averaged 15.1 DK pts in 66 games without them (vs 4.5 with). Hit 6x tonight's salary (20+ pts) in 21 of 66.",
+   "evidence": {
+    "games_without": 66,
+    "avg_without": 15.1,
+    "z": 5.79,
+    "avg_with": 4.5,
+    "hits_6x": 21,
+    "last_without": "2026-04-12"
+   },
+   "strength": 5.794,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Ryan Rollins",
+   "team": "MIL",
+   "salary": 6400,
+   "proj": 35.9,
+   "own": 33.7,
+   "headline": "Ryan Rollins without Tyler Herro, Nate Ament",
+   "detail": "Averaged 35.4 DK pts in 76 games without them (vs 24.4 with). Hit 6x tonight's salary (38+ pts) in 27 of 76.",
+   "evidence": {
+    "games_without": 76,
+    "avg_without": 35.4,
+    "z": 4.52,
+    "avg_with": 24.4,
+    "hits_6x": 27,
+    "last_without": "2026-12-20"
+   },
+   "strength": 4.518,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Kenrich Williams",
+   "team": "OKC",
+   "salary": 4900,
+   "proj": 26.5,
+   "own": 17.6,
+   "headline": "Kenrich Williams without Alex Caruso, Ajay Mitchell",
+   "detail": "Averaged 23.4 DK pts in 13 games without them (vs 11.0 with). Hit 6x tonight's salary (29+ pts) in 4 of 13.",
+   "evidence": {
+    "games_without": 13,
+    "avg_without": 23.4,
+    "z": 3.98,
+    "avg_with": 11.0,
+    "hits_6x": 4,
+    "last_without": "2026-12-22"
+   },
+   "strength": 3.984,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Derik Queen",
+   "team": "NOP",
+   "salary": 5000,
+   "proj": 25.3,
+   "own": 13.3,
+   "headline": "Derik Queen without Zion Williamson",
+   "detail": "Averaged 37.2 DK pts in 23 games without them (vs 26.2 with). Hit 6x tonight's salary (30+ pts) in 14 of 23.",
+   "evidence": {
+    "games_without": 23,
+    "avg_without": 37.2,
+    "z": 3.64,
+    "avg_with": 26.2,
+    "hits_6x": 14,
+    "last_without": "2026-11-29"
+   },
+   "strength": 3.643,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "AJ Green",
+   "team": "MIL",
+   "salary": 4200,
+   "proj": 9.4,
+   "own": 0.7,
+   "headline": "AJ Green without Tyler Herro, Nate Ament",
+   "detail": "Averaged 18.7 DK pts in 80 games without them (vs 11.8 with). Hit 6x tonight's salary (25+ pts) in 23 of 80.",
+   "evidence": {
+    "games_without": 80,
+    "avg_without": 18.7,
+    "z": 3.64,
+    "avg_with": 11.8,
+    "hits_6x": 23,
+    "last_without": "2026-12-20"
+   },
+   "strength": 3.641,
+   "strong": true
+  },
+  {
+   "type": "surprise_start",
+   "player": "Bryce McGowens",
+   "team": "NOP",
+   "salary": 3000,
+   "proj": 19.3,
+   "own": 24.1,
+   "headline": "Bryce McGowens is starting (2 starts in his last 10)",
+   "detail": "Projected 26 minutes now. Historically 7.1% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.2
+   },
+   "strength": 1.5,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Ousmane Dieng",
+   "team": "MIL",
+   "salary": 4300,
+   "proj": 18.4,
+   "own": 5.2,
+   "headline": "Ousmane Dieng without Tyler Herro, Nate Ament",
+   "detail": "Averaged 24.0 DK pts in 32 games without them (vs 12.5 with). Hit 6x tonight's salary (26+ pts) in 13 of 32.",
+   "evidence": {
+    "games_without": 32,
+    "avg_without": 24.0,
+    "z": 2.84,
+    "avg_with": 12.5,
+    "hits_6x": 13,
+    "last_without": "2026-12-20"
+   },
+   "strength": 2.841,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Isaiah Evans",
+   "team": "MIN",
+   "salary": 3000,
+   "proj": 0.0,
+   "own": 0.2,
+   "headline": "Isaiah Evans fits the winning profile, and the field is light on him",
+   "detail": "On small slates (18 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 14% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 13.81,
+    "own": 0.2
+   },
+   "strength": 1.702,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Johni Broome",
+   "team": "MIN",
+   "salary": 3000,
+   "proj": 0.3,
+   "own": 0.2,
+   "headline": "Johni Broome fits the winning profile, and the field is light on him",
+   "detail": "On small slates (18 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 14% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 13.81,
+    "own": 0.2
+   },
+   "strength": 1.701,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Jaden Bradley",
+   "team": "TOR",
+   "salary": 3000,
+   "proj": 0.0,
+   "own": 0.2,
+   "headline": "Jaden Bradley fits the winning profile, and the field is light on him",
+   "detail": "On small slates (18 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 14% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 13.81,
+    "own": 0.2
+   },
+   "strength": 1.701,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Malik Dia",
+   "team": "NOP",
+   "salary": 3000,
+   "proj": 0.1,
+   "own": 0.2,
+   "headline": "Malik Dia fits the winning profile, and the field is light on him",
+   "detail": "On small slates (18 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 14% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 13.81,
+    "own": 0.2
+   },
+   "strength": 1.701,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Bogoljub Markovic",
+   "team": "MIL",
+   "salary": 3000,
+   "proj": 0.2,
+   "own": 0.2,
+   "headline": "Bogoljub Markovic fits the winning profile, and the field is light on him",
+   "detail": "On small slates (18 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 14% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 13.81,
+    "own": 0.2
+   },
+   "strength": 1.701,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Rocco Zikarsky",
+   "team": "MIN",
+   "salary": 3000,
+   "proj": 0.1,
+   "own": 0.2,
+   "headline": "Rocco Zikarsky fits the winning profile, and the field is light on him",
+   "detail": "On small slates (18 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 14% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 13.81,
+    "own": 0.2
+   },
+   "strength": 1.701,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "DeAndre Jordan",
+   "team": "NOP",
+   "salary": 3000,
+   "proj": 0.2,
+   "own": 0.2,
+   "headline": "DeAndre Jordan fits the winning profile, and the field is light on him",
+   "detail": "On small slates (18 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 14% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 13.81,
+    "own": 0.2
+   },
+   "strength": 1.7,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Tyreke Key",
+   "team": "TOR",
+   "salary": 3000,
+   "proj": 0.2,
+   "own": 0.2,
+   "headline": "Tyreke Key fits the winning profile, and the field is light on him",
+   "detail": "On small slates (18 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 14% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 13.81,
+    "own": 0.2
+   },
+   "strength": 1.7,
+   "strong": false
+  }
+ ],
+ "size_bucket": "small",
+ "history_slates": 18
+}

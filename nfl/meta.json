@@ -1,0 +1,211 @@
+{
+ "updated_at": "2026-12-26T04:49:00.463080+00:00",
+ "date": "2026-12-25",
+ "sport": "NFL",
+ "week": "2026 W16",
+ "slates": [
+  {
+   "id": 158533,
+   "name": "Main",
+   "main": true
+  },
+  {
+   "id": 158577,
+   "name": "Sat",
+   "main": false
+  },
+  {
+   "id": 158536,
+   "name": "Afternoon Only",
+   "main": false
+  },
+  {
+   "id": 158532,
+   "name": "Thu-Mon",
+   "main": false
+  },
+  {
+   "id": 158578,
+   "name": "Sat-Sun",
+   "main": false
+  },
+  {
+   "id": 158535,
+   "name": "Sun-Mon",
+   "main": false
+  },
+  {
+   "id": 158534,
+   "name": "Early Only",
+   "main": false
+  },
+  {
+   "id": 158537,
+   "name": "Primetime",
+   "main": false
+  },
+  {
+   "id": 158543,
+   "name": "WAS @ MIN",
+   "main": false
+  },
+  {
+   "id": 158544,
+   "name": "CAR @ PIT",
+   "main": false
+  },
+  {
+   "id": 158551,
+   "name": "SF @ KC",
+   "main": false
+  },
+  {
+   "id": 158552,
+   "name": "JAX @ DAL",
+   "main": false
+  },
+  {
+   "id": 158553,
+   "name": "NYG @ DET",
+   "main": false
+  },
+  {
+   "id": 158542,
+   "name": "CIN @ IND",
+   "main": false
+  },
+  {
+   "id": 158545,
+   "name": "TB @ ATL",
+   "main": false
+  },
+  {
+   "id": 158546,
+   "name": "ARI @ NO",
+   "main": false
+  },
+  {
+   "id": 158547,
+   "name": "LAC @ MIA",
+   "main": false
+  },
+  {
+   "id": 158548,
+   "name": "NE @ NYJ",
+   "main": false
+  },
+  {
+   "id": 158549,
+   "name": "CLE @ BAL",
+   "main": false
+  },
+  {
+   "id": 158550,
+   "name": "TEN @ LV",
+   "main": false
+  }
+ ],
+ "players": 669,
+ "next_lock_utc": "2026-12-26T21:30:00+00:00",
+ "scoring": {
+  "id": "nfl-v2",
+  "verified": false,
+  "source": "RotoWire DFS 101 (2023-03); DK Network bonuses (2020-06-27)",
+  "as_of": "2026-11-26"
+ },
+ "correlation": {
+  "model": "factor",
+  "loadings": {
+   "DST": {
+    "team": 0.11613707674072615,
+    "rush": 0.2322741534814523,
+    "opp:team": -0.4645483069629046,
+    "opp:pass": -0.2903426918518154
+   },
+   "K": {
+    "game": 0.15,
+    "team": 0.35
+   },
+   "QB": {
+    "game": 0.348843517136516,
+    "team": 0.23256234475767737,
+    "pass": 0.6395464480836128
+   },
+   "RB": {
+    "game": 0.08991140631812654,
+    "team": 0.1248769532196202,
+    "rush": 0.1998031251513923,
+    "pass": 0.04995078128784808
+   },
+   "TE": {
+    "game": 0.17707923715270243,
+    "team": 0.12073584351320621,
+    "pass": 0.3058641369001224
+   },
+   "WR": {
+    "game": 0.22662494440517936,
+    "team": 0.1359749666431076,
+    "pass": 0.40792489992932285
+   }
+  },
+  "implied": {
+   "QB-own WR": 0.3716,
+   "QB-own TE": 0.2855,
+   "QB-own RB": 0.0924,
+   "QB-opp WR": 0.0791,
+   "DST-opp QB": -0.2937,
+   "DST-own RB": 0.0609,
+   "different games": 0.0
+  },
+  "fit": {
+   "used": true,
+   "n": 900,
+   "reason": "fit accepted"
+  }
+ },
+ "ownership_cal": {
+  "used": true,
+  "contests": 4,
+  "tau": {
+   "QB": 1.325,
+   "RB": 1.1,
+   "WR": 1.35,
+   "TE": 1.2,
+   "DST": 1.7
+  }
+ },
+ "excluded_players": {
+  "game_info": 360
+ },
+ "join_rate": 0.837,
+ "history_rows": 20920,
+ "rules": {
+  "max_per_team": 8,
+  "max_per_game": 9,
+  "min_salary": 48000,
+  "min_salary_showdown": 44000,
+  "stack_rules": {
+   "qb_stack_min": 1,
+   "no_dst_vs_qb": true,
+   "bring_back_min": 0
+  },
+  "field_min_salary": 48500
+ },
+ "changes_this_run": 0,
+ "attribution": "nflverse (CC-BY 4.0), ESPN",
+ "sources": {
+  "DraftKings player eligibility": {
+   "ok": false,
+   "detail": "group 158541: excluded 118 (game_info)",
+   "at": "2026-12-26T04:49:00.563511+00:00"
+  },
+  "DraftKings salaries": {
+   "ok": false,
+   "detail": "group 158589 has no players yet (97 bytes)",
+   "at": "2026-12-26T04:49:00.737041+00:00"
+  }
+ },
+ "control": {
+  "auth": "hmac-v1"
+ }
+}

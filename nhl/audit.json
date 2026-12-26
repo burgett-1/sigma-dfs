@@ -1,0 +1,133 @@
+{
+ "version": 1,
+ "sport": "NHL",
+ "generated_at": "2026-12-20T04:15:41.159242+00:00",
+ "method": "walk-forward by game day, data before each day only",
+ "vegas_mode": "ratings (historical ESPN lines not cached)",
+ "scoring": {
+  "id": "nhl-v1",
+  "verified": false,
+  "source": "DK Network NHL 101 (2025-09-30)"
+ },
+ "population": {
+  "rows": 902,
+  "days": 14
+ },
+ "dk_points": {
+  "skaters": {
+   "model": {
+    "n": 510,
+    "mae": 4.639,
+    "rmse": 6.091,
+    "bias": 0.445,
+    "corr": 0.357
+   },
+   "model_median": {
+    "n": 510,
+    "mae": 4.411,
+    "rmse": 6.168,
+    "bias": -1.38,
+    "corr": 0.356
+   },
+   "season_mean": {
+    "n": 510,
+    "mae": 4.785,
+    "rmse": 6.327,
+    "bias": 0.472,
+    "corr": 0.342
+   },
+   "last5": {
+    "n": 510,
+    "mae": 4.823,
+    "rmse": 6.358,
+    "bias": 0.458,
+    "corr": 0.334
+   }
+  },
+  "by_group": {
+   "D": {
+    "model": {
+     "n": 173,
+     "mae": 3.856,
+     "rmse": 4.883,
+     "bias": -0.093,
+     "corr": 0.187
+    },
+    "season_mean": {
+     "n": 173,
+     "mae": 4.014,
+     "rmse": 5.104,
+     "bias": -0.133,
+     "corr": 0.168
+    }
+   },
+   "F": {
+    "model": {
+     "n": 337,
+     "mae": 5.041,
+     "rmse": 6.626,
+     "bias": 0.72,
+     "corr": 0.396
+    },
+    "season_mean": {
+     "n": 337,
+     "mae": 5.18,
+     "rmse": 6.871,
+     "bias": 0.782,
+     "corr": 0.379
+    }
+   }
+  },
+  "goalies": {
+   "p_start_weighted": {
+    "n": 392,
+    "mae": 5.935,
+    "rmse": 9.789,
+    "bias": -4.381,
+    "corr": 0.182
+   },
+   "oracle": {
+    "n": 392,
+    "mae": 5.506,
+    "rmse": 9.596,
+    "bias": -4.45,
+    "corr": 0.279
+   },
+   "season_mean": {
+    "n": 325,
+    "mae": 7.498,
+    "rmse": 10.264,
+    "bias": 0.025,
+    "corr": 0.106
+   }
+  },
+  "overall": {
+   "model": {
+    "n": 902,
+    "mae": 5.202,
+    "rmse": 7.913,
+    "bias": -1.653,
+    "corr": 0.246
+   }
+  }
+ },
+ "goalie_start_brier": 0.2231,
+ "distribution": {
+  "held_out": {
+   "share_below": {
+    "0.1": 0.1785,
+    "0.25": 0.2748,
+    "0.5": 0.4136,
+    "0.75": 0.5652,
+    "0.9": 0.7252
+   },
+   "n": 706
+  },
+  "held_out_def": "in-sample"
+ },
+ "corr_fit": {
+  "used": false,
+  "reason": "NHL role-pair fit needs historical line assignments; registry defaults"
+ },
+ "runtime_s": 6.5
+}

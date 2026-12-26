@@ -1,0 +1,178 @@
+{
+ "slate_id": 158826,
+ "updated_at": "2026-12-26T05:05:35.529925+00:00",
+ "kind": "showdown",
+ "games": 1,
+ "cards": [
+  {
+   "type": "same_situation",
+   "player": "Josh Hart",
+   "team": "NYK",
+   "salary": 6800,
+   "proj": 30.1,
+   "own": 45.5,
+   "headline": "Josh Hart without Landry Shamet",
+   "detail": "Averaged 35.9 DK pts in 25 games without them (vs 28.9 with). Hit 6x tonight's salary (41+ pts) in 6 of 25.",
+   "evidence": {
+    "games_without": 25,
+    "avg_without": 35.9,
+    "z": 3.35,
+    "avg_with": 28.9,
+    "hits_6x": 6,
+    "last_without": "2026-12-23"
+   },
+   "strength": 3.355,
+   "strong": true
+  },
+  {
+   "type": "winning_profile",
+   "player": "Carter Bryant",
+   "team": "SAS",
+   "salary": 4400,
+   "proj": 8.7,
+   "own": 2.8,
+   "headline": "Carter Bryant fits the winning profile, and the field is light on him",
+   "detail": "On small slates (18 in the history), players ranked 11\u201315 in projected value appeared in 23% of the winning lineups. His projected ownership: 3%.",
+   "evidence": {
+    "suggested_exposure": 23.11,
+    "own": 2.8
+   },
+   "strength": 2.541,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Mikal Bridges",
+   "team": "NYK",
+   "salary": 6400,
+   "proj": 27.8,
+   "own": 38.5,
+   "headline": "Mikal Bridges without Landry Shamet",
+   "detail": "Averaged 31.4 DK pts in 34 games without them (vs 26.2 with). Hit 6x tonight's salary (38+ pts) in 4 of 34.",
+   "evidence": {
+    "games_without": 34,
+    "avg_without": 31.4,
+    "z": 2.95,
+    "avg_with": 26.2,
+    "hits_6x": 4,
+    "last_without": "2026-12-23"
+   },
+   "strength": 2.95,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Jaden Akins",
+   "team": "NYK",
+   "salary": 1000,
+   "proj": 0.1,
+   "own": 0.5,
+   "headline": "Jaden Akins fits the winning profile, and the field is light on him",
+   "detail": "On small slates (18 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 18% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 18.35,
+    "own": 0.5
+   },
+   "strength": 2.226,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Pacome Dadiet",
+   "team": "NYK",
+   "salary": 2800,
+   "proj": 0.9,
+   "own": 0.6,
+   "headline": "Pacome Dadiet fits the winning profile, and the field is light on him",
+   "detail": "On small slates (18 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 18% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 18.35,
+    "own": 0.6
+   },
+   "strength": 2.214,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Tyler Nickel",
+   "team": "NYK",
+   "salary": 1000,
+   "proj": 0.4,
+   "own": 0.7,
+   "headline": "Tyler Nickel fits the winning profile, and the field is light on him",
+   "detail": "On small slates (18 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 18% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 18.35,
+    "own": 0.7
+   },
+   "strength": 2.212,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Jordan Clarkson",
+   "team": "NYK",
+   "salary": 1000,
+   "proj": 1.3,
+   "own": 1.2,
+   "headline": "Jordan Clarkson fits the winning profile, and the field is light on him",
+   "detail": "On small slates (18 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 18% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 18.35,
+    "own": 1.2
+   },
+   "strength": 2.15,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Tyler Kolek",
+   "team": "NYK",
+   "salary": 4000,
+   "proj": 4.2,
+   "own": 1.2,
+   "headline": "Tyler Kolek fits the winning profile, and the field is light on him",
+   "detail": "On small slates (18 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 18% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 18.35,
+    "own": 1.2
+   },
+   "strength": 2.145,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Andre Drummond",
+   "team": "NYK",
+   "salary": 4200,
+   "proj": 6.0,
+   "own": 1.7,
+   "headline": "Andre Drummond fits the winning profile, and the field is light on him",
+   "detail": "On small slates (18 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 18% of the winning lineups. His projected ownership: 2%.",
+   "evidence": {
+    "suggested_exposure": 18.35,
+    "own": 1.7
+   },
+   "strength": 2.084,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Jose Alvarado",
+   "team": "NYK",
+   "salary": 3600,
+   "proj": 7.9,
+   "own": 3.2,
+   "headline": "Jose Alvarado fits the winning profile, and the field is light on him",
+   "detail": "On small slates (18 in the history), players ranked 11\u201315 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 3%.",
+   "evidence": {
+    "suggested_exposure": 18.88,
+    "own": 3.2
+   },
+   "strength": 1.965,
+   "strong": false
+  }
+ ],
+ "size_bucket": "small",
+ "history_slates": 18
+}

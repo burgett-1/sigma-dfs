@@ -1,0 +1,338 @@
+{
+ "slate_id": 158635,
+ "updated_at": "2026-12-22T06:33:32.294129+00:00",
+ "kind": "classic",
+ "games": 3,
+ "cards": [
+  {
+   "type": "same_situation",
+   "player": "Jericho Sims",
+   "team": "MIL",
+   "salary": 3500,
+   "proj": 2.3,
+   "own": 0.3,
+   "headline": "Jericho Sims without Tyler Herro, Jaime Jaquez Jr., Kyle Kuzma",
+   "detail": "Averaged 23.8 DK pts in 13 games without them (vs 3.8 with). Hit 6x tonight's salary (21+ pts) in 8 of 13.",
+   "evidence": {
+    "games_without": 13,
+    "avg_without": 23.8,
+    "z": 5.59,
+    "avg_with": 3.8,
+    "hits_6x": 8,
+    "last_without": "2026-04-12"
+   },
+   "strength": 5.594,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Ousmane Dieng",
+   "team": "MIL",
+   "salary": 4400,
+   "proj": 18.9,
+   "own": 4.7,
+   "headline": "Ousmane Dieng without Tyler Herro, Jaime Jaquez Jr., Kyle Kuzma",
+   "detail": "Averaged 29.7 DK pts in 11 games without them (vs 9.5 with). Hit 6x tonight's salary (26+ pts) in 6 of 11.",
+   "evidence": {
+    "games_without": 11,
+    "avg_without": 29.7,
+    "z": 4.22,
+    "avg_with": 9.5,
+    "hits_6x": 6,
+    "last_without": "2026-11-28"
+   },
+   "strength": 4.22,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Olivier-Maxence Prosper",
+   "team": "MEM",
+   "salary": 3000,
+   "proj": 2.2,
+   "own": 0.3,
+   "headline": "Olivier-Maxence Prosper without Jaylen Wells",
+   "detail": "Averaged 28.8 DK pts in 8 games without them (vs 14.1 with). Hit 6x tonight's salary (18+ pts) in 8 of 8.",
+   "evidence": {
+    "games_without": 8,
+    "avg_without": 28.8,
+    "z": 4.09,
+    "avg_with": 14.1,
+    "hits_6x": 8,
+    "last_without": "2026-04-06"
+   },
+   "strength": 4.089,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "AJ Green",
+   "team": "MIL",
+   "salary": 3900,
+   "proj": 19.7,
+   "own": 7.1,
+   "headline": "AJ Green without Tyler Herro, Jaime Jaquez Jr., Kyle Kuzma",
+   "detail": "Averaged 20.4 DK pts in 14 games without them (vs 10.9 with). Hit 6x tonight's salary (23+ pts) in 5 of 14.",
+   "evidence": {
+    "games_without": 14,
+    "avg_without": 20.4,
+    "z": 3.35,
+    "avg_with": 10.9,
+    "hits_6x": 5,
+    "last_without": "2026-11-28"
+   },
+   "strength": 3.346,
+   "strong": true
+  },
+  {
+   "type": "surprise_start",
+   "player": "Pete Nance",
+   "team": "MIL",
+   "salary": 4000,
+   "proj": 20.3,
+   "own": 8.8,
+   "headline": "Pete Nance is starting (2 starts in his last 10)",
+   "detail": "Projected 30 minutes now. Historically 7.4% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.2
+   },
+   "strength": 1.5,
+   "strong": true
+  },
+  {
+   "type": "surprise_start",
+   "player": "Ryan Dunn",
+   "team": "PHX",
+   "salary": 3600,
+   "proj": 19.8,
+   "own": 11.1,
+   "headline": "Ryan Dunn is starting (1 starts in his last 10)",
+   "detail": "Projected 25 minutes now. Historically 7.4% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.1
+   },
+   "strength": 1.5,
+   "strong": true
+  },
+  {
+   "type": "surprise_start",
+   "player": "Carter Bryant",
+   "team": "SAS",
+   "salary": 3900,
+   "proj": 22.6,
+   "own": 17.3,
+   "headline": "Carter Bryant is starting (1 starts in his last 10)",
+   "detail": "Projected 31 minutes now. Historically 7.4% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.1
+   },
+   "strength": 1.5,
+   "strong": true
+  },
+  {
+   "type": "surprise_start",
+   "player": "Luke Kornet",
+   "team": "SAS",
+   "salary": 3700,
+   "proj": 24.6,
+   "own": 33.6,
+   "headline": "Luke Kornet is starting (2 starts in his last 10)",
+   "detail": "Projected 28 minutes now. Historically 7.4% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.2
+   },
+   "strength": 1.5,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Jahmai Mashack",
+   "team": "MEM",
+   "salary": 3300,
+   "proj": 6.7,
+   "own": 0.6,
+   "headline": "Jahmai Mashack without Jaylen Wells",
+   "detail": "Averaged 24.1 DK pts in 9 games without them (vs 10.3 with). Hit 6x tonight's salary (20+ pts) in 6 of 9.",
+   "evidence": {
+    "games_without": 9,
+    "avg_without": 24.1,
+    "z": 2.73,
+    "avg_with": 10.3,
+    "hits_6x": 6,
+    "last_without": "2026-04-12"
+   },
+   "strength": 2.734,
+   "strong": false
+  },
+  {
+   "type": "same_situation",
+   "player": "Javon Small",
+   "team": "MEM",
+   "salary": 4400,
+   "proj": 20.8,
+   "own": 6.9,
+   "headline": "Javon Small without Jaylen Wells",
+   "detail": "Averaged 27.5 DK pts in 8 games without them (vs 20.2 with). Hit 6x tonight's salary (26+ pts) in 5 of 8.",
+   "evidence": {
+    "games_without": 8,
+    "avg_without": 27.5,
+    "z": 2.61,
+    "avg_with": 20.2,
+    "hits_6x": 5,
+    "last_without": "2026-04-12"
+   },
+   "strength": 2.61,
+   "strong": false
+  },
+  {
+   "type": "same_situation",
+   "player": "Ryan Rollins",
+   "team": "MIL",
+   "salary": 6200,
+   "proj": 37.8,
+   "own": 45.8,
+   "headline": "Ryan Rollins without Tyler Herro, Jaime Jaquez Jr., Kyle Kuzma",
+   "detail": "Averaged 33.1 DK pts in 10 games without them (vs 22.9 with). Hit 6x tonight's salary (37+ pts) in 3 of 10.",
+   "evidence": {
+    "games_without": 10,
+    "avg_without": 33.1,
+    "z": 2.57,
+    "avg_with": 22.9,
+    "hits_6x": 3,
+    "last_without": "2026-11-28"
+   },
+   "strength": 2.567,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Isaiah Evans",
+   "team": "MIN",
+   "salary": 3000,
+   "proj": 0.0,
+   "own": 0.2,
+   "headline": "Isaiah Evans fits the winning profile, and the field is light on him",
+   "detail": "On small slates (16 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 15% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 15.17,
+    "own": 0.2
+   },
+   "strength": 1.872,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Duop Reath",
+   "team": "PHX",
+   "salary": 3000,
+   "proj": 0.0,
+   "own": 0.2,
+   "headline": "Duop Reath fits the winning profile, and the field is light on him",
+   "detail": "On small slates (16 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 15% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 15.17,
+    "own": 0.2
+   },
+   "strength": 1.871,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Maliq Brown",
+   "team": "SAS",
+   "salary": 3000,
+   "proj": 0.0,
+   "own": 0.2,
+   "headline": "Maliq Brown fits the winning profile, and the field is light on him",
+   "detail": "On small slates (16 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 15% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 15.17,
+    "own": 0.2
+   },
+   "strength": 1.871,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Bogoljub Markovic",
+   "team": "MIL",
+   "salary": 3000,
+   "proj": 0.1,
+   "own": 0.2,
+   "headline": "Bogoljub Markovic fits the winning profile, and the field is light on him",
+   "detail": "On small slates (16 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 15% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 15.17,
+    "own": 0.2
+   },
+   "strength": 1.871,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Rocco Zikarsky",
+   "team": "MIN",
+   "salary": 3000,
+   "proj": 0.1,
+   "own": 0.2,
+   "headline": "Rocco Zikarsky fits the winning profile, and the field is light on him",
+   "detail": "On small slates (16 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 15% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 15.17,
+    "own": 0.2
+   },
+   "strength": 1.871,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Drew Timme",
+   "team": "PHX",
+   "salary": 3000,
+   "proj": 0.8,
+   "own": 0.2,
+   "headline": "Drew Timme fits the winning profile, and the field is light on him",
+   "detail": "On small slates (16 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 15% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 15.17,
+    "own": 0.2
+   },
+   "strength": 1.869,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Rasheer Fleming",
+   "team": "PHX",
+   "salary": 3100,
+   "proj": 2.1,
+   "own": 0.3,
+   "headline": "Rasheer Fleming fits the winning profile, and the field is light on him",
+   "detail": "On small slates (16 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 15% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 15.17,
+    "own": 0.3
+   },
+   "strength": 1.862,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Kam Jones",
+   "team": "MIL",
+   "salary": 3000,
+   "proj": 2.7,
+   "own": 0.3,
+   "headline": "Kam Jones fits the winning profile, and the field is light on him",
+   "detail": "On small slates (16 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 15% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 15.17,
+    "own": 0.3
+   },
+   "strength": 1.86,
+   "strong": false
+  }
+ ],
+ "size_bucket": "small",
+ "history_slates": 16
+}

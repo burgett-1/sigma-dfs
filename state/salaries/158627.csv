@@ -1,0 +1,71 @@
+﻿Position,Name + ID,Name,ID,Roster Position,Salary,Game Info,TeamAbbrev,AvgPointsPerGame,Status,Starting
+PG,Tyrese Haliburton (45419835) (LOCKED),Tyrese Haliburton,45419835,CPT,16500,Final,IND,39.7,,
+PF,Pascal Siakam (45419805) (LOCKED),Pascal Siakam,45419805,CPT,15900,Final,IND,36.3,,Starter
+SG/SF,Brandon Ingram (45419806) (LOCKED),Brandon Ingram,45419806,CPT,15000,Final,LAC,32,,Starter
+PG,Darius Garland (45419807) (LOCKED),Darius Garland,45419807,CPT,14400,Final,LAC,33.5,,Starter
+C,Ivica Zubac (45419808) (LOCKED),Ivica Zubac,45419808,CPT,14100,Final,IND,28.8,,Starter
+PG/SG,Andrew Nembhard (45419809) (LOCKED),Andrew Nembhard,45419809,CPT,13500,Final,IND,29.3,,Starter
+SG/SF,Kelly Oubre Jr. (45419810) (LOCKED),Kelly Oubre Jr.,45419810,CPT,11700,Final,IND,23.6,,
+SG/SF,Aaron Nesmith (45419811) (LOCKED),Aaron Nesmith,45419811,CPT,11100,Final,IND,22.8,,Starter
+PG,Tyrese Haliburton (45419800) (LOCKED),Tyrese Haliburton,45419800,UTIL,11000,Final,IND,39.7,,
+PF,Pascal Siakam (45419770) (LOCKED),Pascal Siakam,45419770,UTIL,10600,Final,IND,36.3,,Starter
+PF,Aaron Gordon (45419812) (LOCKED),Aaron Gordon,45419812,CPT,10500,Final,LAC,22.4,,
+SG/SF,Brandon Ingram (45419771) (LOCKED),Brandon Ingram,45419771,UTIL,10000,Final,LAC,32,,Starter
+PG,Darius Garland (45419772) (LOCKED),Darius Garland,45419772,UTIL,9600,Final,LAC,33.5,,Starter
+C,Brook Lopez (45419813) (LOCKED),Brook Lopez,45419813,CPT,9600,Final,LAC,24.7,,Starter
+C,Ivica Zubac (45419773) (LOCKED),Ivica Zubac,45419773,UTIL,9400,Final,IND,28.8,,Starter
+PG/SG,Andrew Nembhard (45419774) (LOCKED),Andrew Nembhard,45419774,UTIL,9000,Final,IND,29.3,,Starter
+PG,T.J. McConnell (45419814) (LOCKED),T.J. McConnell,45419814,CPT,8700,Final,IND,18.6,,
+PG/SG,Keaton Wagler (45419815) (LOCKED),Keaton Wagler,45419815,CPT,8100,Final,LAC,20.7,,
+SG/SF,Kelly Oubre Jr. (45419775) (LOCKED),Kelly Oubre Jr.,45419775,UTIL,7800,Final,IND,23.6,,
+PF/C,Obi Toppin (45419816) (LOCKED),Obi Toppin,45419816,CPT,7500,Final,IND,19.6,,
+SG/SF,Aaron Nesmith (45419776) (LOCKED),Aaron Nesmith,45419776,UTIL,7400,Final,IND,22.8,,Starter
+SF,Max Strus (45419817) (LOCKED),Max Strus,45419817,CPT,7200,Final,LAC,18.3,,
+PF,Aaron Gordon (45419777) (LOCKED),Aaron Gordon,45419777,UTIL,7000,Final,LAC,22.4,,
+C,Isaiah Jackson (45419818) (LOCKED),Isaiah Jackson,45419818,CPT,6600,Final,LAC,18.6,,
+C,Brook Lopez (45419778) (LOCKED),Brook Lopez,45419778,UTIL,6400,Final,LAC,24.7,,Starter
+PG,T.J. McConnell (45419779) (LOCKED),T.J. McConnell,45419779,UTIL,5800,Final,IND,18.6,,
+PG/SG,Braden Smith (45419819) (LOCKED),Braden Smith,45419819,CPT,5700,Final,IND,12.1,,
+PG/SG,Keaton Wagler (45419780) (LOCKED),Keaton Wagler,45419780,UTIL,5400,Final,LAC,20.7,,
+PF/C,Obi Toppin (45419781) (LOCKED),Obi Toppin,45419781,UTIL,5000,Final,IND,19.6,,
+SF,Max Strus (45419782) (LOCKED),Max Strus,45419782,UTIL,4800,Final,LAC,18.3,,
+SF/PF,Kobe Sanders (45419820) (LOCKED),Kobe Sanders,45419820,CPT,4800,Final,LAC,13.6,,Starter
+C,Isaiah Jackson (45419783) (LOCKED),Isaiah Jackson,45419783,UTIL,4400,Final,LAC,18.6,,
+SF,Jalen Slawson (45419821) (LOCKED),Jalen Slawson,45419821,CPT,4200,Final,IND,14.7,,Starter
+PG/SG,Braden Smith (45419784) (LOCKED),Braden Smith,45419784,UTIL,3800,Final,IND,12.1,,
+PF/C,Baba Miller (45419822) (LOCKED),Baba Miller,45419822,CPT,3600,Final,LAC,9.7,,Starter
+SF/PF,Kobe Sanders (45419785) (LOCKED),Kobe Sanders,45419785,UTIL,3200,Final,LAC,13.6,,Starter
+C,Jay Huff (45419823) (LOCKED),Jay Huff,45419823,CPT,3000,Final,IND,12.1,,
+SF,Jalen Slawson (45419786) (LOCKED),Jalen Slawson,45419786,UTIL,2800,Final,IND,14.7,,Starter
+PF/C,Baba Miller (45419787) (LOCKED),Baba Miller,45419787,UTIL,2400,Final,LAC,9.7,,Starter
+SF/PF,Gradey Dick (45419824) (LOCKED),Gradey Dick,45419824,CPT,2400,Final,LAC,11.9,,
+C,Jay Huff (45419788) (LOCKED),Jay Huff,45419788,UTIL,2000,Final,IND,12.1,,
+SF/PF,Gradey Dick (45419789) (LOCKED),Gradey Dick,45419789,UTIL,1600,Final,LAC,11.9,,
+C,Yanic Konan Niederhauser (45419825) (LOCKED),Yanic Konan Niederhauser,45419825,CPT,1500,Final,LAC,11,,
+SF/PF,Nick Martinelli (45419826) (LOCKED),Nick Martinelli,45419826,CPT,1500,Final,LAC,5.7,,
+PG,Jalen Pickett (45419827) (LOCKED),Jalen Pickett,45419827,CPT,1500,Final,LAC,5.9,,
+SG/SF,Cam Christie (45419828) (LOCKED),Cam Christie,45419828,CPT,1500,Final,LAC,3.7,,
+SG/SF,Johnny Furphy (45419829) (LOCKED),Johnny Furphy,45419829,CPT,1500,Final,IND,0,,
+C,Larry Nance Jr. (45419830) (LOCKED),Larry Nance Jr.,45419830,CPT,1500,Final,IND,10,,
+C,Zeke Nnaji (45419831) (LOCKED),Zeke Nnaji,45419831,CPT,1500,Final,LAC,3.8,,
+SF,Kobe Brown (45419832) (LOCKED),Kobe Brown,45419832,CPT,1500,Final,IND,6.5,,
+PG,Blake Wesley (45419833) (LOCKED),Blake Wesley,45419833,CPT,1500,Final,LAC,3.5,,
+SF/PF,Jarace Walker (45419834) (LOCKED),Jarace Walker,45419834,CPT,1500,Final,IND,14.1,,
+PG,Quenton Jackson (45419836) (LOCKED),Quenton Jackson,45419836,CPT,1500,Final,IND,20.3,,
+PG/SF,Jordan Miller (45419837) (LOCKED),Jordan Miller,45419837,CPT,1500,Final,LAC,0,,
+PG/SG,Ben Sheppard (45419838) (LOCKED),Ben Sheppard,45419838,CPT,1500,Final,IND,4.8,,
+PG,Bradley Beal (45419839) (LOCKED),Bradley Beal,45419839,CPT,1500,Final,LAC,0,,
+C,Yanic Konan Niederhauser (45419790) (LOCKED),Yanic Konan Niederhauser,45419790,UTIL,1000,Final,LAC,11,,
+SF/PF,Nick Martinelli (45419791) (LOCKED),Nick Martinelli,45419791,UTIL,1000,Final,LAC,5.7,,
+PG,Jalen Pickett (45419792) (LOCKED),Jalen Pickett,45419792,UTIL,1000,Final,LAC,5.9,,
+SG/SF,Cam Christie (45419793) (LOCKED),Cam Christie,45419793,UTIL,1000,Final,LAC,3.7,,
+SG/SF,Johnny Furphy (45419794) (LOCKED),Johnny Furphy,45419794,UTIL,1000,Final,IND,0,,
+C,Larry Nance Jr. (45419795) (LOCKED),Larry Nance Jr.,45419795,UTIL,1000,Final,IND,10,,
+C,Zeke Nnaji (45419796) (LOCKED),Zeke Nnaji,45419796,UTIL,1000,Final,LAC,3.8,,
+SF,Kobe Brown (45419797) (LOCKED),Kobe Brown,45419797,UTIL,1000,Final,IND,6.5,,
+PG,Blake Wesley (45419798) (LOCKED),Blake Wesley,45419798,UTIL,1000,Final,LAC,3.5,,
+SF/PF,Jarace Walker (45419799) (LOCKED),Jarace Walker,45419799,UTIL,1000,Final,IND,14.1,,
+PG,Quenton Jackson (45419801) (LOCKED),Quenton Jackson,45419801,UTIL,1000,Final,IND,20.3,,
+PG/SF,Jordan Miller (45419802) (LOCKED),Jordan Miller,45419802,UTIL,1000,Final,LAC,0,,
+PG/SG,Ben Sheppard (45419803) (LOCKED),Ben Sheppard,45419803,UTIL,1000,Final,IND,4.8,,
+PG,Bradley Beal (45419804) (LOCKED),Bradley Beal,45419804,UTIL,1000,Final,LAC,0,,

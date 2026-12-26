@@ -1,0 +1,5150 @@
+[
+ {
+  "team": "DEN",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Christian Braun",
+   "Cameron Johnson",
+   "Jamal Murray",
+   "Derrick Jones Jr.",
+   "Nikola Joki\u0107"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "DEN",
+  "at": "2026-12-26T03:11:09.933218+00:00"
+ },
+ {
+  "team": "GSW",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Brandin Podziemski",
+   "Gui Santos",
+   "Stephen Curry",
+   "Yaxel Lendeborg",
+   "Draymond Green"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "GSW",
+  "at": "2026-12-26T03:06:19.736360+00:00"
+ },
+ {
+  "team": "MIN",
+  "kind": "changed",
+  "status": "confirmed",
+  "starters": [
+   "Ayo Dosunmu",
+   "Jaylen Clark",
+   "LaMelo Ball",
+   "Jaden McDaniels",
+   "Rudy Gobert"
+  ],
+  "in": [
+   "Jaylen Clark"
+  ],
+  "out": [
+   "Donte DiVincenzo"
+  ],
+  "team_dk": "MIN",
+  "at": "2026-12-26T00:36:59.524895+00:00"
+ },
+ {
+  "team": "OKC",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Jared McCain",
+   "Alex Caruso",
+   "Shai Gilgeous-Alexander",
+   "Kenrich Williams",
+   "Isaiah Hartenstein"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "OKC",
+  "at": "2026-12-26T00:36:59.524895+00:00"
+ },
+ {
+  "team": "PHI",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "VJ Edgecombe",
+   "Jaylen Brown",
+   "Tyrese Maxey",
+   "LeBron James",
+   "Adem Bona"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "PHI",
+  "at": "2026-12-25T21:37:07.459271+00:00"
+ },
+ {
+  "team": "DEN",
+  "kind": "changed",
+  "status": "expected",
+  "starters": [
+   "Christian Braun",
+   "Cameron Johnson",
+   "Jamal Murray",
+   "Derrick Jones Jr.",
+   "Nikola Joki\u0107"
+  ],
+  "in": [
+   "Derrick Jones Jr."
+  ],
+  "out": [
+   "Rui Hachimura"
+  ],
+  "team_dk": "DEN",
+  "at": "2026-12-25T20:51:37.928915+00:00"
+ },
+ {
+  "team": "MIN",
+  "kind": "changed",
+  "status": "expected",
+  "starters": [
+   "Ayo Dosunmu",
+   "Donte DiVincenzo",
+   "LaMelo Ball",
+   "Jaden McDaniels",
+   "Rudy Gobert"
+  ],
+  "in": [
+   "Donte DiVincenzo"
+  ],
+  "out": [
+   "Jonathan Kuminga"
+  ],
+  "team_dk": "MIN",
+  "at": "2026-12-25T19:23:59.542009+00:00"
+ },
+ {
+  "team": "BOS",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Jordan Walsh",
+   "Paul George",
+   "Derrick White",
+   "Jayson Tatum",
+   "Neemias Queta"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "BOS",
+  "at": "2026-12-25T19:05:07.848983+00:00"
+ },
+ {
+  "team": "MIA",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Klay Thompson",
+   "Pelle Larsson",
+   "Davion Mitchell",
+   "Giannis Antetokounmpo",
+   "Bam Adebayo"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "MIA",
+  "at": "2026-12-25T19:05:07.848983+00:00"
+ },
+ {
+  "team": "NYK",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Mikal Bridges",
+   "OG Anunoby",
+   "Jalen Brunson",
+   "Josh Hart",
+   "Karl-Anthony Towns"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "NYK",
+  "at": "2026-12-25T16:43:13.441081+00:00"
+ },
+ {
+  "team": "SAS",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Stephon Castle",
+   "Julian Champagnie",
+   "Dylan Harper",
+   "Devin Vassell",
+   "Victor Wembanyama"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "SAS",
+  "at": "2026-12-25T16:43:13.441081+00:00"
+ },
+ {
+  "team": "NYK",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Josh Hart",
+   "Mikal Bridges",
+   "Jalen Brunson",
+   "OG Anunoby",
+   "Karl-Anthony Towns"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "NYK",
+  "at": "2026-12-25T13:15:29.411345+00:00"
+ },
+ {
+  "team": "SAS",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Stephon Castle",
+   "Julian Champagnie",
+   "Dylan Harper",
+   "Devin Vassell",
+   "Victor Wembanyama"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "SAS",
+  "at": "2026-12-25T13:15:29.411345+00:00"
+ },
+ {
+  "team": "BOS",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Jordan Walsh",
+   "Jayson Tatum",
+   "Derrick White",
+   "Paul George",
+   "Neemias Queta"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "BOS",
+  "at": "2026-12-25T13:15:29.411345+00:00"
+ },
+ {
+  "team": "MIA",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Klay Thompson",
+   "Pelle Larsson",
+   "Davion Mitchell",
+   "Giannis Antetokounmpo",
+   "Bam Adebayo"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "MIA",
+  "at": "2026-12-25T13:15:29.411345+00:00"
+ },
+ {
+  "team": "LAL",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Quentin Grimes",
+   "Matisse Thybulle",
+   "Austin Reaves",
+   "Jake LaRavia",
+   "Walker Kessler"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "LAL",
+  "at": "2026-12-25T13:15:29.411345+00:00"
+ },
+ {
+  "team": "PHI",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "VJ Edgecombe",
+   "Jaylen Brown",
+   "Tyrese Maxey",
+   "LeBron James",
+   "Adem Bona"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "PHI",
+  "at": "2026-12-25T13:15:29.411345+00:00"
+ },
+ {
+  "team": "MIN",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Ayo Dosunmu",
+   "Jonathan Kuminga",
+   "LaMelo Ball",
+   "Jaden McDaniels",
+   "Rudy Gobert"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "MIN",
+  "at": "2026-12-25T13:15:29.411345+00:00"
+ },
+ {
+  "team": "OKC",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Jared McCain",
+   "Kenrich Williams",
+   "Shai Gilgeous-Alexander",
+   "Alex Caruso",
+   "Isaiah Hartenstein"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "OKC",
+  "at": "2026-12-25T13:15:29.411345+00:00"
+ },
+ {
+  "team": "GSW",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Brandin Podziemski",
+   "Gui Santos",
+   "Stephen Curry",
+   "Yaxel Lendeborg",
+   "Draymond Green"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "GSW",
+  "at": "2026-12-25T13:15:29.411345+00:00"
+ },
+ {
+  "team": "DEN",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Christian Braun",
+   "Cameron Johnson",
+   "Jamal Murray",
+   "Rui Hachimura",
+   "Nikola Joki\u0107"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "DEN",
+  "at": "2026-12-25T13:15:29.411345+00:00"
+ },
+ {
+  "team": "LAC",
+  "kind": "changed",
+  "status": "confirmed",
+  "starters": [
+   "Brandon Ingram",
+   "Aaron Gordon",
+   "Darius Garland",
+   "Baba Miller",
+   "Yanic Konan Niederh\u00e4user"
+  ],
+  "in": [
+   "Baba Miller",
+   "Yanic Konan Niederh\u00e4user"
+  ],
+  "out": [
+   "Kobe Sanders",
+   "Brook Lopez"
+  ],
+  "team_dk": "LAC",
+  "at": "2026-12-24T03:05:30.613224+00:00"
+ },
+ {
+  "team": "GSW",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Brandin Podziemski",
+   "Gui Santos",
+   "Stephen Curry",
+   "Draymond Green",
+   "Yaxel Lendeborg"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "GSW",
+  "at": "2026-12-24T03:05:30.613224+00:00"
+ },
+ {
+  "team": "LAL",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Austin Reaves",
+   "Matisse Thybulle",
+   "Luka Don\u010di\u0107",
+   "Jake LaRavia",
+   "Walker Kessler"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "LAL",
+  "at": "2026-12-24T02:37:57.135297+00:00"
+ },
+ {
+  "team": "DEN",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Christian Braun",
+   "Cameron Johnson",
+   "Jamal Murray",
+   "Rui Hachimura",
+   "Nikola Joki\u0107"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "DEN",
+  "at": "2026-12-24T02:37:57.135297+00:00"
+ },
+ {
+  "team": "SAC",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Zach LaVine",
+   "De'Andre Hunter",
+   "Darius Acuff Jr.",
+   "Precious Achiuwa",
+   "Domantas Sabonis"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "SAC",
+  "at": "2026-12-24T02:36:28.264629+00:00"
+ },
+ {
+  "team": "DAL",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Caleb Martin",
+   "Zaccharie Risacher",
+   "Cooper Flagg",
+   "Morez Johnson Jr.",
+   "Daniel Gafford"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "DAL",
+  "at": "2026-12-24T02:36:28.264629+00:00"
+ },
+ {
+  "team": "PHX",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Devin Booker",
+   "Ryan Dunn",
+   "Dejounte Murray",
+   "Miles Bridges",
+   "Khaman Maluach"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "PHX",
+  "at": "2026-12-24T01:40:43.248703+00:00"
+ },
+ {
+  "team": "IND",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Aaron Nesmith",
+   "Jalen Slawson",
+   "Andrew Nembhard",
+   "Pascal Siakam",
+   "Ivica Zubac"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "IND",
+  "at": "2026-12-24T01:40:43.248703+00:00"
+ },
+ {
+  "team": "ATL",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Nickeil Alexander-Walker",
+   "Dyson Daniels",
+   "Kingston Flemings",
+   "Luguentz Dort",
+   "Onyeka Okongwu"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "ATL",
+  "at": "2026-12-24T00:51:18.950168+00:00"
+ },
+ {
+  "team": "DET",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Isaiah Joe",
+   "Duncan Robinson",
+   "Daniss Jenkins",
+   "Ausar Thompson",
+   "John Collins"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "DET",
+  "at": "2026-12-24T00:51:18.950168+00:00"
+ },
+ {
+  "team": "ORL",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Desmond Bane",
+   "Tristan da Silva",
+   "Jalen Suggs",
+   "Wendell Carter Jr.",
+   "Nikola Vu\u010devi\u0107"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "ORL",
+  "at": "2026-12-24T00:51:18.950168+00:00"
+ },
+ {
+  "team": "CHA",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Brandon Miller",
+   "Grayson Allen",
+   "Coby White",
+   "Naz Reid",
+   "Ryan Kalkbrenner"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "CHA",
+  "at": "2026-12-24T00:51:18.950168+00:00"
+ },
+ {
+  "team": "WAS",
+  "kind": "changed",
+  "status": "confirmed",
+  "starters": [
+   "AJ Dybantsa",
+   "Kyshawn George",
+   "Trae Young",
+   "Bilal Coulibaly",
+   "Alex Sarr"
+  ],
+  "in": [
+   "Bilal Coulibaly"
+  ],
+  "out": [
+   "Will Riley"
+  ],
+  "team_dk": "WAS",
+  "at": "2026-12-24T00:51:18.950168+00:00"
+ },
+ {
+  "team": "BOS",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Jordan Walsh",
+   "Paul George",
+   "Derrick White",
+   "Jayson Tatum",
+   "Neemias Queta"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "BOS",
+  "at": "2026-12-24T00:51:18.950168+00:00"
+ },
+ {
+  "team": "POR",
+  "kind": "changed",
+  "status": "confirmed",
+  "starters": [
+   "Deni Avdija",
+   "Toumani Camara",
+   "Scoot Henderson",
+   "Jayson Kent",
+   "Donovan Clingan"
+  ],
+  "in": [
+   "Scoot Henderson"
+  ],
+  "out": [
+   "Jrue Holiday"
+  ],
+  "team_dk": "POR",
+  "at": "2026-12-24T00:51:18.950168+00:00"
+ },
+ {
+  "team": "BKN",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Danny Wolf",
+   "Trey Murphy III",
+   "Mikel Brown Jr.",
+   "Julius Randle",
+   "Day'Ron Sharpe"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "BKN",
+  "at": "2026-12-24T00:51:18.950168+00:00"
+ },
+ {
+  "team": "SAS",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Stephon Castle",
+   "Devin Vassell",
+   "Dylan Harper",
+   "Julian Champagnie",
+   "Victor Wembanyama"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "SAS",
+  "at": "2026-12-24T00:51:18.950168+00:00"
+ },
+ {
+  "team": "MIA",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Klay Thompson",
+   "Pelle Larsson",
+   "Davion Mitchell",
+   "Giannis Antetokounmpo",
+   "Bam Adebayo"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "MIA",
+  "at": "2026-12-24T00:51:18.950168+00:00"
+ },
+ {
+  "team": "CHI",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Norman Powell",
+   "Matas Buzelis",
+   "Josh Giddey",
+   "Isaac Okoro",
+   "Nic Claxton"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "CHI",
+  "at": "2026-12-24T00:51:18.950168+00:00"
+ },
+ {
+  "team": "NYK",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Mikal Bridges",
+   "Josh Hart",
+   "Jalen Brunson",
+   "OG Anunoby",
+   "Karl-Anthony Towns"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "NYK",
+  "at": "2026-12-24T00:51:18.950168+00:00"
+ },
+ {
+  "team": "UTA",
+  "kind": "changed",
+  "status": "confirmed",
+  "starters": [
+   "Keyonte George",
+   "Ace Bailey",
+   "Brice Sensabaugh",
+   "Lauri Markkanen",
+   "Jaren Jackson Jr."
+  ],
+  "in": [
+   "Brice Sensabaugh"
+  ],
+  "out": [
+   "Jusuf Nurki\u0107"
+  ],
+  "team_dk": "UTA",
+  "at": "2026-12-24T00:51:18.950168+00:00"
+ },
+ {
+  "team": "PHI",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "VJ Edgecombe",
+   "Jaylen Brown",
+   "Tyrese Maxey",
+   "Dean Wade",
+   "Adem Bona"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "PHI",
+  "at": "2026-12-24T00:51:18.950168+00:00"
+ },
+ {
+  "team": "HOU",
+  "kind": "changed",
+  "status": "confirmed",
+  "starters": [
+   "Marcus Smart",
+   "Amen Thompson",
+   "Fred VanVleet",
+   "Kevin Durant",
+   "Alperen Sengun"
+  ],
+  "in": [
+   "Marcus Smart"
+  ],
+  "out": [
+   "Tari Eason"
+  ],
+  "team_dk": "HOU",
+  "at": "2026-12-24T00:51:18.950168+00:00"
+ },
+ {
+  "team": "MEM",
+  "kind": "changed",
+  "status": "confirmed",
+  "starters": [
+   "Cedric Coward",
+   "Jaylen Wells",
+   "Cam Spencer",
+   "Kris Murray",
+   "Zach Edey"
+  ],
+  "in": [
+   "Kris Murray"
+  ],
+  "out": [
+   "Cameron Boozer"
+  ],
+  "team_dk": "MEM",
+  "at": "2026-12-24T00:51:18.950168+00:00"
+ },
+ {
+  "team": "TOR",
+  "kind": "changed",
+  "status": "confirmed",
+  "starters": [
+   "Immanuel Quickley",
+   "RJ Barrett",
+   "Jamal Shead",
+   "Allen Graves",
+   "Collin Murray-Boyles"
+  ],
+  "in": [
+   "Collin Murray-Boyles"
+  ],
+  "out": [
+   "Jakob Poeltl"
+  ],
+  "team_dk": "TOR",
+  "at": "2026-12-24T00:51:18.950168+00:00"
+ },
+ {
+  "team": "MIL",
+  "kind": "changed",
+  "status": "confirmed",
+  "starters": [
+   "Brayden Burries",
+   "Kyle Kuzma",
+   "Ryan Rollins",
+   "Pete Nance",
+   "Kel'el Ware"
+  ],
+  "in": [
+   "Pete Nance"
+  ],
+  "out": [
+   "AJ Green"
+  ],
+  "team_dk": "MIL",
+  "at": "2026-12-24T00:51:18.950168+00:00"
+ },
+ {
+  "team": "MIN",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Ayo Dosunmu",
+   "Jaden McDaniels",
+   "LaMelo Ball",
+   "Jonathan Kuminga",
+   "Rudy Gobert"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "MIN",
+  "at": "2026-12-24T00:51:18.950168+00:00"
+ },
+ {
+  "team": "NOP",
+  "kind": "changed",
+  "status": "confirmed",
+  "starters": [
+   "Jalen Green",
+   "Bryce McGowens",
+   "Jeremiah Fears",
+   "Michael Porter Jr.",
+   "Yves Missi"
+  ],
+  "in": [
+   "Bryce McGowens"
+  ],
+  "out": [
+   "Herbert Jones"
+  ],
+  "team_dk": "NOP",
+  "at": "2026-12-24T00:51:18.950168+00:00"
+ },
+ {
+  "team": "OKC",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Jared McCain",
+   "Bennett Stirtz",
+   "Shai Gilgeous-Alexander",
+   "Kenrich Williams",
+   "Isaiah Hartenstein"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "OKC",
+  "at": "2026-12-24T00:51:18.950168+00:00"
+ },
+ {
+  "team": "WAS",
+  "kind": "changed",
+  "status": "expected",
+  "starters": [
+   "Kyshawn George",
+   "AJ Dybantsa",
+   "Trae Young",
+   "Will Riley",
+   "Alex Sarr"
+  ],
+  "in": [
+   "Will Riley"
+  ],
+  "out": [
+   "Anthony Davis"
+  ],
+  "team_dk": "WAS",
+  "at": "2026-12-23T23:15:37.446662+00:00"
+ },
+ {
+  "team": "CLE",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Donovan Mitchell",
+   "Sam Merrill",
+   "James Harden",
+   "Evan Mobley",
+   "Jarrett Allen"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "CLE",
+  "at": "2026-12-23T23:15:37.446662+00:00"
+ },
+ {
+  "team": "OKC",
+  "kind": "changed",
+  "status": "expected",
+  "starters": [
+   "Jared McCain",
+   "Bennett Stirtz",
+   "Shai Gilgeous-Alexander",
+   "Kenrich Williams",
+   "Isaiah Hartenstein"
+  ],
+  "in": [
+   "Bennett Stirtz"
+  ],
+  "out": [
+   "Alex Caruso"
+  ],
+  "team_dk": "OKC",
+  "at": "2026-12-23T20:03:30.423171+00:00"
+ },
+ {
+  "team": "MEM",
+  "kind": "changed",
+  "status": "expected",
+  "starters": [
+   "Cedric Coward",
+   "Jaylen Wells",
+   "Cam Spencer",
+   "Cameron Boozer",
+   "Zach Edey"
+  ],
+  "in": [
+   "Jaylen Wells"
+  ],
+  "out": [
+   "Kris Murray"
+  ],
+  "team_dk": "MEM",
+  "at": "2026-12-23T19:07:41.462222+00:00"
+ },
+ {
+  "team": "MIL",
+  "kind": "changed",
+  "status": "expected",
+  "starters": [
+   "Brayden Burries",
+   "AJ Green",
+   "Ryan Rollins",
+   "Kyle Kuzma",
+   "Kel'el Ware"
+  ],
+  "in": [
+   "Brayden Burries"
+  ],
+  "out": [
+   "Tyler Herro"
+  ],
+  "team_dk": "MIL",
+  "at": "2026-12-23T19:07:41.462222+00:00"
+ },
+ {
+  "team": "NOP",
+  "kind": "changed",
+  "status": "expected",
+  "starters": [
+   "Jalen Green",
+   "Michael Porter Jr.",
+   "Jeremiah Fears",
+   "Herbert Jones",
+   "Yves Missi"
+  ],
+  "in": [
+   "Herbert Jones"
+  ],
+  "out": [
+   "Zion Williamson"
+  ],
+  "team_dk": "NOP",
+  "at": "2026-12-23T17:49:57.673161+00:00"
+ },
+ {
+  "team": "ATL",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Nickeil Alexander-Walker",
+   "Dyson Daniels",
+   "Kingston Flemings",
+   "Luguentz Dort",
+   "Onyeka Okongwu"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "ATL",
+  "at": "2026-12-23T17:22:00.688715+00:00"
+ },
+ {
+  "team": "DET",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Isaiah Joe",
+   "Duncan Robinson",
+   "Daniss Jenkins",
+   "Ausar Thompson",
+   "John Collins"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "DET",
+  "at": "2026-12-23T17:22:00.688715+00:00"
+ },
+ {
+  "team": "ORL",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Desmond Bane",
+   "Tristan da Silva",
+   "Jalen Suggs",
+   "Wendell Carter Jr.",
+   "Nikola Vu\u010devi\u0107"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "ORL",
+  "at": "2026-12-23T17:22:00.688715+00:00"
+ },
+ {
+  "team": "CHA",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Grayson Allen",
+   "Brandon Miller",
+   "Coby White",
+   "Naz Reid",
+   "Ryan Kalkbrenner"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "CHA",
+  "at": "2026-12-23T17:22:00.688715+00:00"
+ },
+ {
+  "team": "WAS",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Kyshawn George",
+   "AJ Dybantsa",
+   "Trae Young",
+   "Anthony Davis",
+   "Alex Sarr"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "WAS",
+  "at": "2026-12-23T17:22:00.688715+00:00"
+ },
+ {
+  "team": "CLE",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Donovan Mitchell",
+   "Sam Merrill",
+   "James Harden",
+   "Evan Mobley",
+   "Jarrett Allen"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "CLE",
+  "at": "2026-12-23T17:22:00.688715+00:00"
+ },
+ {
+  "team": "BOS",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Jordan Walsh",
+   "Jayson Tatum",
+   "Derrick White",
+   "Paul George",
+   "Neemias Queta"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "BOS",
+  "at": "2026-12-23T17:22:00.688715+00:00"
+ },
+ {
+  "team": "POR",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Jayson Kent",
+   "Toumani Camara",
+   "Jrue Holiday",
+   "Deni Avdija",
+   "Donovan Clingan"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "POR",
+  "at": "2026-12-23T17:22:00.688715+00:00"
+ },
+ {
+  "team": "BKN",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Trey Murphy III",
+   "Danny Wolf",
+   "Mikel Brown Jr.",
+   "Julius Randle",
+   "Day'Ron Sharpe"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "BKN",
+  "at": "2026-12-23T17:22:00.688715+00:00"
+ },
+ {
+  "team": "SAS",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Stephon Castle",
+   "Julian Champagnie",
+   "Dylan Harper",
+   "Devin Vassell",
+   "Victor Wembanyama"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "SAS",
+  "at": "2026-12-23T17:22:00.688715+00:00"
+ },
+ {
+  "team": "MIA",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Klay Thompson",
+   "Pelle Larsson",
+   "Davion Mitchell",
+   "Giannis Antetokounmpo",
+   "Bam Adebayo"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "MIA",
+  "at": "2026-12-23T17:22:00.688715+00:00"
+ },
+ {
+  "team": "CHI",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Norman Powell",
+   "Isaac Okoro",
+   "Josh Giddey",
+   "Matas Buzelis",
+   "Nic Claxton"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "CHI",
+  "at": "2026-12-23T17:22:00.688715+00:00"
+ },
+ {
+  "team": "NYK",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Josh Hart",
+   "Mikal Bridges",
+   "Jalen Brunson",
+   "OG Anunoby",
+   "Karl-Anthony Towns"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "NYK",
+  "at": "2026-12-23T17:22:00.688715+00:00"
+ },
+ {
+  "team": "UTA",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Ace Bailey",
+   "Lauri Markkanen",
+   "Keyonte George",
+   "Jaren Jackson Jr.",
+   "Jusuf Nurki\u0107"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "UTA",
+  "at": "2026-12-23T17:22:00.688715+00:00"
+ },
+ {
+  "team": "PHI",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "VJ Edgecombe",
+   "Jaylen Brown",
+   "Tyrese Maxey",
+   "Dean Wade",
+   "Adem Bona"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "PHI",
+  "at": "2026-12-23T17:22:00.688715+00:00"
+ },
+ {
+  "team": "HOU",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Amen Thompson",
+   "Kevin Durant",
+   "Fred VanVleet",
+   "Tari Eason",
+   "Alperen Sengun"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "HOU",
+  "at": "2026-12-23T17:22:00.688715+00:00"
+ },
+ {
+  "team": "MEM",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Cedric Coward",
+   "Kris Murray",
+   "Cam Spencer",
+   "Cameron Boozer",
+   "Zach Edey"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "MEM",
+  "at": "2026-12-23T17:22:00.688715+00:00"
+ },
+ {
+  "team": "TOR",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Jamal Shead",
+   "RJ Barrett",
+   "Immanuel Quickley",
+   "Allen Graves",
+   "Jakob Poeltl"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "TOR",
+  "at": "2026-12-23T17:22:00.688715+00:00"
+ },
+ {
+  "team": "MIL",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Tyler Herro",
+   "AJ Green",
+   "Ryan Rollins",
+   "Kyle Kuzma",
+   "Kel'el Ware"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "MIL",
+  "at": "2026-12-23T17:22:00.688715+00:00"
+ },
+ {
+  "team": "MIN",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Ayo Dosunmu",
+   "Jonathan Kuminga",
+   "LaMelo Ball",
+   "Jaden McDaniels",
+   "Rudy Gobert"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "MIN",
+  "at": "2026-12-23T17:22:00.688715+00:00"
+ },
+ {
+  "team": "NOP",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Jalen Green",
+   "Michael Porter Jr.",
+   "Jeremiah Fears",
+   "Zion Williamson",
+   "Yves Missi"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "NOP",
+  "at": "2026-12-23T17:22:00.688715+00:00"
+ },
+ {
+  "team": "OKC",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Jared McCain",
+   "Kenrich Williams",
+   "Shai Gilgeous-Alexander",
+   "Alex Caruso",
+   "Isaiah Hartenstein"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "OKC",
+  "at": "2026-12-23T17:22:00.688715+00:00"
+ },
+ {
+  "team": "PHX",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Devin Booker",
+   "Ryan Dunn",
+   "Dejounte Murray",
+   "Miles Bridges",
+   "Khaman Maluach"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "PHX",
+  "at": "2026-12-23T17:22:00.688715+00:00"
+ },
+ {
+  "team": "IND",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Aaron Nesmith",
+   "Jalen Slawson",
+   "Andrew Nembhard",
+   "Pascal Siakam",
+   "Ivica Zubac"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "IND",
+  "at": "2026-12-23T17:22:00.688715+00:00"
+ },
+ {
+  "team": "LAL",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Austin Reaves",
+   "Matisse Thybulle",
+   "Luka Don\u010di\u0107",
+   "Jake LaRavia",
+   "Walker Kessler"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "LAL",
+  "at": "2026-12-23T17:22:00.688715+00:00"
+ },
+ {
+  "team": "DEN",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Christian Braun",
+   "Cameron Johnson",
+   "Jamal Murray",
+   "Rui Hachimura",
+   "Nikola Joki\u0107"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "DEN",
+  "at": "2026-12-23T17:22:00.688715+00:00"
+ },
+ {
+  "team": "SAC",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Zach LaVine",
+   "De'Andre Hunter",
+   "Darius Acuff Jr.",
+   "Precious Achiuwa",
+   "Domantas Sabonis"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "SAC",
+  "at": "2026-12-23T17:22:00.688715+00:00"
+ },
+ {
+  "team": "DAL",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Caleb Martin",
+   "Zaccharie Risacher",
+   "Cooper Flagg",
+   "Morez Johnson Jr.",
+   "Daniel Gafford"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "DAL",
+  "at": "2026-12-23T17:22:00.688715+00:00"
+ },
+ {
+  "team": "LAC",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Brandon Ingram",
+   "Kobe Sanders",
+   "Darius Garland",
+   "Aaron Gordon",
+   "Brook Lopez"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "LAC",
+  "at": "2026-12-23T17:22:00.688715+00:00"
+ },
+ {
+  "team": "GSW",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Brandin Podziemski",
+   "Gui Santos",
+   "Stephen Curry",
+   "Yaxel Lendeborg",
+   "Draymond Green"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "GSW",
+  "at": "2026-12-23T17:22:00.688715+00:00"
+ },
+ {
+  "team": "GSW",
+  "kind": "changed",
+  "status": "confirmed",
+  "starters": [
+   "Malevy Leons",
+   "Gui Santos",
+   "Brandin Podziemski",
+   "Yaxel Lendeborg",
+   "Charles Bassey"
+  ],
+  "in": [
+   "Malevy Leons"
+  ],
+  "out": [
+   "Brandon Williams"
+  ],
+  "team_dk": "GSW",
+  "at": "2026-12-23T04:16:04.715172+00:00"
+ },
+ {
+  "team": "DAL",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Caleb Martin",
+   "Zaccharie Risacher",
+   "Cooper Flagg",
+   "Morez Johnson Jr.",
+   "Daniel Gafford"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "DAL",
+  "at": "2026-12-23T04:16:04.715172+00:00"
+ },
+ {
+  "team": "GSW",
+  "kind": "changed",
+  "status": "expected",
+  "starters": [
+   "Brandin Podziemski",
+   "Gui Santos",
+   "Brandon Williams",
+   "Yaxel Lendeborg",
+   "Charles Bassey"
+  ],
+  "in": [
+   "Brandon Williams"
+  ],
+  "out": [
+   "De'Anthony Melton"
+  ],
+  "team_dk": "GSW",
+  "at": "2026-12-23T03:15:06.270102+00:00"
+ },
+ {
+  "team": "WAS",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "AJ Dybantsa",
+   "Kyshawn George",
+   "Trae Young",
+   "Anthony Davis",
+   "Alex Sarr"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "WAS",
+  "at": "2026-12-23T00:12:21.877782+00:00"
+ },
+ {
+  "team": "TOR",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Immanuel Quickley",
+   "RJ Barrett",
+   "Jamal Shead",
+   "Allen Graves",
+   "Collin Murray-Boyles"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "TOR",
+  "at": "2026-12-23T00:12:21.877782+00:00"
+ },
+ {
+  "team": "OKC",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Bennett Stirtz",
+   "Jared McCain",
+   "Shai Gilgeous-Alexander",
+   "Kenrich Williams",
+   "Isaiah Hartenstein"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "OKC",
+  "at": "2026-12-23T00:12:21.877782+00:00"
+ },
+ {
+  "team": "DET",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Isaiah Joe",
+   "Duncan Robinson",
+   "Daniss Jenkins",
+   "Ausar Thompson",
+   "John Collins"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "DET",
+  "at": "2026-12-23T00:12:21.877782+00:00"
+ },
+ {
+  "team": "TOR",
+  "kind": "changed",
+  "status": "expected",
+  "starters": [
+   "Jamal Shead",
+   "RJ Barrett",
+   "Immanuel Quickley",
+   "Allen Graves",
+   "Collin Murray-Boyles"
+  ],
+  "in": [
+   "Collin Murray-Boyles"
+  ],
+  "out": [
+   "Jakob Poeltl"
+  ],
+  "team_dk": "TOR",
+  "at": "2026-12-22T23:29:26.655122+00:00"
+ },
+ {
+  "team": "GSW",
+  "kind": "changed",
+  "status": "expected",
+  "starters": [
+   "Brandin Podziemski",
+   "Gui Santos",
+   "De'Anthony Melton",
+   "Yaxel Lendeborg",
+   "Charles Bassey"
+  ],
+  "in": [
+   "De'Anthony Melton",
+   "Charles Bassey"
+  ],
+  "out": [
+   "Stephen Curry",
+   "Draymond Green"
+  ],
+  "team_dk": "GSW",
+  "at": "2026-12-22T20:43:11.320295+00:00"
+ },
+ {
+  "team": "WAS",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Kyshawn George",
+   "AJ Dybantsa",
+   "Trae Young",
+   "Anthony Davis",
+   "Alex Sarr"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "WAS",
+  "at": "2026-12-22T18:57:42.599371+00:00"
+ },
+ {
+  "team": "TOR",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Jamal Shead",
+   "RJ Barrett",
+   "Immanuel Quickley",
+   "Allen Graves",
+   "Jakob Poeltl"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "TOR",
+  "at": "2026-12-22T18:57:42.599371+00:00"
+ },
+ {
+  "team": "OKC",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Jared McCain",
+   "Bennett Stirtz",
+   "Shai Gilgeous-Alexander",
+   "Kenrich Williams",
+   "Isaiah Hartenstein"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "OKC",
+  "at": "2026-12-22T18:57:42.599371+00:00"
+ },
+ {
+  "team": "DET",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Isaiah Joe",
+   "Duncan Robinson",
+   "Daniss Jenkins",
+   "Ausar Thompson",
+   "John Collins"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "DET",
+  "at": "2026-12-22T18:57:42.599371+00:00"
+ },
+ {
+  "team": "GSW",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Brandin Podziemski",
+   "Gui Santos",
+   "Stephen Curry",
+   "Yaxel Lendeborg",
+   "Draymond Green"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "GSW",
+  "at": "2026-12-22T18:57:42.599371+00:00"
+ },
+ {
+  "team": "DAL",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Caleb Martin",
+   "Zaccharie Risacher",
+   "Cooper Flagg",
+   "Morez Johnson Jr.",
+   "Daniel Gafford"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "DAL",
+  "at": "2026-12-22T18:57:42.599371+00:00"
+ },
+ {
+  "team": "DEN",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Christian Braun",
+   "Cameron Johnson",
+   "Jamal Murray",
+   "Rui Hachimura",
+   "Nikola Joki\u0107"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "DEN",
+  "at": "2026-12-22T03:14:35.553747+00:00"
+ },
+ {
+  "team": "LAL",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Austin Reaves",
+   "Matisse Thybulle",
+   "Luka Don\u010di\u0107",
+   "Jake LaRavia",
+   "Walker Kessler"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "LAL",
+  "at": "2026-12-22T02:28:04.344534+00:00"
+ },
+ {
+  "team": "IND",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Aaron Nesmith",
+   "Jalen Slawson",
+   "Andrew Nembhard",
+   "Pascal Siakam",
+   "Ivica Zubac"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "IND",
+  "at": "2026-12-22T02:28:04.344534+00:00"
+ },
+ {
+  "team": "LAC",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Brandon Ingram",
+   "Kobe Sanders",
+   "Keaton Wagler",
+   "Aaron Gordon",
+   "Brook Lopez"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "LAC",
+  "at": "2026-12-22T02:28:04.344534+00:00"
+ },
+ {
+  "team": "MIN",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Ayo Dosunmu",
+   "Jaden McDaniels",
+   "LaMelo Ball",
+   "Jonathan Kuminga",
+   "Rudy Gobert"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "MIN",
+  "at": "2026-12-22T00:40:10.774180+00:00"
+ },
+ {
+  "team": "PHX",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Devin Booker",
+   "Ryan Dunn",
+   "Dejounte Murray",
+   "Miles Bridges",
+   "Khaman Maluach"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "PHX",
+  "at": "2026-12-22T00:40:10.774180+00:00"
+ },
+ {
+  "team": "NOP",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Jalen Green",
+   "Michael Porter Jr.",
+   "Jeremiah Fears",
+   "Zion Williamson",
+   "Yves Missi"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "NOP",
+  "at": "2026-12-22T00:40:10.774180+00:00"
+ },
+ {
+  "team": "MEM",
+  "kind": "changed",
+  "status": "confirmed",
+  "starters": [
+   "Cedric Coward",
+   "Jaylen Wells",
+   "Cam Spencer",
+   "Kris Murray",
+   "Zach Edey"
+  ],
+  "in": [
+   "Kris Murray"
+  ],
+  "out": [
+   "Cameron Boozer"
+  ],
+  "team_dk": "MEM",
+  "at": "2026-12-22T00:40:10.774180+00:00"
+ },
+ {
+  "team": "MIL",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Ryan Rollins",
+   "Pete Nance",
+   "Brayden Burries",
+   "AJ Green",
+   "Kel'el Ware"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "MIL",
+  "at": "2026-12-22T00:40:10.774180+00:00"
+ },
+ {
+  "team": "CHA",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Brandon Miller",
+   "Grayson Allen",
+   "Coby White",
+   "Naz Reid",
+   "Moussa Diabat\u00e9"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "CHA",
+  "at": "2026-12-22T00:12:06.275096+00:00"
+ },
+ {
+  "team": "PHI",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "VJ Edgecombe",
+   "Jaylen Brown",
+   "Tyrese Maxey",
+   "LeBron James",
+   "Adem Bona"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "PHI",
+  "at": "2026-12-22T00:12:06.275096+00:00"
+ },
+ {
+  "team": "CLE",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Donovan Mitchell",
+   "Sam Merrill",
+   "James Harden",
+   "Evan Mobley",
+   "Jarrett Allen"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "CLE",
+  "at": "2026-12-22T00:12:06.275096+00:00"
+ },
+ {
+  "team": "NYK",
+  "kind": "changed",
+  "status": "confirmed",
+  "starters": [
+   "Josh Hart",
+   "Mikal Bridges",
+   "Tyler Kolek",
+   "OG Anunoby",
+   "Karl-Anthony Towns"
+  ],
+  "in": [
+   "Tyler Kolek"
+  ],
+  "out": [
+   "Jose Alvarado"
+  ],
+  "team_dk": "NYK",
+  "at": "2026-12-22T00:12:06.275096+00:00"
+ },
+ {
+  "team": "ORL",
+  "kind": "changed",
+  "status": "confirmed",
+  "starters": [
+   "Desmond Bane",
+   "Tristan da Silva",
+   "Jalen Suggs",
+   "Wendell Carter Jr.",
+   "Nikola Vu\u010devi\u0107"
+  ],
+  "in": [
+   "Nikola Vu\u010devi\u0107"
+  ],
+  "out": [
+   "Anthony Black"
+  ],
+  "team_dk": "ORL",
+  "at": "2026-12-22T00:12:06.275096+00:00"
+ },
+ {
+  "team": "SAC",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Zach LaVine",
+   "Precious Achiuwa",
+   "Darius Acuff Jr.",
+   "De'Andre Hunter",
+   "Domantas Sabonis"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "SAC",
+  "at": "2026-12-22T00:12:06.275096+00:00"
+ },
+ {
+  "team": "BKN",
+  "kind": "changed",
+  "status": "confirmed",
+  "starters": [
+   "Keon Ellis",
+   "Danny Wolf",
+   "Egor D\u00ebmin",
+   "Julius Randle",
+   "Grant Nelson"
+  ],
+  "in": [
+   "Keon Ellis"
+  ],
+  "out": [
+   "Noah Clowney"
+  ],
+  "team_dk": "BKN",
+  "at": "2026-12-22T00:12:06.275096+00:00"
+ },
+ {
+  "team": "POR",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Deni Avdija",
+   "Toumani Camara",
+   "Ja Morant",
+   "Jayson Kent",
+   "Donovan Clingan"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "POR",
+  "at": "2026-12-22T00:12:06.275096+00:00"
+ },
+ {
+  "team": "MIA",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Klay Thompson",
+   "Pelle Larsson",
+   "Davion Mitchell",
+   "Giannis Antetokounmpo",
+   "Bam Adebayo"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "MIA",
+  "at": "2026-12-22T00:12:06.275096+00:00"
+ },
+ {
+  "team": "CHI",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Norman Powell",
+   "Matas Buzelis",
+   "Josh Giddey",
+   "Isaac Okoro",
+   "Nic Claxton"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "CHI",
+  "at": "2026-12-22T00:12:06.275096+00:00"
+ },
+ {
+  "team": "SAS",
+  "kind": "changed",
+  "status": "confirmed",
+  "starters": [
+   "Stephon Castle",
+   "Julian Champagnie",
+   "Dylan Harper",
+   "Carter Bryant",
+   "Luke Kornet"
+  ],
+  "in": [
+   "Carter Bryant"
+  ],
+  "out": [
+   "Tobias Harris"
+  ],
+  "team_dk": "SAS",
+  "at": "2026-12-22T00:12:06.275096+00:00"
+ },
+ {
+  "team": "IND",
+  "kind": "changed",
+  "status": "expected",
+  "starters": [
+   "Aaron Nesmith",
+   "Jalen Slawson",
+   "Andrew Nembhard",
+   "Pascal Siakam",
+   "Ivica Zubac"
+  ],
+  "in": [
+   "Jalen Slawson"
+  ],
+  "out": [
+   "Braden Smith"
+  ],
+  "team_dk": "IND",
+  "at": "2026-12-21T21:26:48.563359+00:00"
+ },
+ {
+  "team": "LAC",
+  "kind": "changed",
+  "status": "expected",
+  "starters": [
+   "Brandon Ingram",
+   "Kobe Sanders",
+   "Keaton Wagler",
+   "Aaron Gordon",
+   "Brook Lopez"
+  ],
+  "in": [
+   "Keaton Wagler"
+  ],
+  "out": [
+   "Darius Garland"
+  ],
+  "team_dk": "LAC",
+  "at": "2026-12-21T21:26:48.563359+00:00"
+ },
+ {
+  "team": "PHX",
+  "kind": "changed",
+  "status": "expected",
+  "starters": [
+   "Devin Booker",
+   "Ryan Dunn",
+   "Dejounte Murray",
+   "Miles Bridges",
+   "Khaman Maluach"
+  ],
+  "in": [
+   "Ryan Dunn"
+  ],
+  "out": [
+   "Dillon Brooks"
+  ],
+  "team_dk": "PHX",
+  "at": "2026-12-21T20:27:26.539236+00:00"
+ },
+ {
+  "team": "MIL",
+  "kind": "changed",
+  "status": "expected",
+  "starters": [
+   "Brayden Burries",
+   "AJ Green",
+   "Ryan Rollins",
+   "Pete Nance",
+   "Kel'el Ware"
+  ],
+  "in": [
+   "Brayden Burries",
+   "AJ Green",
+   "Pete Nance"
+  ],
+  "out": [
+   "Tyler Herro",
+   "Jaime Jaquez Jr.",
+   "Kyle Kuzma"
+  ],
+  "team_dk": "MIL",
+  "at": "2026-12-21T20:27:26.539236+00:00"
+ },
+ {
+  "team": "SAC",
+  "kind": "changed",
+  "status": "expected",
+  "starters": [
+   "Zach LaVine",
+   "De'Andre Hunter",
+   "Darius Acuff Jr.",
+   "Precious Achiuwa",
+   "Domantas Sabonis"
+  ],
+  "in": [
+   "Precious Achiuwa"
+  ],
+  "out": [
+   "Keegan Murray"
+  ],
+  "team_dk": "SAC",
+  "at": "2026-12-21T19:09:28.480085+00:00"
+ },
+ {
+  "team": "BKN",
+  "kind": "changed",
+  "status": "expected",
+  "starters": [
+   "Danny Wolf",
+   "Noah Clowney",
+   "Egor D\u00ebmin",
+   "Julius Randle",
+   "Grant Nelson"
+  ],
+  "in": [
+   "Noah Clowney",
+   "Egor D\u00ebmin",
+   "Grant Nelson"
+  ],
+  "out": [
+   "Trey Murphy III",
+   "Mikel Brown Jr.",
+   "Day'Ron Sharpe"
+  ],
+  "team_dk": "BKN",
+  "at": "2026-12-21T19:09:28.480085+00:00"
+ },
+ {
+  "team": "SAS",
+  "kind": "changed",
+  "status": "expected",
+  "starters": [
+   "Stephon Castle",
+   "Julian Champagnie",
+   "Dylan Harper",
+   "Tobias Harris",
+   "Luke Kornet"
+  ],
+  "in": [
+   "Tobias Harris",
+   "Luke Kornet"
+  ],
+  "out": [
+   "Devin Vassell",
+   "Victor Wembanyama"
+  ],
+  "team_dk": "SAS",
+  "at": "2026-12-21T19:09:28.480085+00:00"
+ },
+ {
+  "team": "LAC",
+  "kind": "changed",
+  "status": "expected",
+  "starters": [
+   "Brandon Ingram",
+   "Kobe Sanders",
+   "Darius Garland",
+   "Aaron Gordon",
+   "Brook Lopez"
+  ],
+  "in": [
+   "Kobe Sanders"
+  ],
+  "out": [
+   "Max Strus"
+  ],
+  "team_dk": "LAC",
+  "at": "2026-12-21T17:27:42.536565+00:00"
+ },
+ {
+  "team": "CHA",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Grayson Allen",
+   "Brandon Miller",
+   "Coby White",
+   "Naz Reid",
+   "Moussa Diabat\u00e9"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "CHA",
+  "at": "2026-12-21T16:19:57.958821+00:00"
+ },
+ {
+  "team": "PHI",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "VJ Edgecombe",
+   "Jaylen Brown",
+   "Tyrese Maxey",
+   "LeBron James",
+   "Adem Bona"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "PHI",
+  "at": "2026-12-21T16:19:57.958821+00:00"
+ },
+ {
+  "team": "CLE",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Donovan Mitchell",
+   "Sam Merrill",
+   "James Harden",
+   "Evan Mobley",
+   "Jarrett Allen"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "CLE",
+  "at": "2026-12-21T16:19:57.958821+00:00"
+ },
+ {
+  "team": "NYK",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Josh Hart",
+   "Mikal Bridges",
+   "Jose Alvarado",
+   "OG Anunoby",
+   "Karl-Anthony Towns"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "NYK",
+  "at": "2026-12-21T16:19:57.958821+00:00"
+ },
+ {
+  "team": "ORL",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Anthony Black",
+   "Desmond Bane",
+   "Jalen Suggs",
+   "Tristan da Silva",
+   "Wendell Carter Jr."
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "ORL",
+  "at": "2026-12-21T16:19:57.958821+00:00"
+ },
+ {
+  "team": "SAC",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Zach LaVine",
+   "Keegan Murray",
+   "Darius Acuff Jr.",
+   "De'Andre Hunter",
+   "Domantas Sabonis"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "SAC",
+  "at": "2026-12-21T16:19:57.958821+00:00"
+ },
+ {
+  "team": "BKN",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Trey Murphy III",
+   "Danny Wolf",
+   "Mikel Brown Jr.",
+   "Julius Randle",
+   "Day'Ron Sharpe"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "BKN",
+  "at": "2026-12-21T16:19:57.958821+00:00"
+ },
+ {
+  "team": "POR",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Jayson Kent",
+   "Toumani Camara",
+   "Ja Morant",
+   "Deni Avdija",
+   "Donovan Clingan"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "POR",
+  "at": "2026-12-21T16:19:57.958821+00:00"
+ },
+ {
+  "team": "MIA",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Klay Thompson",
+   "Pelle Larsson",
+   "Davion Mitchell",
+   "Giannis Antetokounmpo",
+   "Bam Adebayo"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "MIA",
+  "at": "2026-12-21T16:19:57.958821+00:00"
+ },
+ {
+  "team": "CHI",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Norman Powell",
+   "Isaac Okoro",
+   "Josh Giddey",
+   "Matas Buzelis",
+   "Nic Claxton"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "CHI",
+  "at": "2026-12-21T16:19:57.958821+00:00"
+ },
+ {
+  "team": "MIN",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Ayo Dosunmu",
+   "Jonathan Kuminga",
+   "LaMelo Ball",
+   "Jaden McDaniels",
+   "Rudy Gobert"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "MIN",
+  "at": "2026-12-21T16:19:57.958821+00:00"
+ },
+ {
+  "team": "PHX",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Devin Booker",
+   "Dillon Brooks",
+   "Dejounte Murray",
+   "Miles Bridges",
+   "Khaman Maluach"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "PHX",
+  "at": "2026-12-21T16:19:57.958821+00:00"
+ },
+ {
+  "team": "NOP",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Jalen Green",
+   "Michael Porter Jr.",
+   "Jeremiah Fears",
+   "Zion Williamson",
+   "Yves Missi"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "NOP",
+  "at": "2026-12-21T16:19:57.958821+00:00"
+ },
+ {
+  "team": "MEM",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Cedric Coward",
+   "Jaylen Wells",
+   "Cam Spencer",
+   "Cameron Boozer",
+   "Zach Edey"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "MEM",
+  "at": "2026-12-21T16:19:57.958821+00:00"
+ },
+ {
+  "team": "SAS",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Stephon Castle",
+   "Julian Champagnie",
+   "Dylan Harper",
+   "Devin Vassell",
+   "Victor Wembanyama"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "SAS",
+  "at": "2026-12-21T16:19:57.958821+00:00"
+ },
+ {
+  "team": "MIL",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Tyler Herro",
+   "Jaime Jaquez Jr.",
+   "Ryan Rollins",
+   "Kyle Kuzma",
+   "Kel'el Ware"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "MIL",
+  "at": "2026-12-21T16:19:57.958821+00:00"
+ },
+ {
+  "team": "LAL",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Austin Reaves",
+   "Matisse Thybulle",
+   "Luka Don\u010di\u0107",
+   "Jake LaRavia",
+   "Walker Kessler"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "LAL",
+  "at": "2026-12-21T16:19:57.958821+00:00"
+ },
+ {
+  "team": "IND",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Andrew Nembhard",
+   "Aaron Nesmith",
+   "Braden Smith",
+   "Pascal Siakam",
+   "Ivica Zubac"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "IND",
+  "at": "2026-12-21T16:19:57.958821+00:00"
+ },
+ {
+  "team": "LAC",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Brandon Ingram",
+   "Max Strus",
+   "Darius Garland",
+   "Aaron Gordon",
+   "Brook Lopez"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "LAC",
+  "at": "2026-12-21T16:19:57.958821+00:00"
+ },
+ {
+  "team": "DEN",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Christian Braun",
+   "Cameron Johnson",
+   "Jamal Murray",
+   "Rui Hachimura",
+   "Nikola Joki\u0107"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "DEN",
+  "at": "2026-12-21T16:19:57.958821+00:00"
+ },
+ {
+  "team": "IND",
+  "kind": "changed",
+  "status": "confirmed",
+  "starters": [
+   "Aaron Nesmith",
+   "Jalen Slawson",
+   "Andrew Nembhard",
+   "Pascal Siakam",
+   "Ivica Zubac"
+  ],
+  "in": [
+   "Jalen Slawson"
+  ],
+  "out": [
+   "Braden Smith"
+  ],
+  "team_dk": "IND",
+  "at": "2026-12-21T03:21:27.352656+00:00"
+ },
+ {
+  "team": "LAC",
+  "kind": "changed",
+  "status": "confirmed",
+  "starters": [
+   "Brandon Ingram",
+   "Kobe Sanders",
+   "Darius Garland",
+   "Baba Miller",
+   "Brook Lopez"
+  ],
+  "in": [
+   "Baba Miller"
+  ],
+  "out": [
+   "Isaiah Jackson"
+  ],
+  "team_dk": "LAC",
+  "at": "2026-12-21T02:00:57.545714+00:00"
+ },
+ {
+  "team": "BOS",
+  "kind": "changed",
+  "status": "confirmed",
+  "starters": [
+   "Jordan Walsh",
+   "Paul George",
+   "Derrick White",
+   "Jayson Tatum",
+   "Luka Garza"
+  ],
+  "in": [
+   "Luka Garza"
+  ],
+  "out": [
+   "Mitchell Robinson"
+  ],
+  "team_dk": "BOS",
+  "at": "2026-12-21T00:53:39.514046+00:00"
+ },
+ {
+  "team": "DET",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Isaiah Joe",
+   "Ausar Thompson",
+   "Daniss Jenkins",
+   "Duncan Robinson",
+   "John Collins"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "DET",
+  "at": "2026-12-21T00:53:39.514046+00:00"
+ },
+ {
+  "team": "TOR",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Immanuel Quickley",
+   "RJ Barrett",
+   "Jamal Shead",
+   "Allen Graves",
+   "Collin Murray-Boyles"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "TOR",
+  "at": "2026-12-21T00:37:45.635663+00:00"
+ },
+ {
+  "team": "HOU",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Amen Thompson",
+   "Kevin Durant",
+   "Fred VanVleet",
+   "Jabari Smith Jr.",
+   "Alperen Sengun"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "HOU",
+  "at": "2026-12-21T00:37:45.635663+00:00"
+ },
+ {
+  "team": "MEM",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Cedric Coward",
+   "Jaylen Wells",
+   "Cam Spencer",
+   "Kris Murray",
+   "Zach Edey"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "MEM",
+  "at": "2026-12-21T00:37:45.635663+00:00"
+ },
+ {
+  "team": "PHX",
+  "kind": "changed",
+  "status": "confirmed",
+  "starters": [
+   "Devin Booker",
+   "Ryan Dunn",
+   "Dejounte Murray",
+   "Miles Bridges",
+   "Khaman Maluach"
+  ],
+  "in": [
+   "Ryan Dunn"
+  ],
+  "out": [
+   "Jordan Goodwin"
+  ],
+  "team_dk": "PHX",
+  "at": "2026-12-21T00:37:45.635663+00:00"
+ },
+ {
+  "team": "CLE",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Donovan Mitchell",
+   "Sam Merrill",
+   "James Harden",
+   "Evan Mobley",
+   "Jarrett Allen"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "CLE",
+  "at": "2026-12-21T00:37:45.635663+00:00"
+ },
+ {
+  "team": "UTA",
+  "kind": "changed",
+  "status": "confirmed",
+  "starters": [
+   "Ace Bailey",
+   "Lauri Markkanen",
+   "Keyonte George",
+   "Jaren Jackson Jr.",
+   "Jusuf Nurki\u0107"
+  ],
+  "in": [
+   "Jaren Jackson Jr."
+  ],
+  "out": [
+   "Svi Mykhailiuk"
+  ],
+  "team_dk": "UTA",
+  "at": "2026-12-21T00:37:45.635663+00:00"
+ },
+ {
+  "team": "MIA",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Klay Thompson",
+   "Pelle Larsson",
+   "Davion Mitchell",
+   "Giannis Antetokounmpo",
+   "Bam Adebayo"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "MIA",
+  "at": "2026-12-21T00:37:45.635663+00:00"
+ },
+ {
+  "team": "SAC",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Zach LaVine",
+   "Precious Achiuwa",
+   "Darius Acuff Jr.",
+   "De'Andre Hunter",
+   "Domantas Sabonis"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "SAC",
+  "at": "2026-12-21T00:37:45.635663+00:00"
+ },
+ {
+  "team": "ATL",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Nickeil Alexander-Walker",
+   "Dyson Daniels",
+   "Kingston Flemings",
+   "Luguentz Dort",
+   "Onyeka Okongwu"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "ATL",
+  "at": "2026-12-21T00:37:45.635663+00:00"
+ },
+ {
+  "team": "OKC",
+  "kind": "changed",
+  "status": "confirmed",
+  "starters": [
+   "Bennett Stirtz",
+   "Jared McCain",
+   "Shai Gilgeous-Alexander",
+   "Kenrich Williams",
+   "Isaiah Hartenstein"
+  ],
+  "in": [
+   "Bennett Stirtz"
+  ],
+  "out": [
+   "Aday Mara"
+  ],
+  "team_dk": "OKC",
+  "at": "2026-12-21T00:37:45.635663+00:00"
+ },
+ {
+  "team": "NOP",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Jalen Green",
+   "Michael Porter Jr.",
+   "Jeremiah Fears",
+   "Zion Williamson",
+   "Yves Missi"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "NOP",
+  "at": "2026-12-21T00:37:45.635663+00:00"
+ },
+ {
+  "team": "SAS",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Dylan Harper",
+   "Julian Champagnie",
+   "Stephon Castle",
+   "Devin Vassell",
+   "Victor Wembanyama"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "SAS",
+  "at": "2026-12-21T00:37:45.635663+00:00"
+ },
+ {
+  "team": "BOS",
+  "kind": "changed",
+  "status": "expected",
+  "starters": [
+   "Jordan Walsh",
+   "Jayson Tatum",
+   "Derrick White",
+   "Paul George",
+   "Mitchell Robinson"
+  ],
+  "in": [
+   "Mitchell Robinson"
+  ],
+  "out": [
+   "Neemias Queta"
+  ],
+  "team_dk": "BOS",
+  "at": "2026-12-21T00:37:45.635663+00:00"
+ },
+ {
+  "team": "MIL",
+  "kind": "changed",
+  "status": "confirmed",
+  "starters": [
+   "Ryan Rollins",
+   "AJ Green",
+   "Brayden Burries",
+   "Kyle Kuzma",
+   "Kel'el Ware"
+  ],
+  "in": [
+   "AJ Green",
+   "Brayden Burries"
+  ],
+  "out": [
+   "Tyler Herro",
+   "Ousmane Dieng"
+  ],
+  "team_dk": "MIL",
+  "at": "2026-12-21T00:37:45.635663+00:00"
+ },
+ {
+  "team": "GSW",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Brandin Podziemski",
+   "Gui Santos",
+   "Stephen Curry",
+   "Yaxel Lendeborg",
+   "Charles Bassey"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "GSW",
+  "at": "2026-12-21T00:37:45.635663+00:00"
+ },
+ {
+  "team": "LAC",
+  "kind": "changed",
+  "status": "expected",
+  "starters": [
+   "Brandon Ingram",
+   "Kobe Sanders",
+   "Darius Garland",
+   "Isaiah Jackson",
+   "Brook Lopez"
+  ],
+  "in": [
+   "Isaiah Jackson"
+  ],
+  "out": [
+   "Max Strus"
+  ],
+  "team_dk": "LAC",
+  "at": "2026-12-21T00:37:45.635663+00:00"
+ },
+ {
+  "team": "BKN",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Danny Wolf",
+   "Trey Murphy III",
+   "Mikel Brown Jr.",
+   "Julius Randle",
+   "Day'Ron Sharpe"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "BKN",
+  "at": "2026-12-20T19:42:46.797728+00:00"
+ },
+ {
+  "team": "WAS",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "AJ Dybantsa",
+   "Kyshawn George",
+   "Trae Young",
+   "Anthony Davis",
+   "Alex Sarr"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "WAS",
+  "at": "2026-12-20T19:42:46.797728+00:00"
+ },
+ {
+  "team": "TOR",
+  "kind": "changed",
+  "status": "expected",
+  "starters": [
+   "Jamal Shead",
+   "RJ Barrett",
+   "Immanuel Quickley",
+   "Allen Graves",
+   "Collin Murray-Boyles"
+  ],
+  "in": [
+   "Collin Murray-Boyles"
+  ],
+  "out": [
+   "Jakob Poeltl"
+  ],
+  "team_dk": "TOR",
+  "at": "2026-12-20T19:42:46.797728+00:00"
+ },
+ {
+  "team": "DET",
+  "kind": "changed",
+  "status": "expected",
+  "starters": [
+   "Isaiah Joe",
+   "Duncan Robinson",
+   "Daniss Jenkins",
+   "Ausar Thompson",
+   "John Collins"
+  ],
+  "in": [
+   "Isaiah Joe"
+  ],
+  "out": [
+   "Jalen Duren"
+  ],
+  "team_dk": "DET",
+  "at": "2026-12-20T19:42:46.797728+00:00"
+ },
+ {
+  "team": "GSW",
+  "kind": "changed",
+  "status": "expected",
+  "starters": [
+   "Brandin Podziemski",
+   "Gui Santos",
+   "Stephen Curry",
+   "Yaxel Lendeborg",
+   "Charles Bassey"
+  ],
+  "in": [
+   "Charles Bassey"
+  ],
+  "out": [
+   "Draymond Green"
+  ],
+  "team_dk": "GSW",
+  "at": "2026-12-20T19:42:46.797728+00:00"
+ },
+ {
+  "team": "TOR",
+  "kind": "changed",
+  "status": "expected",
+  "starters": [
+   "Jamal Shead",
+   "RJ Barrett",
+   "Immanuel Quickley",
+   "Allen Graves",
+   "Jakob Poeltl"
+  ],
+  "in": [
+   "Jamal Shead"
+  ],
+  "out": [
+   "Ja'Kobe Walter"
+  ],
+  "team_dk": "TOR",
+  "at": "2026-12-20T18:28:30.468091+00:00"
+ },
+ {
+  "team": "PHX",
+  "kind": "changed",
+  "status": "expected",
+  "starters": [
+   "Devin Booker",
+   "Jordan Goodwin",
+   "Dejounte Murray",
+   "Miles Bridges",
+   "Khaman Maluach"
+  ],
+  "in": [
+   "Jordan Goodwin"
+  ],
+  "out": [
+   "Dillon Brooks"
+  ],
+  "team_dk": "PHX",
+  "at": "2026-12-20T18:28:30.468091+00:00"
+ },
+ {
+  "team": "BKN",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Trey Murphy III",
+   "Danny Wolf",
+   "Mikel Brown Jr.",
+   "Julius Randle",
+   "Day'Ron Sharpe"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "BKN",
+  "at": "2026-12-20T15:55:19.821106+00:00"
+ },
+ {
+  "team": "WAS",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Kyshawn George",
+   "AJ Dybantsa",
+   "Trae Young",
+   "Anthony Davis",
+   "Alex Sarr"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "WAS",
+  "at": "2026-12-20T15:55:19.821106+00:00"
+ },
+ {
+  "team": "TOR",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "RJ Barrett",
+   "Ja'Kobe Walter",
+   "Immanuel Quickley",
+   "Allen Graves",
+   "Jakob Poeltl"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "TOR",
+  "at": "2026-12-20T15:55:19.821106+00:00"
+ },
+ {
+  "team": "HOU",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Amen Thompson",
+   "Kevin Durant",
+   "Fred VanVleet",
+   "Jabari Smith Jr.",
+   "Alperen Sengun"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "HOU",
+  "at": "2026-12-20T15:55:19.821106+00:00"
+ },
+ {
+  "team": "MEM",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Cedric Coward",
+   "Jaylen Wells",
+   "Cam Spencer",
+   "Kris Murray",
+   "Zach Edey"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "MEM",
+  "at": "2026-12-20T15:55:19.821106+00:00"
+ },
+ {
+  "team": "PHX",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Devin Booker",
+   "Dillon Brooks",
+   "Dejounte Murray",
+   "Miles Bridges",
+   "Khaman Maluach"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "PHX",
+  "at": "2026-12-20T15:55:19.821106+00:00"
+ },
+ {
+  "team": "CLE",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Donovan Mitchell",
+   "Sam Merrill",
+   "James Harden",
+   "Evan Mobley",
+   "Jarrett Allen"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "CLE",
+  "at": "2026-12-20T15:55:19.821106+00:00"
+ },
+ {
+  "team": "UTA",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Svi Mykhailiuk",
+   "Ace Bailey",
+   "Keyonte George",
+   "Lauri Markkanen",
+   "Jusuf Nurki\u0107"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "UTA",
+  "at": "2026-12-20T15:55:19.821106+00:00"
+ },
+ {
+  "team": "MIA",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Klay Thompson",
+   "Pelle Larsson",
+   "Davion Mitchell",
+   "Giannis Antetokounmpo",
+   "Bam Adebayo"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "MIA",
+  "at": "2026-12-20T15:55:19.821106+00:00"
+ },
+ {
+  "team": "SAC",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Zach LaVine",
+   "De'Andre Hunter",
+   "Darius Acuff Jr.",
+   "Precious Achiuwa",
+   "Domantas Sabonis"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "SAC",
+  "at": "2026-12-20T15:55:19.821106+00:00"
+ },
+ {
+  "team": "ATL",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Nickeil Alexander-Walker",
+   "Dyson Daniels",
+   "Kingston Flemings",
+   "Luguentz Dort",
+   "Onyeka Okongwu"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "ATL",
+  "at": "2026-12-20T15:55:19.821106+00:00"
+ },
+ {
+  "team": "OKC",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Jared McCain",
+   "Kenrich Williams",
+   "Shai Gilgeous-Alexander",
+   "Aday Mara",
+   "Isaiah Hartenstein"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "OKC",
+  "at": "2026-12-20T15:55:19.821106+00:00"
+ },
+ {
+  "team": "NOP",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Jalen Green",
+   "Michael Porter Jr.",
+   "Jeremiah Fears",
+   "Zion Williamson",
+   "Yves Missi"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "NOP",
+  "at": "2026-12-20T15:55:19.821106+00:00"
+ },
+ {
+  "team": "SAS",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Stephon Castle",
+   "Julian Champagnie",
+   "Dylan Harper",
+   "Devin Vassell",
+   "Victor Wembanyama"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "SAS",
+  "at": "2026-12-20T15:55:19.821106+00:00"
+ },
+ {
+  "team": "BOS",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Jordan Walsh",
+   "Jayson Tatum",
+   "Derrick White",
+   "Paul George",
+   "Neemias Queta"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "BOS",
+  "at": "2026-12-20T15:55:19.821106+00:00"
+ },
+ {
+  "team": "DET",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Duncan Robinson",
+   "Ausar Thompson",
+   "Daniss Jenkins",
+   "John Collins",
+   "Jalen Duren"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "DET",
+  "at": "2026-12-20T15:55:19.821106+00:00"
+ },
+ {
+  "team": "MIL",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Tyler Herro",
+   "Ousmane Dieng",
+   "Ryan Rollins",
+   "Kyle Kuzma",
+   "Kel'el Ware"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "MIL",
+  "at": "2026-12-20T15:55:19.821106+00:00"
+ },
+ {
+  "team": "GSW",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Brandin Podziemski",
+   "Gui Santos",
+   "Stephen Curry",
+   "Yaxel Lendeborg",
+   "Draymond Green"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "GSW",
+  "at": "2026-12-20T15:55:19.821106+00:00"
+ },
+ {
+  "team": "LAC",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Brandon Ingram",
+   "Max Strus",
+   "Darius Garland",
+   "Kobe Sanders",
+   "Brook Lopez"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "LAC",
+  "at": "2026-12-20T15:55:19.821106+00:00"
+ },
+ {
+  "team": "IND",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Andrew Nembhard",
+   "Aaron Nesmith",
+   "Braden Smith",
+   "Pascal Siakam",
+   "Ivica Zubac"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "IND",
+  "at": "2026-12-20T15:55:19.821106+00:00"
+ },
+ {
+  "team": "DEN",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Christian Braun",
+   "Cameron Johnson",
+   "Jamal Murray",
+   "Rui Hachimura",
+   "Nikola Joki\u0107"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "DEN",
+  "at": "2026-12-20T02:01:53.361289+00:00"
+ },
+ {
+  "team": "LAL",
+  "kind": "changed",
+  "status": "confirmed",
+  "starters": [
+   "Austin Reaves",
+   "Ziaire Williams",
+   "Quentin Grimes",
+   "Jake LaRavia",
+   "Walker Kessler"
+  ],
+  "in": [
+   "Quentin Grimes"
+  ],
+  "out": [
+   "Collin Sexton"
+  ],
+  "team_dk": "LAL",
+  "at": "2026-12-20T02:01:53.361289+00:00"
+ },
+ {
+  "team": "DAL",
+  "kind": "changed",
+  "status": "confirmed",
+  "starters": [
+   "Caleb Martin",
+   "Zaccharie Risacher",
+   "Cooper Flagg",
+   "Morez Johnson Jr.",
+   "Daniel Gafford"
+  ],
+  "in": [
+   "Morez Johnson Jr."
+  ],
+  "out": [
+   "Santi Aldama"
+  ],
+  "team_dk": "DAL",
+  "at": "2026-12-20T01:31:57.457707+00:00"
+ },
+ {
+  "team": "CHI",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Norman Powell",
+   "Matas Buzelis",
+   "Josh Giddey",
+   "Isaac Okoro",
+   "Nic Claxton"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "CHI",
+  "at": "2026-12-20T01:31:57.457707+00:00"
+ },
+ {
+  "team": "DEN",
+  "kind": "changed",
+  "status": "expected",
+  "starters": [
+   "Christian Braun",
+   "Cameron Johnson",
+   "Jamal Murray",
+   "Rui Hachimura",
+   "Nikola Joki\u0107"
+  ],
+  "in": [
+   "Rui Hachimura"
+  ],
+  "out": [
+   "Derrick Jones Jr."
+  ],
+  "team_dk": "DEN",
+  "at": "2026-12-20T01:31:57.457707+00:00"
+ },
+ {
+  "team": "LAL",
+  "kind": "changed",
+  "status": "expected",
+  "starters": [
+   "Austin Reaves",
+   "Ziaire Williams",
+   "Collin Sexton",
+   "Jake LaRavia",
+   "Walker Kessler"
+  ],
+  "in": [
+   "Ziaire Williams"
+  ],
+  "out": [
+   "Matisse Thybulle"
+  ],
+  "team_dk": "LAL",
+  "at": "2026-12-20T01:31:57.457707+00:00"
+ },
+ {
+  "team": "ATL",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Nickeil Alexander-Walker",
+   "Dyson Daniels",
+   "Kingston Flemings",
+   "Luguentz Dort",
+   "Onyeka Okongwu"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "ATL",
+  "at": "2026-12-19T23:30:14.197284+00:00"
+ },
+ {
+  "team": "ORL",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Desmond Bane",
+   "Tristan da Silva",
+   "Jalen Suggs",
+   "Wendell Carter Jr.",
+   "Goga Bitadze"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "ORL",
+  "at": "2026-12-19T23:30:14.197284+00:00"
+ },
+ {
+  "team": "CHI",
+  "kind": "changed",
+  "status": "expected",
+  "starters": [
+   "Norman Powell",
+   "Isaac Okoro",
+   "Josh Giddey",
+   "Matas Buzelis",
+   "Nic Claxton"
+  ],
+  "in": [
+   "Nic Claxton"
+  ],
+  "out": [
+   "Jalen Smith"
+  ],
+  "team_dk": "CHI",
+  "at": "2026-12-19T19:58:47.829082+00:00"
+ },
+ {
+  "team": "LAL",
+  "kind": "changed",
+  "status": "expected",
+  "starters": [
+   "Austin Reaves",
+   "Matisse Thybulle",
+   "Collin Sexton",
+   "Jake LaRavia",
+   "Walker Kessler"
+  ],
+  "in": [
+   "Collin Sexton"
+  ],
+  "out": [
+   "Luka Don\u010di\u0107"
+  ],
+  "team_dk": "LAL",
+  "at": "2026-12-19T19:58:47.829082+00:00"
+ },
+ {
+  "team": "CHA",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Grayson Allen",
+   "Brandon Miller",
+   "Coby White",
+   "Naz Reid",
+   "Moussa Diabat\u00e9"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "CHA",
+  "at": "2026-12-19T17:49:07.256546+00:00"
+ },
+ {
+  "team": "POR",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Jayson Kent",
+   "Toumani Camara",
+   "Ja Morant",
+   "Deni Avdija",
+   "Donovan Clingan"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "POR",
+  "at": "2026-12-19T17:49:07.256546+00:00"
+ },
+ {
+  "team": "ATL",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Nickeil Alexander-Walker",
+   "Dyson Daniels",
+   "Kingston Flemings",
+   "Luguentz Dort",
+   "Onyeka Okongwu"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "ATL",
+  "at": "2026-12-19T17:49:07.256546+00:00"
+ },
+ {
+  "team": "ORL",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Desmond Bane",
+   "Tristan da Silva",
+   "Jalen Suggs",
+   "Wendell Carter Jr.",
+   "Goga Bitadze"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "ORL",
+  "at": "2026-12-19T17:49:07.256546+00:00"
+ },
+ {
+  "team": "DAL",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Caleb Martin",
+   "Zaccharie Risacher",
+   "Cooper Flagg",
+   "Santi Aldama",
+   "Daniel Gafford"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "DAL",
+  "at": "2026-12-19T17:49:07.256546+00:00"
+ },
+ {
+  "team": "CHI",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Norman Powell",
+   "Isaac Okoro",
+   "Josh Giddey",
+   "Matas Buzelis",
+   "Jalen Smith"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "CHI",
+  "at": "2026-12-19T17:49:07.256546+00:00"
+ },
+ {
+  "team": "DEN",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Christian Braun",
+   "Cameron Johnson",
+   "Jamal Murray",
+   "Derrick Jones Jr.",
+   "Nikola Joki\u0107"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "DEN",
+  "at": "2026-12-19T17:49:07.256546+00:00"
+ },
+ {
+  "team": "LAL",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Austin Reaves",
+   "Matisse Thybulle",
+   "Luka Don\u010di\u0107",
+   "Jake LaRavia",
+   "Walker Kessler"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "LAL",
+  "at": "2026-12-19T17:49:07.256546+00:00"
+ },
+ {
+  "team": "DET",
+  "kind": "changed",
+  "status": "confirmed",
+  "starters": [
+   "Isaiah Joe",
+   "Duncan Robinson",
+   "Daniss Jenkins",
+   "Ausar Thompson",
+   "John Collins"
+  ],
+  "in": [
+   "Isaiah Joe"
+  ],
+  "out": [
+   "Jalen Duren"
+  ],
+  "team_dk": "DET",
+  "at": "2026-12-19T01:47:44.064466+00:00"
+ },
+ {
+  "team": "MIA",
+  "kind": "changed",
+  "status": "confirmed",
+  "starters": [
+   "Klay Thompson",
+   "Pelle Larsson",
+   "Dru Smith",
+   "Giannis Antetokounmpo",
+   "Bam Adebayo"
+  ],
+  "in": [
+   "Dru Smith"
+  ],
+  "out": [
+   "Ryan Conwell"
+  ],
+  "team_dk": "MIA",
+  "at": "2026-12-19T01:47:44.064466+00:00"
+ },
+ {
+  "team": "LAC",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Kobe Sanders",
+   "Brandon Ingram",
+   "Darius Garland",
+   "Isaiah Jackson",
+   "Brook Lopez"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "LAC",
+  "at": "2026-12-19T01:47:44.064466+00:00"
+ },
+ {
+  "team": "MEM",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Cedric Coward",
+   "Jaylen Wells",
+   "Cam Spencer",
+   "Kris Murray",
+   "Zach Edey"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "MEM",
+  "at": "2026-12-19T01:47:44.064466+00:00"
+ },
+ {
+  "team": "HOU",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Amen Thompson",
+   "Kevin Durant",
+   "Fred VanVleet",
+   "Jabari Smith Jr.",
+   "Alperen Sengun"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "HOU",
+  "at": "2026-12-19T01:47:44.064466+00:00"
+ },
+ {
+  "team": "MIL",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Ryan Rollins",
+   "Ousmane Dieng",
+   "Brayden Burries",
+   "Kyle Kuzma",
+   "Kel'el Ware"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "MIL",
+  "at": "2026-12-19T01:47:44.064466+00:00"
+ },
+ {
+  "team": "PHX",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Devin Booker",
+   "Dillon Brooks",
+   "Dejounte Murray",
+   "Miles Bridges",
+   "Khaman Maluach"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "PHX",
+  "at": "2026-12-19T01:47:44.064466+00:00"
+ },
+ {
+  "team": "MIN",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Ayo Dosunmu",
+   "Jaden McDaniels",
+   "LaMelo Ball",
+   "Jonathan Kuminga",
+   "Rudy Gobert"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "MIN",
+  "at": "2026-12-19T01:47:44.064466+00:00"
+ },
+ {
+  "team": "LAL",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Matisse Thybulle",
+   "Jake LaRavia",
+   "Luka Don\u010di\u0107",
+   "Austin Reaves",
+   "Walker Kessler"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "LAL",
+  "at": "2026-12-19T01:47:44.064466+00:00"
+ },
+ {
+  "team": "NOP",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Jalen Green",
+   "Michael Porter Jr.",
+   "Jeremiah Fears",
+   "Zion Williamson",
+   "Yves Missi"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "NOP",
+  "at": "2026-12-19T01:47:44.064466+00:00"
+ },
+ {
+  "team": "SAC",
+  "kind": "changed",
+  "status": "confirmed",
+  "starters": [
+   "Zach LaVine",
+   "Precious Achiuwa",
+   "Darius Acuff Jr.",
+   "De'Andre Hunter",
+   "Domantas Sabonis"
+  ],
+  "in": [
+   "Precious Achiuwa"
+  ],
+  "out": [
+   "Leaky Black"
+  ],
+  "team_dk": "SAC",
+  "at": "2026-12-19T01:47:44.064466+00:00"
+ },
+ {
+  "team": "SAS",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Dylan Harper",
+   "Julian Champagnie",
+   "Stephon Castle",
+   "Devin Vassell",
+   "Victor Wembanyama"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "SAS",
+  "at": "2026-12-19T01:47:44.064466+00:00"
+ },
+ {
+  "team": "CHI",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Norman Powell",
+   "Matas Buzelis",
+   "Josh Giddey",
+   "Isaac Okoro",
+   "Jalen Smith"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "CHI",
+  "at": "2026-12-19T01:47:44.064466+00:00"
+ },
+ {
+  "team": "LAC",
+  "kind": "changed",
+  "status": "expected",
+  "starters": [
+   "Brandon Ingram",
+   "Kobe Sanders",
+   "Darius Garland",
+   "Isaiah Jackson",
+   "Brook Lopez"
+  ],
+  "in": [
+   "Kobe Sanders",
+   "Isaiah Jackson"
+  ],
+  "out": [
+   "Keaton Wagler",
+   "Max Strus"
+  ],
+  "team_dk": "LAC",
+  "at": "2026-12-19T00:34:07.006458+00:00"
+ },
+ {
+  "team": "MIL",
+  "kind": "changed",
+  "status": "expected",
+  "starters": [
+   "Brayden Burries",
+   "Ousmane Dieng",
+   "Ryan Rollins",
+   "Kyle Kuzma",
+   "Kel'el Ware"
+  ],
+  "in": [
+   "Brayden Burries",
+   "Ousmane Dieng"
+  ],
+  "out": [
+   "Tyler Herro",
+   "Caris LeVert"
+  ],
+  "team_dk": "MIL",
+  "at": "2026-12-19T00:34:07.006458+00:00"
+ },
+ {
+  "team": "CHA",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Brandon Miller",
+   "Grayson Allen",
+   "Dennis Schr\u00f6der",
+   "Naz Reid",
+   "Moussa Diabat\u00e9"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "CHA",
+  "at": "2026-12-18T23:52:23.509988+00:00"
+ },
+ {
+  "team": "OKC",
+  "kind": "changed",
+  "status": "confirmed",
+  "starters": [
+   "Jared McCain",
+   "Ajay Mitchell",
+   "Shai Gilgeous-Alexander",
+   "Kenrich Williams",
+   "Isaiah Hartenstein"
+  ],
+  "in": [
+   "Kenrich Williams"
+  ],
+  "out": [
+   "Aday Mara"
+  ],
+  "team_dk": "OKC",
+  "at": "2026-12-18T23:52:23.509988+00:00"
+ },
+ {
+  "team": "WAS",
+  "kind": "changed",
+  "status": "confirmed",
+  "starters": [
+   "AJ Dybantsa",
+   "Will Riley",
+   "Trae Young",
+   "Kyshawn George",
+   "Alex Sarr"
+  ],
+  "in": [
+   "Will Riley"
+  ],
+  "out": [
+   "Anthony Davis"
+  ],
+  "team_dk": "WAS",
+  "at": "2026-12-18T23:52:23.509988+00:00"
+ },
+ {
+  "team": "NYK",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Mikal Bridges",
+   "Josh Hart",
+   "Jalen Brunson",
+   "OG Anunoby",
+   "Karl-Anthony Towns"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "NYK",
+  "at": "2026-12-18T23:52:23.509988+00:00"
+ },
+ {
+  "team": "TOR",
+  "kind": "changed",
+  "status": "confirmed",
+  "starters": [
+   "Immanuel Quickley",
+   "RJ Barrett",
+   "Jamal Shead",
+   "Allen Graves",
+   "Jakob Poeltl"
+  ],
+  "in": [
+   "Jamal Shead"
+  ],
+  "out": [
+   "Ja'Kobe Walter"
+  ],
+  "team_dk": "TOR",
+  "at": "2026-12-18T23:52:23.509988+00:00"
+ },
+ {
+  "team": "GSW",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Brandin Podziemski",
+   "Gui Santos",
+   "Stephen Curry",
+   "Yaxel Lendeborg",
+   "Charles Bassey"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "GSW",
+  "at": "2026-12-18T23:52:23.509988+00:00"
+ },
+ {
+  "team": "ORL",
+  "kind": "changed",
+  "status": "expected",
+  "starters": [
+   "Anthony Black",
+   "Desmond Bane",
+   "Jalen Suggs",
+   "Tristan da Silva",
+   "Goga Bitadze"
+  ],
+  "in": [
+   "Anthony Black"
+  ],
+  "out": [
+   "Wendell Carter Jr."
+  ],
+  "team_dk": "ORL",
+  "at": "2026-12-18T23:52:23.509988+00:00"
+ },
+ {
+  "team": "MIA",
+  "kind": "changed",
+  "status": "expected",
+  "starters": [
+   "Klay Thompson",
+   "Pelle Larsson",
+   "Ryan Conwell",
+   "Giannis Antetokounmpo",
+   "Bam Adebayo"
+  ],
+  "in": [
+   "Ryan Conwell"
+  ],
+  "out": [
+   "Davion Mitchell"
+  ],
+  "team_dk": "MIA",
+  "at": "2026-12-18T18:15:04.461328+00:00"
+ },
+ {
+  "team": "GSW",
+  "kind": "changed",
+  "status": "expected",
+  "starters": [
+   "Brandin Podziemski",
+   "Gui Santos",
+   "Stephen Curry",
+   "Yaxel Lendeborg",
+   "Charles Bassey"
+  ],
+  "in": [
+   "Charles Bassey"
+  ],
+  "out": [
+   "Draymond Green"
+  ],
+  "team_dk": "GSW",
+  "at": "2026-12-18T17:57:07.882551+00:00"
+ },
+ {
+  "team": "LAC",
+  "kind": "changed",
+  "status": "expected",
+  "starters": [
+   "Keaton Wagler",
+   "Brandon Ingram",
+   "Darius Garland",
+   "Max Strus",
+   "Brook Lopez"
+  ],
+  "in": [
+   "Keaton Wagler"
+  ],
+  "out": [
+   "Kobe Sanders"
+  ],
+  "team_dk": "LAC",
+  "at": "2026-12-18T17:16:26.984758+00:00"
+ },
+ {
+  "team": "TOR",
+  "kind": "changed",
+  "status": "expected",
+  "starters": [
+   "Ja'Kobe Walter",
+   "RJ Barrett",
+   "Immanuel Quickley",
+   "Allen Graves",
+   "Jakob Poeltl"
+  ],
+  "in": [
+   "Allen Graves"
+  ],
+  "out": [
+   "Collin Murray-Boyles"
+  ],
+  "team_dk": "TOR",
+  "at": "2026-12-18T17:14:17.429215+00:00"
+ },
+ {
+  "team": "CHA",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Grayson Allen",
+   "Brandon Miller",
+   "Dennis Schr\u00f6der",
+   "Naz Reid",
+   "Moussa Diabat\u00e9"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "CHA",
+  "at": "2026-12-18T16:31:46.990075+00:00"
+ },
+ {
+  "team": "OKC",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Jared McCain",
+   "Ajay Mitchell",
+   "Shai Gilgeous-Alexander",
+   "Aday Mara",
+   "Isaiah Hartenstein"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "OKC",
+  "at": "2026-12-18T16:31:46.990075+00:00"
+ },
+ {
+  "team": "WAS",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Kyshawn George",
+   "AJ Dybantsa",
+   "Trae Young",
+   "Anthony Davis",
+   "Alex Sarr"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "WAS",
+  "at": "2026-12-18T16:31:46.990075+00:00"
+ },
+ {
+  "team": "NYK",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Josh Hart",
+   "Mikal Bridges",
+   "Jalen Brunson",
+   "OG Anunoby",
+   "Karl-Anthony Towns"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "NYK",
+  "at": "2026-12-18T16:31:46.990075+00:00"
+ },
+ {
+  "team": "TOR",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Ja'Kobe Walter",
+   "RJ Barrett",
+   "Immanuel Quickley",
+   "Collin Murray-Boyles",
+   "Jakob Poeltl"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "TOR",
+  "at": "2026-12-18T16:31:46.990075+00:00"
+ },
+ {
+  "team": "GSW",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Brandin Podziemski",
+   "Gui Santos",
+   "Stephen Curry",
+   "Yaxel Lendeborg",
+   "Draymond Green"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "GSW",
+  "at": "2026-12-18T16:31:46.990075+00:00"
+ },
+ {
+  "team": "BOS",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Jordan Walsh",
+   "Jayson Tatum",
+   "Derrick White",
+   "Paul George",
+   "Neemias Queta"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "BOS",
+  "at": "2026-12-18T16:31:46.990075+00:00"
+ },
+ {
+  "team": "UTA",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Svi Mykhailiuk",
+   "Ace Bailey",
+   "Keyonte George",
+   "Lauri Markkanen",
+   "Jusuf Nurki\u0107"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "UTA",
+  "at": "2026-12-18T16:31:46.990075+00:00"
+ },
+ {
+  "team": "BKN",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Trey Murphy III",
+   "Danny Wolf",
+   "Mikel Brown Jr.",
+   "Julius Randle",
+   "Day'Ron Sharpe"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "BKN",
+  "at": "2026-12-18T16:31:46.990075+00:00"
+ },
+ {
+  "team": "ORL",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Desmond Bane",
+   "Tristan da Silva",
+   "Jalen Suggs",
+   "Wendell Carter Jr.",
+   "Goga Bitadze"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "ORL",
+  "at": "2026-12-18T16:31:46.990075+00:00"
+ },
+ {
+  "team": "DET",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Duncan Robinson",
+   "Ausar Thompson",
+   "Daniss Jenkins",
+   "John Collins",
+   "Jalen Duren"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "DET",
+  "at": "2026-12-18T16:31:46.990075+00:00"
+ },
+ {
+  "team": "CLE",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Donovan Mitchell",
+   "Sam Merrill",
+   "James Harden",
+   "Evan Mobley",
+   "Jarrett Allen"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "CLE",
+  "at": "2026-12-18T16:31:46.990075+00:00"
+ },
+ {
+  "team": "MIA",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Klay Thompson",
+   "Pelle Larsson",
+   "Davion Mitchell",
+   "Giannis Antetokounmpo",
+   "Bam Adebayo"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "MIA",
+  "at": "2026-12-18T16:31:46.990075+00:00"
+ },
+ {
+  "team": "LAC",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Brandon Ingram",
+   "Max Strus",
+   "Darius Garland",
+   "Kobe Sanders",
+   "Brook Lopez"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "LAC",
+  "at": "2026-12-18T16:31:46.990075+00:00"
+ },
+ {
+  "team": "MEM",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Cedric Coward",
+   "Jaylen Wells",
+   "Cam Spencer",
+   "Kris Murray",
+   "Zach Edey"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "MEM",
+  "at": "2026-12-18T16:31:46.990075+00:00"
+ },
+ {
+  "team": "HOU",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Amen Thompson",
+   "Kevin Durant",
+   "Fred VanVleet",
+   "Jabari Smith Jr.",
+   "Alperen Sengun"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "HOU",
+  "at": "2026-12-18T16:31:46.990075+00:00"
+ },
+ {
+  "team": "MIL",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Tyler Herro",
+   "Caris LeVert",
+   "Ryan Rollins",
+   "Kyle Kuzma",
+   "Kel'el Ware"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "MIL",
+  "at": "2026-12-18T16:31:46.990075+00:00"
+ },
+ {
+  "team": "PHX",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Devin Booker",
+   "Dillon Brooks",
+   "Dejounte Murray",
+   "Miles Bridges",
+   "Khaman Maluach"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "PHX",
+  "at": "2026-12-18T16:31:46.990075+00:00"
+ },
+ {
+  "team": "MIN",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Ayo Dosunmu",
+   "Jonathan Kuminga",
+   "LaMelo Ball",
+   "Jaden McDaniels",
+   "Rudy Gobert"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "MIN",
+  "at": "2026-12-18T16:31:46.990075+00:00"
+ },
+ {
+  "team": "LAL",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Austin Reaves",
+   "Matisse Thybulle",
+   "Luka Don\u010di\u0107",
+   "Jake LaRavia",
+   "Walker Kessler"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "LAL",
+  "at": "2026-12-18T16:31:46.990075+00:00"
+ },
+ {
+  "team": "NOP",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Jalen Green",
+   "Michael Porter Jr.",
+   "Jeremiah Fears",
+   "Zion Williamson",
+   "Yves Missi"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "NOP",
+  "at": "2026-12-18T16:31:46.990075+00:00"
+ },
+ {
+  "team": "SAC",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Zach LaVine",
+   "Leaky Black",
+   "Darius Acuff Jr.",
+   "De'Andre Hunter",
+   "Domantas Sabonis"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "SAC",
+  "at": "2026-12-18T16:31:46.990075+00:00"
+ },
+ {
+  "team": "SAS",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Stephon Castle",
+   "Julian Champagnie",
+   "Dylan Harper",
+   "Devin Vassell",
+   "Victor Wembanyama"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "SAS",
+  "at": "2026-12-18T16:31:46.990075+00:00"
+ },
+ {
+  "team": "CHI",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Norman Powell",
+   "Isaac Okoro",
+   "Josh Giddey",
+   "Matas Buzelis",
+   "Jalen Smith"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "CHI",
+  "at": "2026-12-18T16:31:46.990075+00:00"
+ },
+ {
+  "team": "POR",
+  "kind": "changed",
+  "status": "confirmed",
+  "starters": [
+   "Deni Avdija",
+   "Toumani Camara",
+   "Ja Morant",
+   "Jayson Kent",
+   "Donovan Clingan"
+  ],
+  "in": [
+   "Jayson Kent"
+  ],
+  "out": [
+   "Sidy Cissoko"
+  ],
+  "team_dk": "POR",
+  "at": "2026-12-16T03:48:13.392406+00:00"
+ },
+ {
+  "team": "POR",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Deni Avdija",
+   "Toumani Camara",
+   "Ja Morant",
+   "Sidy Cissoko",
+   "Donovan Clingan"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "POR",
+  "at": "2026-12-16T03:34:07.907269+00:00"
+ },
+ {
+  "team": "DEN",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Christian Braun",
+   "Cameron Johnson",
+   "Jamal Murray",
+   "Aaron Gordon",
+   "Nikola Joki\u0107"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "DEN",
+  "at": "2026-12-16T03:34:07.907269+00:00"
+ },
+ {
+  "team": "CLE",
+  "kind": "changed",
+  "status": "confirmed",
+  "starters": [
+   "Donovan Mitchell",
+   "Sam Merrill",
+   "James Harden",
+   "Evan Mobley",
+   "Jarrett Allen"
+  ],
+  "in": [
+   "Sam Merrill"
+  ],
+  "out": [
+   "Meleek Thomas"
+  ],
+  "team_dk": "CLE",
+  "at": "2026-12-16T00:42:33.695726+00:00"
+ },
+ {
+  "team": "SAS",
+  "kind": "changed",
+  "status": "confirmed",
+  "starters": [
+   "Devin Vassell",
+   "Julian Champagnie",
+   "Stephon Castle",
+   "Carter Bryant",
+   "Victor Wembanyama"
+  ],
+  "in": [
+   "Carter Bryant"
+  ],
+  "out": [
+   "Harrison Barnes"
+  ],
+  "team_dk": "SAS",
+  "at": "2026-12-16T00:42:33.695726+00:00"
+ },
+ {
+  "team": "SAS",
+  "kind": "changed",
+  "status": "expected",
+  "starters": [
+   "Julian Champagnie",
+   "Devin Vassell",
+   "Stephon Castle",
+   "Harrison Barnes",
+   "Victor Wembanyama"
+  ],
+  "in": [
+   "Harrison Barnes"
+  ],
+  "out": [
+   "Dylan Harper"
+  ],
+  "team_dk": "SAS",
+  "at": "2026-12-15T23:39:23.736883+00:00"
+ },
+ {
+  "team": "CLE",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Donovan Mitchell",
+   "Meleek Thomas",
+   "James Harden",
+   "Evan Mobley",
+   "Jarrett Allen"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "CLE",
+  "at": "2026-12-15T16:04:46.932512+00:00"
+ },
+ {
+  "team": "SAS",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Stephon Castle",
+   "Julian Champagnie",
+   "Dylan Harper",
+   "Devin Vassell",
+   "Victor Wembanyama"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "SAS",
+  "at": "2026-12-15T16:04:46.932512+00:00"
+ },
+ {
+  "team": "POR",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Sidy Cissoko",
+   "Toumani Camara",
+   "Ja Morant",
+   "Deni Avdija",
+   "Donovan Clingan"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "POR",
+  "at": "2026-12-15T16:04:46.932512+00:00"
+ },
+ {
+  "team": "DEN",
+  "kind": "expected",
+  "status": "expected",
+  "starters": [
+   "Christian Braun",
+   "Cameron Johnson",
+   "Jamal Murray",
+   "Aaron Gordon",
+   "Nikola Joki\u0107"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "DEN",
+  "at": "2026-12-15T16:04:46.932512+00:00"
+ },
+ {
+  "team": "LAL",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Quentin Grimes",
+   "Matisse Thybulle",
+   "Austin Reaves",
+   "Jake LaRavia",
+   "Walker Kessler"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "LAL",
+  "at": "2026-12-15T02:40:10.908147+00:00"
+ },
+ {
+  "team": "NOP",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Jalen Green",
+   "Michael Porter Jr.",
+   "Jeremiah Fears",
+   "Zion Williamson",
+   "Yves Missi"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "NOP",
+  "at": "2026-12-15T02:40:10.908147+00:00"
+ },
+ {
+  "team": "PHX",
+  "kind": "changed",
+  "status": "confirmed",
+  "starters": [
+   "Devin Booker",
+   "Dillon Brooks",
+   "Collin Gillespie",
+   "Miles Bridges",
+   "Khaman Maluach"
+  ],
+  "in": [
+   "Collin Gillespie"
+  ],
+  "out": [
+   "Dejounte Murray"
+  ],
+  "team_dk": "PHX",
+  "at": "2026-12-15T01:37:07.961279+00:00"
+ },
+ {
+  "team": "UTA",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Darryn Peterson",
+   "Ace Bailey",
+   "Keyonte George",
+   "Lauri Markkanen",
+   "Jusuf Nurki\u0107"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "UTA",
+  "at": "2026-12-15T01:37:07.961279+00:00"
+ },
+ {
+  "team": "MIN",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Ayo Dosunmu",
+   "Jaden McDaniels",
+   "LaMelo Ball",
+   "Jonathan Kuminga",
+   "Rudy Gobert"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "MIN",
+  "at": "2026-12-15T01:37:07.961279+00:00"
+ },
+ {
+  "team": "PHX",
+  "kind": "changed",
+  "status": "confirmed",
+  "starters": [
+   "Devin Booker",
+   "Dillon Brooks",
+   "Dejounte Murray",
+   "Miles Bridges",
+   "Khaman Maluach"
+  ],
+  "in": [
+   "Dejounte Murray"
+  ],
+  "out": [
+   "Collin Gillespie"
+  ],
+  "team_dk": "PHX",
+  "at": "2026-12-15T01:32:14.328885+00:00"
+ },
+ {
+  "team": "ATL",
+  "kind": "changed",
+  "status": "confirmed",
+  "starters": [
+   "Nickeil Alexander-Walker",
+   "Dyson Daniels",
+   "Kingston Flemings",
+   "Luguentz Dort",
+   "Onyeka Okongwu"
+  ],
+  "in": [
+   "Luguentz Dort"
+  ],
+  "out": [
+   "Aaron Wiggins"
+  ],
+  "team_dk": "ATL",
+  "at": "2026-12-15T01:32:14.328885+00:00"
+ },
+ {
+  "team": "HOU",
+  "kind": "changed",
+  "status": "confirmed",
+  "starters": [
+   "Amen Thompson",
+   "Tari Eason",
+   "Marcus Smart",
+   "Kevin Durant",
+   "Jabari Smith Jr."
+  ],
+  "in": [
+   "Tari Eason"
+  ],
+  "out": [
+   "Steven Adams"
+  ],
+  "team_dk": "HOU",
+  "at": "2026-12-15T01:17:14.773932+00:00"
+ },
+ {
+  "team": "NYK",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Mikal Bridges",
+   "Josh Hart",
+   "Jalen Brunson",
+   "OG Anunoby",
+   "Karl-Anthony Towns"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "NYK",
+  "at": "2026-12-15T01:17:14.773932+00:00"
+ },
+ {
+  "team": "MIL",
+  "kind": "changed",
+  "status": "confirmed",
+  "starters": [
+   "Tyler Herro",
+   "Caris LeVert",
+   "Ryan Rollins",
+   "Nate Ament",
+   "Kel'el Ware"
+  ],
+  "in": [
+   "Caris LeVert"
+  ],
+  "out": [
+   "Ousmane Dieng"
+  ],
+  "team_dk": "MIL",
+  "at": "2026-12-15T00:44:29.193678+00:00"
+ },
+ {
+  "team": "MEM",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Cedric Coward",
+   "Jaylen Wells",
+   "Cam Spencer",
+   "Kris Murray",
+   "Zach Edey"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "MEM",
+  "at": "2026-12-15T00:44:29.193678+00:00"
+ },
+ {
+  "team": "GSW",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Brandin Podziemski",
+   "Gui Santos",
+   "Stephen Curry",
+   "Yaxel Lendeborg",
+   "Draymond Green"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "GSW",
+  "at": "2026-12-15T00:44:29.193678+00:00"
+ },
+ {
+  "team": "DAL",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Caleb Martin",
+   "P.J. Washington",
+   "Cooper Flagg",
+   "Santi Aldama",
+   "Daniel Gafford"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "DAL",
+  "at": "2026-12-15T00:37:41.645836+00:00"
+ },
+ {
+  "team": "HOU",
+  "kind": "changed",
+  "status": "expected",
+  "starters": [
+   "Amen Thompson",
+   "Kevin Durant",
+   "Marcus Smart",
+   "Jabari Smith Jr.",
+   "Steven Adams"
+  ],
+  "in": [
+   "Steven Adams"
+  ],
+  "out": [
+   "Alperen Sengun"
+  ],
+  "team_dk": "HOU",
+  "at": "2026-12-15T00:37:41.645836+00:00"
+ },
+ {
+  "team": "CHI",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Norman Powell",
+   "Matas Buzelis",
+   "Josh Giddey",
+   "Isaac Okoro",
+   "Jalen Smith"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "CHI",
+  "at": "2026-12-15T00:35:08.595622+00:00"
+ },
+ {
+  "team": "MIA",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Klay Thompson",
+   "Pelle Larsson",
+   "Davion Mitchell",
+   "Giannis Antetokounmpo",
+   "Bam Adebayo"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "MIA",
+  "at": "2026-12-15T00:35:08.595622+00:00"
+ },
+ {
+  "team": "BOS",
+  "kind": "changed",
+  "status": "confirmed",
+  "starters": [
+   "Jordan Walsh",
+   "Paul George",
+   "Derrick White",
+   "Sam Hauser",
+   "Neemias Queta"
+  ],
+  "in": [
+   "Sam Hauser"
+  ],
+  "out": [
+   "Ron Harper Jr."
+  ],
+  "team_dk": "BOS",
+  "at": "2026-12-15T00:12:47.814424+00:00"
+ },
+ {
+  "team": "WAS",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "AJ Dybantsa",
+   "Kyshawn George",
+   "Trae Young",
+   "Anthony Davis",
+   "Alex Sarr"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "WAS",
+  "at": "2026-12-15T00:12:47.814424+00:00"
+ },
+ {
+  "team": "TOR",
+  "kind": "changed",
+  "status": "confirmed",
+  "starters": [
+   "Ja'Kobe Walter",
+   "Jamison Battle",
+   "Immanuel Quickley",
+   "Scottie Barnes",
+   "Jakob Poeltl"
+  ],
+  "in": [
+   "Jamison Battle"
+  ],
+  "out": [
+   "Allen Graves"
+  ],
+  "team_dk": "TOR",
+  "at": "2026-12-14T23:53:54.387308+00:00"
+ },
+ {
+  "team": "DET",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Isaiah Joe",
+   "Duncan Robinson",
+   "Daniss Jenkins",
+   "Ausar Thompson",
+   "John Collins"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "DET",
+  "at": "2026-12-14T23:53:54.387308+00:00"
+ },
+ {
+  "team": "BKN",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Danny Wolf",
+   "Julius Randle",
+   "Mikel Brown Jr.",
+   "Noah Clowney",
+   "Day'Ron Sharpe"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "BKN",
+  "at": "2026-12-14T23:53:54.387308+00:00"
+ },
+ {
+  "team": "ORL",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Desmond Bane",
+   "Tristan da Silva",
+   "Jalen Suggs",
+   "Wendell Carter Jr.",
+   "Goga Bitadze"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "ORL",
+  "at": "2026-12-14T23:53:54.387308+00:00"
+ },
+ {
+  "team": "PHI",
+  "kind": "changed",
+  "status": "confirmed",
+  "starters": [
+   "VJ Edgecombe",
+   "Kentavious Caldwell-Pope",
+   "Tyrese Maxey",
+   "LeBron James",
+   "Joel Embiid"
+  ],
+  "in": [
+   "Kentavious Caldwell-Pope"
+  ],
+  "out": [
+   "Dominick Barlow"
+  ],
+  "team_dk": "PHI",
+  "at": "2026-12-14T23:53:54.387308+00:00"
+ },
+ {
+  "team": "CHA",
+  "kind": "confirmed",
+  "status": "confirmed",
+  "starters": [
+   "Grayson Allen",
+   "Brandon Miller",
+   "Coby White",
+   "Naz Reid",
+   "Moussa Diabat\u00e9"
+  ],
+  "in": [],
+  "out": [],
+  "team_dk": "CHA",
+  "at": "2026-12-14T23:39:02.119390+00:00"
+ },
+ {
+  "team": "DAL",
+  "kind": "changed",
+  "status": "expected",
+  "starters": [
+   "Caleb Martin",
+   "P.J. Washington",
+   "Cooper Flagg",
+   "Santi Aldama",
+   "Daniel Gafford"
+  ],
+  "in": [
+   "Santi Aldama"
+  ],
+  "out": [
+   "Zaccharie Risacher"
+  ],
+  "team_dk": "DAL",
+  "at": "2026-12-14T23:31:34.996267+00:00"
+ },
+ {
+  "team": "TOR",
+  "kind": "changed",
+  "status": "expected",
+  "starters": [
+   "Ja'Kobe Walter",
+   "Allen Graves",
+   "Immanuel Quickley",
+   "Scottie Barnes",
+   "Jakob Poeltl"
+  ],
+  "in": [
+   "Allen Graves"
+  ],
+  "out": [
+   "RJ Barrett"
+  ],
+  "team_dk": "TOR",
+  "at": "2026-12-14T20:19:26.853124+00:00"
+ }
+]

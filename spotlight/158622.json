@@ -1,0 +1,353 @@
+{
+ "slate_id": 158622,
+ "updated_at": "2026-12-21T06:54:17.810604+00:00",
+ "kind": "classic",
+ "games": 1,
+ "cards": [
+  {
+   "type": "same_situation",
+   "player": "Paul Reed",
+   "team": "DET",
+   "salary": 5100,
+   "proj": 16.6,
+   "own": 2.4,
+   "headline": "Paul Reed without Jalen Duren",
+   "detail": "Averaged 30.8 DK pts in 31 games without them (vs 14.7 with). Hit 6x tonight's salary (31+ pts) in 14 of 31.",
+   "evidence": {
+    "games_without": 31,
+    "avg_without": 30.8,
+    "z": 7.26,
+    "avg_with": 14.7,
+    "hits_6x": 14,
+    "last_without": "2026-12-05"
+   },
+   "strength": 7.264,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Ryan Rollins",
+   "team": "MIL",
+   "salary": 6300,
+   "proj": 34.7,
+   "own": 34.1,
+   "headline": "Ryan Rollins without Tyler Herro, Jaime Jaquez Jr., Nate Ament",
+   "detail": "Averaged 35.3 DK pts in 75 games without them (vs 22.6 with). Hit 6x tonight's salary (38+ pts) in 28 of 75.",
+   "evidence": {
+    "games_without": 75,
+    "avg_without": 35.3,
+    "z": 5.67,
+    "avg_with": 22.6,
+    "hits_6x": 28,
+    "last_without": "2026-12-18"
+   },
+   "strength": 5.668,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Jericho Sims",
+   "team": "MIL",
+   "salary": 3300,
+   "proj": 2.7,
+   "own": 0.4,
+   "headline": "Jericho Sims without Tyler Herro, Jaime Jaquez Jr., Nate Ament",
+   "detail": "Averaged 15.1 DK pts in 66 games without them (vs 4.9 with). Hit 6x tonight's salary (20+ pts) in 21 of 66.",
+   "evidence": {
+    "games_without": 66,
+    "avg_without": 15.1,
+    "z": 5.47,
+    "avg_with": 4.9,
+    "hits_6x": 21,
+    "last_without": "2026-04-12"
+   },
+   "strength": 5.473,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "AJ Green",
+   "team": "MIL",
+   "salary": 3500,
+   "proj": 20.7,
+   "own": 16.7,
+   "headline": "AJ Green without Tyler Herro, Jaime Jaquez Jr., Nate Ament",
+   "detail": "Averaged 18.9 DK pts in 79 games without them (vs 10.9 with). Hit 6x tonight's salary (21+ pts) in 31 of 79.",
+   "evidence": {
+    "games_without": 79,
+    "avg_without": 18.9,
+    "z": 4.2,
+    "avg_with": 10.9,
+    "hits_6x": 31,
+    "last_without": "2026-12-18"
+   },
+   "strength": 4.202,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Daniss Jenkins",
+   "team": "DET",
+   "salary": 6200,
+   "proj": 28.5,
+   "own": 12.1,
+   "headline": "Daniss Jenkins without Jalen Duren",
+   "detail": "Averaged 28.1 DK pts in 36 games without them (vs 18.6 with). Hit 6x tonight's salary (37+ pts) in 7 of 36.",
+   "evidence": {
+    "games_without": 36,
+    "avg_without": 28.1,
+    "z": 4.04,
+    "avg_with": 18.6,
+    "hits_6x": 7,
+    "last_without": "2026-12-18"
+   },
+   "strength": 4.043,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Andrew Nembhard",
+   "team": "IND",
+   "salary": 6700,
+   "proj": 29.2,
+   "own": 14.0,
+   "headline": "Andrew Nembhard without Tyrese Haliburton",
+   "detail": "Averaged 33.7 DK pts in 73 games without them (vs 22.6 with). Hit 6x tonight's salary (40+ pts) in 13 of 73.",
+   "evidence": {
+    "games_without": 73,
+    "avg_without": 33.7,
+    "z": 3.94,
+    "avg_with": 22.6,
+    "hits_6x": 13,
+    "last_without": "2026-12-17"
+   },
+   "strength": 3.935,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Ousmane Dieng",
+   "team": "MIL",
+   "salary": 4400,
+   "proj": 17.3,
+   "own": 4.4,
+   "headline": "Ousmane Dieng without Tyler Herro, Jaime Jaquez Jr., Nate Ament",
+   "detail": "Averaged 23.8 DK pts in 31 games without them (vs 9.5 with). Hit 6x tonight's salary (26+ pts) in 12 of 31.",
+   "evidence": {
+    "games_without": 31,
+    "avg_without": 23.8,
+    "z": 3.86,
+    "avg_with": 9.5,
+    "hits_6x": 12,
+    "last_without": "2026-12-18"
+   },
+   "strength": 3.86,
+   "strong": true
+  },
+  {
+   "type": "surprise_start",
+   "player": "Kobe Sanders",
+   "team": "LAC",
+   "salary": 3600,
+   "proj": 19.2,
+   "own": 11.4,
+   "headline": "Kobe Sanders is starting (2 starts in his last 10)",
+   "detail": "Projected 28 minutes now. Historically 7.6% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.2
+   },
+   "strength": 1.5,
+   "strong": true
+  },
+  {
+   "type": "surprise_start",
+   "player": "Jalen Slawson",
+   "team": "IND",
+   "salary": 3500,
+   "proj": 24.1,
+   "own": 45.0,
+   "headline": "Jalen Slawson is starting (0 starts in his last 10)",
+   "detail": "Projected 25 minutes now. Historically 7.6% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.0
+   },
+   "strength": 1.5,
+   "strong": true
+  },
+  {
+   "type": "surprise_start",
+   "player": "Baba Miller",
+   "team": "LAC",
+   "salary": 3400,
+   "proj": 22.1,
+   "own": 29.7,
+   "headline": "Baba Miller is starting (0 starts in his last 10)",
+   "detail": "Projected 23 minutes now. Historically 7.6% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.0
+   },
+   "strength": 1.5,
+   "strong": true
+  },
+  {
+   "type": "surprise_start",
+   "player": "Luka Garza",
+   "team": "BOS",
+   "salary": 3300,
+   "proj": 19.2,
+   "own": 16.2,
+   "headline": "Luka Garza is starting (0 starts in his last 10)",
+   "detail": "Projected 17 minutes now. Historically 7.6% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.0
+   },
+   "strength": 1.5,
+   "strong": true
+  },
+  {
+   "type": "winning_profile",
+   "player": "Isaiah Jackson",
+   "team": "LAC",
+   "salary": 4000,
+   "proj": 24.8,
+   "own": 18.4,
+   "headline": "Isaiah Jackson fits the winning profile, and the field is light on him",
+   "detail": "On small slates (16 in the history), players ranked 1\u20133 in projected value appeared in 34% of the winning lineups. His projected ownership: 18%.",
+   "evidence": {
+    "suggested_exposure": 34.19,
+    "own": 18.4
+   },
+   "strength": 1.973,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Amari Williams",
+   "team": "BOS",
+   "salary": 3000,
+   "proj": 0.0,
+   "own": 0.2,
+   "headline": "Amari Williams fits the winning profile, and the field is light on him",
+   "detail": "On small slates (16 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 15% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 15.17,
+    "own": 0.2
+   },
+   "strength": 1.871,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Isaac Jones",
+   "team": "DET",
+   "salary": 3000,
+   "proj": 0.1,
+   "own": 0.2,
+   "headline": "Isaac Jones fits the winning profile, and the field is light on him",
+   "detail": "On small slates (16 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 15% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 15.17,
+    "own": 0.2
+   },
+   "strength": 1.871,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Bogoljub Markovic",
+   "team": "MIL",
+   "salary": 3000,
+   "proj": 0.0,
+   "own": 0.2,
+   "headline": "Bogoljub Markovic fits the winning profile, and the field is light on him",
+   "detail": "On small slates (16 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 15% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 15.17,
+    "own": 0.2
+   },
+   "strength": 1.87,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Chris Cenac Jr.",
+   "team": "BOS",
+   "salary": 3000,
+   "proj": 0.1,
+   "own": 0.2,
+   "headline": "Chris Cenac Jr. fits the winning profile, and the field is light on him",
+   "detail": "On small slates (16 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 15% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 15.17,
+    "own": 0.2
+   },
+   "strength": 1.87,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Dillon Mitchell",
+   "team": "BOS",
+   "salary": 3000,
+   "proj": 0.1,
+   "own": 0.2,
+   "headline": "Dillon Mitchell fits the winning profile, and the field is light on him",
+   "detail": "On small slates (16 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 15% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 15.17,
+    "own": 0.2
+   },
+   "strength": 1.87,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Malevy Leons",
+   "team": "GSW",
+   "salary": 3000,
+   "proj": 0.5,
+   "own": 0.2,
+   "headline": "Malevy Leons fits the winning profile, and the field is light on him",
+   "detail": "On small slates (16 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 15% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 15.17,
+    "own": 0.2
+   },
+   "strength": 1.869,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Ron Harper Jr.",
+   "team": "BOS",
+   "salary": 3200,
+   "proj": 0.9,
+   "own": 0.2,
+   "headline": "Ron Harper Jr. fits the winning profile, and the field is light on him",
+   "detail": "On small slates (16 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 15% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 15.17,
+    "own": 0.2
+   },
+   "strength": 1.868,
+   "strong": false
+  },
+  {
+   "type": "surprise_start",
+   "player": "Brayden Burries",
+   "team": "MIL",
+   "salary": 5900,
+   "proj": 35.4,
+   "own": 51.2,
+   "headline": "Brayden Burries is starting (2 starts in his last 10)",
+   "detail": "Projected 32 minutes now. Historically 7.6% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.2
+   },
+   "strength": 1.5,
+   "strong": false
+  }
+ ],
+ "size_bucket": "small",
+ "history_slates": 16
+}

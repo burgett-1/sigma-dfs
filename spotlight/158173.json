@@ -1,0 +1,138 @@
+{
+ "slate_id": 158173,
+ "updated_at": "2026-12-12T06:33:03.681754+00:00",
+ "kind": "showdown",
+ "games": 1,
+ "cards": [
+  {
+   "type": "winning_profile",
+   "player": "Sam Hauser",
+   "team": "BOS",
+   "salary": 3600,
+   "proj": 8.6,
+   "own": 4.6,
+   "headline": "Sam Hauser fits the winning profile, and the field is light on him",
+   "detail": "On small slates (12 in the history), players ranked 11\u201315 in projected value appeared in 22% of the winning lineups. His projected ownership: 5%.",
+   "evidence": {
+    "suggested_exposure": 22.32,
+    "own": 4.6
+   },
+   "strength": 2.221,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Luka Garza",
+   "team": "BOS",
+   "salary": 1000,
+   "proj": 2.8,
+   "own": 5.2,
+   "headline": "Luka Garza fits the winning profile, and the field is light on him",
+   "detail": "On small slates (12 in the history), players ranked 11\u201315 in projected value appeared in 22% of the winning lineups. His projected ownership: 5%.",
+   "evidence": {
+    "suggested_exposure": 22.32,
+    "own": 5.2
+   },
+   "strength": 2.143,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Ja'Kobi Gillespie",
+   "team": "SAS",
+   "salary": 1000,
+   "proj": 1.5,
+   "own": 1.8,
+   "headline": "Ja'Kobi Gillespie fits the winning profile, and the field is light on him",
+   "detail": "On small slates (12 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 2%.",
+   "evidence": {
+    "suggested_exposure": 18.62,
+    "own": 1.8
+   },
+   "strength": 2.105,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Tarris Reed Jr.",
+   "team": "SAS",
+   "salary": 1600,
+   "proj": 2.4,
+   "own": 1.8,
+   "headline": "Tarris Reed Jr. fits the winning profile, and the field is light on him",
+   "detail": "On small slates (12 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 2%.",
+   "evidence": {
+    "suggested_exposure": 18.62,
+    "own": 1.8
+   },
+   "strength": 2.098,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Harrison Barnes",
+   "team": "SAS",
+   "salary": 1200,
+   "proj": 2.2,
+   "own": 2.3,
+   "headline": "Harrison Barnes fits the winning profile, and the field is light on him",
+   "detail": "On small slates (12 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 2%.",
+   "evidence": {
+    "suggested_exposure": 18.62,
+    "own": 2.3
+   },
+   "strength": 2.044,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "David Jones-Garcia",
+   "team": "SAS",
+   "salary": 1000,
+   "proj": 1.9,
+   "own": 2.5,
+   "headline": "David Jones-Garcia fits the winning profile, and the field is light on him",
+   "detail": "On small slates (12 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 3%.",
+   "evidence": {
+    "suggested_exposure": 18.62,
+    "own": 2.5
+   },
+   "strength": 2.011,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Jordan McLaughlin",
+   "team": "SAS",
+   "salary": 2000,
+   "proj": 4.5,
+   "own": 3.6,
+   "headline": "Jordan McLaughlin fits the winning profile, and the field is light on him",
+   "detail": "On small slates (12 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 4%.",
+   "evidence": {
+    "suggested_exposure": 18.62,
+    "own": 3.6
+   },
+   "strength": 1.874,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Chris Cenac Jr.",
+   "team": "BOS",
+   "salary": 1000,
+   "proj": 0.1,
+   "own": 0.6,
+   "headline": "Chris Cenac Jr. fits the winning profile, and the field is light on him",
+   "detail": "On small slates (12 in the history), players ranked 16\u201325 in projected value appeared in 13% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 13.07,
+    "own": 0.6
+   },
+   "strength": 1.555,
+   "strong": false
+  }
+ ],
+ "size_bucket": "small",
+ "history_slates": 12
+}

@@ -1,0 +1,13 @@
+{
+ "version": 1,
+ "sport": "MMA",
+ "generated_at": "2026-12-21T02:17:31.371299+00:00",
+ "method": "walk-forward by card, fights before each card only; win probability from an Elo rating (no historical odds are free)",
+ "win_prob_source": "rating",
+ "scoring": {
+  "id": "mma-v1",
+  "verified": false,
+  "source": "RotoWire / DK MMA scoring (P3-1.2; DK page returned 403)"
+ },
+ "runtime_s": 0.0
+}
