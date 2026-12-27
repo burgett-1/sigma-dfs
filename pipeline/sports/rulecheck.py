@@ -197,10 +197,16 @@ def rows(sport, reg=None) -> list[dict]:
             note = "Opponent pairs: allowed (owner-confirmed OA-5, 2026-12-12)"
         out.append(_row(1, f"{kn}: opponent rule (max per game / bout)", f"{p}.max_per_game", k.get("max_per_game"),
                         SECTION[1], note))
+        if "max_hitters_per_team" in k:       # W4b (MLB): the 4b rulecheck exception (new rule key)
+            out.append(_row(1, f"{kn}: max hitters from one team (pitchers excluded)", f"{p}.max_hitters_per_team",
+                            k.get("max_hitters_per_team"), SECTION[1]))
         if k.get("stack_rules"):
             out.append(_row(1, f"{kn}: lineup rules", f"{p}.stack_rules", k.get("stack_rules"), SECTION[1]))
     for gt, g in sorted((s.get("game_types") or {}).items()):
         out.append(_row(1, f"game type {gt}", f"game_types.{gt}", g, SECTION[1]))
+    if s.get("game_type_names"):              # W4b (MLB): game types learned by name (unverified until pinned)
+        out.append(_row(1, "game types learned by name", "game_type_names", s.get("game_type_names"), SECTION[1],
+                        "other names are ignored (not modelled)"))
     # 2. contest-specific
     for kn, k in kinds.items():
         for i, sl in enumerate(k.get("slots") or []):

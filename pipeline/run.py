@@ -741,6 +741,7 @@ def main(argv=None) -> int:
     args = ap.parse_args(argv)
     logging.basicConfig(level=logging.DEBUG if args.verbose else logging.INFO,
                         format="%(asctime)s %(levelname)s %(name)s: %(message)s")
+    health.install_log_scrub()      # A4BR-1: urllib3 log lines never carry an odds key
     if args.backfill:
         logs = history.backfill_season(history.load(), args.backfill)
         history.save(logs)

@@ -119,6 +119,12 @@ def list_draft_groups(now: datetime, sport: str = "NBA") -> list[Slate]:
         start_win = now - timedelta(hours=float(lob.get("keep_after_start_hours", 0)))
         end_win = now + timedelta(hours=float(lob.get("lookahead_hours", 24)))
     classic_ct = int(next((v.get("csv_ct") for v in game_types.values() if v.get("kind") == "classic"), 70) or 70)
+    names_map = cfg.get("game_type_names") or {}       # only sports that set it (MLB); other sports unchanged
+    type_names = {}
+    if names_map:
+        for t in data.get("GameTypes") or data.get("gameTypes") or []:
+            if isinstance(t, dict) and t.get("GameTypeId") is not None:
+                type_names[int(t["GameTypeId"])] = str(t.get("Name") or t.get("Description") or "").strip()
     out: list[Slate] = []
     seen_list = seen_by_sport.setdefault(sport, [])
     seen_list.clear()
@@ -133,6 +139,8 @@ def list_draft_groups(now: datetime, sport: str = "NBA") -> list[Slate]:
         ct = g.get("ContestTypeId") or gt
         if gt is not None:
             gcfg = game_types.get(str(int(gt)))
+            if gcfg is None and names_map:          # W4.14.2 / W4b.2 #1 (MLB): learn the kind by name
+                gcfg = _learn_game_type(sport, g, int(gt), type_names, names_map, ct)
             if gcfg is None:
                 continue
             kind = gcfg.get("kind", "classic")
@@ -158,6 +166,30 @@ def list_draft_groups(now: datetime, sport: str = "NBA") -> list[Slate]:
     # de-duplicate (the lobby lists one row per draft group, but be safe)
     uniq = {s.draft_group_id: s for s in out}
     return sort_slates(list(uniq.values()))
+
+
+# W4.14.2 (MLB): GameTypeIds learned from the lobby's GameTypes names (unverified until pinned
+# in the registry's game_types). {sport: {game type id: {"name", "kind" or None}}}
+learned_game_types: dict[str, dict[int, dict]] = {}
+
+
+def _learn_game_type(sport: str, g: dict, gt: int, type_names: dict, names_map: dict, ct) -> dict | None:
+    """{'kind', 'csv_ct', 'learned'} for a group whose GameTypeId the registry doesn't pin,
+    by the lobby's game type name. Any other name: one health note per group, no CSV fetch."""
+    name = type_names.get(gt) or str(g.get("GameType") or "").strip()
+    kind = names_map.get(name)
+    seen_ids = learned_game_types.setdefault(sport, {})
+    if kind is None:
+        dg = int(g.get("DraftGroupId") or 0)
+        noted = seen_ids.setdefault(gt, {"name": name, "kind": None, "groups": []})
+        if dg not in noted["groups"]:
+            noted["groups"].append(dg)
+            health.ok(f"{sport} game type {gt}", f"{sport} {name or 'unnamed type'} not modelled")
+        return None
+    if gt not in seen_ids:
+        health.fail(f"{sport} game type {gt}", f"{sport} game type {gt} learned (unverified): {name} -> {kind}")
+    seen_ids[gt] = {"name": name, "kind": kind}
+    return {"kind": kind, "csv_ct": int(ct or gt), "learned": True}
 
 
 def sort_slates(slates: list[Slate]) -> list[Slate]:

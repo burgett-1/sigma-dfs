@@ -162,6 +162,14 @@ function nasHeaderChips(meta,slate){
     m.grid_set===false&&ph==="pre_qualifying"?ch("pq","E[start]",YE,"Starts are expected values until the grid is set"):null,
     ch("ou","Ownership uncalibrated",YE,"No NASCAR contest exports yet: projected ownership is model-only")];
 }
+// W4.14.8 MLB header: lineups confirmed n/m teams, and the totals source
+function mlbHeaderChips(meta){
+  var m=meta||{},lc=m.lineups_confirmed,mk=m.market;
+  var ch=function(k,t,col,title){return <span key={k} className="chip" title={title||""} style={{background:alpha(col,14),color:col,alignSelf:"center"}}>{t}</span>;};
+  return [m.modelled===false&&m.note?ch("nm",m.note,YE,"C4B-1: MLB publishes nothing until the two prior seasons are 95% in its history and their backfill (Savant, handedness, postponement table) is done"):null,
+    lc&&lc.of?ch("lc","lineups confirmed "+lc.teams+"/"+lc.of+" teams",lc.teams>=lc.of?GR:YE,"Teams whose batting order is posted (StatsAPI)"):null,
+    ch("mk",typeof mk==="string"&&mk?mk:"model totals (no market)",MU,"Team totals come from the game simulation; a market blend is used only when the MLB odds key is set (not backtested)")];
+}
 function colVal(p,k){if(k.indexOf("nas.")===0)return p.nas?p.nas[k.slice(4)]:0;return p[k];}
 function nasCells(p,td){
   var n=p.nas||{};var pc=function(x){return x==null||isNaN(x)?"—":(x*100).toFixed(1)+"%";};var f=function(x,d){return x==null||isNaN(x)?"—":x.toFixed(d);};
@@ -179,12 +187,73 @@ function nasFields(d){
 function fmtTee(iso){try{return new Date(iso).toLocaleTimeString([],{hour:"numeric",minute:"2-digit"});}catch(e){return "";}}
 // NHL: inferred line / power-play unit ("L1 · PP1") and a goalie's start probability
 function unitChips(p){
+  if(p.mlb)return mlbChips(p);
   var parts=[];
   if(p.line)parts.push(p.line.charAt(0)==="F"?"L"+p.line.slice(1):p.line);
   if(p.pp_unit)parts.push("PP"+p.pp_unit);
   var unit=parts.length?<span title="Inferred from recent shift charts" style={{marginLeft:5,fontSize:9,color:MU,fontWeight:700}}>{parts.join(" · ")}</span>:null;
   var st=p.pStart!=null&&!isNaN(p.pStart)?<span title="Chance this goalie starts" style={{marginLeft:5,fontSize:9,color:p.pStart>=0.9?GR:p.pStart>=0.5?YE:RE,fontWeight:700}}>{"start "+Math.round(p.pStart*100)+"%"}</span>:null;
   return parts.length||st?<span>{unit}{st}</span>:null;
+}
+// W4.14.8 MLB: order, confirmed / projected lineup, PStart, P(HR), opposing SP and hand,
+// park and weather, postponement risk (PPD >= 10%). Classic only (specs[kind] || specs.classic).
+var MLBK=["Order","LineupConfirmed","PPD","OppSP","OppHand","PHR","Park","Roof","Weather","RunsProj"];
+function mlbFields(c,mi){
+  if(!mi||mi.Order==null||mi.Order<0)return null;
+  var g=function(k){var j=mi[k];return j==null||j<0?"":safeStr(c[j]).trim();};
+  var n=function(k){var v=g(k);return v===""||isNaN(Number(v))?null:Number(v);};
+  return {order:toInt(g("Order"))||0,confirmed:g("LineupConfirmed").toLowerCase()==="true",ppd:n("PPD"),oppSP:g("OppSP"),
+    oppHand:g("OppHand"),pHR:n("PHR"),park:g("Park"),roof:g("Roof"),weather:g("Weather"),runsProj:n("RunsProj")};
+}
+function mlbIsPitcher(p){return (p.positions&&p.positions.length?p.positions:[p.pos]).indexOf("P")!==-1;}
+function mlbChips(p){
+  var m=p.mlb;if(!m)return null;
+  var pc=function(x){return Math.round(x*100)+"%";};
+  var chip=function(k,t,col,title){return <span key={k} title={title||""} style={{marginLeft:5,fontSize:9,color:col||MU,fontWeight:700}}>{t}</span>;};
+  var out=[],pit=mlbIsPitcher(p);
+  var likely=m.confirmed||(p.pStart!=null&&p.pStart>=0.5);
+  if(!pit&&m.order>0&&likely)out.push(chip("o","#"+m.order,TX,m.confirmed?"Batting order":"Most likely batting order (projected)"));
+  if(!pit)out.push(m.confirmed?(m.order>0?chip("c","✓ confirmed",GR,"Lineup confirmed (StatsAPI)"):chip("c","not in lineup",RE,"His team's lineup is posted without him: he scores 0")):chip("c","projected",YE,"Lineup not posted yet: projected from recent lineups"));
+  if(!pit&&!m.confirmed&&p.pStart!=null&&!isNaN(p.pStart))out.push(chip("ps","start "+pc(p.pStart),p.pStart>=0.9?GR:p.pStart>=0.5?YE:RE,"Chance he is in the starting nine (PStart)"));
+  if(pit&&p.pStart!=null&&!isNaN(p.pStart)&&p.pStart>0)out.push(chip("ps",p.pStart>=0.99?"SP":"SP? "+pc(p.pStart),p.pStart>=0.99?GR:YE,p.pStart>=0.99?"Probable starter":"No probable posted: the top-salary pitcher, 50%"));
+  if(!pit&&m.pHR!=null&&m.pHR>=0.005)out.push(chip("hr","HR "+pc(m.pHR),m.pHR>=0.15?GR:MU,"Chance of at least one home run"));
+  if(m.oppSP)out.push(chip("sp","vs "+m.oppSP+(m.oppHand?" ("+m.oppHand+")":""),MU,"Opposing probable starter and his throwing hand"));
+  var wx=m.roof==="dome"?"dome":m.weather;
+  if(m.park||wx)out.push(chip("pk",[m.park,wx].filter(Boolean).join(" · "),MU,"Park and first-pitch weather (wind toward centre field; approximate bearings)"));
+  if(m.ppd!=null&&m.ppd>=0.10)out.push(chip("pp","PPD "+pc(m.ppd),RE,"Postponement risk: rain at an open-air park (calibrated on observed rain). A postponed game scores 0."));
+  return out.length?<span>{out}</span>:null;
+}
+// W4.14.8 stacks panel: per team, the model's runs, the team's summed hitter ownership and the
+// best consecutive 4- and 5-man stacks by projection (batting order wraps from 9 to 1)
+function mlbStacks(players){
+  var teams={};
+  players.forEach(function(p){if(!p.mlb||mlbIsPitcher(p))return;var t=teams[p.team]=teams[p.team]||{team:p.team,opp:p.opp,runs:null,own:0,h:[]};
+    if(p.mlb.runsProj!=null)t.runs=p.mlb.runsProj;t.own+=p.own||0;if(p.mlb.order>0)t.h.push(p);});
+  var best=function(h,k){
+    var by={};h.forEach(function(p){var o=p.mlb.order;if(!by[o]||(by[o].proj||0)<(p.proj||0))by[o]=p;});
+    var top=null;
+    for(var s=1;s<=9;s++){var ps=[];for(var j=0;j<k;j++){var x=by[((s-1+j)%9)+1];if(x)ps.push(x);}
+      if(ps.length<k)continue;var tot=ps.reduce(function(a,p){return a+(p.proj||0);},0),own=ps.reduce(function(a,p){return a+(p.own||0);},0);
+      if(!top||tot>top.proj)top={from:s,proj:tot,own:own,names:ps.map(function(p){return p.name;})};}
+    return top;
+  };
+  return Object.keys(teams).map(function(k){var t=teams[k];t.s4=best(t.h,4);t.s5=best(t.h,5);return t;})
+    .sort(function(a,b){return (b.runs||0)-(a.runs||0);});
+}
+function MLBStacksPanel(props){
+  var rows=mlbStacks(props.players||[]);if(!rows.length)return null;
+  var f=function(x,d){return x==null||isNaN(x)?"—":x.toFixed(d);};
+  var st=function(s){return s?<span title={s.names.join(", ")}>{"#"+s.from+"–"+(((s.from-1+s.n-1)%9)+1)+" · "+f(s.proj,1)+" pts · "+f(s.own,0)+"%"}</span>:"—";};
+  rows.forEach(function(t){if(t.s4)t.s4.n=4;if(t.s5)t.s5.n=5;});
+  var th={textAlign:"left",padding:"4px 8px",fontSize:11,color:MU,fontWeight:700},td={padding:"4px 8px",fontSize:12};
+  return <details className="mlb-stacks" style={{marginBottom:12}} open={props.open}>
+    <summary style={{cursor:"pointer",fontWeight:700,fontSize:13}}>{"Stacks by team"}</summary>
+    <div className="scroll-x"><table className="data-table" style={{width:"100%",borderCollapse:"collapse",marginTop:6}}>
+      <thead><tr><th style={th}>{"Team"}</th><th style={th} title="Model runs (game simulation; no market unless the MLB odds key is set)">{"Runs"}</th><th style={th} title="Summed projected ownership of the team's hitters">{"Stack own"}</th><th style={th} title="Best consecutive 4 hitters by projection (order wraps 9 to 1). Hover for names">{"Top 4-man"}</th><th style={th} title="Best consecutive 5 hitters by projection. Hover for names">{"Top 5-man"}</th></tr></thead>
+      <tbody>{rows.map(function(t){return <tr key={t.team}><td style={td}><b>{t.team}</b><span style={{color:MU,fontSize:10}}>{t.opp?" vs "+t.opp:""}</span></td>
+        <td style={td} className="num">{f(t.runs,2)}</td><td style={td} className="num">{f(t.own,0)+"%"}</td>
+        <td style={td}>{st(t.s4)}</td><td style={td}>{st(t.s5)}</td></tr>;})}</tbody>
+    </table></div></details>;
 }
 function prettyStatus(s){return{OUT:"Out",DOUBTFUL:"Doubtful",QUESTIONABLE:"Questionable",PROBABLE:"Probable","":"Available"}[s]||s;}
 function splitLine(line){
@@ -215,6 +284,8 @@ function parseProjections(text,sport){
   var W3K=["Bout","PWin","PKO","PSUB","PDEC","PR1","OddsSource","LowHistory","PCut","PTop10","PTop20","Wave","Tee","Modelled",
     "Start","StartBasis","PTop5","ELed","EFast","PDNF","PDUp","TrackType","PQual"],w3i={};
   W3K.forEach(function(k){w3i[k]=xi(k);});
+  // W4.14.8 MLB (registry csv_extra): batting order, lineup status, opposing SP, HR odds, park and weather
+  var mlbi={};MLBK.forEach(function(k){mlbi[k]=xi(k);});
   var players=[];
   for(var i=1;i<lines.length;i++){
     var c=splitLine(lines[i]);
@@ -247,7 +318,8 @@ function parseProjections(text,sport){
         pStart:iPS<0||safeStr(c[iPS]).trim()===""?null:toFloat(c[iPS]),
         cptOwn:iCpt<0||safeStr(c[iCpt]).trim()===""?null:toFloat(c[iCpt]),
         ind:w3Fields(c,w3i),
-        nas:nasFields(w3Fields(c,w3i))
+        nas:nasFields(w3Fields(c,w3i)),
+        mlb:mlbFields(c,mlbi)
       });
     }
   }
@@ -1587,7 +1659,7 @@ export default function App(){
         </Fragment>
       );
     });
-    poolContent=<div><div style={{display:"flex",gap:6,marginBottom:12,flexWrap:"wrap",alignItems:"center"}}>{posButtons}<span className="muted" style={{fontSize:11,marginLeft:"auto"}}>{"Click a player for the full outcome curve"+(histBuckets?" · Hist. own uses "+historyDoc.contests.length+" real contests":"")}</span></div><div className="scroll-x sticky-head" style={{maxHeight:"75vh",overflowY:"auto"}}><table className="data-table" style={{width:"100%",borderCollapse:"collapse",fontSize:12}}><thead><tr>{colHeaders}</tr></thead><tbody>{playerRows}</tbody></table></div></div>;
+    poolContent=<div>{spCode==="MLB"?<ToolBoundary><MLBStacksPanel players={players}/></ToolBoundary>:null}<div style={{display:"flex",gap:6,marginBottom:12,flexWrap:"wrap",alignItems:"center"}}>{posButtons}<span className="muted" style={{fontSize:11,marginLeft:"auto"}}>{"Click a player for the full outcome curve"+(histBuckets?" · Hist. own uses "+historyDoc.contests.length+" real contests":"")}</span></div><div className="scroll-x sticky-head" style={{maxHeight:"75vh",overflowY:"auto"}}><table className="data-table" style={{width:"100%",borderCollapse:"collapse",fontSize:12}}><thead><tr>{colHeaders}</tr></thead><tbody>{playerRows}</tbody></table></div></div>;
   }
 
   var lineupsContent;
@@ -1829,6 +1901,7 @@ export default function App(){
           {!isNBA?((sportCfg.ui&&sportCfg.ui.badges)||[]).map(function(b){return <span key={b} className="chip" style={{background:alpha(YE,14),color:YE,alignSelf:"center"}}>{b}</span>;}):null}
           {spCode==="MMA"?<span className="chip" title="DK allows both fighters of a bout. Sims price the pair as strongly anticorrelated." style={{background:alpha(MU,14),color:MU,alignSelf:"center"}}>{"Opponent pairs allowed"}</span>:null}
           {spCode==="NAS"?nasHeaderChips(meta,curSlate):null}
+          {spCode==="MLB"?mlbHeaderChips(meta):null}
           {spCode==="GOLF"&&meta&&meta.modelled===false?<span className="chip" title={meta.note||""} style={{background:alpha(YE,14),color:YE,alignSelf:"center"}}>{"Not modelled (thin data)"}</span>:null}
           {spCode==="GOLF"?<span className="chip" title="Until the run window is extended (OA-1), golf projections are final by 02:00 ET the night before and live updates start at 08:00 ET" style={{background:alpha(MU,14),color:MU,alignSelf:"center"}}>{"Final 02:00 ET · live from 08:00 ET"}</span>:null}
           {spCode==="GOLF"&&meta&&meta.event?<span className="chip" title={meta.limits||""} style={{background:alpha(ACC,12),color:ACC,alignSelf:"center"}}>{meta.event}</span>:null}

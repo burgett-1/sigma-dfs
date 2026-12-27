@@ -375,7 +375,9 @@ function SportAccuracy({ audit }) {
   const dk = (audit.dk_points && audit.dk_points.overall) || null;
   const sc = audit.scoring || {};
   const badge = sc.verified === false ? <span className="chip" style={{ background: alpha(YE, 14), color: YE }}>{"Scoring unverified"}</span> : null;
-  if (!dk) return <EmptyState title="Accuracy report not available yet." text={audit.note || "The weekly backtest has not run yet."} />;
+  // C4B-2 (Wave 4b): MLB's audit.json carries the read-with-care note (no NFL-style dk_points block)
+  if (!dk) return <EmptyState title={audit.sport === "MLB" && audit.note ? "MLB model accuracy" : "Accuracy report not available yet."}
+    text={audit.note || "The weekly backtest has not run yet."} />;
   const sb = (audit.distribution && audit.distribution.held_out && audit.distribution.held_out.share_below) || {};
   const calPts = Object.keys(sb).map((k) => [Number(k) * 100, Number(sb[k]) * 100]).filter((p) => fin(p[0]) && fin(p[1])).sort((a, b) => a[0] - b[0]);
   const byPos = audit.dk_points.by_position || {};

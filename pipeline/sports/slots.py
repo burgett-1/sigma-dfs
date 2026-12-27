@@ -36,6 +36,7 @@ class SlotSpec:
     max_per_game: int = 0          # W3: e.g. MMA 1 = no fighter with his opponent (0 = no rule)
     team_sport: bool = True        # W3: false for MMA / GOLF (each player is his own "team")
     field_pair_rate: float = 0.0   # W4.1 (OA-5 / R3): share of field lineups with an opponent pair (0 = no-pair field)
+    max_hitters_per_team: int = 0  # W4b (MLB DK rule): at most N non-pitchers (no P eligibility) per team; 0 = no rule
 
     @property
     def size(self) -> int:
@@ -108,6 +109,7 @@ def _spec_cached(sport: str, kind: str, reg_id: int) -> SlotSpec:
         aliases=dict(s.get("position_aliases") or {}),
         max_per_game=int(k.get("max_per_game", 0) or 0), team_sport=s.get("team_sport", True) is not False,
         field_pair_rate=float(k.get("field_pair_rate", 0.0) or 0.0),
+        max_hitters_per_team=int(k.get("max_hitters_per_team", 0) or 0),
     )
 
 
@@ -204,6 +206,22 @@ def assign(codes: list[int], masks: tuple, order: list[int] | None = None) -> li
     return [res[s] for s in range(len(masks))]
 
 
+def hitters_ok(team_codes, sp: SlotSpec) -> bool:
+    """W4b (MLB): DK's "max N hitters from one team" rule. A hitter is a player with no
+    P eligibility; pitchers are excluded from the count. Works on partial lineups."""
+    cap = sp.max_hitters_per_team
+    if not cap:
+        return True
+    pb = sp.bit("P")
+    counts: dict = {}
+    for team, code in team_codes:
+        if not (int(code) & pb):
+            counts[team] = counts.get(team, 0) + 1
+            if counts[team] > cap:
+                return False
+    return True
+
+
 def lineup_legal(players: list[dict], sp: SlotSpec, stack: bool = True) -> bool:
     """DraftKings legality (+ registry stack rules) of a complete lineup in slot
     order. players: [{id, code, salary, cpt_salary?, team, opp, game}]. The web
@@ -225,6 +243,8 @@ def lineup_legal(players: list[dict], sp: SlotSpec, stack: bool = True) -> bool:
         games = [p["game"] for p in players]
         if max(games.count(g) for g in set(games)) > sp.max_per_game:
             return False
+    if sp.max_hitters_per_team and not hitters_ok([(p["team"], p["code"]) for p in players], sp):
+        return False                    # W4b: a DK rule (builds, field and late swap alike)
     if not sp.team_sport:
         return True
     if len({p["team"] for p in players}) < sp.min_teams:
@@ -244,10 +264,11 @@ def lineup_legal(players: list[dict], sp: SlotSpec, stack: bool = True) -> bool:
         for d in (p for p in players if p["code"] & dst):
             if any(q["opp"] == d["team"] for q in qbs):
                 return False
-    g = sp.bit("G")
+    mlb = bool(sr.get("mlb_pitcher_rules"))          # W4b: P plays the goalie role; the rule is a build preference
+    g = sp.bit("P") if mlb else sp.bit("G")
     goalies = [p for p in players if g and p["code"] & g]
     skaters = [p for p in players if not (g and p["code"] & g)]
-    if sr.get("no_goalie_vs_skaters"):
+    if sr.get("no_goalie_vs_skaters") and (stack or not mlb):
         for k in goalies:
             if any(p["team"] == k["opp"] for p in skaters):
                 return False

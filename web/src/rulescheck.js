@@ -92,9 +92,14 @@ export function rows(s) {
     out.push(row(1, `${kn}: minimum games`, `${p}.min_games`, k.min_games, "none = no minimum"));
     out.push(row(1, `${kn}: opponent rule (max per game / bout)`, `${p}.max_per_game`, k.max_per_game,
       s.code === "MMA" ? "Opponent pairs: allowed (owner-confirmed OA-5, 2026-12-12)" : "none = no opponent rule"));
+    // W4b (MLB, A4B-7): the 5-hitter rule; only where the key exists, so other sports' rows are unchanged
+    if ("max_hitters_per_team" in k) out.push(row(1, `${kn}: max hitters from one team (pitchers excluded)`, `${p}.max_hitters_per_team`, k.max_hitters_per_team));
     if (k.stack_rules && Object.keys(k.stack_rules).length) out.push(row(1, `${kn}: lineup rules`, `${p}.stack_rules`, k.stack_rules));
   }
   for (const gt of Object.keys(s.game_types || {}).sort()) out.push(row(1, `game type ${gt}`, `game_types.${gt}`, s.game_types[gt]));
+  // W4b (MLB, A4B-7): game types learned by name (outside the rules hash, as in Python)
+  if (s.game_type_names && Object.keys(s.game_type_names).length)
+    out.push(row(1, "game types learned by name", "game_type_names", s.game_type_names, "other names are ignored (not modelled)"));
   for (const [kn, k] of Object.entries(kinds)) {
     (k.slots || []).forEach((sl, i) => {
       if ("mult" in sl) out.push(row(2, `${kn}: ${sl.label} multiplier (points and salary)`, `kinds.${kn}.slots[${i}].mult`, sl.mult));

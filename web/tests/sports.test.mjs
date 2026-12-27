@@ -53,8 +53,8 @@ const idx = parseSportsIndex({ sports: [{ code: "NBA", status: "live" }, { code:
 check(idx.map((s) => s.code).join() === "NBA,NFL" && idx[1].base === "nfl/" && !idx[1].scoring_verified, "sports.json NBA + NFL");
 // F3: never strand a viewer on a sport the index doesn't list
 check(SP.pickInitialSport("nfl", null, REG) === "NFL" && SP.pickInitialSport(null, "NFL", REG) === "NFL", "initial sport from ?sport= or the saved choice");
-check(SP.pickInitialSport("MLB", null, REG) === "NBA" && SP.pickInitialSport("XYZ", "MLB", REG) === "NBA" && SP.pickInitialSport(null, null, REG) === "NBA",
-  "?sport=MLB (disabled stub) / unknown / nothing -> NBA");
+check(SP.pickInitialSport("CFB", null, REG) === "NBA" && SP.pickInitialSport("XYZ", "CFB", REG) === "NBA" && SP.pickInitialSport(null, null, REG) === "NBA",
+  "?sport=CFB (disabled) / unknown / nothing -> NBA");   // B12: MLB is enabled; CFB is the disabled sport now
 const nbaNfl = parseSportsIndex({ sports: [{ code: "NBA" }, { code: "NFL" }] }, REG);
 check(SP.listedSport("NFL", nbaNfl) === "NFL" && SP.listedSport("NFL", null) === "NBA" &&
   SP.listedSport("NFL", parseSportsIndex(null, REG)) === "NBA" && SP.listedSport("NFL", parseSportsIndex({ sports: [{ code: "NBA" }] }, REG)) === "NBA",

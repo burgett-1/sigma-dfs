@@ -1,0 +1,297 @@
+{
+ "_note": "Hand-maintained (W4.14.1). Keyed by the DK home-team code; matched to StatsAPI by venue name (aliases for renames). cf_bearing = home plate -> centre field, degrees from north, APPROXIMATE (flagged; used only for wind out/in). roof: open | retractable | dome. Venues not listed here (neutral-site and overseas games) get no weather or park effect and a health note.",
+ "bearing_verified": false,
+ "parks": {
+  "ARI": {
+   "venue": "Chase Field",
+   "aliases": [],
+   "lat": 33.4455,
+   "lon": -112.0667,
+   "roof": "retractable",
+   "cf_bearing": 0,
+   "altitude_ft": 1082
+  },
+  "ATH": {
+   "venue": "Sutter Health Park",
+   "aliases": [],
+   "lat": 38.5804,
+   "lon": -121.5135,
+   "roof": "open",
+   "cf_bearing": 50,
+   "altitude_ft": 30
+  },
+  "ATL": {
+   "venue": "Truist Park",
+   "aliases": [],
+   "lat": 33.8907,
+   "lon": -84.4677,
+   "roof": "open",
+   "cf_bearing": 150,
+   "altitude_ft": 1050
+  },
+  "BAL": {
+   "venue": "Oriole Park at Camden Yards",
+   "aliases": [],
+   "lat": 39.2839,
+   "lon": -76.6217,
+   "roof": "open",
+   "cf_bearing": 30,
+   "altitude_ft": 30
+  },
+  "BOS": {
+   "venue": "Fenway Park",
+   "aliases": [],
+   "lat": 42.3467,
+   "lon": -71.0972,
+   "roof": "open",
+   "cf_bearing": 45,
+   "altitude_ft": 20
+  },
+  "CHC": {
+   "venue": "Wrigley Field",
+   "aliases": [],
+   "lat": 41.9484,
+   "lon": -87.6553,
+   "roof": "open",
+   "cf_bearing": 37,
+   "altitude_ft": 600
+  },
+  "CIN": {
+   "venue": "Great American Ball Park",
+   "aliases": [],
+   "lat": 39.0974,
+   "lon": -84.5066,
+   "roof": "open",
+   "cf_bearing": 120,
+   "altitude_ft": 490
+  },
+  "CLE": {
+   "venue": "Progressive Field",
+   "aliases": [],
+   "lat": 41.4962,
+   "lon": -81.6852,
+   "roof": "open",
+   "cf_bearing": 5,
+   "altitude_ft": 650
+  },
+  "COL": {
+   "venue": "Coors Field",
+   "aliases": [],
+   "lat": 39.7559,
+   "lon": -104.9942,
+   "roof": "open",
+   "cf_bearing": 0,
+   "altitude_ft": 5200
+  },
+  "CWS": {
+   "venue": "Rate Field",
+   "aliases": [
+    "Guaranteed Rate Field"
+   ],
+   "lat": 41.8299,
+   "lon": -87.6338,
+   "roof": "open",
+   "cf_bearing": 130,
+   "altitude_ft": 595
+  },
+  "DET": {
+   "venue": "Comerica Park",
+   "aliases": [],
+   "lat": 42.339,
+   "lon": -83.0485,
+   "roof": "open",
+   "cf_bearing": 150,
+   "altitude_ft": 600
+  },
+  "HOU": {
+   "venue": "Daikin Park",
+   "aliases": [
+    "Minute Maid Park"
+   ],
+   "lat": 29.7573,
+   "lon": -95.3555,
+   "roof": "retractable",
+   "cf_bearing": 345,
+   "altitude_ft": 40
+  },
+  "KC": {
+   "venue": "Kauffman Stadium",
+   "aliases": [],
+   "lat": 39.0517,
+   "lon": -94.4803,
+   "roof": "open",
+   "cf_bearing": 45,
+   "altitude_ft": 750
+  },
+  "LAA": {
+   "venue": "Angel Stadium",
+   "aliases": [],
+   "lat": 33.8003,
+   "lon": -117.8827,
+   "roof": "open",
+   "cf_bearing": 45,
+   "altitude_ft": 160
+  },
+  "LAD": {
+   "venue": "Dodger Stadium",
+   "aliases": [
+    "UNIQLO Field at Dodger Stadium"
+   ],
+   "lat": 34.0739,
+   "lon": -118.24,
+   "roof": "open",
+   "cf_bearing": 25,
+   "altitude_ft": 500
+  },
+  "MIA": {
+   "venue": "loanDepot park",
+   "aliases": [],
+   "lat": 25.7781,
+   "lon": -80.2197,
+   "roof": "retractable",
+   "cf_bearing": 45,
+   "altitude_ft": 10
+  },
+  "MIL": {
+   "venue": "American Family Field",
+   "aliases": [],
+   "lat": 43.028,
+   "lon": -87.9712,
+   "roof": "retractable",
+   "cf_bearing": 135,
+   "altitude_ft": 600
+  },
+  "MIN": {
+   "venue": "Target Field",
+   "aliases": [],
+   "lat": 44.9817,
+   "lon": -93.2776,
+   "roof": "open",
+   "cf_bearing": 90,
+   "altitude_ft": 840
+  },
+  "NYM": {
+   "venue": "Citi Field",
+   "aliases": [],
+   "lat": 40.7571,
+   "lon": -73.8458,
+   "roof": "open",
+   "cf_bearing": 30,
+   "altitude_ft": 20
+  },
+  "NYY": {
+   "venue": "Yankee Stadium",
+   "aliases": [],
+   "lat": 40.8296,
+   "lon": -73.9262,
+   "roof": "open",
+   "cf_bearing": 75,
+   "altitude_ft": 55
+  },
+  "PHI": {
+   "venue": "Citizens Bank Park",
+   "aliases": [],
+   "lat": 39.9061,
+   "lon": -75.1665,
+   "roof": "open",
+   "cf_bearing": 15,
+   "altitude_ft": 20
+  },
+  "PIT": {
+   "venue": "PNC Park",
+   "aliases": [],
+   "lat": 40.4469,
+   "lon": -80.0057,
+   "roof": "open",
+   "cf_bearing": 115,
+   "altitude_ft": 730
+  },
+  "SD": {
+   "venue": "Petco Park",
+   "aliases": [],
+   "lat": 32.7073,
+   "lon": -117.1566,
+   "roof": "open",
+   "cf_bearing": 0,
+   "altitude_ft": 20
+  },
+  "SEA": {
+   "venue": "T-Mobile Park",
+   "aliases": [],
+   "lat": 47.5914,
+   "lon": -122.3325,
+   "roof": "retractable",
+   "cf_bearing": 45,
+   "altitude_ft": 20
+  },
+  "SF": {
+   "venue": "Oracle Park",
+   "aliases": [],
+   "lat": 37.7786,
+   "lon": -122.3893,
+   "roof": "open",
+   "cf_bearing": 85,
+   "altitude_ft": 10
+  },
+  "STL": {
+   "venue": "Busch Stadium",
+   "aliases": [],
+   "lat": 38.6226,
+   "lon": -90.1928,
+   "roof": "open",
+   "cf_bearing": 60,
+   "altitude_ft": 465
+  },
+  "TB": {
+   "venue": "Tropicana Field",
+   "aliases": [],
+   "lat": 27.7682,
+   "lon": -82.6534,
+   "roof": "dome",
+   "cf_bearing": 45,
+   "altitude_ft": 45
+  },
+  "TEX": {
+   "venue": "Globe Life Field",
+   "aliases": [],
+   "lat": 32.7473,
+   "lon": -97.0847,
+   "roof": "retractable",
+   "cf_bearing": 45,
+   "altitude_ft": 550
+  },
+  "TOR": {
+   "venue": "Rogers Centre",
+   "aliases": [],
+   "lat": 43.6414,
+   "lon": -79.3894,
+   "roof": "retractable",
+   "cf_bearing": 0,
+   "altitude_ft": 270
+  },
+  "WSH": {
+   "venue": "Nationals Park",
+   "aliases": [],
+   "lat": 38.873,
+   "lon": -77.0074,
+   "roof": "open",
+   "cf_bearing": 30,
+   "altitude_ft": 25
+  }
+ },
+ "temporary": {
+  "TB_2025": {
+   "venue": "George M. Steinbrenner Field",
+   "aliases": [],
+   "lat": 27.9803,
+   "lon": -82.5067,
+   "roof": "open",
+   "cf_bearing": 45,
+   "altitude_ft": 30,
+   "home": "TB",
+   "seasons": [
+    2025
+   ]
+  }
+ }
+}

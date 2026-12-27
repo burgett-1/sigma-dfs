@@ -962,14 +962,15 @@
      }
     },
     "MLB": {
-      "code": "MLB", "label": "MLB", "dk_sport": "MLB", "enabled": false, "data_prefix": "mlb/", "team_sport": true,
+      "code": "MLB", "label": "MLB", "dk_sport": "MLB", "enabled": true, "data_prefix": "mlb/", "team_sport": true,
       "season": { "windows": [["03-20", "10-31"]], "note_off": "Returns in March" },
       "lobby": { "window": "dfs_day", "skip_words": ["tiers", "snake", "pick6", "in-game", "best ball", "arcade", "single stat"] },
       "game_types": {},
-      "position_source": "roster", "use_csv_status": true, "status_map": {}, "play_prob": { "": 1.0 }, "not_playing": ["OUT"],
+      "game_type_names": { "Classic": "classic" },
+      "position_source": "roster", "use_csv_status": true, "status_map": { "O": "OUT", "OUT": "OUT", "IL": "OUT", "NA": "OUT" }, "play_prob": { "": 1.0, "OUT": 0.0 }, "not_playing": ["OUT"],
       "kinds": {
         "classic": {
-          "cap": 50000, "positions": ["P", "C", "1B", "2B", "3B", "SS", "OF"],
+          "cap": 50000, "positions": ["P", "C", "1B", "2B", "3B", "SS", "OF"], "max_hitters_per_team": 5,
           "slots": [
             { "label": "P", "pos": ["P"] }, { "label": "P", "pos": ["P"] }, { "label": "C", "pos": ["C"] },
             { "label": "1B", "pos": ["1B"] }, { "label": "2B", "pos": ["2B"] }, { "label": "3B", "pos": ["3B"] },
@@ -977,12 +978,48 @@
             { "label": "OF", "pos": ["OF"] }
           ],
           "min_games": 2, "min_teams": 2, "late_swap": "per_game", "enforce_rules": true,
-          "field_min_salary": 48500, "pool_min_salary": 48000
+          "field_min_salary": 48500, "pool_min_salary": 48000,
+          "stack_rules": { "no_goalie_vs_skaters": true, "team_stack_min": 4, "mlb_pitcher_rules": true }
         }
       },
-      "scoring": { "id": "mlb-draft", "source": "Stokastic (2026-08-03)", "as_of": "2026-11-26", "verified": false, "tables": null },
-      "corr": { "model": "game_team", "default": { "team": 0.08, "opp": 0.02 } },
-      "ui": { "pos_colors": { "P": "#f43f5e", "C": "#a78bfa", "1B": "#34d399", "2B": "#4a9eff", "3B": "#fb923c", "SS": "#f5b942", "OF": "#22d3ee" } }
+      "scoring": {
+        "id": "mlb-v1", "source": "DraftKings MLB classic rules (W4.14.2; Stokastic 2026-08-03 for the 5-hitter rule); bonuses unverified",
+        "as_of": "2026-12-24", "verified": false,
+        "position_tables": { "P": "pitcher" }, "default_table": "hitter",
+        "tables": {
+          "hitter": {
+            "per_stat": { "1b": 3, "2b": 5, "3b": 8, "hr": 10, "r": 2, "rbi": 2, "bb": 2, "hbp": 2, "sb": 5 },
+            "note": "bb includes intentional walks (StatsAPI baseOnBalls); 1b = H - 2B - 3B - HR; postponed = 0"
+          },
+          "pitcher": {
+            "per_stat": { "outs": 0.75, "k": 2, "w": 4, "er": -2, "h_allowed": -0.6, "bb_allowed": -0.6, "hbp_allowed": -0.6 },
+            "thresholds": [ { "stat": "cg", "gte": 1, "pts": 2.5 }, { "stat": "sho", "gte": 1, "pts": 2.5 }, { "stat": "nh", "gte": 1, "pts": 5 } ],
+            "note": "IP 2.25 = 0.75 per out; CG +2.5, CG shutout +2.5 on top, no-hitter (individual CG with 0 H) +5"
+          }
+        }
+      },
+      "csv_extra": ["Order", "PStart", "PPD", "LineupConfirmed", "OppSP", "OppHand", "PHR", "Park", "Roof", "Weather", "RunsProj"],
+      "cadence": { "rows": [
+          { "state": "lock_lt_4h", "lobby": 10, "salaries": 10, "context": 10, "project": 10, "opt": 30 },
+          { "state": "lock_gt_4h", "lobby": 30, "salaries": 60, "context": 60, "project": 60, "opt": 120 },
+          { "state": "in_progress", "lobby": 30, "salaries": 30, "context": 30, "project": 60, "opt": null },
+          { "state": "lock_lt_3h", "lobby": 10, "salaries": 10, "context": 10, "project": 10, "opt": 30 },
+          { "state": "lock_3_24h", "lobby": 30, "salaries": 60, "context": 60, "project": 60, "opt": 120 },
+          { "state": "lock_24_144h", "lobby": 60, "salaries": 120, "context": 120, "project": 120, "opt": 120 },
+          { "state": "no_group", "lobby": 360, "salaries": null, "context": null, "project": 360, "opt": null },
+          { "state": "off_season", "lobby": 1440, "salaries": null, "context": null, "project": 1440, "opt": null }],
+        "history": 10, "audit": { "weekday": 0, "hour_et": 10 },
+        "note": "W4.14.6: > 4 h schedule/lineups 60, weather 120 (runner TTL), project 60, opt 120; 4 h -> lock 10 / weather 60 / project on change else 15 (runner) / opt 30; history (boxscores after each game) every 10 min, <= 5 calls a chunk" },
+      "field_stack_templates": {"5-2-1": 0.2675, "5-3": 0.1497, "5-1-1-1": 0.1162, "4-3-1": 0.0731, "4-2-1-1": 0.059, "3-2-1-1-1": 0.0493, "2-2-1-1-1-1": 0.0452, "2-1-1-1-1-1-1": 0.0417, "4-4": 0.0373, "4-1-1-1-1": 0.0285, "3-2-2-1": 0.0258, "3-1-1-1-1-1": 0.0233, "3-3-1-1": 0.0215, "2-2-2-1-1": 0.0194, "4-2-2": 0.0146, "1-1-1-1-1-1-1-1": 0.0143, "3-3-2": 0.0135},
+      "field_stack_templates_note": "B8: mean hitter-per-team signatures of the 3 joined 2025-07 owner exports (aggregate shares >= 1%, renormalised)",
+      "sim_model": "bank",
+      "projection": { "S": 10000, "bank_K": 2000, "bank_K_large": 1000, "opt_sims": 600, "boom_multiple": 4.0, "bust_multiple": 2.0 },
+      "ownership": { "cap": 80, "calibrated": "in-sample, 3 joined slates 2025-07-07/08/09 (B8)",
+        "coef_mlb": { "H": { "value": -0.4, "proj": 1.4, "runs": 0.3, "order5": -0.35, "salary": 0.0, "confirmed": 0.0 },
+                      "P": { "value": 0.5, "proj": 0.3, "k": 0.5, "salary": 0.0 } } },
+      "corr": { "model": "bank", "note": "B7: the factor copula failed AC12/AC13 (gap4 +0.053, SP vs opposing hitters +0.116, 5-man stack q90 +6.2%); the game-sim bank passes AC12 within 0.03" },
+      "ui": { "pos_colors": { "P": "#f43f5e", "C": "#a78bfa", "1B": "#34d399", "2B": "#4a9eff", "3B": "#fb923c", "SS": "#f5b942", "OF": "#22d3ee" },
+              "badges": ["First season: small edge over trailing averages", "Ownership in-sample: recalibrate on March exports"] }
     },
     "GOLF": {
       "code": "GOLF", "label": "PGA", "dk_sport": "GOLF", "enabled": true, "data_prefix": "golf/", "team_sport": false,
