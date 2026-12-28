@@ -171,6 +171,7 @@ def list_draft_groups(now: datetime, sport: str = "NBA") -> list[Slate]:
 # W4.14.2 (MLB): GameTypeIds learned from the lobby's GameTypes names (unverified until pinned
 # in the registry's game_types). {sport: {game type id: {"name", "kind" or None}}}
 learned_game_types: dict[str, dict[int, dict]] = {}
+MAX_LEARNED_GROUPS = 200        # F3 (Wave 4c): newest ids kept per (sport, type); the lobby shows ~20-40 at once
 
 
 def _learn_game_type(sport: str, g: dict, gt: int, type_names: dict, names_map: dict, ct) -> dict | None:
@@ -182,11 +183,13 @@ def _learn_game_type(sport: str, g: dict, gt: int, type_names: dict, names_map: 
     if kind is None:
         dg = int(g.get("DraftGroupId") or 0)
         noted = seen_ids.setdefault(gt, {"name": name, "kind": None, "groups": []})
-        if dg not in noted["groups"]:
-            noted["groups"].append(dg)
+        groups = noted.setdefault("groups", [])     # C4C-4: a type first seen name-mapped has no "groups"
+        if dg not in groups:
+            groups.append(dg)
+            del groups[:-MAX_LEARNED_GROUPS]
             health.ok(f"{sport} game type {gt}", f"{sport} {name or 'unnamed type'} not modelled")
         return None
-    if gt not in seen_ids:
+    if (seen_ids.get(gt) or {}).get("kind") is None:     # F3 side note: first name-mapped sighting
         health.fail(f"{sport} game type {gt}", f"{sport} game type {gt} learned (unverified): {name} -> {kind}")
     seen_ids[gt] = {"name": name, "kind": kind}
     return {"kind": kind, "csv_ct": int(ct or gt), "learned": True}

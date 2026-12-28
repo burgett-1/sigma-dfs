@@ -347,10 +347,32 @@ class Rates:
             self.pen_lg, self.sp_bf_lg, self.sp_recent = self.lg, 22.0, pd.Series(dtype=object)
             self.sp_lg = self.lg
         self.savant = savant or {}
+        self.savant_slot = self._savant_slot(H)
         self.platoon = self._platoon(H, wH)
         self.parks = self._parks()
         self._slot_tables(H, wH)
         self.wx_norm = np.ones(7)
+
+    def _savant_slot(self, H) -> dict:
+        """F1 (Wave 4c, R4C.2): the PA-weighted mean Savant hitter ratio of the PRIOR season's
+        starters in each batting slot. The slot prior already holds the talent of that slot, so
+        the Savant prior is taken relative to it (no double count)."""
+        out = {}
+        if not self.savant or not len(H) or "order" not in H:
+            return out
+        h = H[(H["season"].astype(int) == self.season - 1) & (H["starter"] == 1) & H["order"].between(1, 9)]
+        if not len(h):
+            return out
+        r = np.array([self.savant.get(("H", int(p))) or np.nan for p in h["player_id"]], float)
+        ok = ~np.isnan(r)
+        r = np.clip(r, 0.7, 1.4)
+        pa = h["pa"].fillna(0).to_numpy(float)
+        order = h["order"].astype(int).to_numpy()
+        for s in range(1, 10):
+            m = ok & (order == s)
+            if pa[m].sum() > 0:
+                out[s] = float((r[m] * pa[m]).sum() / pa[m].sum())
+        return out
 
     def _slot_tables(self, H, wH) -> None:
         """B9d (structural, fitted on the history before the day only):
@@ -366,6 +388,8 @@ class Rates:
         self.sub_q = np.full(9, SUB_Q_DEFAULT)
         self.exit_m = np.tile(EXIT_M_DEFAULT, (9, 1))
         self.sub_player: dict[int, tuple[float, float]] = {}
+        self.sub_centre = np.ones(9)      # F1 M2: the starters' mean shrunk q equals the slot table
+        self._sept = pd.Timestamp(self.F.day).month == 9
         if not len(H) or "order" not in H or "sub" not in H:
             return
         order = H["order"].fillna(0).astype(int).to_numpy()
@@ -403,15 +427,33 @@ class Rates:
         pid = H["player_id"].to_numpy()[st]
         g = pd.DataFrame({"pid": pid, "w": w, "ws": w * subbed}).groupby("pid")[["ws", "w"]].sum()
         self.sub_player = {int(k): (float(a), float(b)) for k, a, b in zip(g.index, g["ws"], g["w"])}
+        # F1 M2 (Wave 4c): the per-player shrink lowers the starters' mean exit rate below the slot
+        # table (regulars are subbed less and carry most starts); re-centre it per slot
+        a_p, b_p = g["ws"].reindex(pid).to_numpy(), g["w"].reindex(pid).to_numpy()
+        for s in range(1, 10):
+            m = o == s
+            if float(w[m].sum()) < 200:
+                continue
+            qs = float(self.sub_q[s - 1])
+            shr = (a_p[m] + K_SUB * qs) / (b_p[m] + K_SUB)
+            mean = float((shr * w[m]).sum() / w[m].sum())
+            if mean > 0:
+                self.sub_centre[s - 1] = qs / mean
 
     def exit_p(self, pid, slot: int) -> np.ndarray:
         """8 probabilities: a substitute takes the slot's last j = 0..6 PAs (j = 0: a late defensive
         change), and 'stays'."""
+        from . import sim as G
         s = int(slot) if slot else 9
         q = float(self.sub_q[s - 1])
         if pid is not None and int(pid) in self.sub_player:
             a, b = self.sub_player[int(pid)]
             q = (a + K_SUB * q) / (b + K_SUB)
+            if G.SUB_CENTRE:
+                q *= float(self.sub_centre[s - 1])
+        if self._sept:                                    # F1 M3: more substitutes in September
+            q *= G.SEPT_SUB_MULT
+        q = min(q, 1.0)
         return np.append(q * self.exit_m[s - 1], 1.0 - q)
 
     def set_weather_norm(self, games: pd.DataFrame | None) -> None:
@@ -499,9 +541,10 @@ class Rates:
         prior = _norm_out(self.lg * self.slot_prior[int(slot)]) if slot in self.slot_prior else self.lg.copy()
         sv = self.savant.get(("H", int(pid))) if pid is not None else None
         if sv:
-            r = float(np.clip(sv, 0.7, 1.4))
+            # F1 (Wave 4c): relative to the slot's prior-season starters (1.0 with no slot), HR linear in r
+            r = float(np.clip(sv, 0.7, 1.4)) / (self.savant_slot.get(int(slot), 1.0) if slot else 1.0)
             prior[[0, 1, 2]] *= r
-            prior[3] *= r * r
+            prior[3] *= r
             prior[4] *= r
             prior = _norm_out(prior)
         if pid is None or not len(self.hit) or int(pid) not in self.hit.index:
@@ -592,15 +635,25 @@ def wind_out(speed, from_dir, bearing) -> float | None:
     return s * math.cos(math.radians(((d + 180.0) % 360.0) - b))
 
 
+def home_mult(home: bool | None) -> np.ndarray:
+    """F1 M1 (Wave 4c): per-outcome home-field multipliers (7; other out takes the residual).
+    home True: the home batters, False: the visitors (1 / m), None: a neutral or unknown park."""
+    from . import sim as G
+    if home is None:
+        return np.ones(7)
+    m = G.HOME_MULT if home else 1.0 / G.HOME_MULT
+    return np.append(m, 1.0)
+
+
 def matchup(R: Rates, batter, bats: str, pitcher_vec: np.ndarray, throws: str, park_f: np.ndarray | None,
-            wx_m: np.ndarray, slot: int | None = None) -> np.ndarray:
+            wx_m: np.ndarray, slot: int | None = None, home: bool | None = None) -> np.ndarray:
     # vs a known hand: the league platoon multiplier; otherwise (the bullpen, unknown hand) the
     # hitter's own average mix, so his observed rates are reproduced (B9d)
     pm = R.platoon_mult(bats, throws) if throws else R.mix(batter)
     v = log5(R.hitter(batter, slot) * pm, pitcher_vec, R.lg)
     if park_f is not None:
         v = v * park_f
-    return _norm_out(v * wx_m / getattr(R, "wx_norm", 1.0))
+    return _norm_out(v * wx_m / getattr(R, "wx_norm", 1.0) * home_mult(home))
 
 
 _WX_ROWS: dict = {}
@@ -710,13 +763,14 @@ def project_game(R: Rates, c: dict, players: list[dict], F: Features, S: int, se
         ids = (ids + [None] * 9)[:9]
         lineups[t] = ids
     sides = {}
+    is_home = {away: False, home: True} if c.get("park") else {away: None, home: None}     # F1 M1
     for t, o in ((away, home), (home, away)):
         spv = R.pitcher(sps.get(o))
         thr = F.throws(sps.get(o)) if sps.get(o) else ""
         pen = R.bullpen(o)
-        bat_sp = np.array([matchup(R, pid, F.bats(pid) if pid else "", spv, thr, park_f, wx_m, i + 1)
+        bat_sp = np.array([matchup(R, pid, F.bats(pid) if pid else "", spv, thr, park_f, wx_m, i + 1, is_home[t])
                            for i, pid in enumerate(lineups[t])])
-        bat_pen = np.array([matchup(R, pid, F.bats(pid) if pid else "", pen, "", park_f, wx_m, i + 1)
+        bat_pen = np.array([matchup(R, pid, F.bats(pid) if pid else "", pen, "", park_f, wx_m, i + 1, is_home[t])
                             for i, pid in enumerate(lineups[t])])
         sb = [R.sb(pid) for pid in lineups[t]]
         sides[t] = G.Side(bat_sp, bat_pen, np.array([x[0] for x in sb]), np.array([x[1] for x in sb]),
@@ -759,7 +813,8 @@ def project_game(R: Rates, c: dict, players: list[dict], F: Features, S: int, se
                 else:
                     i = (likely_slot(info["order"]) if info else 9) - 1
                     mine = float(matchup(R, pid, F.bats(pid) if pid else "", R.pitcher(sps.get(o)),
-                                         F.throws(sps.get(o)) if sps.get(o) else "", park_f, wx_m, i + 1) @ PTS_PER_PA)
+                                         F.throws(sps.get(o)) if sps.get(o) else "", park_f, wx_m, i + 1,
+                                         is_home[t]) @ PTS_PER_PA)
                     scale = mine / ev_slot[i] if ev_slot[i] > 0 else 1.0
                     x = (r["dk_h"][:, i] * scale).astype(np.float32)
                     hr = r["hitters"].get("starter_hr", r["hitters"]["hr"])[:, i]

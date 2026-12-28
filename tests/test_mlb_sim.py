@@ -185,14 +185,23 @@ def _rand_side(rng, S=None, exit_p=False):
     return G.Side(bs, bp, sa, ss, bf, ep)
 
 
+def _pin_4b(monkeypatch):
+    """Wave 4c: the reference loop is the 4b sim; pin the F1 mechanics constants to the 4b values."""
+    from pipeline.sports.mlb import calibrate as C
+    for k in C.OPT:
+        monkeypatch.setattr(G, k, C.WAVE4B[k])
+
+
 @pytest.mark.parametrize("batched", [False, True])
 @pytest.mark.parametrize("exit_p", [False, True])
 @pytest.mark.parametrize("seed", [0, 1])
-def test_simulate_matches_the_reference_loop(batched, exit_p, seed):
+def test_simulate_matches_the_reference_loop(batched, exit_p, seed, monkeypatch):
     """A4B-1: the live-row loop is bit-identical to the pre-change full-width loop
     (tests/fixtures/mlb/sim_reference.py): every output array, dtype and the outs log, with
-    per-game and batched (per-scenario) inputs, with and without the B9d exit model."""
+    per-game and batched (per-scenario) inputs, with and without the B9d exit model.
+    Wave 4c: the frozen reference carries the 4b mechanics constants, so the sim is pinned to them."""
     import sim_reference as REF
+    _pin_4b(monkeypatch)
     S = 3000
     rng = np.random.default_rng(100 + seed)
     a, h = _rand_side(rng, S if batched else None, exit_p), _rand_side(rng, S if batched else None, exit_p)
@@ -202,9 +211,10 @@ def test_simulate_matches_the_reference_loop(batched, exit_p, seed):
     _hash_free_equal(new, old)
 
 
-def test_simulate_matches_the_reference_with_weak_hitting():
+def test_simulate_matches_the_reference_with_weak_hitting(monkeypatch):
     """Low scoring: long extra innings, the 13-inning tie rule and the walk-off path."""
     import sim_reference as REF
+    _pin_4b(monkeypatch)
     weak = LG * np.array([0.5, 0.5, 0.5, 0.3, 0.5, 1.3, 1.0])
     weak[-1] = 0
     weak[-1] = 1 - weak.sum()

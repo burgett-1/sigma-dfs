@@ -1,0 +1,444 @@
+{
+ "version": 1,
+ "sport": "MLB",
+ "generated_at": "2026-12-28T10:53:51.126777+00:00",
+ "source": "Wave 4c C4: the single 2026 judgment (mlb_w4c_judge.py, run once after freeze.json)",
+ "code_sha": {
+  "pipeline/sports/mlb/mechanics.json": "c226ff9a660cb36ba9793b2c501eca2de71f99ae07788a65ecc83a95321dfd30",
+  "pipeline/sports/mlb/sim.py": "72215f9577d4a8e328674793de4b260d9ef1598a5590d447e1b0946adf881c92",
+  "pipeline/sports/mlb/model.py": "b4f0a9a5a3154e0278690ef967836358ae7b9ebc7a8869b41c3bc648eec4dd9a",
+  "pipeline/sports/mlb/backtest.py": "2959e3035eeb711ee0e8d64dba0edaa13de92b097329cf6ec9a6c25d07830b91",
+  "pipeline/sports/mlb/data.py": "6ef13412857401a3dc47c37094de239234282479683caf4297bbe06a3a99d36b",
+  "pipeline/sports/mlb/calibrate.py": "36ba69d5e32fea2359fda28d98f9642898aef45633fac52608a21cf36e6cfae4",
+  "pipeline/sports/mlb/parks.json": "c25c22b46be18c5a1e57c5e47c9a75141623b05b87ff95d311588709da348d2c",
+  "pipeline/sports/mlb/teams.py": "b2c78afe5759be5bdbe12e9cd366533d9af23a5c3983cd889150be09080a4f04",
+  "pipeline/sports/mlb/__init__.py": "791970e8c38e733ac5c9480517563b765acc608101e6ceb508c3770c5c9ebb2b"
+ },
+ "constants_sha": "c226ff9a660cb36ba9793b2c501eca2de71f99ae07788a65ecc83a95321dfd30",
+ "freeze_sha256": "4bc0c9593a3e27d04c57a9ec382f9410139bd7333444178df44e7a797cb95c46",
+ "design": {
+  "walk_forward": "history strictly before each day; actual lineups as confirmed; actual starters; Open-Meteo archive weather; park factors from prior seasons only; Savant priors from the prior season only; 2024: backtest history only (not judged); production uses 2025–26",
+  "S_per_game": 300,
+  "seasons": [
+   2025,
+   2026
+  ],
+  "last_days": null
+ },
+ "n": 300,
+ "seed": 17,
+ "metrics": {
+  "all": {
+   "hitter": {
+    "n": 83250,
+    "rmse": 7.045,
+    "rmse_base": 7.1114,
+    "bias": 0.1462,
+    "ratio": 0.9907,
+    "coverage": {
+     "0.1": 0.1056,
+     "0.25": 0.2594,
+     "0.5": 0.5145,
+     "0.75": 0.7583,
+     "0.9": 0.8989
+    },
+    "rmse_base_plain": 7.0988,
+    "ratio_plain": 0.9924,
+    "bias_by_slot": {
+     "1": 0.1391,
+     "2": 0.2734,
+     "3": 0.1513,
+     "4": 0.1964,
+     "5": 0.1837,
+     "6": 0.1579,
+     "7": 0.1087,
+     "8": 0.0362,
+     "9": 0.0688
+    },
+    "pa_gap_by_slot": {
+     "1": 0.0125,
+     "2": 0.0072,
+     "3": 0.0084,
+     "4": 0.0111,
+     "5": 0.0187,
+     "6": 0.0243,
+     "7": 0.0214,
+     "8": 0.0225,
+     "9": 0.025
+    }
+   },
+   "pitcher": {
+    "n": 9250,
+    "rmse": 10.2921,
+    "rmse_base": 10.4775,
+    "k_mae": 1.7951,
+    "k_mae_base": 1.854,
+    "bias": -0.0851,
+    "ratio": 0.9823,
+    "k_ratio": 0.9682,
+    "coverage": {
+     "0.1": 0.1109,
+     "0.25": 0.2679,
+     "0.5": 0.5064,
+     "0.75": 0.7402,
+     "0.9": 0.8888
+    }
+   },
+   "team_runs": {
+    "n": 9250,
+    "mae": 2.4971,
+    "mae_base": 2.5225,
+    "bias": 0.0333,
+    "ratio": 0.9899,
+    "bias_home": 0.0013,
+    "bias_away": 0.0653,
+    "pa_gap": 0.0578,
+    "per_pa": {
+     "on": {
+      "sim": 0.31794,
+      "real": 0.31557
+     },
+     "hr": {
+      "sim": 0.031,
+      "real": 0.03073
+     },
+     "k": {
+      "sim": 0.22054,
+      "real": 0.22131
+     }
+    }
+   }
+  },
+  "2025": {
+   "hitter": {
+    "n": 42534,
+    "rmse": 7.0596,
+    "rmse_base": 7.1306,
+    "bias": 0.1492,
+    "ratio": 0.99,
+    "coverage": {
+     "0.1": 0.1066,
+     "0.25": 0.2601,
+     "0.5": 0.5152,
+     "0.75": 0.758,
+     "0.9": 0.8991
+    },
+    "rmse_base_plain": 7.118,
+    "ratio_plain": 0.9918,
+    "bias_by_slot": {
+     "1": 0.1593,
+     "2": 0.2574,
+     "3": 0.1929,
+     "4": 0.1019,
+     "5": 0.1883,
+     "6": 0.177,
+     "7": 0.1516,
+     "8": 0.0751,
+     "9": 0.039
+    },
+    "pa_gap_by_slot": {
+     "1": 0.0098,
+     "2": 0.0123,
+     "3": 0.0127,
+     "4": 0.0088,
+     "5": 0.0173,
+     "6": 0.0187,
+     "7": 0.0131,
+     "8": 0.0128,
+     "9": 0.0347
+    }
+   },
+   "pitcher": {
+    "n": 4726,
+    "rmse": 10.4253,
+    "rmse_base": 10.6404,
+    "k_mae": 1.7971,
+    "k_mae_base": 1.8503,
+    "bias": -0.3346,
+    "ratio": 0.9798,
+    "k_ratio": 0.9712,
+    "coverage": {
+     "0.1": 0.1094,
+     "0.25": 0.2594,
+     "0.5": 0.4922,
+     "0.75": 0.7311,
+     "0.9": 0.8785
+    }
+   },
+   "team_runs": {
+    "n": 4726,
+    "mae": 2.4998,
+    "mae_base": 2.5294,
+    "bias": 0.0547,
+    "ratio": 0.9883,
+    "bias_home": 0.0171,
+    "bias_away": 0.0923,
+    "pa_gap": 0.1181,
+    "per_pa": {
+     "on": {
+      "sim": 0.31703,
+      "real": 0.31395
+     },
+     "hr": {
+      "sim": 0.03103,
+      "real": 0.0308
+     },
+     "k": {
+      "sim": 0.22035,
+      "real": 0.22219
+     }
+    }
+   }
+  },
+  "2026": {
+   "hitter": {
+    "n": 40716,
+    "rmse": 7.0298,
+    "rmse_base": 7.0914,
+    "bias": 0.143,
+    "ratio": 0.9913,
+    "coverage": {
+     "0.1": 0.1046,
+     "0.25": 0.2587,
+     "0.5": 0.5138,
+     "0.75": 0.7586,
+     "0.9": 0.8986
+    },
+    "rmse_base_plain": 7.0788,
+    "ratio_plain": 0.9931,
+    "bias_by_slot": {
+     "1": 0.1181,
+     "2": 0.2901,
+     "3": 0.1077,
+     "4": 0.2951,
+     "5": 0.1789,
+     "6": 0.138,
+     "7": 0.0638,
+     "8": -0.0044,
+     "9": 0.0999
+    },
+    "pa_gap_by_slot": {
+     "1": 0.0153,
+     "2": 0.0019,
+     "3": 0.0039,
+     "4": 0.0135,
+     "5": 0.0201,
+     "6": 0.0302,
+     "7": 0.0301,
+     "8": 0.0326,
+     "9": 0.0148
+    }
+   },
+   "pitcher": {
+    "n": 4524,
+    "rmse": 10.151,
+    "rmse_base": 10.3047,
+    "k_mae": 1.793,
+    "k_mae_base": 1.8578,
+    "bias": 0.1755,
+    "ratio": 0.9851,
+    "k_ratio": 0.9651,
+    "coverage": {
+     "0.1": 0.1125,
+     "0.25": 0.2767,
+     "0.5": 0.5212,
+     "0.75": 0.7498,
+     "0.9": 0.8994
+    }
+   },
+   "team_runs": {
+    "n": 4524,
+    "mae": 2.4943,
+    "mae_base": 2.5153,
+    "bias": 0.011,
+    "ratio": 0.9917,
+    "bias_home": -0.0152,
+    "bias_away": 0.0371,
+    "pa_gap": -0.0051,
+    "per_pa": {
+     "on": {
+      "sim": 0.31889,
+      "real": 0.31725
+     },
+     "hr": {
+      "sim": 0.03096,
+      "real": 0.03066
+     },
+     "k": {
+      "sim": 0.22073,
+      "real": 0.2204
+     }
+    }
+   }
+  }
+ },
+ "ppd": {
+  "n": 2459,
+  "postponed": 29,
+  "brier": 0.009755,
+  "brier_base": 0.011658,
+  "fit": {
+   "a": -5.80297,
+   "b": 2.34677,
+   "n": 3539,
+   "base_rate": 0.01808,
+   "label": "calibrated on observed rain"
+  },
+  "label": "calibrated on observed rain"
+ },
+ "verdicts": {
+  "hitter_rmse": {
+   "ratio": 0.9907,
+   "target": 0.98,
+   "pass": false
+  },
+  "hitter_coverage": {
+   "gap": {
+    "0.1": 0.0056,
+    "0.25": 0.0094,
+    "0.5": 0.0145,
+    "0.75": 0.0083,
+    "0.9": -0.0011
+   },
+   "pass": true
+  },
+  "pitcher_rmse": {
+   "ratio": 0.9823,
+   "target": 0.95,
+   "pass": false
+  },
+  "pitcher_k_mae": {
+   "ratio": 0.9682,
+   "target": 0.97,
+   "pass": true
+  },
+  "pitcher_coverage": {
+   "gap": {
+    "0.1": 0.0109,
+    "0.25": 0.0179,
+    "0.5": 0.0064,
+    "0.75": -0.0098,
+    "0.9": -0.0112
+   },
+   "pass": true
+  },
+  "team_runs_mae": {
+   "ratio": 0.9899,
+   "target": 0.98,
+   "pass": false
+  },
+  "ppd_brier": {
+   "brier": 0.009755,
+   "base": 0.011658,
+   "pass": true
+  }
+ },
+ "verdicts_by_season": {
+  "2025": {
+   "hitter_rmse": {
+    "ratio": 0.99,
+    "target": 0.98,
+    "pass": false
+   },
+   "hitter_coverage": {
+    "gap": {
+     "0.1": 0.0066,
+     "0.25": 0.0101,
+     "0.5": 0.0152,
+     "0.75": 0.008,
+     "0.9": -0.0009
+    },
+    "pass": true
+   },
+   "pitcher_rmse": {
+    "ratio": 0.9798,
+    "target": 0.95,
+    "pass": false
+   },
+   "pitcher_k_mae": {
+    "ratio": 0.9712,
+    "target": 0.97,
+    "pass": false
+   },
+   "pitcher_coverage": {
+    "gap": {
+     "0.1": 0.0094,
+     "0.25": 0.0094,
+     "0.5": -0.0078,
+     "0.75": -0.0189,
+     "0.9": -0.0215
+    },
+    "pass": true
+   },
+   "team_runs_mae": {
+    "ratio": 0.9883,
+    "target": 0.98,
+    "pass": false
+   },
+   "ppd_brier": {
+    "brier": 0.009755,
+    "base": 0.011658,
+    "pass": true
+   }
+  },
+  "2026": {
+   "hitter_rmse": {
+    "ratio": 0.9913,
+    "target": 0.98,
+    "pass": false
+   },
+   "hitter_coverage": {
+    "gap": {
+     "0.1": 0.0046,
+     "0.25": 0.0087,
+     "0.5": 0.0138,
+     "0.75": 0.0086,
+     "0.9": -0.0014
+    },
+    "pass": true
+   },
+   "pitcher_rmse": {
+    "ratio": 0.9851,
+    "target": 0.95,
+    "pass": false
+   },
+   "pitcher_k_mae": {
+    "ratio": 0.9651,
+    "target": 0.97,
+    "pass": true
+   },
+   "pitcher_coverage": {
+    "gap": {
+     "0.1": 0.0125,
+     "0.25": 0.0267,
+     "0.5": 0.0212,
+     "0.75": -0.0002,
+     "0.9": -0.0006
+    },
+    "pass": true
+   },
+   "team_runs_mae": {
+    "ratio": 0.9917,
+    "target": 0.98,
+    "pass": false
+   },
+   "ppd_brier": {
+    "brier": 0.009755,
+    "base": 0.011658,
+    "pass": true
+   }
+  }
+ },
+ "targets": {
+  "hitter_rmse_ratio": 0.98,
+  "pitcher_rmse_ratio": 0.95,
+  "pitcher_k_mae_ratio": 0.97,
+  "team_runs_mae_ratio": 0.98,
+  "coverage_tol": 0.05
+ },
+ "labels": {
+  "2025": "mechanics constants fitted on 2024–25 aggregates (in-sample)",
+  "2026": "out of sample"
+ },
+ "outcome": "W4c C4 pre-registered rows 2 and 4: AC4c-4.1 hitter bias MISS on 2026 (+0.143 vs 0.10), nothing refit, F1 ships (AC4c-4.6 holds); the strikeout target is met on 2026 and pooled (verdict pass); badges stay"
+}

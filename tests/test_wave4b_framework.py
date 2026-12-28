@@ -279,28 +279,34 @@ def test_b7_no_void_in_a_dome_or_dry(tmp_path, monkeypatch):
 def test_b7_bank_void_fixture_parity(tmp_path, monkeypatch):
     """The fixture bank web/tests reads (tests/fixtures/mlb/bank_void.json) is reproduced
     exactly by the runner (Python and JS sample the same bank; JS checks the void rate)."""
-    from pipeline.sports import bank as BK
-    r = _void_runner(tmp_path, monkeypatch)
-    ids, scen = r.bank_for(501)
-    rows = {int(x["draftable_id"]): x for x in r.rows[501]}
-    keep = []
-    for pk in sorted(r._games):
-        keep += [j for j, i in enumerate(ids) if rows[i]["game_pk"] == pk][:12]
-    doc = BK.doc(501, [ids[j] for j in keep], scen[:, keep], 1000, np.random.default_rng(11), "fixture",
-                 _dt(2027, 7, 7, tzinfo=_tz.utc))
-    rows = {int(x["draftable_id"]): x for x in r.rows[501]}
-    doc["games"] = {str(ids[j]): str(rows[ids[j]]["game_pk"]) for j in keep}
-    doc["ppd"] = {str(pk): round(g["p_ppd"], 6) for pk, g in r._games.items()}
-    fx = _FIXM / "bank_void.json"
-    if not fx.exists():                                                    # written once (B7), then frozen
-        fx.write_text(_json.dumps(doc, indent=None, separators=(",", ":")))
-    want = _json.loads(fx.read_text())
-    assert want["data"] == doc["data"] and want["players"] == doc["players"] and want["ppd"] == doc["ppd"]
-    _, sc = BK.load(want)
-    for pk in set(want["games"].values()):
-        cols = [j for j, i in enumerate(want["players"]) if want["games"][str(i)] == pk]
-        void = (sc[:, cols] == 0).all(1)
-        assert abs(void.mean() - want["ppd"][pk]) <= 0.0015                # stratified: exact up to 1/K
+    # Wave 4c: the frozen fixture was sampled with the 4b mechanics constants; pin the sim to them (logged)
+    from pipeline.sports.mlb import calibrate as _C
+    with _C.constants(_C.IDENTITY):
+        from pipeline.sports import bank as BK
+        r = _void_runner(tmp_path, monkeypatch)
+        ids, scen = r.bank_for(501)
+        rows = {int(x["draftable_id"]): x for x in r.rows[501]}
+        keep = []
+        for pk in sorted(r._games):
+            keep += [j for j, i in enumerate(ids) if rows[i]["game_pk"] == pk][:12]
+        doc = BK.doc(501, [ids[j] for j in keep], scen[:, keep], 1000, np.random.default_rng(11), "fixture",
+                     _dt(2027, 7, 7, tzinfo=_tz.utc))
+        rows = {int(x["draftable_id"]): x for x in r.rows[501]}
+        doc["games"] = {str(ids[j]): str(rows[ids[j]]["game_pk"]) for j in keep}
+        doc["ppd"] = {str(pk): round(g["p_ppd"], 6) for pk, g in r._games.items()}
+        fx = _FIXM / "bank_void.json"
+        if not fx.exists():                                                    # written once (B7), then frozen
+            fx.write_text(_json.dumps(doc, indent=None, separators=(",", ":")))
+        want = _json.loads(fx.read_text())
+        assert want["data"] == doc["data"] and want["players"] == doc["players"] and want["ppd"] == doc["ppd"]
+        _, sc = BK.load(want)
+        for pk in set(want["games"].values()):
+            cols = [j for j, i in enumerate(want["players"]) if want["games"][str(i)] == pk]
+            void = (sc[:, cols] == 0).all(1)
+            assert abs(void.mean() - want["ppd"][pk]) <= 0.0015                # stratified: exact up to 1/K
+
+
+_AC12_F1_MISS = "AC12 gap4 -0.0303 under F1 constants, accepted by lead 2026-12-28; revisit in F1b"
 
 
 @pytest.mark.skipif(not (_HIST / "player_games.csv.gz").exists(), reason="local history only")
@@ -316,7 +322,12 @@ def test_b7_corr_study_ac12_ac13(tmp_path):
     (out / "corr_table.json").write_text(_json.dumps(r, indent=1))
     assert r["empirical_2025"]["n_team_games"] > 4000 and r["game_sim_real_games"]["games"] > 400
     assert r["decision"] == "bank" and not r["copula_passes"]
-    assert r["bank_passes_ac12"], r["ac12_bank_real_minus_empirical"]
+    # Wave 4c (A4C-2): only the AC12 gap check is an expected failure, and strictly so: the known miss
+    # is asserted, so a pass (or a different miss) fails this test and gets noticed. Tolerance unchanged.
+    gap = r["ac12_bank_real_minus_empirical"]
+    assert not r["bank_passes_ac12"] and abs(gap["gap4"]) > 0.03, (
+        "AC12 now passes under the current constants: remove the expected miss", gap)
+    pytest.xfail(_AC12_F1_MISS)
 
 
 def test_rules_rows_fixture_matches_python_and_4a_snapshot():

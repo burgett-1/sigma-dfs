@@ -56,5 +56,37 @@ def get_bytes(url: str, **kw) -> bytes | None:
     return r.content
 
 
+# A4BS-5 (Wave 4c): a no-retry session for the paced, counted MLB clients, so one counted call is
+# one HTTP attempt (the shared session above retries inside one call). Same headers and timeout.
+_session_once: requests.Session | None = None
+
+
+def session_once() -> requests.Session:
+    global _session_once
+    if _session_once is None:
+        s = requests.Session()
+        s.mount("https://", HTTPAdapter(max_retries=Retry(total=0, raise_on_status=False), pool_maxsize=16))
+        s.mount("http://", HTTPAdapter(max_retries=Retry(total=0, raise_on_status=False)))
+        s.headers.update({
+            "User-Agent": USER_AGENT,
+            "Accept": "application/json, text/plain, */*",
+            "Accept-Language": "en-US,en;q=0.9",
+        })
+        _session_once = s
+    return _session_once
+
+
+def get_text_once(url: str, **kw) -> str:
+    r = session_once().get(url, timeout=kw.pop("timeout", HTTP_TIMEOUT), **kw)
+    r.raise_for_status()
+    return r.text
+
+
+def get_json_once(url: str, **kw):
+    r = session_once().get(url, timeout=kw.pop("timeout", HTTP_TIMEOUT), **kw)
+    r.raise_for_status()
+    return r.json()
+
+
 def polite_sleep(seconds: float = 0.15) -> None:
     time.sleep(seconds)

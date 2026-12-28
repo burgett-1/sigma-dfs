@@ -1,0 +1,375 @@
+{
+ "version": 1,
+ "constants": {
+  "home_mult": {
+   "1b": 1.0006,
+   "2b": 1.0133,
+   "3b": 1.0585,
+   "hr": 1.0156,
+   "bb": 1.0301,
+   "k": 0.9781
+  },
+  "sub_centre": true,
+  "sept_sub_mult": 1.2042,
+  "P_ERROR": 0.015,
+  "P_3RD_SCORES_ON_OUT": 0.6334,
+  "P_1ST_TO_2ND_ON_OUT": 0.2785,
+  "P_2ND_TO_3RD_ON_OUT": 0.4635,
+  "P_2ND_SCORES_ON_1B_2OUT": 0.9281,
+  "P_1ST_SCORES_ON_2B_2OUT": 0.7517
+ },
+ "fit": {
+  "procedure": "pipeline/sports/mlb/calibrate.py (Wave 4c F1); dev CLI mlb_w4c_fit.py",
+  "revision": 2,
+  "data": "2024-25 boxscore aggregates only (history < 2026-01-01)",
+  "history_max_date": "2025-09-28",
+  "closed_form": [
+   "home_mult",
+   "sub_centre",
+   "sept_sub_mult"
+  ],
+  "optimised": [
+   "P_ERROR",
+   "P_3RD_SCORES_ON_OUT",
+   "P_1ST_TO_2ND_ON_OUT",
+   "P_2ND_TO_3RD_ON_OUT",
+   "P_2ND_SCORES_ON_1B_2OUT",
+   "P_1ST_SCORES_ON_2B_2OUT"
+  ],
+  "bounds": {
+   "P_ERROR": [
+    0.015,
+    0.035
+   ],
+   "P_3RD_SCORES_ON_OUT": [
+    0.4,
+    0.75
+   ],
+   "P_1ST_TO_2ND_ON_OUT": [
+    0.1,
+    0.35
+   ],
+   "P_2ND_TO_3RD_ON_OUT": [
+    0.25,
+    0.55
+   ],
+   "P_2ND_SCORES_ON_1B_2OUT": [
+    0.66,
+    0.95
+   ],
+   "P_1ST_SCORES_ON_2B_2OUT": [
+    0.45,
+    0.8
+   ]
+  },
+  "start": {
+   "P_ERROR": 0.021,
+   "P_3RD_SCORES_ON_OUT": 0.65,
+   "P_1ST_TO_2ND_ON_OUT": 0.25,
+   "P_2ND_TO_3RD_ON_OUT": 0.45,
+   "P_2ND_SCORES_ON_1B_2OUT": 0.88,
+   "P_1ST_SCORES_ON_2B_2OUT": 0.68
+  },
+  "objective": 1.5511,
+  "evaluations": 112,
+  "moments_primary": [
+   "runs",
+   "lob",
+   "runs_home",
+   "runs_away"
+  ],
+  "soft": {
+   "roe_range": [
+    0.35,
+    0.4
+   ],
+   "runs_on_outs_ge_sac_flies": true,
+   "sigma": 0.1
+  },
+  "real_se": {
+   "pa": 0.13464,
+   "runs": 0.0649,
+   "lob": 0.07532,
+   "outs": 0.04958,
+   "runs_home": 0.08599,
+   "runs_away": 0.09652
+  },
+  "moments_before_4b": {
+   "2024": {
+    "pa": {
+     "sim": NaN,
+     "real": NaN
+    },
+    "runs": {
+     "sim": NaN,
+     "real": NaN
+    },
+    "lob": {
+     "sim": NaN,
+     "real": NaN
+    },
+    "outs": {
+     "sim": NaN,
+     "real": NaN
+    },
+    "runs_home": {
+     "sim": NaN,
+     "real": NaN
+    },
+    "runs_away": {
+     "sim": NaN,
+     "real": NaN
+    },
+    "roe": {
+     "sim": NaN,
+     "real_range": [
+      0.35,
+      0.4
+     ]
+    },
+    "runs_on_outs": {
+     "sim": NaN,
+     "real_sac_flies": NaN
+    },
+    "ghost": {
+     "sim": NaN,
+     "real": NaN
+    },
+    "n_team_games": 0
+   },
+   "2025": {
+    "pa": {
+     "sim": 38.157,
+     "real": 37.5712
+    },
+    "runs": {
+     "sim": 4.4185,
+     "real": 4.4465
+    },
+    "lob": {
+     "sim": 7.1443,
+     "real": 6.6753
+    },
+    "outs": {
+     "sim": 26.7404,
+     "real": 26.5622
+    },
+    "runs_home": {
+     "sim": 4.2978,
+     "real": 4.4609
+    },
+    "runs_away": {
+     "sim": 4.5392,
+     "real": 4.432
+    },
+    "roe": {
+     "sim": 0.5296,
+     "real_range": [
+      0.35,
+      0.4
+     ]
+    },
+    "runs_on_outs": {
+     "sim": 0.2715,
+     "real_sac_flies": 0.2658
+    },
+    "ghost": {
+     "sim": 0.1457,
+     "real": 0.1127
+    },
+    "n_team_games": 2325
+   },
+   "pooled": {
+    "pa": {
+     "sim": 38.157,
+     "real": 37.5712
+    },
+    "runs": {
+     "sim": 4.4185,
+     "real": 4.4465
+    },
+    "lob": {
+     "sim": 7.1443,
+     "real": 6.6753
+    },
+    "outs": {
+     "sim": 26.7404,
+     "real": 26.5622
+    },
+    "runs_home": {
+     "sim": 4.2978,
+     "real": 4.4609
+    },
+    "runs_away": {
+     "sim": 4.5392,
+     "real": 4.432
+    },
+    "roe": {
+     "sim": 0.5296,
+     "real_range": [
+      0.35,
+      0.4
+     ]
+    },
+    "runs_on_outs": {
+     "sim": 0.2715,
+     "real_sac_flies": 0.2658
+    },
+    "ghost": {
+     "sim": 0.1457,
+     "real": 0.1127
+    },
+    "n_team_games": 2325
+   }
+  },
+  "moments_after": {
+   "2024": {
+    "pa": {
+     "sim": NaN,
+     "real": NaN
+    },
+    "runs": {
+     "sim": NaN,
+     "real": NaN
+    },
+    "lob": {
+     "sim": NaN,
+     "real": NaN
+    },
+    "outs": {
+     "sim": NaN,
+     "real": NaN
+    },
+    "runs_home": {
+     "sim": NaN,
+     "real": NaN
+    },
+    "runs_away": {
+     "sim": NaN,
+     "real": NaN
+    },
+    "roe": {
+     "sim": NaN,
+     "real_range": [
+      0.35,
+      0.4
+     ]
+    },
+    "runs_on_outs": {
+     "sim": NaN,
+     "real_sac_flies": NaN
+    },
+    "ghost": {
+     "sim": NaN,
+     "real": NaN
+    },
+    "n_team_games": 0
+   },
+   "2025": {
+    "pa": {
+     "sim": 37.728,
+     "real": 37.5712
+    },
+    "runs": {
+     "sim": 4.4851,
+     "real": 4.4465
+    },
+    "lob": {
+     "sim": 6.6905,
+     "real": 6.6753
+    },
+    "outs": {
+     "sim": 26.6938,
+     "real": 26.5622
+    },
+    "runs_home": {
+     "sim": 4.4883,
+     "real": 4.4609
+    },
+    "runs_away": {
+     "sim": 4.482,
+     "real": 4.432
+    },
+    "roe": {
+     "sim": 0.2612,
+     "real_range": [
+      0.35,
+      0.4
+     ]
+    },
+    "runs_on_outs": {
+     "sim": 0.3773,
+     "real_sac_flies": 0.2658
+    },
+    "ghost": {
+     "sim": 0.141,
+     "real": 0.1127
+    },
+    "n_team_games": 2325
+   },
+   "pooled": {
+    "pa": {
+     "sim": 37.728,
+     "real": 37.5712
+    },
+    "runs": {
+     "sim": 4.4851,
+     "real": 4.4465
+    },
+    "lob": {
+     "sim": 6.6905,
+     "real": 6.6753
+    },
+    "outs": {
+     "sim": 26.6938,
+     "real": 26.5622
+    },
+    "runs_home": {
+     "sim": 4.4883,
+     "real": 4.4609
+    },
+    "runs_away": {
+     "sim": 4.482,
+     "real": 4.432
+    },
+    "roe": {
+     "sim": 0.2612,
+     "real_range": [
+      0.35,
+      0.4
+     ]
+    },
+    "runs_on_outs": {
+     "sim": 0.3773,
+     "real_sac_flies": 0.2658
+    },
+    "ghost": {
+     "sim": 0.141,
+     "real": 0.1127
+    },
+    "n_team_games": 2325
+   }
+  },
+  "fit_days": {
+   "n": 89,
+   "first": "2025-04-01",
+   "last": "2025-09-28",
+   "plan": "r2",
+   "d24": false,
+   "every": 2,
+   "n_2024": 0,
+   "n_2025": 89
+  },
+  "S": 100,
+  "seed": 76,
+  "inputs_sha256": {
+   "history_2024/games.csv.gz": "fc8655a922573d9ce9a676365e2bdadb2815f92d47dd4d458919f7a9f2bb93f8",
+   "history_2024/player_games.csv.gz": "e1d3d57ce517a9a5c40d51527e1bbe71eb26a08d3907eaae512c4eb523cb554e",
+   "history_2024/schedule.csv.gz": "70cbee5662e9de4ade6cd8574a69645d39dd25f14ed02eafa877849501bcadc2",
+   "history/games.csv.gz": "af780c7004b0fd5542fded67fefc469d7fb313282c88728aaee99a90a84291a5",
+   "history/player_games.csv.gz": "070116befa239f3dc482c340168abf5174351e1de4680dec453378702409c62a",
+   "history/schedule.csv.gz": "4bd6b3b1f0250fc03a5284438f57f30f1b03deae9b2782fc3751915a3a6ee7b1"
+  },
+  "generated_at": "2026-12-28T08:35:15+00:00"
+ }
+}

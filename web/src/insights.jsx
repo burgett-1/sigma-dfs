@@ -258,6 +258,7 @@ export function OwnershipLab({ doc, players, sport }) {
 export function ModelAccuracy({ audit, meta }) {
   if (!audit) return <div className="panel"><div className="skeleton" style={{ height: 160 }} /></div>;
   if (audit.sport === "MMA" || audit.sport === "GOLF" || audit.sport === "NAS") return <IndividualAccuracy audit={audit} />;
+  if (audit.sport === "MLB") return <MlbAccuracy audit={audit} />;
   if (audit.sport && audit.sport !== "NBA") return <SportAccuracy audit={audit} />;
   if (audit.error || !audit.raw_model) return <EmptyState title="Accuracy report not available yet." text="The Mac publishes a backtest of the projection model (audit.json) after its nightly run." />;
   const rm = audit.raw_model || {}, dk = rm.dk_points || {}, mn = rm.minutes || {};
@@ -366,6 +367,62 @@ function IndividualAccuracy({ audit }) {
         {audit.sport === "NAS" ? <div className="muted" data-testid="nas-read-with-care" style={{ fontSize: 12, marginTop: 8 }}>
           <b>{NAS_CARE_HEAD}</b>{" " + NAS_CARE_TEXT}</div> : null}
         {audit.dk_points && typeof audit.dk_points === "string" ? <div className="muted" style={{ fontSize: 12 }}>{"DK points: " + audit.dk_points}</div> : null}
+      </div>
+    </div>
+  );
+}
+
+// Wave 4c (F2): MLB accuracy (mlb/audit.json). The pinned walk-forward block (`reference`, committed with
+// the frozen F1 constants): 2026 (out of sample, the note's numbers, SD-1) and 2025 (in-sample for the
+// constants) side by side, pooled for reference; the rolling window the weekly audit writes; the note verbatim.
+export const MLB_SEASON_TAG = { "2026": "out of sample", "2025": "in-sample for the 2027 constants", "all": "pooled, for reference" };
+function MlbAccuracy({ audit }) {
+  const sc = audit.scoring || {};
+  const badge = sc.verified === false ? <span className="chip" data-testid="mlb-scoring-unverified" style={{ background: alpha(YE, 14), color: YE }}>{"Scoring unverified"}</span> : null;
+  const ref = audit.reference && audit.reference.metrics;
+  const note = <div className="muted" data-testid="mlb-read-with-care" style={{ fontSize: 12, marginTop: 10 }}>{audit.note || ""}</div>;
+  if (!ref || !ref["2026"]) return (
+    <div className="stack"><div className="panel anim-in">
+      <SectionHeader label="Model accuracy" title="MLB model accuracy" sub="The weekly backtest has not run yet." right={badge} />
+      {note}</div></div>);
+  const f = (v, d) => (fin(v) ? Number(v).toFixed(d) : "—");
+  const sg = (v, d) => (fin(v) ? (v >= 0 ? "+" : "") + Number(v).toFixed(d) : "—");
+  const n = (v) => (fin(v) ? Number(v).toLocaleString("en-US") : "—");
+  const kpis = (m, key) => {
+    const h = m.hitter || {}, p = m.pitcher || {}, t = m.team_runs || {};
+    const cov = h.coverage || {};
+    // A4C-1: one number per tile with a short sub-line, so nothing is cut off at 360 or 1280 px
+    return [
+      <Kpi key={key + "h"} label="Hitter DK RMSE" value={f(h.rmse, 2)} primary={key === "2026"} sub={"n " + n(h.n)} />,
+      <Kpi key={key + "hp"} label="Hitter base, plain" value={f(h.rmse_base_plain, 2)} sub="trailing mean" />,
+      <Kpi key={key + "ho"} label="Hitter base, order-adj." value={f(h.rmse_base, 2)} sub="trailing mean" />,
+      <Kpi key={key + "p"} label="Pitcher DK RMSE" value={f(p.rmse, 2)} sub={"n " + n(p.n)} />,
+      <Kpi key={key + "pb"} label="Pitcher base" value={f(p.rmse_base, 2)} sub="trailing mean" />,
+      <Kpi key={key + "k"} label="SP strikeouts MAE" value={f(p.k_mae, 2)} sub={"base " + f(p.k_mae_base, 2)} />,
+      <Kpi key={key + "r"} label="Team runs MAE" value={f(t.mae, 2)} sub={"base " + f(t.mae_base, 2)} />,
+      <Kpi key={key + "rb"} label="Team runs bias" value={sg(t.bias, 2)} sub="proj − actual" />,
+      <Kpi key={key + "b"} label="Hitter bias" value={sg(h.bias, 2)} sub="pts, proj − actual" />,
+      <Kpi key={key + "c1"} label="q10 share below" value={f(cov["0.1"], 2)} sub="target .10" />,
+      <Kpi key={key + "c5"} label="q50 share below" value={f(cov["0.5"], 2)} sub="target .50" />,
+      <Kpi key={key + "c9"} label="q90 share below" value={f(cov["0.9"], 2)} sub="target .90" />];
+  };
+  const ppd = audit.reference.ppd || {};
+  const w = audit.window;
+  const block = (s) => ref[s] ? (
+    <div key={s} style={{ marginTop: 10 }} data-testid={"mlb-season-" + s}>
+      <div className="hud-label">{(s === "all" ? "2025–26" : s) + " · " + MLB_SEASON_TAG[s]}</div>
+      <div className="hud-strip" style={{ margin: 0, padding: 0 }}>{kpis(ref[s], s)}
+        {s === "all" && fin(ppd.brier) ? <Kpi key="ppd" label="PPD Brier" value={f(ppd.brier, 4)} sub={"base rate " + f(ppd.brier_base, 4)} /> : null}</div>
+    </div>) : null;
+  return (
+    <div className="stack">
+      <div className="panel anim-in">
+        <SectionHeader label="Model accuracy" title="MLB model accuracy" sub="Walk-forward backtest · DK starters" right={badge} />
+        {["2026", "2025", "all"].map(block)}
+        {w && audit.metrics && audit.metrics.all ? <div style={{ marginTop: 10 }} data-testid="mlb-window">
+          <div className="hud-label">{w.label || ("last " + (w.last_days || 14) + " game days")}</div>
+          <div className="hud-strip" style={{ margin: 0, padding: 0 }}>{kpis(audit.metrics.all, "win")}</div></div> : null}
+        {note}
       </div>
     </div>
   );

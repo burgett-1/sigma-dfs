@@ -46,7 +46,8 @@ WEATHER_TTL_FAR = timedelta(minutes=120)
 # C4B-1 (Critic, Wave 4b): the publish gate and the production self-backfill of the two prior seasons
 HISTORY_READY = 0.95                 # prior two seasons' Final regular-season games in history: publish at >= 95%
 HISTORY_BUILDING = "Not modelled (history building: {pct}%)"
-PRIOR_SEASON_FLOOR = 2025            # 2024 is never fetched (owner decision pending; LD 2024 deferred)
+PRIOR_SEASON_GAMES = 2430            # A4BS-4: the displayed-% placeholder for a season not yet scheduled
+PRIOR_SEASON_FLOOR = 2025            # 2024 is never fetched in production (lead decision, Wave 4c: dev/backtest only)
 PRESEASON_FROM = "02-15"             # the history job may run before the season window from this day (ET)
 PRIOR_BACKFILL_CAP = 4960            # hard stop: the W4.8 MLB backfill row (~4,960 for 2025-26)
 BOX_RETRIES = 2                      # a boxscore that fails this many times is skipped (listed in state)
@@ -185,7 +186,7 @@ class MLBRunner(SportRunner):
     def _get(self, url: str):
         get = self.get_json
         if get is None:
-            from ...http import get_json as get
+            from ...http import get_json_once as get     # A4BS-5: one counted call = one attempt
         return get(url)
 
     def _schedule_day(self, day: str, now: datetime, force: bool = False) -> list[dict]:
@@ -454,7 +455,7 @@ class MLBRunner(SportRunner):
     def client(self, max_calls: int | None, deadline: float | None = None) -> D.Client:
         get = self.get_json
         if get is None:
-            from ...http import get_json as get
+            from ...http import get_json_once as get     # A4BS-5
         return D.Client(self.P.cache, get_json=get, max_calls=max_calls, pace=self.pace,
                         deadline=deadline, clock=self.clock, sleep=self.sleep)
 
@@ -495,23 +496,28 @@ class MLBRunner(SportRunner):
     def history_coverage(self, now: datetime) -> dict:
         """{seasons, games, of, share, pct, ready}: the share of the prior two seasons' Final
         regular-season games (cached schedules) that are in the history. A season whose month
-        schedules are not all cached (2024: never fetched) counts as 0% (fails closed)."""
+        schedules are not all cached (2024: never fetched) keeps the gate closed and counts as 2,430
+        games still to fetch in the displayed % (A4BS-4)."""
         seasons = self.prior_seasons(now)
         if self.games_hist is not None:
             have = set(int(x) for x in self.games_hist["game_pk"]) if len(self.games_hist) else set()
         else:
             gp = self.P.history / "games.csv.gz"
             have = set(int(x) for x in pd.read_csv(gp, usecols=["game_pk"])["game_pk"]) if gp.exists() else set()
-        got = need = 0
+        got = need = missing = 0
         complete = True
         for s in seasons:
             pks = self._prior_pks(s)
             if pks is None:
                 complete = False
+                missing += 1
                 continue
             need += len(pks)
             got += len(have.intersection(pks))
-        share = got / need if complete and need else 0.0
+        # A4BS-4 (Wave 4c): a season whose month schedules are not all cached counts as 2430 games
+        # still to fetch, so a partly fetched backfill shows a low, rising % (`ready` is unchanged)
+        denom = need + PRIOR_SEASON_GAMES * missing
+        share = got / denom if denom else 0.0
         # A4BS-1 (W4b-7): games alone are not enough. The gate also needs the whole prior backfill
         # done (Savant priors, people/handedness and the schedule.csv.gz p_ppd table are in only then).
         pb = self.state().get("prior_backfill") or {}
@@ -628,7 +634,7 @@ class MLBRunner(SportRunner):
         """Savant leaderboards are CSV: wrapped as {"csv": text} (the B3 cache format)."""
         get = self.get_text
         if get is None:
-            from ...http import get_text as get
+            from ...http import get_text_once as get     # A4BS-5
         return D.Client(self.P.cache, get_json=lambda url: {"csv": get(url).lstrip("\ufeff")}, max_calls=max_calls,
                         pace=self.pace, deadline=deadline, clock=self.clock, sleep=self.sleep)
 
@@ -916,13 +922,23 @@ class MLBRunner(SportRunner):
 
     def _audit_placeholder(self) -> None:
         """Until the weekly audit runs, audit.json carries the C4B-2 note (the base placeholder
-        would say only "Backtest pending")."""
+        would say only "Backtest pending"). C4C-1: an existing audit.json (the 4b placeholder, or a
+        weekly audit) gets only `note`, `reference` and `scoring` refreshed, and only when they differ
+        from what this code writes; every other key (metrics, window, verdicts, ...) is kept as is."""
+        from .backtest import READ_WITH_CARE, load_reference
         p = self.P.root / "audit.json"
-        if not p.exists():
-            from .backtest import READ_WITH_CARE
-            sc = self.cfg()["scoring"]
-            _write_json(p, {"version": 1, "sport": self.sport, "note": READ_WITH_CARE,
-                            "scoring": {k: sc.get(k) for k in ("id", "verified", "source", "as_of")}})
+        sc = self.cfg()["scoring"]
+        fresh = {"note": READ_WITH_CARE,
+                 "scoring": {k: sc.get(k) for k in ("id", "verified", "source", "as_of")},
+                 "reference": load_reference()}                    # Wave 4c C5: the pinned C4 block
+        doc = _read_json(p, None) if p.exists() else None
+        if not isinstance(doc, dict):
+            _write_json(p, {"version": 1, "sport": self.sport, **fresh})
+            return
+        if all(k in doc and doc[k] == v for k, v in fresh.items()):
+            return                                                 # already current: no write
+        doc.update(fresh)                                          # existing keys keep their position
+        _write_json(p, doc)
 
     def _history_not_ready(self, now: datetime, st: dict, cov: dict, note: str) -> dict:
         """C4B-1: publish nothing for any MLB group; remove anything published before."""
@@ -939,7 +955,8 @@ class MLBRunner(SportRunner):
         _write_json(P.root / "slates.json", [])
         for f in [P.root / "projections.csv", P.root / "projections.json"] + \
                 (sorted(P.slates.glob("*.csv")) if P.slates.exists() else []) + \
-                (sorted((P.root / "banks").glob("*.json")) if (P.root / "banks").exists() else []):
+                (sorted((P.root / "banks").glob("*.json")) if (P.root / "banks").exists() else []) + \
+                (sorted(P.lineups.glob("*.json")) if P.lineups.exists() else []):      # A4BS-3
             f.unlink(missing_ok=True)
         if not (P.root / "injury_log.json").exists():
             _write_json(P.root / "injury_log.json", [])

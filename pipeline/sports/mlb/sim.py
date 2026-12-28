@@ -19,20 +19,33 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 
+import json
+from pathlib import Path
+
 import numpy as np
 
 MAX_PA_PER_HALF = 30
 MAX_INNINGS = 13
+# F1 (Wave 4c): the fitted mechanics constants (home field, exit centring, the September term,
+# reached-on-error and the out-dependent advancement) live in mechanics.json, fitted offline on
+# 2024-25 aggregates by calibrate.py. Identity / the 4b values reproduce the Wave 4b sim exactly.
+MECHANICS_PATH = Path(__file__).with_name("mechanics.json")
+MECH = json.loads(MECHANICS_PATH.read_text())["constants"]
+HOME_MULT = np.array([float(MECH["home_mult"][k]) for k in ("1b", "2b", "3b", "hr", "bb", "k")])  # away: 1 / home
+SUB_CENTRE = bool(MECH["sub_centre"])
+SEPT_SUB_MULT = float(MECH["sept_sub_mult"])
 # baserunning (probabilities); flagged as simple tables, not fitted per park
-P_2ND_SCORES_ON_1B = 0.66
-P_1ST_SCORES_ON_2B = 0.45
+P_2ND_SCORES_ON_1B = 0.66             # < 2 outs
+P_2ND_SCORES_ON_1B_2OUT = float(MECH["P_2ND_SCORES_ON_1B_2OUT"])    # 2 outs: running on contact
+P_1ST_SCORES_ON_2B = 0.45             # < 2 outs
+P_1ST_SCORES_ON_2B_2OUT = float(MECH["P_1ST_SCORES_ON_2B_2OUT"])
 P_1ST_TO_3RD_ON_1B = 0.32
 P_OUT_AT_HOME = 0.05                  # a runner sent home on a hit is thrown out
-P_3RD_SCORES_ON_OUT = 0.45            # < 2 outs: sacrifice fly / productive out
+P_3RD_SCORES_ON_OUT = float(MECH["P_3RD_SCORES_ON_OUT"])            # < 2 outs: sacrifice fly / productive out
 P_DOUBLE_PLAY = 0.24                  # < 2 outs, runner on first, ball in play out
-P_1ST_TO_2ND_ON_OUT = 0.18
-P_2ND_TO_3RD_ON_OUT = 0.35
-P_ERROR = 0.030                       # an "other out" is an error instead: batter safe, runners up one
+P_1ST_TO_2ND_ON_OUT = float(MECH["P_1ST_TO_2ND_ON_OUT"])
+P_2ND_TO_3RD_ON_OUT = float(MECH["P_2ND_TO_3RD_ON_OUT"])
+P_ERROR = float(MECH["P_ERROR"])      # an "other out" is an error instead: batter safe, runners up one
 P_WILD_PITCH = 0.020                  # per PA with runners on: every runner up one base
 P_OUT_ON_BASES = 0.012                # per PA with runners on: the lead runner is out (pickoff, caught advancing)
 SB_PER_PA = 0.95                      # share of a runner's per-opportunity attempt rate tried in one PA
@@ -62,11 +75,18 @@ def _cum(v: np.ndarray) -> np.ndarray:
     return c
 
 
-def simulate(away: Side, home: Side, S: int, rng: np.random.Generator) -> dict:
+def simulate(away: Side, home: Side, S: int, rng: np.random.Generator, counters: dict | None = None) -> dict:
     """Joint outcomes of one game over S scenarios. Returns per side ("away", "home"):
     hitters: {stat: S x 9}, dk_h: S x 9, pa: S x 9; sp: {outs, h, bb, k, er, w, cg, sho, nh, dk};
-    runs: S; plus "outs_by_inning" for the invariants test and "innings"."""
+    runs: S; plus "outs_by_inning" for the invariants test and "innings".
+    `counters` (F1 calibration only): a dict filled per side (0 away, 1 home) with S-arrays of
+    left on base, reached on error, runs scored on outs, outs made and extra-inning ghost
+    runners. Bookkeeping only: no random draw and no output changes."""
     sides = (away, home)
+    cnt = None
+    if counters is not None:
+        cnt = [{k: np.zeros(S, np.int32) for k in ("lob", "roe", "roo", "outs", "ghost")} for _ in range(2)]
+        counters["sides"] = cnt
     # per-game inputs (9 x 7) or per-scenario inputs (S x 9 x 7: many games batched in one call)
     per = [np.ndim(s.bat_sp) == 3 for s in sides]
     cum_sp = [_cum(s.bat_sp) for s in sides]          # batting side b faces pitcher of side 1-b
@@ -126,6 +146,8 @@ def simulate(away: Side, home: Side, S: int, rng: np.random.Generator) -> dict:
             if inning >= 10:                            # extra innings: the previous batter starts on second
                 base[:, 1] = (idx[rows, b] - 1) % 9
                 resp[:, 1] = False
+                if cnt is not None:
+                    cnt[b]["ghost"][rows] += 1
             st_b, sp_f = stats[b], sp[f]
             for _ in range(MAX_PA_PER_HALF):
                 if not rows.size:
@@ -170,6 +192,9 @@ def simulate(away: Side, home: Side, S: int, rng: np.random.Generator) -> dict:
                         use_sp = use_sp & live
                 if not live.any():
                     outs_g[rows] = outs
+                    if cnt is not None:
+                        cnt[b]["lob"][rows] += (base >= 0).sum(1)
+                        cnt[b]["outs"][rows] += outs
                     rows = rows[:0]
                     break
                 if per[b]:
@@ -219,7 +244,7 @@ def simulate(away: Side, home: Side, S: int, rng: np.random.Generator) -> dict:
                     score_runner(m, 2)
                     score_runner(m, 1)
                     from1 = m & (base[:, 0] >= 0)
-                    sc = from1 & (rng.random(S)[rows] < P_1ST_SCORES_ON_2B)
+                    sc = from1 & (rng.random(S)[rows] < np.where(outs == 2, P_1ST_SCORES_ON_2B_2OUT, P_1ST_SCORES_ON_2B))
                     score_runner(sc, 0)
                     mv = from1 & ~sc
                     base[mv, 2], resp[mv, 2] = base[mv, 0], resp[mv, 0]
@@ -230,7 +255,7 @@ def simulate(away: Side, home: Side, S: int, rng: np.random.Generator) -> dict:
                 if m.any():
                     score_runner(m, 2)
                     from2 = m & (base[:, 1] >= 0)
-                    send = from2 & (rng.random(S)[rows] < P_2ND_SCORES_ON_1B)
+                    send = from2 & (rng.random(S)[rows] < np.where(outs == 2, P_2ND_SCORES_ON_1B_2OUT, P_2ND_SCORES_ON_1B))
                     thrown = send & (rng.random(S)[rows] < P_OUT_AT_HOME)
                     score_runner(send & ~thrown, 1)
                     base[thrown, 1] = -1
@@ -273,6 +298,8 @@ def simulate(away: Side, home: Side, S: int, rng: np.random.Generator) -> dict:
                     base[err, 1], resp[err, 1] = base[err, 0], False
                     base[err, 0], resp[err, 0] = bs[err], False
                     o = np.where(err, 7, o)
+                    if cnt is not None:
+                        cnt[b]["roe"][rows[err]] += 1
                 m = o == 6
                 if m.any():
                     lt2 = m & (outs < 2)
@@ -283,6 +310,8 @@ def simulate(away: Side, home: Side, S: int, rng: np.random.Generator) -> dict:
                     outs_after = outs + add
                     sac = lt2 & ~dp & (base[:, 2] >= 0) & (rng.random(S)[rows] < P_3RD_SCORES_ON_OUT) & (outs_after < 3)
                     score_runner(sac, 2)
+                    if cnt is not None:
+                        cnt[b]["roo"][rows[sac]] += 1
                     adv = lt2 & ~dp & (base[:, 1] >= 0) & (base[:, 2] < 0) & \
                         (rng.random(S)[rows] < P_2ND_TO_3RD_ON_OUT) & (outs_after < 3)
                     base[adv, 2], resp[adv, 2] = base[adv, 1], resp[adv, 1]
@@ -337,15 +366,24 @@ def simulate(away: Side, home: Side, S: int, rng: np.random.Generator) -> dict:
                 # this half cannot change: their scores and exits are unchanged since they were last checked)
                 lead_kept[f][rows] &= ~(exited[f][rows] & (score[rows, f] <= score[rows, b]))
                 # walk-off
+                outs_true = outs
                 if b == 1 and inning >= 9:
+                    if cnt is not None:
+                        outs_true = outs.copy()
                     outs[score[rows, 1] > score[rows, 0]] = 3
                 done = outs >= 3
                 if done.any():
                     outs_g[rows[done]] = outs[done]
+                    if cnt is not None:
+                        cnt[b]["lob"][rows[done]] += (base[done] >= 0).sum(1)
+                        cnt[b]["outs"][rows[done]] += outs_true[done]
                     keep = ~done
                     rows, outs, base, resp = rows[keep], outs[keep], base[keep], resp[keep]
             if rows.size:
                 outs_g[rows] = outs
+                if cnt is not None:
+                    cnt[b]["lob"][rows] += (base >= 0).sum(1)
+                    cnt[b]["outs"][rows] += outs
             outs_log.append((inning, b, np.where(active, outs_g, -1)))
         # game over after a complete inning >= 9 with a leader
         if inning >= 9:

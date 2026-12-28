@@ -1144,8 +1144,8 @@ def test_spot_stale_outputs_removed_when_coverage_drops(tmp_path, monkeypatch):
     after = _sc_files(root)
     assert not {f for f in after if f.startswith(("projections", "slates/", "banks/"))}, after
     assert json.loads((root / "slates.json").read_text()) == []
-    # observation only: an owner-sim lineups file from before the drop is not removed (unreferenced)
-    print("\nspot: left after the drop:", sorted(after))
+    # A4BS-3 (Wave 4c): the owner-sim lineups files are removed on the drop too
+    assert any(f.startswith("lineups/") for f in before) and not {f for f in after if f.startswith("lineups/")}, after
 
 
 @pytest.mark.parametrize("got,ready,pct", [(949, False, 94), (950, True, 95)])

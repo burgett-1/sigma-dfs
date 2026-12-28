@@ -223,8 +223,9 @@ def corr_study(hist: pd.DataFrame, rates_day: str = "2026-01-01", S: int = 20000
 
 
 # ── walk-forward backtest (B9) ───────────────────────────────────────────────
-# C4B-2 (Critic, Wave 4b, ruling 1): the audit note, verbatim; the Accuracy tab shows it for MLB
-READ_WITH_CARE = ("MLB model, first season: read with care. Tested walk-forward on 2025\u201326 (83,250 hitter games, "
+# C4B-2 (Critic, Wave 4b, ruling 1): the 4b audit note, verbatim. Wave 4c: the W4c.5 rule reproduces it from the
+# 4b pooled numbers (test_note_rule_reproduces_4b_text); the live note is READ_WITH_CARE below (SD-1, the 2026 block)
+READ_WITH_CARE_4B = ("MLB model, first season: read with care. Tested walk-forward on 2025\u201326 (83,250 hitter games, "
                   "9,250 starts). It beats a trailing-average baseline by about 1% on hitter and pitcher DK-points error, "
                   "2.5% on strikeouts and 1% on team runs, short of its targets. Hitters project about 0.2 pts high. "
                   "Its outcome ranges are well calibrated and its postponement risk beats the base rate. "
@@ -232,7 +233,109 @@ READ_WITH_CARE = ("MLB model, first season: read with care. Tested walk-forward 
 TARGETS = {"hitter_rmse_ratio": 0.98, "pitcher_rmse_ratio": 0.95, "pitcher_k_mae_ratio": 0.97,
            "team_runs_mae_ratio": 0.98, "coverage_tol": 0.05}
 BASE_K_H, BASE_K_P = 10.0, 4.0
+JUDGED_SEASON_FLOOR = 2025           # Wave 4c: 2024 is backtest history only, never judged (a floor, so 2027+ still is)
 COVER_LEVELS = (0.1, 0.25, 0.5, 0.75, 0.9)
+
+
+# ── Wave 4c C5 (F2): the pinned reference block and the note rule (W4c.3 C5, SD-1) ──
+REFERENCE_PATH = Path(__file__).with_name("audit_reference.json")
+NOTE_TARGET_NAMES = {"hitter_rmse": "hitter", "pitcher_rmse": "pitcher", "pitcher_k_mae": "strikeout", "team_runs_mae": "team-runs"}
+
+
+def load_reference() -> dict | None:
+    """The committed walk-forward block (C4, audit_reference.json), verbatim; the weekly audit never recomputes it."""
+    return json.loads(REFERENCE_PATH.read_text()) if REFERENCE_PATH.exists() else None
+
+
+def _half_up(x: float, step: float) -> float:
+    from decimal import Decimal, ROUND_HALF_UP
+    return float((Decimal(repr(float(x))) / Decimal(repr(step))).quantize(Decimal(1), rounding=ROUND_HALF_UP) * Decimal(repr(step)))
+
+
+def _edge(ratio) -> str:
+    """W4c.5: p = (1 - ratio) x 100 -> "no edge" / "less than 1%" / "about 1%" / p to the nearest 0.5 (half up)."""
+    p = round((1.0 - float(ratio)) * 100.0, 6)
+    if p <= 0:
+        return "no edge"
+    if p < 0.5:
+        return "less than 1%"
+    if p < 1.5:
+        return "about 1%"
+    return f"{_half_up(p, 0.5):.1f}".rstrip("0").rstrip(".") + "%"
+
+
+def note_from_block(m: dict, verdicts: dict, ppd_pass: bool, tested: str) -> str:
+    """The W4c.5 note rule on one metrics block (hitter uses ratio_plain; `tested` names the judged seasons)."""
+    h, p, t = m["hitter"], m["pitcher"], m["team_runs"]
+    ph, pp = _edge(h.get("ratio_plain", h["ratio"])), _edge(p["ratio"])
+    pk, pr = _edge(p["k_ratio"]), _edge(t["ratio"])
+    items = ([(ph, "hitter and pitcher DK-points error")] if ph == pp else
+             [(ph, "hitter"), (pp, "pitcher DK-points error")]) + [(pk, "strikeouts"), (pr, "team runs")]
+    edges = [(e, w) for e, w in items if e != "no edge"]
+    none = [w for e, w in items if e == "no edge"]
+    if edges:
+        parts = [f"{e if i == 0 else e.replace('about ', '')} on {w}" for i, (e, w) in enumerate(edges)]
+        txt = "It beats a trailing-average baseline by " + (", ".join(parts[:-1]) + " and " + parts[-1] if len(parts) > 1 else parts[0])
+        if none:
+            txt += ", with no edge on " + " or ".join(none)
+    else:
+        txt = "It does not beat a trailing-average baseline"
+    passed = [NOTE_TARGET_NAMES[k] for k in NOTE_TARGET_NAMES if (verdicts.get(k) or {}).get("pass")]
+    if not passed:
+        txt += ", short of its targets."
+    elif len(passed) == len(NOTE_TARGET_NAMES):
+        txt += ", meeting its targets."
+    else:
+        txt += ", meeting its " + " and ".join(passed) + " target" + ("s" if len(passed) > 1 else "") + " and short of the others."
+    b = float(h["bias"])
+    if abs(b) < 0.05:
+        bias = "Hitter projections are unbiased on average."
+    else:
+        bias = f"Hitters project about {abs(_half_up(b, 0.1)):.1f} pts {'high' if b > 0 else 'low'}."
+    cov_ok = bool((verdicts.get("hitter_coverage") or {}).get("pass")) and bool((verdicts.get("pitcher_coverage") or {}).get("pass"))
+    if cov_ok and ppd_pass:
+        cal = "Its outcome ranges are well calibrated and its postponement risk beats the base rate."
+    elif cov_ok:
+        cal = "Its outcome ranges are well calibrated, but its postponement risk does not beat the base rate."
+    elif ppd_pass:
+        cal = "Its outcome ranges are not well calibrated, but its postponement risk beats the base rate."
+    else:
+        cal = "Its outcome ranges are not well calibrated and its postponement risk does not beat the base rate."
+    return (f"MLB model, first season: read with care. Tested walk-forward on {tested} ({h['n']:,} hitter games, "
+            f"{p['n']:,} starts). {txt} {bias} {cal} No market data was used in the test.")
+
+
+def note_from_reference(ref: dict | None) -> str:
+    """SD-1 (lead): the note quotes the 2026 block (out of sample for the fitted mechanics constants)."""
+    if not ref:
+        return READ_WITH_CARE_4B
+    ppd = ref.get("ppd") or {}
+    ppd_pass = ppd.get("brier") is not None and ppd["brier"] <= ppd["brier_base"]
+    return note_from_block(ref["metrics"]["2026"], ref["verdicts_by_season"]["2026"], ppd_pass, "2026, out of sample")
+
+
+READ_WITH_CARE = note_from_reference(load_reference())
+
+
+def load_dev_history(history_dir, extra=()) -> tuple[pd.DataFrame, pd.DataFrame, pd.DataFrame]:
+    """Wave 4c (dev / backtest only): the history in `history_dir` plus each `extra` dir (e.g.
+    data/mlb/history_2024), concatenated with equal columns -> (player_games, games, schedule).
+    Production (runner.run_audit, _ensure_history) never calls this and never reads history_2024."""
+    from pathlib import Path
+    from . import data as D
+    pg, gm, sc = [], [], []
+    for d in [*extra, history_dir]:           # older seasons first; each file's row order is kept
+        d = Path(d)
+        a, b = D.load_history(d)
+        c = pd.read_csv(d / "schedule.csv.gz") if (d / "schedule.csv.gz").exists() else None
+        for lst, x in ((pg, a), (gm, b), (sc, c)):
+            if x is None:
+                continue
+            if lst and list(x.columns) != list(lst[0].columns):
+                raise ValueError(f"load_dev_history: columns differ in {d}")
+            lst.append(x)
+    out = [pd.concat(x, ignore_index=True) if x else pd.DataFrame() for x in (pg, gm, sc)]
+    return out[0], out[1], out[2]
 
 
 def game_context(g: dict) -> dict:
@@ -250,11 +353,14 @@ def _sides(R, F, c: dict, lineups: dict, sps: dict, away: str, home: str):
     park_f = R.parks.get(c["park"]) if c.get("park") else None
     wx_m = M.weather_mult(c.get("weather"), c.get("roof", ""), c.get("bearing"), c.get("roof_text", ""))
     out = {}
+    is_home = {away: False, home: True} if c.get("park") else {away: None, home: None}     # F1 M1
     for t, o in ((away, home), (home, away)):
         spv, thr, pen = R.pitcher(sps.get(o)), F.throws(sps.get(o)), R.bullpen(o)
         ids = (list(lineups.get(t) or []) + [None] * 9)[:9]
-        bs = np.array([M.matchup(R, p, F.bats(p) if p else "", spv, thr, park_f, wx_m, i + 1) for i, p in enumerate(ids)])
-        bp = np.array([M.matchup(R, p, F.bats(p) if p else "", pen, "", park_f, wx_m, i + 1) for i, p in enumerate(ids)])
+        bs = np.array([M.matchup(R, p, F.bats(p) if p else "", spv, thr, park_f, wx_m, i + 1, is_home[t])
+                       for i, p in enumerate(ids)])
+        bp = np.array([M.matchup(R, p, F.bats(p) if p else "", pen, "", park_f, wx_m, i + 1, is_home[t])
+                       for i, p in enumerate(ids)])
         sb = [R.sb(p) for p in ids]
         ex = np.array([R.exit_p(p, i + 1) for i, p in enumerate(ids)])
         out[t] = (bs, bp, np.array([x[0] for x in sb]), np.array([x[1] for x in sb]), R.sp_bf(sps.get(t)), ex)
@@ -279,8 +385,11 @@ def simulate_batch(items: list[tuple], n: int, rng) -> list[dict]:
         g = {}
         for side in ("away", "home"):
             r = res[side]
+            hh = r["hitters"]
             g[side] = {"dk_h": r["dk_h"][sl], "runs": r["runs"][sl], "sp_dk": r["sp"]["dk"][sl],
-                       "sp_k": r["sp"]["k"][sl], "pa": r["hitters"].get("starter_pa", r["hitters"]["pa"])[sl]}
+                       "sp_k": r["sp"]["k"][sl], "pa": hh.get("starter_pa", hh["pa"])[sl],
+                       # Wave 4c: team totals over the 9 slots (substitutes included) for the F1 checks
+                       "team": {k: float(hh[k][sl].sum(1).mean()) for k in ("pa", "1b", "2b", "3b", "hr", "bb", "k")}}
         out.append(g)
     return out
 
@@ -306,6 +415,10 @@ def walk_forward(hist: pd.DataFrame, games: pd.DataFrame, seasons=(2025, 2026), 
     sp_rows = h[(h["role"] == "P") & (h["starter"] == 1)]
     by_game_h = {k: v for k, v in starters.groupby("game_pk")}
     by_game_p = {k: v for k, v in sp_rows.groupby("game_pk")}
+    # Wave 4c: the real team batting lines (every hitter row, substitutes included) for the F1 checks
+    hb = h[h["role"] == "H"]
+    hb = hb.assign(on=hb[["1b", "2b", "3b", "hr", "bb", "hbp"]].fillna(0).sum(axis=1), bbh=hb["bb"].fillna(0) + hb["hbp"].fillna(0))
+    team_real = hb.groupby(["game_pk", "team"])[["pa", "on", "hr", "so", "bbh"]].sum().to_dict("index")
     days = sorted(gm["date"].unique())
     rec = {"H": [], "P": [], "T": []}
     first = {s: min(d for d in days if d.startswith(str(s))) for s in seasons if any(d.startswith(str(s)) for d in days)}
@@ -345,6 +458,7 @@ def walk_forward(hist: pd.DataFrame, games: pd.DataFrame, seasons=(2025, 2026), 
                     x = r["dk_h"][:, i].astype(float)
                     rec["H"].append({"date": day, "season": season, "pid": pid, "order": i + 1, "y": float(row["dk_fp"]),
                                      "pred": float(x.mean()), "base": _base_h(F, pid, i + 1),
+                                     "base_plain": _base_h_plain(F, pid),
                                      "sim_pa": float(r["pa"][:, i].mean()), "pa": float(row["pa"]),
                                      "pit": _pit(x, float(row["dk_fp"]), rng)})
                 prow = ps[ps["team"] == t].iloc[0]
@@ -354,8 +468,13 @@ def walk_forward(hist: pd.DataFrame, games: pd.DataFrame, seasons=(2025, 2026), 
                                  "k": float(prow["k"]), "k_pred": float(r["sp_k"].mean()),
                                  "k_base": _base_k(F, int(prow["player_id"])), "pit": _pit(x, float(prow["dk_fp"]), rng)})
                 runs = float(g["away_runs"] if side == "away" else g["home_runs"])
+                tm, tr = r["team"], team_real.get((int(g["game_pk"]), t), {})
                 rec["T"].append({"date": day, "season": season, "team": t, "y": runs, "pred": float(r["runs"].mean()),
-                                 "base": _base_runs(R, F, g.get("park"))})
+                                 "base": _base_runs(R, F, g.get("park")), "home": side == "home",
+                                 "sim_pa": tm["pa"], "pa": float(tr.get("pa", np.nan)),
+                                 "sim_on": tm["1b"] + tm["2b"] + tm["3b"] + tm["hr"] + tm["bb"], "on": float(tr.get("on", np.nan)),
+                                 "sim_hr": tm["hr"], "hr": float(tr.get("hr", np.nan)),
+                                 "sim_k": tm["k"], "k": float(tr.get("so", np.nan))})
     return {k: pd.DataFrame(v) for k, v in rec.items()}
 
 
@@ -407,6 +526,13 @@ def _base_h(F, pid, order) -> float:
     return m * b["slot"].get(order, 1.0) / own_slot
 
 
+def _base_h_plain(F, pid) -> float:
+    """The plain trailing baseline (A4B.4): last 30 starts shrunk k = 10 to the league starter mean."""
+    b = _starts(F)
+    v = b["h"].get(pid, [])
+    return (sum(v) + BASE_K_H * b["lg_h"]) / (len(v) + BASE_K_H)
+
+
 def _base_p(F, pid) -> float:
     b = _starts(F)
     v = b["p"].get(pid, [])
@@ -443,6 +569,12 @@ def metrics(rec: dict, by_season: bool = True) -> dict:
                              "bias": round(float((H.pred - H.y).mean()), 4)}
             out["hitter"]["ratio"] = round(out["hitter"]["rmse"] / out["hitter"]["rmse_base"], 4)
             out["hitter"]["coverage"] = {str(q): round(float((H.pit <= q).mean()), 4) for q in COVER_LEVELS}
+            if "base_plain" in H:      # Wave 4c (R4C.3 a, d)
+                out["hitter"]["rmse_base_plain"] = round(rmse(H.base_plain, H.y), 4)
+                out["hitter"]["ratio_plain"] = round(out["hitter"]["rmse"] / out["hitter"]["rmse_base_plain"], 4)
+                by = H.groupby("order")
+                out["hitter"]["bias_by_slot"] = {str(int(k)): round(float((g.pred - g.y).mean()), 4) for k, g in by}
+                out["hitter"]["pa_gap_by_slot"] = {str(int(k)): round(float((g.sim_pa - g.pa).mean()), 4) for k, g in by}
         if len(P):
             out["pitcher"] = {"n": int(len(P)), "rmse": round(rmse(P.pred, P.y), 4), "rmse_base": round(rmse(P.base, P.y), 4),
                               "k_mae": round(mae(P.k_pred, P.k), 4), "k_mae_base": round(mae(P.k_base, P.k), 4),
@@ -454,6 +586,14 @@ def metrics(rec: dict, by_season: bool = True) -> dict:
             out["team_runs"] = {"n": int(len(T)), "mae": round(mae(T.pred, T.y), 4), "mae_base": round(mae(T.base, T.y), 4),
                                 "bias": round(float((T.pred - T.y).mean()), 4)}
             out["team_runs"]["ratio"] = round(out["team_runs"]["mae"] / out["team_runs"]["mae_base"], 4)
+            if "home" in T and "sim_pa" in T:       # Wave 4c (F1 checks): home/away bias, team PA and per-PA rates
+                hm = T["home"].astype(bool)
+                out["team_runs"]["bias_home"] = round(float((T.pred - T.y)[hm].mean()), 4) if hm.any() else None
+                out["team_runs"]["bias_away"] = round(float((T.pred - T.y)[~hm].mean()), 4) if (~hm).any() else None
+                out["team_runs"]["pa_gap"] = round(float((T.sim_pa - T.pa).mean()), 4)
+                spa, rpa = float(T.sim_pa.sum()), float(T.pa.sum())
+                out["team_runs"]["per_pa"] = {k: {"sim": round(float(T[f"sim_{k}"].sum()) / spa, 5),
+                                                  "real": round(float(T[k].sum()) / rpa, 5)} for k in ("on", "hr", "k")}
         return out
     H, P, T = rec["H"], rec["P"], rec["T"]
     out = {"all": block(H, P, T)}
@@ -505,6 +645,13 @@ def verdicts(m: dict, ppd: dict) -> dict:
     return v
 
 
+def _scoring_block() -> dict:
+    """The registry's scoring provenance, as the runner's placeholder writes it (R4C.3 b)."""
+    from .. import get
+    sc = get("MLB")["scoring"]
+    return {k: sc.get(k) for k in ("id", "verified", "source", "as_of")}
+
+
 def run_all(hist: pd.DataFrame, out_root=None, games: pd.DataFrame | None = None, schedule: pd.DataFrame | None = None,
             n: int = 300, last_days: int | None = 14, hands=None, cache_dir=None, now=None, **kw) -> dict:
     """The audit -> <data>/mlb/audit.json. Weekly (production): the last `last_days` game
@@ -522,7 +669,7 @@ def run_all(hist: pd.DataFrame, out_root=None, games: pd.DataFrame | None = None
     if last_days:
         days = sorted(games["date"].astype(str).unique())[-last_days:]
         g = games[games["date"].astype(str).isin(days)]
-    seasons = tuple(sorted(int(x) for x in g["season"].unique()))
+    seasons = tuple(sorted(int(x) for x in g["season"].unique() if int(x) >= JUDGED_SEASON_FLOOR))
     rec = walk_forward(hist, g, seasons=seasons, n=n, hands=hands, cache_dir=cache_dir,
                        start_offset_days=0 if last_days else 14)
     m = metrics(rec)
@@ -531,8 +678,15 @@ def run_all(hist: pd.DataFrame, out_root=None, games: pd.DataFrame | None = None
            "label": "no market data (OA-2m blend not backtested: no historical odds)", "note": READ_WITH_CARE,
            "design": {"walk_forward": "history strictly before each day; actual lineups as confirmed; actual starters; "
                                       "Open-Meteo archive weather; park factors from prior seasons only; Savant priors "
-                                      "from the prior season only; 2024 not used (deferred)", "S_per_game": n,
+                                      "from the prior season only; 2024: backtest history only (not judged); production uses 2025\u201326",
+                      "S_per_game": n,
                       "seasons": list(seasons), "last_days": last_days},
-           "metrics": m, "ppd": ppd, "verdicts": verdicts(m, ppd), "targets": TARGETS}
+           "metrics": m, "ppd": ppd, "verdicts": verdicts(m, ppd), "targets": TARGETS,
+           "scoring": _scoring_block(),
+           # Wave 4c C5: the committed C4 block, verbatim (never recomputed here); the rolling window is labelled
+           "reference": load_reference()}
+    if last_days:
+        nh = int(((m.get("all") or {}).get("hitter") or {}).get("n") or 0)
+        doc["window"] = {"last_days": last_days, "n_hitter": nh, "label": f"last {last_days} game days, n = {nh:,}"}
     _write_json(P.root / "audit.json", doc)
     return doc

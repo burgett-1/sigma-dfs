@@ -119,6 +119,90 @@ def run_real(code_root: Path, out: Path, overlay: str | None, real_csv: Path, hi
     IR._drive(r, REAL["now"], [REAL["dg"]])
 
 
+# ── W4c.4: the shape diff (C3/C5 re-pins): values may change, the shape may not ──
+SHAPE_SKIP = ("state/salaries_prelock/", "reconcile.json")
+
+
+def _key_paths(x, p="") -> set:
+    out = {p}
+    if isinstance(x, dict):
+        for k, v in x.items():
+            out |= _key_paths(v, f"{p}.{k}")
+    elif isinstance(x, list):
+        for v in x:
+            out |= _key_paths(v, f"{p}[]")
+    return out
+
+
+def _csv(path: Path):
+    import csv
+    with path.open(newline="") as f:
+        rows = list(csv.reader(f))
+    return (rows[0] if rows else []), rows[1:]
+
+
+def _legal(lineups: list, slate: Path) -> list[str]:
+    """DK MLB classic: 10 distinct players, salary <= 50,000, <= 5 hitters per team, >= 2 games."""
+    head, rows = _csv(slate)
+    ix = {c: i for i, c in enumerate(head)}
+    by = {r[ix["DKID"]]: r for r in rows}
+    bad = []
+    for lu in lineups:
+        ids = [str(i) for i in lu.get("ids", [])]
+        ps = [by.get(i) for i in ids]
+        if len(ids) != 10 or len(set(ids)) != 10 or any(p is None for p in ps):
+            bad.append(f"rank {lu.get('rank')}: ids")
+            continue
+        sal = sum(int(float(p[ix["Salary"]])) for p in ps)
+        teams = {}
+        for p in ps:
+            if p[ix["Position"]].split("/")[0] != "P":
+                teams[p[ix["Team"]]] = teams.get(p[ix["Team"]], 0) + 1
+        games = {p[ix["CorrGame"]] for p in ps}
+        if sal > 50000 or max(teams.values(), default=0) > 5 or len(games) < 2:
+            bad.append(f"rank {lu.get('rank')}: salary {sal}, hitters/team {max(teams.values(), default=0)}, games {len(games)}")
+    return bad
+
+
+def shape_diff(a: Path, b: Path) -> list[str]:
+    fa = {str(p.relative_to(a)) for p in a.rglob("*") if p.is_file()}
+    fb = {str(p.relative_to(b)) for p in b.rglob("*") if p.is_file()}
+    probs = [f"file set: only in A {sorted(fa - fb)}, only in B {sorted(fb - fa)}"] if fa != fb else []
+    for rel in sorted(fa & fb):
+        if any(s in rel for s in SHAPE_SKIP):
+            continue
+        pa, pb = a / rel, b / rel
+        if rel.endswith(".json"):
+            ja, jb = json.loads(pa.read_text()), json.loads(pb.read_text())
+            ka, kb = _key_paths(ja), _key_paths(jb)
+            if rel.endswith("audit.json"):        # W4c.4 C5: audit.json may gain the pinned `reference` / `window` blocks
+                ka, kb = ({k for k in x if not k.startswith((".reference", ".window"))} for x in (ka, kb))
+            if ka != kb:
+                probs.append(f"{rel}: key paths differ (A-B {sorted(ka - kb)[:5]}, B-A {sorted(kb - ka)[:5]})")
+            if rel.endswith("meta.json") and set((ja.get("sources") or {})) != set((jb.get("sources") or {})):
+                probs.append(f"{rel}: health keys differ")
+            if "/lineups/" in f"/{rel}":
+                if len(ja.get("lineups", [])) != len(jb.get("lineups", [])):
+                    probs.append(f"{rel}: lineup count {len(ja.get('lineups', []))} -> {len(jb.get('lineups', []))}")
+                slate = b / f"/{rel}".replace("/lineups/", "/slates/")[1:].replace(".json", ".csv")
+                if slate.exists():
+                    probs += [f"{rel}: illegal {x}" for x in _legal(jb.get("lineups", []), slate)]
+        elif rel.endswith(".csv"):
+            ha, ra = _csv(pa)
+            hb, rb = _csv(pb)
+            if ha != hb:
+                probs.append(f"{rel}: header differs")
+                continue
+            if len(ra) != len(rb):
+                probs.append(f"{rel}: rows {len(ra)} -> {len(rb)}")
+            idc = next((c for c in ("DKID", "dk_player_id", "ID", "player_id") if c in ha), None)
+            if idc:
+                i = ha.index(idc)
+                if sorted(r[i] for r in ra) != sorted(r[i] for r in rb):
+                    probs.append(f"{rel}: player ids differ")
+    return probs
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -134,6 +218,7 @@ def main(argv=None) -> int:
     d.add_argument("b")
     d.add_argument("--self", dest="a2")
     d.add_argument("--allow-new", nargs="*", default=None)
+    d.add_argument("--shape", action="store_true", help="W4c.4: values may change, the shape may not (C3/C5 re-pins)")
     a = ap.parse_args(argv)
     if a.cmd == "run":
         out = Path(a.out)
@@ -145,6 +230,12 @@ def main(argv=None) -> int:
             run_synthetic(Path(a.code_root), out, a.registry_overlay)
         print(f"replay written to {out}")
         return 0
+    if a.shape:
+        probs = shape_diff(Path(a.a), Path(a.b))
+        for p in probs:
+            print("  SHAPE", p)
+        print("PASS: shape holds" if not probs else f"FAIL: {len(probs)} shape problems")
+        return 0 if not probs else 1
     sys.path.insert(0, str(HERE))
     import individual_replay as IR
     import nba_replay as NR
