@@ -1,0 +1,178 @@
+{
+ "slate_id": 159117,
+ "updated_at": "2027-01-01T07:11:06.111457+00:00",
+ "kind": "showdown",
+ "games": 1,
+ "cards": [
+  {
+   "type": "same_situation",
+   "player": "Dennis Schroder",
+   "team": "CHA",
+   "salary": 5400,
+   "proj": 21.7,
+   "own": 33.2,
+   "headline": "Dennis Schroder without Coby White",
+   "detail": "Averaged 25.3 DK pts in 11 games without them (vs 14.6 with). Hit 6x tonight's salary (32+ pts) in 1 of 11.",
+   "evidence": {
+    "games_without": 11,
+    "avg_without": 25.3,
+    "z": 3.22,
+    "avg_with": 14.6,
+    "hits_6x": 1,
+    "last_without": "2026-12-29"
+   },
+   "strength": 3.224,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Ryan Kalkbrenner",
+   "team": "CHA",
+   "salary": 5000,
+   "proj": 15.0,
+   "own": 9.2,
+   "headline": "Ryan Kalkbrenner without Coby White",
+   "detail": "Averaged 20.1 DK pts in 60 games without them (vs 15.6 with). Hit 6x tonight's salary (30+ pts) in 6 of 60.",
+   "evidence": {
+    "games_without": 60,
+    "avg_without": 20.1,
+    "z": 2.89,
+    "avg_with": 15.6,
+    "hits_6x": 6,
+    "last_without": "2026-12-29"
+   },
+   "strength": 2.892,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Liam McNeeley",
+   "team": "CHA",
+   "salary": 1000,
+   "proj": 0.1,
+   "own": 0.4,
+   "headline": "Liam McNeeley fits the winning profile, and the field is light on him",
+   "detail": "On small slates (20 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 18.9,
+    "own": 0.4
+   },
+   "strength": 2.313,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Royce O'Neale",
+   "team": "CHA",
+   "salary": 1000,
+   "proj": 1.5,
+   "own": 1.1,
+   "headline": "Royce O'Neale fits the winning profile, and the field is light on him",
+   "detail": "On small slates (20 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 18.9,
+    "own": 1.1
+   },
+   "strength": 2.223,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Hannes Steinbach",
+   "team": "CHA",
+   "salary": 3200,
+   "proj": 4.8,
+   "own": 1.4,
+   "headline": "Hannes Steinbach fits the winning profile, and the field is light on him",
+   "detail": "On small slates (20 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 18.9,
+    "own": 1.4
+   },
+   "strength": 2.191,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Harrison Barnes",
+   "team": "SAS",
+   "salary": 2400,
+   "proj": 0.3,
+   "own": 0.4,
+   "headline": "Harrison Barnes fits the winning profile, and the field is light on him",
+   "detail": "On small slates (20 in the history), players ranked 16\u201325 in projected value appeared in 16% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 15.54,
+    "own": 0.4
+   },
+   "strength": 1.892,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Jordan McLaughlin",
+   "team": "SAS",
+   "salary": 1000,
+   "proj": 1.1,
+   "own": 0.8,
+   "headline": "Jordan McLaughlin fits the winning profile, and the field is light on him",
+   "detail": "On small slates (20 in the history), players ranked 16\u201325 in projected value appeared in 16% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 15.54,
+    "own": 0.8
+   },
+   "strength": 1.844,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Sion James",
+   "team": "CHA",
+   "salary": 2000,
+   "proj": 5.4,
+   "own": 4.2,
+   "headline": "Sion James fits the winning profile, and the field is light on him",
+   "detail": "On small slates (20 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 4%.",
+   "evidence": {
+    "suggested_exposure": 18.9,
+    "own": 4.2
+   },
+   "strength": 1.835,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Tarris Reed Jr.",
+   "team": "SAS",
+   "salary": 4000,
+   "proj": 4.2,
+   "own": 0.9,
+   "headline": "Tarris Reed Jr. fits the winning profile, and the field is light on him",
+   "detail": "On small slates (20 in the history), players ranked 16\u201325 in projected value appeared in 16% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 15.54,
+    "own": 0.9
+   },
+   "strength": 1.832,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Kylan Boswell",
+   "team": "CHA",
+   "salary": 1000,
+   "proj": 0.0,
+   "own": 0.4,
+   "headline": "Kylan Boswell fits the winning profile, and the field is light on him",
+   "detail": "On small slates (20 in the history), players ranked 26\u201340 in projected value with a rotation teammate out appeared in 15% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 14.84,
+    "own": 0.4
+   },
+   "strength": 1.807,
+   "strong": false
+  }
+ ],
+ "size_bucket": "small",
+ "history_slates": 20
+}

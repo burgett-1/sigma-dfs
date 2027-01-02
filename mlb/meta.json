@@ -1,0 +1,37 @@
+{
+ "updated_at": "2027-01-02T06:41:11.747443+00:00",
+ "date": "2027-01-02",
+ "sport": "MLB",
+ "slates": [],
+ "message": "Returns in March",
+ "scoring": {
+  "id": "mlb-v1",
+  "verified": false
+ },
+ "sources": {
+  "DraftKings lobby": {
+   "ok": true,
+   "detail": "",
+   "at": "2027-01-02T06:41:23.353432+00:00"
+  },
+  "MLB history": {
+   "ok": false,
+   "detail": "Not modelled (history building: 0%): 0/0 games of [2025, 2026]",
+   "at": "2027-01-02T06:41:23.984681+00:00"
+  }
+ },
+ "control": {
+  "auth": "hmac-v1"
+ },
+ "modelled": false,
+ "note": "Not modelled (history building: 0%)",
+ "history": {
+  "seasons": [
+   2025,
+   2026
+  ],
+  "games": 0,
+  "of": 0,
+  "pct": 0
+ }
+}

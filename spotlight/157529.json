@@ -1,0 +1,138 @@
+{
+ "slate_id": 157529,
+ "updated_at": "2026-12-01T07:11:12.371193+00:00",
+ "kind": "showdown",
+ "games": 1,
+ "cards": [
+  {
+   "type": "winning_profile",
+   "player": "Steven Adams",
+   "team": "HOU",
+   "salary": 2800,
+   "proj": 8.6,
+   "own": 5.4,
+   "headline": "Steven Adams fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 11\u201315 in projected value appeared in 21% of the winning lineups. His projected ownership: 5%.",
+   "evidence": {
+    "suggested_exposure": 20.97,
+    "own": 5.4
+   },
+   "strength": 1.946,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Isaiah Crawford",
+   "team": "HOU",
+   "salary": 2000,
+   "proj": 0.1,
+   "own": 0.4,
+   "headline": "Isaiah Crawford fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 26\u201340 in projected value appeared in 15% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 15.07,
+    "own": 0.4
+   },
+   "strength": 1.833,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Adou Thiero",
+   "team": "LAL",
+   "salary": 1000,
+   "proj": 0.0,
+   "own": 0.5,
+   "headline": "Adou Thiero fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 26\u201340 in projected value appeared in 15% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 15.07,
+    "own": 0.5
+   },
+   "strength": 1.821,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Bruce Thornton",
+   "team": "HOU",
+   "salary": 1600,
+   "proj": 0.1,
+   "own": 0.5,
+   "headline": "Bruce Thornton fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 26\u201340 in projected value appeared in 15% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 15.07,
+    "own": 0.5
+   },
+   "strength": 1.82,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Kevon Looney",
+   "team": "LAL",
+   "salary": 1000,
+   "proj": 0.1,
+   "own": 0.5,
+   "headline": "Kevon Looney fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 26\u201340 in projected value appeared in 15% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 15.07,
+    "own": 0.5
+   },
+   "strength": 1.819,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Chris Manon",
+   "team": "LAL",
+   "salary": 1000,
+   "proj": 0.2,
+   "own": 0.5,
+   "headline": "Chris Manon fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 26\u201340 in projected value appeared in 15% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 15.07,
+    "own": 0.5
+   },
+   "strength": 1.816,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Cameron Carr",
+   "team": "LAL",
+   "salary": 1000,
+   "proj": 0.2,
+   "own": 0.5,
+   "headline": "Cameron Carr fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 26\u201340 in projected value appeared in 15% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 15.07,
+    "own": 0.5
+   },
+   "strength": 1.815,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Bogdan Bogdanovic",
+   "team": "HOU",
+   "salary": 2400,
+   "proj": 1.0,
+   "own": 0.6,
+   "headline": "Bogdan Bogdanovic fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 16\u201325 in projected value appeared in 13% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 12.73,
+    "own": 0.6
+   },
+   "strength": 1.512,
+   "strong": false
+  }
+ ],
+ "size_bucket": "small",
+ "history_slates": 6
+}

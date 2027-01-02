@@ -1,0 +1,138 @@
+{
+ "slate_id": 159121,
+ "updated_at": "2027-01-01T07:11:06.111457+00:00",
+ "kind": "showdown",
+ "games": 1,
+ "cards": [
+  {
+   "type": "winning_profile",
+   "player": "Josh Minott",
+   "team": "BKN",
+   "salary": 1000,
+   "proj": 0.6,
+   "own": 0.5,
+   "headline": "Josh Minott fits the winning profile, and the field is light on him",
+   "detail": "On small slates (20 in the history), players ranked 16\u201325 in projected value appeared in 16% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 15.54,
+    "own": 0.5
+   },
+   "strength": 1.876,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Keon Ellis",
+   "team": "BKN",
+   "salary": 1000,
+   "proj": 1.1,
+   "own": 0.8,
+   "headline": "Keon Ellis fits the winning profile, and the field is light on him",
+   "detail": "On small slates (20 in the history), players ranked 16\u201325 in projected value appeared in 16% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 15.54,
+    "own": 0.8
+   },
+   "strength": 1.842,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Noah Clowney",
+   "team": "BKN",
+   "salary": 3600,
+   "proj": 11.5,
+   "own": 8.6,
+   "headline": "Noah Clowney fits the winning profile, and the field is light on him",
+   "detail": "On small slates (20 in the history), players ranked 11\u201315 in projected value appeared in 23% of the winning lineups. His projected ownership: 9%.",
+   "evidence": {
+    "suggested_exposure": 22.95,
+    "own": 8.6
+   },
+   "strength": 1.798,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Jordan Poole",
+   "team": "BKN",
+   "salary": 4600,
+   "proj": 6.3,
+   "own": 1.2,
+   "headline": "Jordan Poole fits the winning profile, and the field is light on him",
+   "detail": "On small slates (20 in the history), players ranked 16\u201325 in projected value appeared in 16% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 15.54,
+    "own": 1.2
+   },
+   "strength": 1.786,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Dylan Cardwell",
+   "team": "SAC",
+   "salary": 2800,
+   "proj": 9.4,
+   "own": 9.0,
+   "headline": "Dylan Cardwell fits the winning profile, and the field is light on him",
+   "detail": "On small slates (20 in the history), players ranked 11\u201315 in projected value appeared in 23% of the winning lineups. His projected ownership: 9%.",
+   "evidence": {
+    "suggested_exposure": 22.95,
+    "own": 9.0
+   },
+   "strength": 1.742,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Tyler Bilodeau",
+   "team": "BKN",
+   "salary": 3000,
+   "proj": 5.6,
+   "own": 1.8,
+   "headline": "Tyler Bilodeau fits the winning profile, and the field is light on him",
+   "detail": "On small slates (20 in the history), players ranked 16\u201325 in projected value appeared in 16% of the winning lineups. His projected ownership: 2%.",
+   "evidence": {
+    "suggested_exposure": 15.54,
+    "own": 1.8
+   },
+   "strength": 1.714,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Moritz Wagner",
+   "team": "BKN",
+   "salary": 2400,
+   "proj": 4.6,
+   "own": 1.8,
+   "headline": "Moritz Wagner fits the winning profile, and the field is light on him",
+   "detail": "On small slates (20 in the history), players ranked 16\u201325 in projected value appeared in 16% of the winning lineups. His projected ownership: 2%.",
+   "evidence": {
+    "suggested_exposure": 15.54,
+    "own": 1.8
+   },
+   "strength": 1.714,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Joshua Jefferson",
+   "team": "BKN",
+   "salary": 1400,
+   "proj": 3.4,
+   "own": 2.7,
+   "headline": "Joshua Jefferson fits the winning profile, and the field is light on him",
+   "detail": "On small slates (20 in the history), players ranked 16\u201325 in projected value appeared in 16% of the winning lineups. His projected ownership: 3%.",
+   "evidence": {
+    "suggested_exposure": 15.54,
+    "own": 2.7
+   },
+   "strength": 1.611,
+   "strong": false
+  }
+ ],
+ "size_bucket": "small",
+ "history_slates": 20
+}

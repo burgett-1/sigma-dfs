@@ -1,0 +1,168 @@
+{
+ "slate_id": 159104,
+ "updated_at": "2026-12-31T07:16:31.399781+00:00",
+ "kind": "showdown",
+ "games": 1,
+ "cards": [
+  {
+   "type": "surprise_start",
+   "player": "DeAndre Jordan",
+   "team": "NOP",
+   "salary": 3000,
+   "proj": 13.2,
+   "own": 16.7,
+   "headline": "DeAndre Jordan is starting (2 starts in his last 10)",
+   "detail": "Projected 14 minutes now. Historically 7.4% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.2
+   },
+   "strength": 1.5,
+   "strong": true
+  },
+  {
+   "type": "surprise_start",
+   "player": "Bryce McGowens",
+   "team": "NOP",
+   "salary": 1400,
+   "proj": 13.7,
+   "own": 80.0,
+   "headline": "Bryce McGowens is starting (1 starts in his last 10)",
+   "detail": "Projected 21 minutes now. Historically 7.4% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.1
+   },
+   "strength": 1.5,
+   "strong": true
+  },
+  {
+   "type": "winning_profile",
+   "player": "Javonte Green",
+   "team": "DET",
+   "salary": 2200,
+   "proj": 4.2,
+   "own": 1.9,
+   "headline": "Javonte Green fits the winning profile, and the field is light on him",
+   "detail": "On small slates (20 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 2%.",
+   "evidence": {
+    "suggested_exposure": 18.9,
+    "own": 1.9
+   },
+   "strength": 2.128,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Herbert Jones",
+   "team": "NOP",
+   "salary": 3800,
+   "proj": 4.4,
+   "own": 1.2,
+   "headline": "Herbert Jones fits the winning profile, and the field is light on him",
+   "detail": "On small slates (20 in the history), players ranked 16\u201325 in projected value appeared in 16% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 15.54,
+    "own": 1.2
+   },
+   "strength": 1.792,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Isaac Jones",
+   "team": "DET",
+   "salary": 1000,
+   "proj": 0.2,
+   "own": 0.6,
+   "headline": "Isaac Jones fits the winning profile, and the field is light on him",
+   "detail": "On small slates (20 in the history), players ranked 26\u201340 in projected value with a rotation teammate out appeared in 15% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 14.84,
+    "own": 0.6
+   },
+   "strength": 1.774,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Karlo Matkovic",
+   "team": "NOP",
+   "salary": 1000,
+   "proj": 2.3,
+   "own": 2.0,
+   "headline": "Karlo Matkovic fits the winning profile, and the field is light on him",
+   "detail": "On small slates (20 in the history), players ranked 16\u201325 in projected value appeared in 16% of the winning lineups. His projected ownership: 2%.",
+   "evidence": {
+    "suggested_exposure": 15.54,
+    "own": 2.0
+   },
+   "strength": 1.687,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Yves Missi",
+   "team": "NOP",
+   "salary": 4000,
+   "proj": 8.3,
+   "own": 2.6,
+   "headline": "Yves Missi fits the winning profile, and the field is light on him",
+   "detail": "On small slates (20 in the history), players ranked 16\u201325 in projected value appeared in 16% of the winning lineups. His projected ownership: 3%.",
+   "evidence": {
+    "suggested_exposure": 15.54,
+    "own": 2.6
+   },
+   "strength": 1.612,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Malik Dia",
+   "team": "NOP",
+   "salary": 1000,
+   "proj": 0.2,
+   "own": 0.6,
+   "headline": "Malik Dia fits the winning profile, and the field is light on him",
+   "detail": "On small slates (20 in the history), players ranked 26\u201340 in projected value appeared in 13% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 13.05,
+    "own": 0.6
+   },
+   "strength": 1.554,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Bennedict Mathurin",
+   "team": "NOP",
+   "salary": 2600,
+   "proj": 6.9,
+   "own": 3.4,
+   "headline": "Bennedict Mathurin fits the winning profile, and the field is light on him",
+   "detail": "On small slates (20 in the history), players ranked 16\u201325 in projected value appeared in 16% of the winning lineups. His projected ownership: 3%.",
+   "evidence": {
+    "suggested_exposure": 15.54,
+    "own": 3.4
+   },
+   "strength": 1.521,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Jaron Pierre Jr.",
+   "team": "NOP",
+   "salary": 1000,
+   "proj": 1.2,
+   "own": 1.0,
+   "headline": "Jaron Pierre Jr. fits the winning profile, and the field is light on him",
+   "detail": "On small slates (20 in the history), players ranked 26\u201340 in projected value appeared in 13% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 13.05,
+    "own": 1.0
+   },
+   "strength": 1.507,
+   "strong": false
+  }
+ ],
+ "size_bucket": "small",
+ "history_slates": 20
+}

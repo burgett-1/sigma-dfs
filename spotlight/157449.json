@@ -1,0 +1,348 @@
+{
+ "slate_id": 157449,
+ "updated_at": "2026-12-01T07:11:12.371193+00:00",
+ "kind": "classic",
+ "games": 2,
+ "cards": [
+  {
+   "type": "same_situation",
+   "player": "Daniss Jenkins",
+   "team": "DET",
+   "salary": 6900,
+   "proj": 32.2,
+   "own": 7.4,
+   "headline": "Daniss Jenkins without Cade Cunningham",
+   "detail": "Averaged 34.6 DK pts in 22 games without them (vs 17.3 with). Hit 6x tonight's salary (41+ pts) in 5 of 22.",
+   "evidence": {
+    "games_without": 22,
+    "avg_without": 34.6,
+    "z": 7.56,
+    "avg_with": 17.3,
+    "hits_6x": 5,
+    "last_without": "2026-11-29"
+   },
+   "strength": 7.561,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Paul Reed",
+   "team": "DET",
+   "salary": 5900,
+   "proj": 25.9,
+   "own": 2.9,
+   "headline": "Paul Reed without Cade Cunningham",
+   "detail": "Averaged 27.5 DK pts in 20 games without them (vs 17.9 with). Hit 6x tonight's salary (35+ pts) in 2 of 20.",
+   "evidence": {
+    "games_without": 20,
+    "avg_without": 27.5,
+    "z": 3.18,
+    "avg_with": 17.9,
+    "hits_6x": 2,
+    "last_without": "2026-11-29"
+   },
+   "strength": 3.175,
+   "strong": true
+  },
+  {
+   "type": "surprise_start",
+   "player": "Baylor Scheierman",
+   "team": "BOS",
+   "salary": 3500,
+   "proj": 16.7,
+   "own": 3.6,
+   "headline": "Baylor Scheierman is starting (1 starts in his last 10)",
+   "detail": "Projected 22 minutes now. Historically 6.7% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.1
+   },
+   "strength": 1.5,
+   "strong": true
+  },
+  {
+   "type": "surprise_start",
+   "player": "Bennett Stirtz",
+   "team": "OKC",
+   "salary": 4400,
+   "proj": 20.6,
+   "own": 4.2,
+   "headline": "Bennett Stirtz is starting (2 starts in his last 10)",
+   "detail": "Projected 25 minutes now. Historically 6.7% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.2
+   },
+   "strength": 1.5,
+   "strong": true
+  },
+  {
+   "type": "surprise_start",
+   "player": "Max Christie",
+   "team": "DAL",
+   "salary": 3700,
+   "proj": 14.8,
+   "own": 1.9,
+   "headline": "Max Christie is starting (1 starts in his last 10)",
+   "detail": "Projected 23 minutes now. Historically 6.7% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.1
+   },
+   "strength": 1.5,
+   "strong": true
+  },
+  {
+   "type": "surprise_start",
+   "player": "Ryan Nembhard",
+   "team": "DEN",
+   "salary": 3200,
+   "proj": 20.2,
+   "own": 14.0,
+   "headline": "Ryan Nembhard is starting (0 starts in his last 10)",
+   "detail": "Projected 22 minutes now. Historically 6.7% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.0
+   },
+   "strength": 1.5,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Trevon Brazile",
+   "team": "DEN",
+   "salary": 3000,
+   "proj": 16.3,
+   "own": 6.0,
+   "headline": "Trevon Brazile without Spencer Jones",
+   "detail": "Averaged 19.5 DK pts in 7 games without them (vs 9.1 with). Hit 6x tonight's salary (18+ pts) in 4 of 7.",
+   "evidence": {
+    "games_without": 7,
+    "avg_without": 19.5,
+    "z": 2.99,
+    "avg_with": 9.1,
+    "hits_6x": 4,
+    "last_without": "2026-11-04"
+   },
+   "strength": 2.989,
+   "strong": false
+  },
+  {
+   "type": "same_situation",
+   "player": "Javonte Green",
+   "team": "DET",
+   "salary": 4700,
+   "proj": 11.9,
+   "own": 0.6,
+   "headline": "Javonte Green without Cade Cunningham",
+   "detail": "Averaged 20.0 DK pts in 22 games without them (vs 12.9 with). Hit 6x tonight's salary (28+ pts) in 6 of 22.",
+   "evidence": {
+    "games_without": 22,
+    "avg_without": 20.0,
+    "z": 2.81,
+    "avg_with": 12.9,
+    "hits_6x": 6,
+    "last_without": "2026-11-29"
+   },
+   "strength": 2.806,
+   "strong": false
+  },
+  {
+   "type": "same_situation",
+   "player": "Pete Nance",
+   "team": "MIL",
+   "salary": 3400,
+   "proj": 7.6,
+   "own": 0.4,
+   "headline": "Pete Nance without Myles Turner",
+   "detail": "Averaged 18.0 DK pts in 12 games without them (vs 9.7 with). Hit 6x tonight's salary (20+ pts) in 5 of 12.",
+   "evidence": {
+    "games_without": 12,
+    "avg_without": 18.0,
+    "z": 2.74,
+    "avg_with": 9.7,
+    "hits_6x": 5,
+    "last_without": "2026-11-19"
+   },
+   "strength": 2.736,
+   "strong": false
+  },
+  {
+   "type": "same_situation",
+   "player": "Ousmane Dieng",
+   "team": "MIL",
+   "salary": 4000,
+   "proj": 4.6,
+   "own": 0.2,
+   "headline": "Ousmane Dieng without Myles Turner",
+   "detail": "Averaged 31.1 DK pts in 10 games without them (vs 17.3 with). Hit 6x tonight's salary (24+ pts) in 6 of 10.",
+   "evidence": {
+    "games_without": 10,
+    "avg_without": 31.1,
+    "z": 2.54,
+    "avg_with": 17.3,
+    "hits_6x": 6,
+    "last_without": "2026-11-11"
+   },
+   "strength": 2.544,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Bryce Hopkins",
+   "team": "DEN",
+   "salary": 3000,
+   "proj": 0.1,
+   "own": 0.2,
+   "headline": "Bryce Hopkins fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 16% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 15.66,
+    "own": 0.2
+   },
+   "strength": 1.938,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Isaac Jones",
+   "team": "DET",
+   "salary": 3000,
+   "proj": 0.0,
+   "own": 0.2,
+   "headline": "Isaac Jones fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 16% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 15.66,
+    "own": 0.2
+   },
+   "strength": 1.938,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "DaRon Holmes II",
+   "team": "DEN",
+   "salary": 3000,
+   "proj": 0.1,
+   "own": 0.2,
+   "headline": "DaRon Holmes II fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 16% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 15.66,
+    "own": 0.2
+   },
+   "strength": 1.938,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Alpha Diallo",
+   "team": "DEN",
+   "salary": 3000,
+   "proj": 0.0,
+   "own": 0.2,
+   "headline": "Alpha Diallo fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 16% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 15.66,
+    "own": 0.2
+   },
+   "strength": 1.938,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Bogoljub Markovic",
+   "team": "MIL",
+   "salary": 3000,
+   "proj": 0.1,
+   "own": 0.2,
+   "headline": "Bogoljub Markovic fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 16% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 15.66,
+    "own": 0.2
+   },
+   "strength": 1.938,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Tolu Smith",
+   "team": "DET",
+   "salary": 3200,
+   "proj": 0.0,
+   "own": 0.2,
+   "headline": "Tolu Smith fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 16% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 15.66,
+    "own": 0.2
+   },
+   "strength": 1.937,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Kam Jones",
+   "team": "MIL",
+   "salary": 3000,
+   "proj": 0.8,
+   "own": 0.2,
+   "headline": "Kam Jones fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 16% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 15.66,
+    "own": 0.2
+   },
+   "strength": 1.937,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Josh Minott",
+   "team": "BKN",
+   "salary": 3000,
+   "proj": 1.5,
+   "own": 0.2,
+   "headline": "Josh Minott fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 16% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 15.66,
+    "own": 0.2
+   },
+   "strength": 1.936,
+   "strong": false
+  },
+  {
+   "type": "surprise_start",
+   "player": "Isaiah Joe",
+   "team": "DET",
+   "salary": 5200,
+   "proj": 26.7,
+   "own": 8.2,
+   "headline": "Isaiah Joe is starting (1 starts in his last 10)",
+   "detail": "Projected 26 minutes now. Historically 6.7% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.1111111111111111
+   },
+   "strength": 1.5,
+   "strong": false
+  },
+  {
+   "type": "surprise_start",
+   "player": "Kel'el Ware",
+   "team": "MIL",
+   "salary": 6000,
+   "proj": 32.6,
+   "own": 14.0,
+   "headline": "Kel'el Ware is starting (2 starts in his last 10)",
+   "detail": "Projected 23 minutes now. Historically 6.7% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.2
+   },
+   "strength": 1.5,
+   "strong": false
+  }
+ ],
+ "size_bucket": "small",
+ "history_slates": 6
+}

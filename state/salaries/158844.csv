@@ -1,0 +1,71 @@
+﻿Position,Name + ID,Name,ID,Roster Position,Salary,Game Info,TeamAbbrev,AvgPointsPerGame,Status,Starting
+SF/PF,Scottie Barnes (45499325) (LOCKED),Scottie Barnes,45499325,CPT,18000,Final,TOR,49.7,,
+SF/PF,Franz Wagner (45499326) (LOCKED),Franz Wagner,45499326,CPT,16200,Final,ORL,46.9,,
+PF,Paolo Banchero (45499327) (LOCKED),Paolo Banchero,45499327,CPT,15600,Final,ORL,45.4,,
+SG/SF,RJ Barrett (45499302) (LOCKED),RJ Barrett,45499302,CPT,15300,Final,TOR,34.9,,Starter
+SF,Kawhi Leonard (45499328) (LOCKED),Kawhi Leonard,45499328,CPT,15000,Final,TOR,39.1,,
+PG,Immanuel Quickley (45499303) (LOCKED),Immanuel Quickley,45499303,CPT,14400,Final,TOR,35.7,,Starter
+PG,Jalen Suggs (45499304) (LOCKED),Jalen Suggs,45499304,CPT,14100,Final,ORL,31,,Starter
+SG/SF,Desmond Bane (45499305) (LOCKED),Desmond Bane,45499305,CPT,13800,Final,ORL,33,,Starter
+PF/C,Collin Murray-Boyles (45499306) (LOCKED),Collin Murray-Boyles,45499306,CPT,13200,Final,TOR,27.5,,Starter
+SF/PF,Scottie Barnes (45499290) (LOCKED),Scottie Barnes,45499290,UTIL,12000,Final,TOR,49.7,,
+SG/SF,Anthony Black (45499307) (LOCKED),Anthony Black,45499307,CPT,12000,Final,ORL,31.6,,
+PF/C,Wendell Carter Jr. (45499308) (LOCKED),Wendell Carter Jr.,45499308,CPT,11100,Final,ORL,28.1,,Starter
+SF/PF,Franz Wagner (45499291) (LOCKED),Franz Wagner,45499291,UTIL,10800,Final,ORL,46.9,,
+PF/C,Nikola Vucevic (45499309) (LOCKED),Nikola Vucevic,45499309,CPT,10500,Final,ORL,14.7,,Starter
+PF,Paolo Banchero (45499292) (LOCKED),Paolo Banchero,45499292,UTIL,10400,Final,ORL,45.4,,
+SG/SF,RJ Barrett (45499267) (LOCKED),RJ Barrett,45499267,UTIL,10200,Final,TOR,34.9,,Starter
+C,Jakob Poeltl (45499329) (LOCKED),Jakob Poeltl,45499329,CPT,10200,Final,TOR,25.5,,Starter
+SF,Kawhi Leonard (45499293) (LOCKED),Kawhi Leonard,45499293,UTIL,10000,Final,TOR,39.1,,
+SF/PF,Tristan da Silva (45499310) (LOCKED),Tristan da Silva,45499310,CPT,9900,Final,ORL,23.7,,Starter
+PG,Immanuel Quickley (45499268) (LOCKED),Immanuel Quickley,45499268,UTIL,9600,Final,TOR,35.7,,Starter
+PG,Jalen Suggs (45499269) (LOCKED),Jalen Suggs,45499269,UTIL,9400,Final,ORL,31,,Starter
+SG/SF,Desmond Bane (45499270) (LOCKED),Desmond Bane,45499270,UTIL,9200,Final,ORL,33,,Starter
+PG/SG,Jamal Shead (45499311) (LOCKED),Jamal Shead,45499311,CPT,9000,Final,TOR,20.7,,
+PF/C,Collin Murray-Boyles (45499271) (LOCKED),Collin Murray-Boyles,45499271,UTIL,8800,Final,TOR,27.5,,Starter
+PG/SG,Ja'Kobe Walter (45499312) (LOCKED),Ja'Kobe Walter,45499312,CPT,8400,Final,TOR,21.7,,Starter
+SF/PF,Jamison Battle (45499330) (LOCKED),Jamison Battle,45499330,CPT,8100,Final,TOR,16.4,,
+SG/SF,Anthony Black (45499272) (LOCKED),Anthony Black,45499272,UTIL,8000,Final,ORL,31.6,,
+PG/SG,Kevin Porter Jr. (45499313) (LOCKED),Kevin Porter Jr.,45499313,CPT,7500,Final,ORL,18.5,,
+PF/C,Wendell Carter Jr. (45499273) (LOCKED),Wendell Carter Jr.,45499273,UTIL,7400,Final,ORL,28.1,,Starter
+PF/C,Nikola Vucevic (45499274) (LOCKED),Nikola Vucevic,45499274,UTIL,7000,Final,ORL,14.7,,Starter
+SF/PF,Allen Graves (45499314) (LOCKED),Allen Graves,45499314,CPT,6900,Final,TOR,14.9,,
+C,Jakob Poeltl (45499294) (LOCKED),Jakob Poeltl,45499294,UTIL,6800,Final,TOR,25.5,,Starter
+SF/PF,Tristan da Silva (45499275) (LOCKED),Tristan da Silva,45499275,UTIL,6600,Final,ORL,23.7,,Starter
+PG/SG,Jamal Shead (45499276) (LOCKED),Jamal Shead,45499276,UTIL,6000,Final,TOR,20.7,,
+C,Nate Bittle (45499315) (LOCKED),Nate Bittle,45499315,CPT,6000,Final,TOR,10.5,,
+PG/SG,Ja'Kobe Walter (45499277) (LOCKED),Ja'Kobe Walter,45499277,UTIL,5600,Final,TOR,21.7,,Starter
+SF/PF,Jamison Battle (45499295) (LOCKED),Jamison Battle,45499295,UTIL,5400,Final,TOR,16.4,,
+SG,Alijah Martin (45499316) (LOCKED),Alijah Martin,45499316,CPT,5400,Final,TOR,9.9,,
+PG/SG,Kevin Porter Jr. (45499278) (LOCKED),Kevin Porter Jr.,45499278,UTIL,5000,Final,ORL,18.5,,
+PG/SG,Malachi Smith (45499317) (LOCKED),Malachi Smith,45499317,CPT,4800,Final,TOR,6.7,,
+SF/PF,Allen Graves (45499279) (LOCKED),Allen Graves,45499279,UTIL,4600,Final,TOR,14.9,,
+C,Colin Castleton (45499318) (LOCKED),Colin Castleton,45499318,CPT,4200,Final,ORL,6,,
+C,Nate Bittle (45499280) (LOCKED),Nate Bittle,45499280,UTIL,4000,Final,TOR,10.5,,
+SG,Alijah Martin (45499281) (LOCKED),Alijah Martin,45499281,UTIL,3600,Final,TOR,9.9,,
+PG/SG,Tyreke Key (45499319) (LOCKED),Tyreke Key,45499319,CPT,3600,Final,TOR,10.5,,
+PG/SG,Malachi Smith (45499282) (LOCKED),Malachi Smith,45499282,UTIL,3200,Final,TOR,6.7,,
+PF,Kyle Anderson (45499320) (LOCKED),Kyle Anderson,45499320,CPT,3000,Final,TOR,5.5,,
+C,Colin Castleton (45499283) (LOCKED),Colin Castleton,45499283,UTIL,2800,Final,ORL,6,,
+PG/SG,Tyreke Key (45499284) (LOCKED),Tyreke Key,45499284,UTIL,2400,Final,TOR,10.5,,
+PG,Jevon Carter (45499321) (LOCKED),Jevon Carter,45499321,CPT,2400,Final,ORL,9.7,,
+PF,Kyle Anderson (45499285) (LOCKED),Kyle Anderson,45499285,UTIL,2000,Final,TOR,5.5,,
+PG,Jevon Carter (45499286) (LOCKED),Jevon Carter,45499286,UTIL,1600,Final,ORL,9.7,,
+SG/SF,Jamal Cain (45499322) (LOCKED),Jamal Cain,45499322,CPT,1500,Final,ORL,7.9,,
+PG/SG,Alex Morales (45499323) (LOCKED),Alex Morales,45499323,CPT,1500,Final,ORL,4.5,,
+PG/SG,Jaden Bradley (45499324) (LOCKED),Jaden Bradley,45499324,CPT,1500,Final,TOR,4,,
+C,Goga Bitadze (45499331) (LOCKED),Goga Bitadze,45499331,CPT,1500,Final,ORL,17,,
+PG/SG,Jase Richardson (45499332) (LOCKED),Jase Richardson,45499332,CPT,1500,Final,ORL,10.5,,
+C,Trayce Jackson-Davis (45499333) (LOCKED),Trayce Jackson-Davis,45499333,CPT,1500,Final,TOR,10,,
+SF,Noah Penda (45499334) (LOCKED),Noah Penda,45499334,CPT,1500,Final,ORL,0,,
+PF,Jonathan Isaac (45499335) (LOCKED),Jonathan Isaac,45499335,CPT,1500,Final,ORL,0,,
+C,Izaiyah Nelson (45499336) (LOCKED),Izaiyah Nelson,45499336,CPT,1500,Final,ORL,0,,
+SG/SF,Jamal Cain (45499287) (LOCKED),Jamal Cain,45499287,UTIL,1000,Final,ORL,7.9,,
+PG/SG,Alex Morales (45499288) (LOCKED),Alex Morales,45499288,UTIL,1000,Final,ORL,4.5,,
+PG/SG,Jaden Bradley (45499289) (LOCKED),Jaden Bradley,45499289,UTIL,1000,Final,TOR,4,,
+C,Goga Bitadze (45499296) (LOCKED),Goga Bitadze,45499296,UTIL,1000,Final,ORL,17,,
+PG/SG,Jase Richardson (45499297) (LOCKED),Jase Richardson,45499297,UTIL,1000,Final,ORL,10.5,,
+C,Trayce Jackson-Davis (45499298) (LOCKED),Trayce Jackson-Davis,45499298,UTIL,1000,Final,TOR,10,,
+SF,Noah Penda (45499299) (LOCKED),Noah Penda,45499299,UTIL,1000,Final,ORL,0,,
+PF,Jonathan Isaac (45499300) (LOCKED),Jonathan Isaac,45499300,UTIL,1000,Final,ORL,0,,
+C,Izaiyah Nelson (45499301) (LOCKED),Izaiyah Nelson,45499301,UTIL,1000,Final,ORL,0,,

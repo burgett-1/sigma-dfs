@@ -1,0 +1,73 @@
+﻿Position,Name + ID,Name,ID,Roster Position,Salary,Game Info,TeamAbbrev,AvgPointsPerGame,Status,Starting
+SF/PF,Franz Wagner (45407206) (LOCKED),Franz Wagner,45407206,CPT,17100,Final,ORL,46.9,,
+PF,Jalen Johnson (45407207) (LOCKED),Jalen Johnson,45407207,CPT,16500,Final,ATL,42.2,,
+PF,Paolo Banchero (45407208) (LOCKED),Paolo Banchero,45407208,CPT,15600,Final,ORL,45.4,,
+SG/SF,Dyson Daniels (45407180) (LOCKED),Dyson Daniels,45407180,CPT,15300,Final,ATL,35.1,,Starter
+PG/SG,Nickeil Alexander-Walker (45407181) (LOCKED),Nickeil Alexander-Walker,45407181,CPT,14400,Final,ATL,33.6,,Starter
+SG/SF,Desmond Bane (45407182) (LOCKED),Desmond Bane,45407182,CPT,13800,Final,ORL,32.1,,Starter
+C,Onyeka Okongwu (45407183) (LOCKED),Onyeka Okongwu,45407183,CPT,13200,Final,ATL,32.1,,Starter
+PG,Jalen Suggs (45407184) (LOCKED),Jalen Suggs,45407184,CPT,12300,Final,ORL,30,,Starter
+PG/SG,Anthony Black (45407185) (LOCKED),Anthony Black,45407185,CPT,11700,Final,ORL,31.3,,
+SF/PF,Franz Wagner (45407170) (LOCKED),Franz Wagner,45407170,UTIL,11400,Final,ORL,46.9,,
+PG/SF,Aaron Wiggins (45407186) (LOCKED),Aaron Wiggins,45407186,CPT,11100,Final,ATL,24,,
+PF,Jalen Johnson (45407171) (LOCKED),Jalen Johnson,45407171,UTIL,11000,Final,ATL,42.2,,
+PF/C,Wendell Carter Jr. (45407187) (LOCKED),Wendell Carter Jr.,45407187,CPT,10500,Final,ORL,28.3,,Starter
+PF,Paolo Banchero (45407172) (LOCKED),Paolo Banchero,45407172,UTIL,10400,Final,ORL,45.4,,
+SG/SF,Dyson Daniels (45407144) (LOCKED),Dyson Daniels,45407144,UTIL,10200,Final,ATL,35.1,,Starter
+PG,Kingston Flemings (45407188) (LOCKED),Kingston Flemings,45407188,CPT,9900,Final,ATL,20.9,,Starter
+PG/SG,Nickeil Alexander-Walker (45407145) (LOCKED),Nickeil Alexander-Walker,45407145,UTIL,9600,Final,ATL,33.6,,Starter
+PG/SG,CJ McCollum (45407209) (LOCKED),CJ McCollum,45407209,CPT,9300,Final,ATL,27.5,,
+SG/SF,Desmond Bane (45407146) (LOCKED),Desmond Bane,45407146,UTIL,9200,Final,ORL,32.1,,Starter
+SF/PF,Tristan da Silva (45407189) (LOCKED),Tristan da Silva,45407189,CPT,9000,Final,ORL,23.5,,Starter
+C,Onyeka Okongwu (45407147) (LOCKED),Onyeka Okongwu,45407147,UTIL,8800,Final,ATL,32.1,,Starter
+C,Goga Bitadze (45407190) (LOCKED),Goga Bitadze,45407190,CPT,8700,Final,ORL,17,,Starter
+PG,Jalen Suggs (45407148) (LOCKED),Jalen Suggs,45407148,UTIL,8200,Final,ORL,30,,Starter
+PG/SG,Anthony Black (45407149) (LOCKED),Anthony Black,45407149,UTIL,7800,Final,ORL,31.3,,
+PG/SG,Kevin Porter Jr. (45407191) (LOCKED),Kevin Porter Jr.,45407191,CPT,7800,Final,ORL,19.5,,
+PG/SF,Aaron Wiggins (45407150) (LOCKED),Aaron Wiggins,45407150,UTIL,7400,Final,ATL,24,,
+SF/PF,Luguentz Dort (45407192) (LOCKED),Luguentz Dort,45407192,CPT,7200,Final,ATL,18.7,,Starter
+PF/C,Wendell Carter Jr. (45407151) (LOCKED),Wendell Carter Jr.,45407151,UTIL,7000,Final,ORL,28.3,,Starter
+PG,Kingston Flemings (45407152) (LOCKED),Kingston Flemings,45407152,UTIL,6600,Final,ATL,20.9,,Starter
+SG/SF,Corey Kispert (45407193) (LOCKED),Corey Kispert,45407193,CPT,6600,Final,ATL,16.4,,
+PG/SG,CJ McCollum (45407173) (LOCKED),CJ McCollum,45407173,UTIL,6200,Final,ATL,27.5,,
+SF/PF,Tristan da Silva (45407153) (LOCKED),Tristan da Silva,45407153,UTIL,6000,Final,ORL,23.5,,Starter
+C,Goga Bitadze (45407154) (LOCKED),Goga Bitadze,45407154,UTIL,5800,Final,ORL,17,,Starter
+PF/C,Zuby Ejiofor (45407194) (LOCKED),Zuby Ejiofor,45407194,CPT,5400,Final,ATL,13.3,,
+PG/SG,Kevin Porter Jr. (45407155) (LOCKED),Kevin Porter Jr.,45407155,UTIL,5200,Final,ORL,19.5,,
+SF/PF,Luguentz Dort (45407156) (LOCKED),Luguentz Dort,45407156,UTIL,4800,Final,ATL,18.7,,Starter
+C,Jock Landale (45407195) (LOCKED),Jock Landale,45407195,CPT,4500,Final,ATL,17,,
+SG/SF,Corey Kispert (45407157) (LOCKED),Corey Kispert,45407157,UTIL,4400,Final,ATL,16.4,,
+PF/C,Zuby Ejiofor (45407158) (LOCKED),Zuby Ejiofor,45407158,UTIL,3600,Final,ATL,13.3,,
+PG,Jevon Carter (45407196) (LOCKED),Jevon Carter,45407196,CPT,3300,Final,ORL,10.3,,
+C,Jock Landale (45407159) (LOCKED),Jock Landale,45407159,UTIL,3000,Final,ATL,17,,
+PF/C,Nikola Vucevic (45407197) (LOCKED),Nikola Vucevic,45407197,CPT,2700,Final,ORL,12.4,,
+PG,Jevon Carter (45407160) (LOCKED),Jevon Carter,45407160,UTIL,2200,Final,ORL,10.3,,
+SG/SF,Jamal Cain (45407198) (LOCKED),Jamal Cain,45407198,CPT,2100,Final,ORL,7.5,,
+PF/C,Nikola Vucevic (45407161) (LOCKED),Nikola Vucevic,45407161,UTIL,1800,Final,ORL,12.4,,
+PG/SG,Jase Richardson (45407199) (LOCKED),Jase Richardson,45407199,CPT,1500,Final,ORL,10.5,,
+PG,RayJ Dennis (45407200) (LOCKED),RayJ Dennis,45407200,CPT,1500,Final,ATL,10,,
+C,Colin Castleton (45407201) (LOCKED),Colin Castleton,45407201,CPT,1500,Final,ORL,4,,
+C,Rafael Castro (45407202) (LOCKED),Rafael Castro,45407202,CPT,1500,Final,ATL,0,,
+PG/SG,Alex Morales (45407203) (LOCKED),Alex Morales,45407203,CPT,1500,Final,ORL,4.7,,
+SG/SF,Jalen Wilson (45407204) (LOCKED),Jalen Wilson,45407204,CPT,1500,Final,ATL,2.4,,
+C,Dorian Finney-Smith (45407205) (LOCKED),Dorian Finney-Smith,45407205,CPT,1500,Final,ATL,2.8,,
+C,Asa Newell (45407210) (LOCKED),Asa Newell,45407210,CPT,1500,Final,ATL,9,,
+PF/C,Mouhamed Gueye (45407211) (LOCKED),Mouhamed Gueye,45407211,CPT,1500,Final,ATL,0,,
+SF,Noah Penda (45407212) (LOCKED),Noah Penda,45407212,CPT,1500,Final,ORL,0,,
+PF,Jonathan Isaac (45407213) (LOCKED),Jonathan Isaac,45407213,CPT,1500,Final,ORL,0,,
+C,Henri Veesaar (45407214) (LOCKED),Henri Veesaar,45407214,CPT,1500,Final,ATL,0,,
+C,Izaiyah Nelson (45407215) (LOCKED),Izaiyah Nelson,45407215,CPT,1500,Final,ORL,0,,
+SG/SF,Jamal Cain (45407162) (LOCKED),Jamal Cain,45407162,UTIL,1400,Final,ORL,7.5,,
+PG/SG,Jase Richardson (45407163) (LOCKED),Jase Richardson,45407163,UTIL,1000,Final,ORL,10.5,,
+PG,RayJ Dennis (45407164) (LOCKED),RayJ Dennis,45407164,UTIL,1000,Final,ATL,10,,
+C,Colin Castleton (45407165) (LOCKED),Colin Castleton,45407165,UTIL,1000,Final,ORL,4,,
+C,Rafael Castro (45407166) (LOCKED),Rafael Castro,45407166,UTIL,1000,Final,ATL,0,,
+PG/SG,Alex Morales (45407167) (LOCKED),Alex Morales,45407167,UTIL,1000,Final,ORL,4.7,,
+SG/SF,Jalen Wilson (45407168) (LOCKED),Jalen Wilson,45407168,UTIL,1000,Final,ATL,2.4,,
+C,Dorian Finney-Smith (45407169) (LOCKED),Dorian Finney-Smith,45407169,UTIL,1000,Final,ATL,2.8,,
+C,Asa Newell (45407174) (LOCKED),Asa Newell,45407174,UTIL,1000,Final,ATL,9,,
+PF/C,Mouhamed Gueye (45407175) (LOCKED),Mouhamed Gueye,45407175,UTIL,1000,Final,ATL,0,,
+SF,Noah Penda (45407176) (LOCKED),Noah Penda,45407176,UTIL,1000,Final,ORL,0,,
+PF,Jonathan Isaac (45407177) (LOCKED),Jonathan Isaac,45407177,UTIL,1000,Final,ORL,0,,
+C,Henri Veesaar (45407178) (LOCKED),Henri Veesaar,45407178,UTIL,1000,Final,ATL,0,,
+C,Izaiyah Nelson (45407179) (LOCKED),Izaiyah Nelson,45407179,UTIL,1000,Final,ORL,0,,

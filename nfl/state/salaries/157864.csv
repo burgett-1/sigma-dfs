@@ -1,0 +1,103 @@
+﻿Position,Name + ID,Name,ID,Roster Position,Salary,Game Info,TeamAbbrev,AvgPointsPerGame,Status
+TE,Brock Bowers (45279186) (LOCKED),Brock Bowers,45279186,CPT,16200,In-Progress,LV,20.1,
+RB,Ashton Jeanty (45279187) (LOCKED),Ashton Jeanty,45279187,CPT,15000,In-Progress,LV,16.2,
+RB,Omarion Hampton (45279188) (LOCKED),Omarion Hampton,45279188,CPT,14700,In-Progress,LAC,10.7,
+QB,Fernando Mendoza (45279189) (LOCKED),Fernando Mendoza,45279189,CPT,14400,In-Progress,LV,13,
+WR,Ladd McConkey (45279190) (LOCKED),Ladd McConkey,45279190,CPT,13800,In-Progress,LAC,10.9,
+QB,Justin Herbert (45279191) (LOCKED),Justin Herbert,45279191,CPT,13500,In-Progress,LAC,12.7,
+TE,Brock Bowers (45279135) (LOCKED),Brock Bowers,45279135,FLEX,10800,In-Progress,LV,20.1,
+RB,Ashton Jeanty (45279136) (LOCKED),Ashton Jeanty,45279136,FLEX,10000,In-Progress,LV,16.2,
+WR,Tre Tucker (45279192) (LOCKED),Tre Tucker,45279192,CPT,9900,In-Progress,LV,10.6,
+RB,Omarion Hampton (45279137) (LOCKED),Omarion Hampton,45279137,FLEX,9800,In-Progress,LAC,10.7,
+QB,Fernando Mendoza (45279138) (LOCKED),Fernando Mendoza,45279138,FLEX,9600,In-Progress,LV,13,
+WR,Tre' Harris (45279193) (LOCKED),Tre' Harris,45279193,CPT,9300,In-Progress,LAC,7.3,OUT
+WR,Ladd McConkey (45279139) (LOCKED),Ladd McConkey,45279139,FLEX,9200,In-Progress,LAC,10.9,
+QB,Justin Herbert (45279140) (LOCKED),Justin Herbert,45279140,FLEX,9000,In-Progress,LAC,12.7,
+QB,DJ Uiagalelei (45279194) (LOCKED),DJ Uiagalelei,45279194,CPT,9000,In-Progress,LAC,5.8,
+QB,Brett Rypien (45279195) (LOCKED),Brett Rypien,45279195,CPT,9000,In-Progress,LV,0,
+QB,Trey Lance (45279196) (LOCKED),Trey Lance,45279196,CPT,9000,In-Progress,LAC,0,IR
+QB,Jake Browning (45279197) (LOCKED),Jake Browning,45279197,CPT,9000,In-Progress,LAC,0,OUT
+QB,Aidan O'Connell (45279198) (LOCKED),Aidan O'Connell,45279198,CPT,9000,In-Progress,LV,0,
+TE,Michael Mayer (45279199) (LOCKED),Michael Mayer,45279199,CPT,8700,In-Progress,LV,8.9,
+WR,Jack Bech (45279200) (LOCKED),Jack Bech,45279200,CPT,8100,In-Progress,LV,5.6,
+K,Matt Gay (45279201) (LOCKED),Matt Gay,45279201,CPT,7800,In-Progress,LV,9.8,
+K,Kansei Matsuzawa (45279202) (LOCKED),Kansei Matsuzawa,45279202,CPT,7800,In-Progress,LV,0,
+K,Cameron Dicker (45279203) (LOCKED),Cameron Dicker,45279203,CPT,7500,In-Progress,LAC,8.3,
+DST,Raiders (45279204) (LOCKED),Raiders,45279204,CPT,7200,In-Progress,LV,5.7,
+WR,Quentin Johnston (45279205) (LOCKED),Quentin Johnston,45279205,CPT,6900,In-Progress,LAC,5.1,
+WR,Tre Tucker (45279141) (LOCKED),Tre Tucker,45279141,FLEX,6600,In-Progress,LV,10.6,
+DST,Chargers (45279206) (LOCKED),Chargers,45279206,CPT,6600,In-Progress,LAC,3.8,
+WR,Tre' Harris (45279142) (LOCKED),Tre' Harris,45279142,FLEX,6200,In-Progress,LAC,7.3,OUT
+QB,DJ Uiagalelei (45279143) (LOCKED),DJ Uiagalelei,45279143,FLEX,6000,In-Progress,LAC,5.8,
+QB,Brett Rypien (45279144) (LOCKED),Brett Rypien,45279144,FLEX,6000,In-Progress,LV,0,
+QB,Trey Lance (45279145) (LOCKED),Trey Lance,45279145,FLEX,6000,In-Progress,LAC,0,IR
+QB,Jake Browning (45279146) (LOCKED),Jake Browning,45279146,FLEX,6000,In-Progress,LAC,0,OUT
+QB,Aidan O'Connell (45279147) (LOCKED),Aidan O'Connell,45279147,FLEX,6000,In-Progress,LV,0,
+RB,Mike Washington Jr. (45279207) (LOCKED),Mike Washington Jr.,45279207,CPT,6000,In-Progress,LV,4,
+TE,Michael Mayer (45279148) (LOCKED),Michael Mayer,45279148,FLEX,5800,In-Progress,LV,8.9,
+RB,Kimani Vidal (45279208) (LOCKED),Kimani Vidal,45279208,CPT,5700,In-Progress,LAC,5.6,OUT
+WR,Jack Bech (45279149) (LOCKED),Jack Bech,45279149,FLEX,5400,In-Progress,LV,5.6,
+K,Matt Gay (45279150) (LOCKED),Matt Gay,45279150,FLEX,5200,In-Progress,LV,9.8,
+K,Kansei Matsuzawa (45279151) (LOCKED),Kansei Matsuzawa,45279151,FLEX,5200,In-Progress,LV,0,
+WR,Jalen Nailor (45279209) (LOCKED),Jalen Nailor,45279209,CPT,5100,In-Progress,LV,3.2,
+K,Cameron Dicker (45279152) (LOCKED),Cameron Dicker,45279152,FLEX,5000,In-Progress,LAC,8.3,
+DST,Raiders (45279153) (LOCKED),Raiders,45279153,FLEX,4800,In-Progress,LV,5.7,
+WR,Quentin Johnston (45279154) (LOCKED),Quentin Johnston,45279154,FLEX,4600,In-Progress,LAC,5.1,
+RB,Keaton Mitchell (45279210) (LOCKED),Keaton Mitchell,45279210,CPT,4500,In-Progress,LAC,5,
+DST,Chargers (45279155) (LOCKED),Chargers,45279155,FLEX,4400,In-Progress,LAC,3.8,
+TE,David Njoku (45279211) (LOCKED),David Njoku,45279211,CPT,4200,In-Progress,LAC,4.3,
+RB,Mike Washington Jr. (45279156) (LOCKED),Mike Washington Jr.,45279156,FLEX,4000,In-Progress,LV,4,
+RB,Kimani Vidal (45279157) (LOCKED),Kimani Vidal,45279157,FLEX,3800,In-Progress,LAC,5.6,OUT
+TE,Oronde Gadsden II (45279212) (LOCKED),Oronde Gadsden II,45279212,CPT,3600,In-Progress,LAC,3.7,
+WR,Jalen Nailor (45279158) (LOCKED),Jalen Nailor,45279158,FLEX,3400,In-Progress,LV,3.2,
+RB,Keaton Mitchell (45279159) (LOCKED),Keaton Mitchell,45279159,FLEX,3000,In-Progress,LAC,5,
+WR,KeAndre Lambert-Smith (45279213) (LOCKED),KeAndre Lambert-Smith,45279213,CPT,3000,In-Progress,LAC,2.4,
+TE,David Njoku (45279160) (LOCKED),David Njoku,45279160,FLEX,2800,In-Progress,LAC,4.3,
+WR,Dareke Young (45279214) (LOCKED),Dareke Young,45279214,CPT,2700,In-Progress,LV,0.4,
+TE,Oronde Gadsden II (45279161) (LOCKED),Oronde Gadsden II,45279161,FLEX,2400,In-Progress,LAC,3.7,
+TE,Charlie Kolar (45279215) (LOCKED),Charlie Kolar,45279215,CPT,2400,In-Progress,LAC,3.2,
+RB,Dylan Laube (45279216) (LOCKED),Dylan Laube,45279216,CPT,2100,In-Progress,LV,1.5,
+WR,KeAndre Lambert-Smith (45279162) (LOCKED),KeAndre Lambert-Smith,45279162,FLEX,2000,In-Progress,LAC,2.4,
+WR,Dareke Young (45279163) (LOCKED),Dareke Young,45279163,FLEX,1800,In-Progress,LV,0.4,
+WR,Derius Davis (45279217) (LOCKED),Derius Davis,45279217,CPT,1800,In-Progress,LAC,0.8,
+TE,Charlie Kolar (45279164) (LOCKED),Charlie Kolar,45279164,FLEX,1600,In-Progress,LAC,3.2,
+RB,Jaleel McLaughlin (45279218) (LOCKED),Jaleel McLaughlin,45279218,CPT,1500,In-Progress,LAC,2.3,OUT
+RB,Dylan Laube (45279165) (LOCKED),Dylan Laube,45279165,FLEX,1400,In-Progress,LV,1.5,
+WR,Derius Davis (45279166) (LOCKED),Derius Davis,45279166,FLEX,1200,In-Progress,LAC,0.8,
+WR,Theo Wease Jr. (45279219) (LOCKED),Theo Wease Jr.,45279219,CPT,1200,In-Progress,LAC,1.3,Q
+RB,Jaleel McLaughlin (45279167) (LOCKED),Jaleel McLaughlin,45279167,FLEX,1000,In-Progress,LAC,2.3,OUT
+TE,Ian Thomas (45279220) (LOCKED),Ian Thomas,45279220,CPT,900,In-Progress,LV,2.4,
+WR,Theo Wease Jr. (45279168) (LOCKED),Theo Wease Jr.,45279168,FLEX,800,In-Progress,LAC,1.3,Q
+TE,Ian Thomas (45279169) (LOCKED),Ian Thomas,45279169,FLEX,600,In-Progress,LV,2.4,
+RB,Connor Heyward (45279221) (LOCKED),Connor Heyward,45279221,CPT,600,In-Progress,LV,0.7,
+RB,Connor Heyward (45279170) (LOCKED),Connor Heyward,45279170,FLEX,400,In-Progress,LV,0.7,
+RB,Alec Ingold (45279222) (LOCKED),Alec Ingold,45279222,CPT,300,In-Progress,LAC,1.3,IR
+RB,Ian Wheeler (45279223) (LOCKED),Ian Wheeler,45279223,CPT,300,In-Progress,LAC,0,
+RB,Roman Hemby (45279224) (LOCKED),Roman Hemby,45279224,CPT,300,In-Progress,LV,0,
+RB,Owen Wright (45279225) (LOCKED),Owen Wright,45279225,CPT,300,In-Progress,LV,0,
+RB,Scott Matlock (45279226) (LOCKED),Scott Matlock,45279226,CPT,300,In-Progress,LAC,0,
+RB,Amar Johnson (45279227) (LOCKED),Amar Johnson,45279227,CPT,300,In-Progress,LAC,0,
+WR,Tejhaun Palmer (45279228) (LOCKED),Tejhaun Palmer,45279228,CPT,300,In-Progress,LAC,0,
+WR,Deven Thompkins (45279229) (LOCKED),Deven Thompkins,45279229,CPT,300,In-Progress,LV,1.8,
+WR,Brenen Thompson (45279230) (LOCKED),Brenen Thompson,45279230,CPT,300,In-Progress,LAC,1.2,IR
+WR,Malik Benson (45279231) (LOCKED),Malik Benson,45279231,CPT,300,In-Progress,LV,0.3,OUT
+WR,Luke Grimm (45279232) (LOCKED),Luke Grimm,45279232,CPT,300,In-Progress,LAC,0,
+WR,Dont'e Thornton Jr. (45279233) (LOCKED),Dont'e Thornton Jr.,45279233,CPT,300,In-Progress,LV,0,OUT
+TE,Patrick Herbert (45279234) (LOCKED),Patrick Herbert,45279234,CPT,300,In-Progress,LAC,0,
+TE,Patrick Gurd (45279235) (LOCKED),Patrick Gurd,45279235,CPT,300,In-Progress,LV,0,
+TE,Carter Runyon (45279236) (LOCKED),Carter Runyon,45279236,CPT,300,In-Progress,LV,0,OUT
+RB,Alec Ingold (45279171) (LOCKED),Alec Ingold,45279171,FLEX,200,In-Progress,LAC,1.3,IR
+RB,Ian Wheeler (45279172) (LOCKED),Ian Wheeler,45279172,FLEX,200,In-Progress,LAC,0,
+RB,Roman Hemby (45279173) (LOCKED),Roman Hemby,45279173,FLEX,200,In-Progress,LV,0,
+RB,Owen Wright (45279174) (LOCKED),Owen Wright,45279174,FLEX,200,In-Progress,LV,0,
+RB,Scott Matlock (45279175) (LOCKED),Scott Matlock,45279175,FLEX,200,In-Progress,LAC,0,
+RB,Amar Johnson (45279176) (LOCKED),Amar Johnson,45279176,FLEX,200,In-Progress,LAC,0,
+WR,Tejhaun Palmer (45279177) (LOCKED),Tejhaun Palmer,45279177,FLEX,200,In-Progress,LAC,0,
+WR,Deven Thompkins (45279178) (LOCKED),Deven Thompkins,45279178,FLEX,200,In-Progress,LV,1.8,
+WR,Brenen Thompson (45279179) (LOCKED),Brenen Thompson,45279179,FLEX,200,In-Progress,LAC,1.2,IR
+WR,Malik Benson (45279180) (LOCKED),Malik Benson,45279180,FLEX,200,In-Progress,LV,0.3,OUT
+WR,Luke Grimm (45279181) (LOCKED),Luke Grimm,45279181,FLEX,200,In-Progress,LAC,0,
+WR,Dont'e Thornton Jr. (45279182) (LOCKED),Dont'e Thornton Jr.,45279182,FLEX,200,In-Progress,LV,0,OUT
+TE,Patrick Herbert (45279183) (LOCKED),Patrick Herbert,45279183,FLEX,200,In-Progress,LAC,0,
+TE,Patrick Gurd (45279184) (LOCKED),Patrick Gurd,45279184,FLEX,200,In-Progress,LV,0,
+TE,Carter Runyon (45279185) (LOCKED),Carter Runyon,45279185,FLEX,200,In-Progress,LV,0,OUT

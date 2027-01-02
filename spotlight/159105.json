@@ -1,0 +1,138 @@
+{
+ "slate_id": 159105,
+ "updated_at": "2026-12-31T07:16:31.399781+00:00",
+ "kind": "showdown",
+ "games": 1,
+ "cards": [
+  {
+   "type": "winning_profile",
+   "player": "Tobe Awaka",
+   "team": "CHI",
+   "salary": 1000,
+   "proj": 1.4,
+   "own": 0.8,
+   "headline": "Tobe Awaka fits the winning profile, and the field is light on him",
+   "detail": "On small slates (20 in the history), players ranked 16\u201325 in projected value appeared in 16% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 15.54,
+    "own": 0.8
+   },
+   "strength": 1.846,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Jordan Hawkins",
+   "team": "CHI",
+   "salary": 1000,
+   "proj": 4.2,
+   "own": 11.6,
+   "headline": "Jordan Hawkins fits the winning profile, and the field is light on him",
+   "detail": "On small slates (20 in the history), players ranked 4\u20136 in projected value appeared in 26% of the winning lineups. His projected ownership: 12%.",
+   "evidence": {
+    "suggested_exposure": 26.16,
+    "own": 11.6
+   },
+   "strength": 1.818,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Luka Garza",
+   "team": "BOS",
+   "salary": 2400,
+   "proj": 4.3,
+   "own": 1.2,
+   "headline": "Luka Garza fits the winning profile, and the field is light on him",
+   "detail": "On small slates (20 in the history), players ranked 16\u201325 in projected value appeared in 16% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 15.54,
+    "own": 1.2
+   },
+   "strength": 1.79,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Noa Essengue",
+   "team": "CHI",
+   "salary": 3000,
+   "proj": 5.3,
+   "own": 1.3,
+   "headline": "Noa Essengue fits the winning profile, and the field is light on him",
+   "detail": "On small slates (20 in the history), players ranked 16\u201325 in projected value appeared in 16% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 15.54,
+    "own": 1.3
+   },
+   "strength": 1.784,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Buddy Hield",
+   "team": "CHI",
+   "salary": 5400,
+   "proj": 9.3,
+   "own": 1.5,
+   "headline": "Buddy Hield fits the winning profile, and the field is light on him",
+   "detail": "On small slates (20 in the history), players ranked 16\u201325 in projected value appeared in 16% of the winning lineups. His projected ownership: 2%.",
+   "evidence": {
+    "suggested_exposure": 15.54,
+    "own": 1.5
+   },
+   "strength": 1.753,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Leonard Miller",
+   "team": "CHI",
+   "salary": 2800,
+   "proj": 5.5,
+   "own": 1.6,
+   "headline": "Leonard Miller fits the winning profile, and the field is light on him",
+   "detail": "On small slates (20 in the history), players ranked 16\u201325 in projected value appeared in 16% of the winning lineups. His projected ownership: 2%.",
+   "evidence": {
+    "suggested_exposure": 15.54,
+    "own": 1.6
+   },
+   "strength": 1.748,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Baylor Scheierman",
+   "team": "BOS",
+   "salary": 4400,
+   "proj": 15.0,
+   "own": 10.1,
+   "headline": "Baylor Scheierman fits the winning profile, and the field is light on him",
+   "detail": "On small slates (20 in the history), players ranked 11\u201315 in projected value appeared in 23% of the winning lineups. His projected ownership: 10%.",
+   "evidence": {
+    "suggested_exposure": 22.95,
+    "own": 10.1
+   },
+   "strength": 1.601,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Amari Williams",
+   "team": "BOS",
+   "salary": 1000,
+   "proj": 0.0,
+   "own": 0.3,
+   "headline": "Amari Williams fits the winning profile, and the field is light on him",
+   "detail": "On small slates (20 in the history), players ranked 26\u201340 in projected value appeared in 13% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 13.05,
+    "own": 0.3
+   },
+   "strength": 1.596,
+   "strong": false
+  }
+ ],
+ "size_bucket": "small",
+ "history_slates": 20
+}

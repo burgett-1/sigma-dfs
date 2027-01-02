@@ -1,0 +1,278 @@
+{
+ "slate_id": 159102,
+ "updated_at": "2026-12-31T07:16:31.399781+00:00",
+ "kind": "classic",
+ "games": 1,
+ "cards": [
+  {
+   "type": "same_situation",
+   "player": "Kyle Filipowski",
+   "team": "UTA",
+   "salary": 3000,
+   "proj": 3.6,
+   "own": 0.4,
+   "headline": "Kyle Filipowski without Jusuf Nurkic",
+   "detail": "Averaged 27.8 DK pts in 50 games without them (vs 18.8 with). Hit 6x tonight's salary (18+ pts) in 34 of 50.",
+   "evidence": {
+    "games_without": 50,
+    "avg_without": 27.8,
+    "z": 3.3,
+    "avg_with": 18.8,
+    "hits_6x": 34,
+    "last_without": "2026-12-27"
+   },
+   "strength": 3.296,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Ace Bailey",
+   "team": "UTA",
+   "salary": 5500,
+   "proj": 27.5,
+   "own": 17.3,
+   "headline": "Ace Bailey without Jusuf Nurkic",
+   "detail": "Averaged 29.1 DK pts in 55 games without them (vs 22.7 with). Hit 6x tonight's salary (33+ pts) in 18 of 55.",
+   "evidence": {
+    "games_without": 55,
+    "avg_without": 29.1,
+    "z": 3.18,
+    "avg_with": 22.7,
+    "hits_6x": 18,
+    "last_without": "2026-12-27"
+   },
+   "strength": 3.185,
+   "strong": true
+  },
+  {
+   "type": "surprise_start",
+   "player": "Svi Mykhailiuk",
+   "team": "UTA",
+   "salary": 3800,
+   "proj": 13.8,
+   "own": 3.0,
+   "headline": "Svi Mykhailiuk is starting (2 starts in his last 10)",
+   "detail": "Projected 25 minutes now. Historically 7.4% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.2
+   },
+   "strength": 1.5,
+   "strong": true
+  },
+  {
+   "type": "surprise_start",
+   "player": "Marcus Smart",
+   "team": "HOU",
+   "salary": 3600,
+   "proj": 24.1,
+   "own": 46.2,
+   "headline": "Marcus Smart is starting (2 starts in his last 10)",
+   "detail": "Projected 28 minutes now. Historically 7.4% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.2
+   },
+   "strength": 1.5,
+   "strong": true
+  },
+  {
+   "type": "surprise_start",
+   "player": "Reed Sheppard",
+   "team": "HOU",
+   "salary": 3400,
+   "proj": 27.1,
+   "own": 80.0,
+   "headline": "Reed Sheppard is starting (0 starts in his last 10)",
+   "detail": "Projected 26 minutes now. Historically 7.4% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.0
+   },
+   "strength": 1.5,
+   "strong": true
+  },
+  {
+   "type": "surprise_start",
+   "player": "Malevy Leons",
+   "team": "GSW",
+   "salary": 3400,
+   "proj": 8.9,
+   "own": 1.1,
+   "headline": "Malevy Leons is starting (1 starts in his last 10)",
+   "detail": "Projected 16 minutes now. Historically 7.4% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.1
+   },
+   "strength": 1.5,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Cam Thomas",
+   "team": "UTA",
+   "salary": 3600,
+   "proj": 17.2,
+   "own": 8.3,
+   "headline": "Cam Thomas without Jusuf Nurkic",
+   "detail": "Averaged 26.8 DK pts in 2 games without them (vs 17.5 with). Hit 6x tonight's salary (22+ pts) in 2 of 2.",
+   "evidence": {
+    "games_without": 2,
+    "avg_without": 26.8,
+    "z": 3.03,
+    "avg_with": 17.5,
+    "hits_6x": 2,
+    "last_without": "2026-12-27"
+   },
+   "strength": 3.034,
+   "strong": false
+  },
+  {
+   "type": "same_situation",
+   "player": "Brice Sensabaugh",
+   "team": "UTA",
+   "salary": 5000,
+   "proj": 19.2,
+   "own": 4.7,
+   "headline": "Brice Sensabaugh without Jusuf Nurkic",
+   "detail": "Averaged 25.7 DK pts in 58 games without them (vs 19.8 with). Hit 6x tonight's salary (30+ pts) in 19 of 58.",
+   "evidence": {
+    "games_without": 58,
+    "avg_without": 25.7,
+    "z": 2.73,
+    "avg_with": 19.8,
+    "hits_6x": 19,
+    "last_without": "2026-12-27"
+   },
+   "strength": 2.725,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Jonas Aidoo",
+   "team": "UTA",
+   "salary": 3000,
+   "proj": 0.1,
+   "own": 0.2,
+   "headline": "Jonas Aidoo fits the winning profile, and the field is light on him",
+   "detail": "On small slates (20 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 13% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 12.66,
+    "own": 0.2
+   },
+   "strength": 1.554,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Chucky Hepburn",
+   "team": "UTA",
+   "salary": 3000,
+   "proj": 0.3,
+   "own": 0.2,
+   "headline": "Chucky Hepburn fits the winning profile, and the field is light on him",
+   "detail": "On small slates (20 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 13% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 12.66,
+    "own": 0.2
+   },
+   "strength": 1.553,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Josh Okogie",
+   "team": "UTA",
+   "salary": 3000,
+   "proj": 4.1,
+   "own": 0.4,
+   "headline": "Josh Okogie fits the winning profile, and the field is light on him",
+   "detail": "On small slates (20 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 13% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 12.66,
+    "own": 0.4
+   },
+   "strength": 1.529,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Isaiah Collier",
+   "team": "UTA",
+   "salary": 3100,
+   "proj": 6.4,
+   "own": 0.7,
+   "headline": "Isaiah Collier fits the winning profile, and the field is light on him",
+   "detail": "On small slates (20 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 13% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 12.66,
+    "own": 0.7
+   },
+   "strength": 1.494,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Brandon Williams",
+   "team": "GSW",
+   "salary": 4400,
+   "proj": 23.0,
+   "own": 15.2,
+   "headline": "Brandon Williams fits the winning profile, and the field is light on him",
+   "detail": "On small slates (20 in the history), players ranked 4\u20136 in projected value appeared in 26% of the winning lineups. His projected ownership: 15%.",
+   "evidence": {
+    "suggested_exposure": 26.16,
+    "own": 15.2
+   },
+   "strength": 1.371,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Brandin Podziemski",
+   "team": "GSW",
+   "salary": 6700,
+   "proj": 32.2,
+   "own": 12.0,
+   "headline": "Brandin Podziemski fits the winning profile, and the field is light on him",
+   "detail": "On small slates (20 in the history), players ranked 11\u201315 in projected value appeared in 23% of the winning lineups. His projected ownership: 12%.",
+   "evidence": {
+    "suggested_exposure": 22.95,
+    "own": 12.0
+   },
+   "strength": 1.365,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "VJ Edgecombe",
+   "team": "PHI",
+   "salary": 6800,
+   "proj": 32.6,
+   "own": 12.2,
+   "headline": "VJ Edgecombe fits the winning profile, and the field is light on him",
+   "detail": "On small slates (20 in the history), players ranked 11\u201315 in projected value appeared in 23% of the winning lineups. His projected ownership: 12%.",
+   "evidence": {
+    "suggested_exposure": 22.95,
+    "own": 12.2
+   },
+   "strength": 1.343,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Jaxson Hayes",
+   "team": "UTA",
+   "salary": 4600,
+   "proj": 20.1,
+   "own": 4.6,
+   "headline": "Jaxson Hayes fits the winning profile, and the field is light on him",
+   "detail": "On small slates (20 in the history), players ranked 26\u201340 in projected value with a rotation teammate out appeared in 15% of the winning lineups. His projected ownership: 5%.",
+   "evidence": {
+    "suggested_exposure": 14.84,
+    "own": 4.6
+   },
+   "strength": 1.28,
+   "strong": false
+  }
+ ],
+ "size_bucket": "small",
+ "history_slates": 20
+}

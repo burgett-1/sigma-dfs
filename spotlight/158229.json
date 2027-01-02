@@ -1,0 +1,173 @@
+{
+ "slate_id": 158229,
+ "updated_at": "2026-12-13T05:43:47.167423+00:00",
+ "kind": "showdown",
+ "games": 1,
+ "cards": [
+  {
+   "type": "same_situation",
+   "player": "Deni Avdija",
+   "team": "POR",
+   "salary": 10800,
+   "proj": 50.2,
+   "own": 59.2,
+   "headline": "Deni Avdija without Jrue Holiday",
+   "detail": "Averaged 50.1 DK pts in 30 games without them (vs 42.2 with). Hit 6x tonight's salary (65+ pts) in 3 of 30.",
+   "evidence": {
+    "games_without": 30,
+    "avg_without": 50.1,
+    "z": 3.08,
+    "avg_with": 42.2,
+    "hits_6x": 3,
+    "last_without": "2026-12-10"
+   },
+   "strength": 3.083,
+   "strong": true
+  },
+  {
+   "type": "surprise_start",
+   "player": "Jayson Kent",
+   "team": "POR",
+   "salary": 1000,
+   "proj": 16.8,
+   "own": 80.0,
+   "headline": "Jayson Kent is starting (1 starts in his last 10)",
+   "detail": "Projected 20 minutes now. Historically 7.1% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.1
+   },
+   "strength": 1.5,
+   "strong": true
+  },
+  {
+   "type": "winning_profile",
+   "player": "John Tonje",
+   "team": "POR",
+   "salary": 1000,
+   "proj": 0.1,
+   "own": 1.2,
+   "headline": "John Tonje fits the winning profile, and the field is light on him",
+   "detail": "On small slates (12 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 18.62,
+    "own": 1.2
+   },
+   "strength": 2.176,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "RayJ Dennis",
+   "team": "ATL",
+   "salary": 1000,
+   "proj": 0.6,
+   "own": 1.5,
+   "headline": "RayJ Dennis fits the winning profile, and the field is light on him",
+   "detail": "On small slates (12 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 18.62,
+    "own": 1.5
+   },
+   "strength": 2.142,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Jalen Wilson",
+   "team": "ATL",
+   "salary": 1000,
+   "proj": 1.4,
+   "own": 1.9,
+   "headline": "Jalen Wilson fits the winning profile, and the field is light on him",
+   "detail": "On small slates (12 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 2%.",
+   "evidence": {
+    "suggested_exposure": 18.62,
+    "own": 1.9
+   },
+   "strength": 2.093,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Sidy Cissoko",
+   "team": "POR",
+   "salary": 4000,
+   "proj": 6.6,
+   "own": 2.4,
+   "headline": "Sidy Cissoko fits the winning profile, and the field is light on him",
+   "detail": "On small slates (12 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 2%.",
+   "evidence": {
+    "suggested_exposure": 18.62,
+    "own": 2.4
+   },
+   "strength": 2.027,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Chris Youngblood",
+   "team": "POR",
+   "salary": 1400,
+   "proj": 3.3,
+   "own": 2.5,
+   "headline": "Chris Youngblood fits the winning profile, and the field is light on him",
+   "detail": "On small slates (12 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 3%.",
+   "evidence": {
+    "suggested_exposure": 18.62,
+    "own": 2.5
+   },
+   "strength": 2.013,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Branden Carlson",
+   "team": "POR",
+   "salary": 1000,
+   "proj": 2.8,
+   "own": 2.8,
+   "headline": "Branden Carlson fits the winning profile, and the field is light on him",
+   "detail": "On small slates (12 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 3%.",
+   "evidence": {
+    "suggested_exposure": 18.62,
+    "own": 2.8
+   },
+   "strength": 1.979,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Micah Potter",
+   "team": "POR",
+   "salary": 1800,
+   "proj": 9.5,
+   "own": 8.1,
+   "headline": "Micah Potter fits the winning profile, and the field is light on him",
+   "detail": "On small slates (12 in the history), players ranked 7\u201310 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 8%.",
+   "evidence": {
+    "suggested_exposure": 19.21,
+    "own": 8.1
+   },
+   "strength": 1.387,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Corey Kispert",
+   "team": "ATL",
+   "salary": 3400,
+   "proj": 13.7,
+   "own": 7.6,
+   "headline": "Corey Kispert fits the winning profile, and the field is light on him",
+   "detail": "On small slates (12 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 8%.",
+   "evidence": {
+    "suggested_exposure": 18.62,
+    "own": 7.6
+   },
+   "strength": 1.383,
+   "strong": false
+  }
+ ],
+ "size_bucket": "small",
+ "history_slates": 12
+}

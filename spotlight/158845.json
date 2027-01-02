@@ -1,0 +1,183 @@
+{
+ "slate_id": 158845,
+ "updated_at": "2026-12-27T06:08:50.317742+00:00",
+ "kind": "showdown",
+ "games": 1,
+ "cards": [
+  {
+   "type": "surprise_start",
+   "player": "Yanic Konan Niederhauser",
+   "team": "LAC",
+   "salary": 4400,
+   "proj": 20.6,
+   "own": 64.6,
+   "headline": "Yanic Konan Niederhauser is starting (1 starts in his last 10)",
+   "detail": "Projected 22 minutes now. Historically 7.1% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.125
+   },
+   "strength": 1.5,
+   "strong": true
+  },
+  {
+   "type": "winning_profile",
+   "player": "Jalen Pickett",
+   "team": "LAC",
+   "salary": 2000,
+   "proj": 0.5,
+   "own": 0.3,
+   "headline": "Jalen Pickett fits the winning profile, and the field is light on him",
+   "detail": "On small slates (18 in the history), players ranked 16\u201325 in projected value appeared in 15% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 15.08,
+    "own": 0.3
+   },
+   "strength": 1.85,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Olivier-Maxence Prosper",
+   "team": "MEM",
+   "salary": 1000,
+   "proj": 0.9,
+   "own": 0.4,
+   "headline": "Olivier-Maxence Prosper fits the winning profile, and the field is light on him",
+   "detail": "On small slates (18 in the history), players ranked 16\u201325 in projected value appeared in 15% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 15.08,
+    "own": 0.4
+   },
+   "strength": 1.832,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Gradey Dick",
+   "team": "LAC",
+   "salary": 2400,
+   "proj": 2.8,
+   "own": 0.7,
+   "headline": "Gradey Dick fits the winning profile, and the field is light on him",
+   "detail": "On small slates (18 in the history), players ranked 16\u201325 in projected value appeared in 15% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 15.08,
+    "own": 0.7
+   },
+   "strength": 1.803,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Kobe Sanders",
+   "team": "LAC",
+   "salary": 5400,
+   "proj": 6.4,
+   "own": 0.8,
+   "headline": "Kobe Sanders fits the winning profile, and the field is light on him",
+   "detail": "On small slates (18 in the history), players ranked 16\u201325 in projected value appeared in 15% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 15.08,
+    "own": 0.8
+   },
+   "strength": 1.791,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Jahmai Mashack",
+   "team": "MEM",
+   "salary": 1600,
+   "proj": 3.7,
+   "own": 1.6,
+   "headline": "Jahmai Mashack fits the winning profile, and the field is light on him",
+   "detail": "On small slates (18 in the history), players ranked 16\u201325 in projected value appeared in 15% of the winning lineups. His projected ownership: 2%.",
+   "evidence": {
+    "suggested_exposure": 15.08,
+    "own": 1.6
+   },
+   "strength": 1.679,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Nick Martinelli",
+   "team": "LAC",
+   "salary": 1000,
+   "proj": 0.2,
+   "own": 0.3,
+   "headline": "Nick Martinelli fits the winning profile, and the field is light on him",
+   "detail": "On small slates (18 in the history), players ranked 26\u201340 in projected value appeared in 13% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 12.79,
+    "own": 0.3
+   },
+   "strength": 1.564,
+   "strong": false
+  },
+  {
+   "type": "surprise_start",
+   "player": "Keaton Wagler",
+   "team": "LAC",
+   "salary": 6200,
+   "proj": 23.7,
+   "own": 35.8,
+   "headline": "Keaton Wagler is starting (1 starts in his last 10)",
+   "detail": "Projected 28 minutes now. Historically 7.1% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.1
+   },
+   "strength": 1.5,
+   "strong": false
+  },
+  {
+   "type": "surprise_start",
+   "player": "Baba Miller",
+   "team": "LAC",
+   "salary": 5600,
+   "proj": 22.7,
+   "own": 41.2,
+   "headline": "Baba Miller is starting (2 starts in his last 10)",
+   "detail": "Projected 26 minutes now. Historically 7.1% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.2
+   },
+   "strength": 1.5,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Javon Small",
+   "team": "MEM",
+   "salary": 5000,
+   "proj": 16.3,
+   "own": 11.2,
+   "headline": "Javon Small fits the winning profile, and the field is light on him",
+   "detail": "On small slates (18 in the history), players ranked 11\u201315 in projected value appeared in 23% of the winning lineups. His projected ownership: 11%.",
+   "evidence": {
+    "suggested_exposure": 23.11,
+    "own": 11.2
+   },
+   "strength": 1.492,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Jaylen Wells",
+   "team": "MEM",
+   "salary": 4800,
+   "proj": 16.0,
+   "own": 11.7,
+   "headline": "Jaylen Wells fits the winning profile, and the field is light on him",
+   "detail": "On small slates (18 in the history), players ranked 11\u201315 in projected value appeared in 23% of the winning lineups. His projected ownership: 12%.",
+   "evidence": {
+    "suggested_exposure": 23.11,
+    "own": 11.7
+   },
+   "strength": 1.427,
+   "strong": false
+  }
+ ],
+ "size_bucket": "small",
+ "history_slates": 18
+}

@@ -1,0 +1,69 @@
+﻿Position,Name + ID,Name,ID,Roster Position,Salary,Game Info,TeamAbbrev,AvgPointsPerGame,Status,Starting
+SF/PF,Jayson Tatum (45514025) (LOCKED),Jayson Tatum,45514025,CPT,18000,Final,BOS,50.1,,Starter
+SG,Donovan Mitchell (45514026) (LOCKED),Donovan Mitchell,45514026,CPT,15000,Final,CLE,42.3,,Starter
+PG,James Harden (45514027) (LOCKED),James Harden,45514027,CPT,13500,Final,CLE,38.1,,Starter
+SF/PF,Paul George (45514028) (LOCKED),Paul George,45514028,CPT,12900,Final,BOS,35.2,,Starter
+PF/C,Evan Mobley (45514029) (LOCKED),Evan Mobley,45514029,CPT,12300,Final,CLE,35.1,,Starter
+SF/PF,Jayson Tatum (45513991) (LOCKED),Jayson Tatum,45513991,UTIL,12000,Final,BOS,50.1,,Starter
+PG,Derrick White (45514030) (LOCKED),Derrick White,45514030,CPT,11400,Final,BOS,29.9,,Starter
+C,Jarrett Allen (45514031) (LOCKED),Jarrett Allen,45514031,CPT,11100,Final,CLE,30,,Starter
+C,Neemias Queta (45514032) (LOCKED),Neemias Queta,45514032,CPT,10500,Final,BOS,26.4,,Starter
+SG,Donovan Mitchell (45513992) (LOCKED),Donovan Mitchell,45513992,UTIL,10000,Final,CLE,42.3,,Starter
+PG/SG,Payton Pritchard (45514033) (LOCKED),Payton Pritchard,45514033,CPT,9900,Final,BOS,25.9,,
+PG,James Harden (45513993) (LOCKED),James Harden,45513993,UTIL,9000,Final,CLE,38.1,,Starter
+SF/PF,Paul George (45513994) (LOCKED),Paul George,45513994,UTIL,8600,Final,BOS,35.2,,Starter
+SF/PF,Peyton Watson (45514034) (LOCKED),Peyton Watson,45514034,CPT,8400,Final,CLE,23.8,,
+PF/C,Evan Mobley (45513995) (LOCKED),Evan Mobley,45513995,UTIL,8200,Final,CLE,35.1,,Starter
+SG/SF,Baylor Scheierman (45514035) (LOCKED),Baylor Scheierman,45514035,CPT,7800,Final,BOS,17.6,,
+PG,Derrick White (45513996) (LOCKED),Derrick White,45513996,UTIL,7600,Final,BOS,29.9,,Starter
+C,Mitchell Robinson (45514036) (LOCKED),Mitchell Robinson,45514036,CPT,7500,Final,BOS,18,,
+C,Jarrett Allen (45513997) (LOCKED),Jarrett Allen,45513997,UTIL,7400,Final,CLE,30,,Starter
+SG/SF,Sam Merrill (45514037) (LOCKED),Sam Merrill,45514037,CPT,7200,Final,CLE,19.6,,Starter
+C,Neemias Queta (45513998) (LOCKED),Neemias Queta,45513998,UTIL,7000,Final,BOS,26.4,,Starter
+PG/SG,Payton Pritchard (45513999) (LOCKED),Payton Pritchard,45513999,UTIL,6600,Final,BOS,25.9,,
+SG,Jordan Walsh (45514038) (LOCKED),Jordan Walsh,45514038,CPT,6600,Final,BOS,12.2,,Starter
+SF/PF,Sam Hauser (45514039) (LOCKED),Sam Hauser,45514039,CPT,6000,Final,BOS,15.4,,
+SF/PF,Peyton Watson (45514000) (LOCKED),Peyton Watson,45514000,UTIL,5600,Final,CLE,23.8,,
+SG/SF,Meleek Thomas (45514040) (LOCKED),Meleek Thomas,45514040,CPT,5400,Final,CLE,19.3,,
+SG/SF,Baylor Scheierman (45514001) (LOCKED),Baylor Scheierman,45514001,UTIL,5200,Final,BOS,17.6,,
+C,Mitchell Robinson (45514002) (LOCKED),Mitchell Robinson,45514002,UTIL,5000,Final,BOS,18,,
+SG/SF,Sam Merrill (45514003) (LOCKED),Sam Merrill,45514003,UTIL,4800,Final,CLE,19.6,,Starter
+C,Luka Garza (45514041) (LOCKED),Luka Garza,45514041,CPT,4500,Final,BOS,12.6,,
+SG,Jordan Walsh (45514004) (LOCKED),Jordan Walsh,45514004,UTIL,4400,Final,BOS,12.2,,Starter
+PG,Craig Porter Jr. (45514042) (LOCKED),Craig Porter Jr.,45514042,CPT,4200,Final,CLE,10.7,,
+SF/PF,Sam Hauser (45514005) (LOCKED),Sam Hauser,45514005,UTIL,4000,Final,BOS,15.4,,
+SG/SF,Meleek Thomas (45514006) (LOCKED),Meleek Thomas,45514006,UTIL,3600,Final,CLE,19.3,,
+C,Thomas Bryant (45514043) (LOCKED),Thomas Bryant,45514043,CPT,3600,Final,CLE,14.1,,
+C,Luka Garza (45514007) (LOCKED),Luka Garza,45514007,UTIL,3000,Final,BOS,12.6,,
+SG,Hugo Gonzalez (45514044) (LOCKED),Hugo Gonzalez,45514044,CPT,3000,Final,BOS,10,,
+PG,Craig Porter Jr. (45514008) (LOCKED),Craig Porter Jr.,45514008,UTIL,2800,Final,CLE,10.7,,
+C,Thomas Bryant (45514009) (LOCKED),Thomas Bryant,45514009,UTIL,2400,Final,CLE,14.1,,
+PG,Mike Conley (45514045) (LOCKED),Mike Conley,45514045,CPT,2400,Final,BOS,13.1,,
+SG,Hugo Gonzalez (45514010) (LOCKED),Hugo Gonzalez,45514010,UTIL,2000,Final,BOS,10,,
+PF,Jaylon Tyson (45514057) (LOCKED),Jaylon Tyson,45514057,CPT,1800,Final,CLE,15.2,,
+PG,Mike Conley (45514011) (LOCKED),Mike Conley,45514011,UTIL,1600,Final,BOS,13.1,,
+SF,Dillon Mitchell (45514046) (LOCKED),Dillon Mitchell,45514046,CPT,1500,Final,BOS,3.8,,
+PF,Zack Austin (45514047) (LOCKED),Zack Austin,45514047,CPT,1500,Final,CLE,4.4,,
+C,Chris Cenac Jr. (45514048) (LOCKED),Chris Cenac Jr.,45514048,CPT,1500,Final,BOS,6.6,,
+PF,Mario Hezonja (45514049) (LOCKED),Mario Hezonja,45514049,CPT,1500,Final,CLE,17.3,,
+SG/SF,Ron Harper Jr. (45514050) (LOCKED),Ron Harper Jr.,45514050,CPT,1500,Final,BOS,5.5,,
+C,Ernest Udeh Jr. (45514051) (LOCKED),Ernest Udeh Jr.,45514051,CPT,1500,Final,CLE,2.8,,
+SF/PF,Norchad Omier (45514052) (LOCKED),Norchad Omier,45514052,CPT,1500,Final,CLE,11.3,,
+PG,Devin Carter (45514053) (LOCKED),Devin Carter,45514053,CPT,1500,Final,BOS,4,,
+PG,Tyrese Proctor (45514054) (LOCKED),Tyrese Proctor,45514054,CPT,1500,Final,CLE,13.9,,
+C,Khalifa Diop (45514055) (LOCKED),Khalifa Diop,45514055,CPT,1500,Final,CLE,1,,
+C,Amari Williams (45514056) (LOCKED),Amari Williams,45514056,CPT,1500,Final,BOS,-0.5,,
+SF/PF,Nae'Qwan Tomlin (45514058) (LOCKED),Nae'Qwan Tomlin,45514058,CPT,1500,Final,CLE,0,,
+PF,Jaylon Tyson (45514023) (LOCKED),Jaylon Tyson,45514023,UTIL,1200,Final,CLE,15.2,,
+SF,Dillon Mitchell (45514012) (LOCKED),Dillon Mitchell,45514012,UTIL,1000,Final,BOS,3.8,,
+PF,Zack Austin (45514013) (LOCKED),Zack Austin,45514013,UTIL,1000,Final,CLE,4.4,,
+C,Chris Cenac Jr. (45514014) (LOCKED),Chris Cenac Jr.,45514014,UTIL,1000,Final,BOS,6.6,,
+PF,Mario Hezonja (45514015) (LOCKED),Mario Hezonja,45514015,UTIL,1000,Final,CLE,17.3,,
+SG/SF,Ron Harper Jr. (45514016) (LOCKED),Ron Harper Jr.,45514016,UTIL,1000,Final,BOS,5.5,,
+C,Ernest Udeh Jr. (45514017) (LOCKED),Ernest Udeh Jr.,45514017,UTIL,1000,Final,CLE,2.8,,
+SF/PF,Norchad Omier (45514018) (LOCKED),Norchad Omier,45514018,UTIL,1000,Final,CLE,11.3,,
+PG,Devin Carter (45514019) (LOCKED),Devin Carter,45514019,UTIL,1000,Final,BOS,4,,
+PG,Tyrese Proctor (45514020) (LOCKED),Tyrese Proctor,45514020,UTIL,1000,Final,CLE,13.9,,
+C,Khalifa Diop (45514021) (LOCKED),Khalifa Diop,45514021,UTIL,1000,Final,CLE,1,,
+C,Amari Williams (45514022) (LOCKED),Amari Williams,45514022,UTIL,1000,Final,BOS,-0.5,,
+SF/PF,Nae'Qwan Tomlin (45514024) (LOCKED),Nae'Qwan Tomlin,45514024,UTIL,1000,Final,CLE,0,,

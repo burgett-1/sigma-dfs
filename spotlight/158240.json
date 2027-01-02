@@ -1,0 +1,168 @@
+{
+ "slate_id": 158240,
+ "updated_at": "2026-12-14T05:15:36.257574+00:00",
+ "kind": "showdown",
+ "games": 1,
+ "cards": [
+  {
+   "type": "surprise_start",
+   "player": "Mitchell Robinson",
+   "team": "BOS",
+   "salary": 3800,
+   "proj": 31.2,
+   "own": 80.0,
+   "headline": "Mitchell Robinson is starting (0 starts in his last 10)",
+   "detail": "Projected 28 minutes now. Historically 7.3% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.0
+   },
+   "strength": 1.5,
+   "strong": true
+  },
+  {
+   "type": "surprise_start",
+   "player": "Ron Harper Jr.",
+   "team": "BOS",
+   "salary": 1000,
+   "proj": 18.4,
+   "own": 80.0,
+   "headline": "Ron Harper Jr. is starting (0 starts in his last 10)",
+   "detail": "Projected 21 minutes now. Historically 7.3% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.0
+   },
+   "strength": 1.5,
+   "strong": true
+  },
+  {
+   "type": "winning_profile",
+   "player": "Dillon Mitchell",
+   "team": "BOS",
+   "salary": 1000,
+   "proj": 0.1,
+   "own": 2.0,
+   "headline": "Dillon Mitchell fits the winning profile, and the field is light on him",
+   "detail": "On small slates (13 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 2%.",
+   "evidence": {
+    "suggested_exposure": 18.73,
+    "own": 2.0
+   },
+   "strength": 2.087,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Chris Cenac Jr.",
+   "team": "BOS",
+   "salary": 1000,
+   "proj": 1.1,
+   "own": 2.5,
+   "headline": "Chris Cenac Jr. fits the winning profile, and the field is light on him",
+   "detail": "On small slates (13 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 3%.",
+   "evidence": {
+    "suggested_exposure": 18.73,
+    "own": 2.5
+   },
+   "strength": 2.023,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Mike Conley",
+   "team": "BOS",
+   "salary": 1000,
+   "proj": 3.2,
+   "own": 4.9,
+   "headline": "Mike Conley fits the winning profile, and the field is light on him",
+   "detail": "On small slates (13 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 5%.",
+   "evidence": {
+    "suggested_exposure": 18.73,
+    "own": 4.9
+   },
+   "strength": 1.728,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Amari Williams",
+   "team": "BOS",
+   "salary": 1000,
+   "proj": 0.0,
+   "own": 2.0,
+   "headline": "Amari Williams fits the winning profile, and the field is light on him",
+   "detail": "On small slates (13 in the history), players ranked 26\u201340 in projected value with a rotation teammate out appeared in 16% of the winning lineups. His projected ownership: 2%.",
+   "evidence": {
+    "suggested_exposure": 15.67,
+    "own": 2.0
+   },
+   "strength": 1.708,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Ben Saraf",
+   "team": "BKN",
+   "salary": 1000,
+   "proj": 1.1,
+   "own": 2.3,
+   "headline": "Ben Saraf fits the winning profile, and the field is light on him",
+   "detail": "On small slates (13 in the history), players ranked 16\u201325 in projected value appeared in 14% of the winning lineups. His projected ownership: 2%.",
+   "evidence": {
+    "suggested_exposure": 13.83,
+    "own": 2.3
+   },
+   "strength": 1.436,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Hugo Gonzalez",
+   "team": "BOS",
+   "salary": 1600,
+   "proj": 6.7,
+   "own": 8.0,
+   "headline": "Hugo Gonzalez fits the winning profile, and the field is light on him",
+   "detail": "On small slates (13 in the history), players ranked 7\u201310 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 8%.",
+   "evidence": {
+    "suggested_exposure": 19.39,
+    "own": 8.0
+   },
+   "strength": 1.428,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Chaney Johnson",
+   "team": "BKN",
+   "salary": 1000,
+   "proj": 1.7,
+   "own": 2.7,
+   "headline": "Chaney Johnson fits the winning profile, and the field is light on him",
+   "detail": "On small slates (13 in the history), players ranked 16\u201325 in projected value appeared in 14% of the winning lineups. His projected ownership: 3%.",
+   "evidence": {
+    "suggested_exposure": 13.83,
+    "own": 2.7
+   },
+   "strength": 1.387,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Keon Ellis",
+   "team": "BKN",
+   "salary": 2400,
+   "proj": 4.2,
+   "own": 3.0,
+   "headline": "Keon Ellis fits the winning profile, and the field is light on him",
+   "detail": "On small slates (13 in the history), players ranked 16\u201325 in projected value appeared in 14% of the winning lineups. His projected ownership: 3%.",
+   "evidence": {
+    "suggested_exposure": 13.83,
+    "own": 3.0
+   },
+   "strength": 1.353,
+   "strong": false
+  }
+ ],
+ "size_bucket": "small",
+ "history_slates": 13
+}

@@ -1,0 +1,138 @@
+{
+ "slate_id": 158414,
+ "updated_at": "2026-12-20T06:28:16.246385+00:00",
+ "kind": "showdown",
+ "games": 1,
+ "cards": [
+  {
+   "type": "winning_profile",
+   "player": "Micah Potter",
+   "team": "POR",
+   "salary": 1000,
+   "proj": 4.6,
+   "own": 10.3,
+   "headline": "Micah Potter fits the winning profile, and the field is light on him",
+   "detail": "On small slates (15 in the history), players ranked 7\u201310 in projected value appeared in 26% of the winning lineups. His projected ownership: 10%.",
+   "evidence": {
+    "suggested_exposure": 26.16,
+    "own": 10.3
+   },
+   "strength": 1.982,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Christian Anderson",
+   "team": "CHA",
+   "salary": 4200,
+   "proj": 16.2,
+   "own": 11.6,
+   "headline": "Christian Anderson fits the winning profile, and the field is light on him",
+   "detail": "On small slates (15 in the history), players ranked 7\u201310 in projected value appeared in 26% of the winning lineups. His projected ownership: 12%.",
+   "evidence": {
+    "suggested_exposure": 26.16,
+    "own": 11.6
+   },
+   "strength": 1.82,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Royce O'Neale",
+   "team": "CHA",
+   "salary": 1000,
+   "proj": 0.7,
+   "own": 0.6,
+   "headline": "Royce O'Neale fits the winning profile, and the field is light on him",
+   "detail": "On small slates (15 in the history), players ranked 16\u201325 in projected value appeared in 15% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 14.54,
+    "own": 0.6
+   },
+   "strength": 1.744,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Hannes Steinbach",
+   "team": "CHA",
+   "salary": 1000,
+   "proj": 0.9,
+   "own": 0.7,
+   "headline": "Hannes Steinbach fits the winning profile, and the field is light on him",
+   "detail": "On small slates (15 in the history), players ranked 16\u201325 in projected value appeared in 15% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 14.54,
+    "own": 0.7
+   },
+   "strength": 1.732,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Branden Carlson",
+   "team": "POR",
+   "salary": 1000,
+   "proj": 1.0,
+   "own": 0.7,
+   "headline": "Branden Carlson fits the winning profile, and the field is light on him",
+   "detail": "On small slates (15 in the history), players ranked 16\u201325 in projected value appeared in 15% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 14.54,
+    "own": 0.7
+   },
+   "strength": 1.728,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Sidy Cissoko",
+   "team": "POR",
+   "salary": 4800,
+   "proj": 6.4,
+   "own": 1.2,
+   "headline": "Sidy Cissoko fits the winning profile, and the field is light on him",
+   "detail": "On small slates (15 in the history), players ranked 16\u201325 in projected value appeared in 15% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 14.54,
+    "own": 1.2
+   },
+   "strength": 1.67,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Tidjane Salaun",
+   "team": "CHA",
+   "salary": 1800,
+   "proj": 4.2,
+   "own": 2.1,
+   "headline": "Tidjane Salaun fits the winning profile, and the field is light on him",
+   "detail": "On small slates (15 in the history), players ranked 16\u201325 in projected value appeared in 15% of the winning lineups. His projected ownership: 2%.",
+   "evidence": {
+    "suggested_exposure": 14.54,
+    "own": 2.1
+   },
+   "strength": 1.561,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Michael Ajayi",
+   "team": "CHA",
+   "salary": 1000,
+   "proj": 0.1,
+   "own": 0.4,
+   "headline": "Michael Ajayi fits the winning profile, and the field is light on him",
+   "detail": "On small slates (15 in the history), players ranked 26\u201340 in projected value appeared in 12% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 12.26,
+    "own": 0.4
+   },
+   "strength": 1.479,
+   "strong": false
+  }
+ ],
+ "size_bucket": "small",
+ "history_slates": 15
+}

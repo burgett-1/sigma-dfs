@@ -1,0 +1,178 @@
+{
+ "slate_id": 158675,
+ "updated_at": "2026-12-24T07:13:22.170319+00:00",
+ "kind": "showdown",
+ "games": 1,
+ "cards": [
+  {
+   "type": "same_situation",
+   "player": "DaRon Holmes II",
+   "team": "DEN",
+   "salary": 1000,
+   "proj": 0.0,
+   "own": 0.4,
+   "headline": "DaRon Holmes II without Trevon Brazile",
+   "detail": "Averaged 7.0 DK pts in 26 games without them (vs 1.9 with). Hit 6x tonight's salary (6+ pts) in 14 of 26.",
+   "evidence": {
+    "games_without": 26,
+    "avg_without": 7.0,
+    "z": 3.64,
+    "avg_with": 1.9,
+    "hits_6x": 14,
+    "last_without": "2026-04-23"
+   },
+   "strength": 3.643,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Nikola Jokic",
+   "team": "DEN",
+   "salary": 12400,
+   "proj": 52.7,
+   "own": 80.0,
+   "headline": "Nikola Jokic without Trevon Brazile",
+   "detail": "Averaged 65.2 DK pts in 72 games without them (vs 55.8 with). Hit 6x tonight's salary (74+ pts) in 16 of 72.",
+   "evidence": {
+    "games_without": 72,
+    "avg_without": 65.2,
+    "z": 3.09,
+    "avg_with": 55.8,
+    "hits_6x": 16,
+    "last_without": "2026-12-21"
+   },
+   "strength": 3.09,
+   "strong": true
+  },
+  {
+   "type": "winning_profile",
+   "player": "Cam Whitmore",
+   "team": "DEN",
+   "salary": 1400,
+   "proj": 0.7,
+   "own": 0.6,
+   "headline": "Cam Whitmore fits the winning profile, and the field is light on him",
+   "detail": "On small slates (18 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 18% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 18.35,
+    "own": 0.6
+   },
+   "strength": 2.218,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Spencer Jones",
+   "team": "DEN",
+   "salary": 1000,
+   "proj": 1.2,
+   "own": 1.0,
+   "headline": "Spencer Jones fits the winning profile, and the field is light on him",
+   "detail": "On small slates (18 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 18% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 18.35,
+    "own": 1.0
+   },
+   "strength": 2.164,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Julian Strawther",
+   "team": "DEN",
+   "salary": 3400,
+   "proj": 4.8,
+   "own": 1.3,
+   "headline": "Julian Strawther fits the winning profile, and the field is light on him",
+   "detail": "On small slates (18 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 18% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 18.35,
+    "own": 1.3
+   },
+   "strength": 2.126,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Ryan Nembhard",
+   "team": "DEN",
+   "salary": 1000,
+   "proj": 2.4,
+   "own": 2.9,
+   "headline": "Ryan Nembhard fits the winning profile, and the field is light on him",
+   "detail": "On small slates (18 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 18% of the winning lineups. His projected ownership: 3%.",
+   "evidence": {
+    "suggested_exposure": 18.35,
+    "own": 2.9
+   },
+   "strength": 1.929,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Alpha Diallo",
+   "team": "DEN",
+   "salary": 1000,
+   "proj": 0.2,
+   "own": 0.5,
+   "headline": "Alpha Diallo fits the winning profile, and the field is light on him",
+   "detail": "On small slates (18 in the history), players ranked 26\u201340 in projected value with a rotation teammate out appeared in 16% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 15.75,
+    "own": 0.5
+   },
+   "strength": 1.907,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Cameron Carr",
+   "team": "LAL",
+   "salary": 1000,
+   "proj": 0.2,
+   "own": 0.5,
+   "headline": "Cameron Carr fits the winning profile, and the field is light on him",
+   "detail": "On small slates (18 in the history), players ranked 16\u201325 in projected value appeared in 15% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 15.08,
+    "own": 0.5
+   },
+   "strength": 1.824,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Adou Thiero",
+   "team": "LAL",
+   "salary": 1800,
+   "proj": 0.9,
+   "own": 0.6,
+   "headline": "Adou Thiero fits the winning profile, and the field is light on him",
+   "detail": "On small slates (18 in the history), players ranked 16\u201325 in projected value appeared in 15% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 15.08,
+    "own": 0.6
+   },
+   "strength": 1.807,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Jarred Vanderbilt",
+   "team": "LAL",
+   "salary": 2400,
+   "proj": 1.5,
+   "own": 0.7,
+   "headline": "Jarred Vanderbilt fits the winning profile, and the field is light on him",
+   "detail": "On small slates (18 in the history), players ranked 16\u201325 in projected value appeared in 15% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 15.08,
+    "own": 0.7
+   },
+   "strength": 1.799,
+   "strong": false
+  }
+ ],
+ "size_bucket": "small",
+ "history_slates": 18
+}

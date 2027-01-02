@@ -1,0 +1,348 @@
+{
+ "slate_id": 158839,
+ "updated_at": "2026-12-27T06:08:50.317742+00:00",
+ "kind": "classic",
+ "games": 1,
+ "cards": [
+  {
+   "type": "same_situation",
+   "player": "Paul Reed",
+   "team": "DET",
+   "salary": 4700,
+   "proj": 19.5,
+   "own": 7.3,
+   "headline": "Paul Reed without Jalen Duren",
+   "detail": "Averaged 30.0 DK pts in 34 games without them (vs 14.7 with). Hit 6x tonight's salary (28+ pts) in 19 of 34.",
+   "evidence": {
+    "games_without": 34,
+    "avg_without": 30.0,
+    "z": 7.11,
+    "avg_with": 14.7,
+    "hits_6x": 19,
+    "last_without": "2026-12-23"
+   },
+   "strength": 7.11,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Moussa Cisse",
+   "team": "DAL",
+   "salary": 3000,
+   "proj": 5.3,
+   "own": 0.5,
+   "headline": "Moussa Cisse without Kyrie Irving",
+   "detail": "Averaged 13.8 DK pts in 45 games without them (vs 1.8 with). Hit 6x tonight's salary (18+ pts) in 16 of 45.",
+   "evidence": {
+    "games_without": 45,
+    "avg_without": 13.8,
+    "z": 6.52,
+    "avg_with": 1.8,
+    "hits_6x": 16,
+    "last_without": "2026-12-23"
+   },
+   "strength": 6.522,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Rasheer Fleming",
+   "team": "PHX",
+   "salary": 3400,
+   "proj": 1.8,
+   "own": 0.2,
+   "headline": "Rasheer Fleming without Dillon Brooks",
+   "detail": "Averaged 13.6 DK pts in 26 games without them (vs 5.4 with). Hit 6x tonight's salary (20+ pts) in 5 of 26.",
+   "evidence": {
+    "games_without": 26,
+    "avg_without": 13.6,
+    "z": 4.87,
+    "avg_with": 5.4,
+    "hits_6x": 5,
+    "last_without": "2026-12-23"
+   },
+   "strength": 4.865,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Daniss Jenkins",
+   "team": "DET",
+   "salary": 6100,
+   "proj": 29.8,
+   "own": 26.6,
+   "headline": "Daniss Jenkins without Jalen Duren",
+   "detail": "Averaged 28.3 DK pts in 39 games without them (vs 18.6 with). Hit 6x tonight's salary (37+ pts) in 8 of 39.",
+   "evidence": {
+    "games_without": 39,
+    "avg_without": 28.3,
+    "z": 4.27,
+    "avg_with": 18.6,
+    "hits_6x": 8,
+    "last_without": "2026-12-23"
+   },
+   "strength": 4.275,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Max Christie",
+   "team": "DAL",
+   "salary": 3400,
+   "proj": 7.2,
+   "own": 0.6,
+   "headline": "Max Christie without Kyrie Irving",
+   "detail": "Averaged 21.0 DK pts in 85 games without them (vs 11.7 with). Hit 6x tonight's salary (20+ pts) in 44 of 85.",
+   "evidence": {
+    "games_without": 85,
+    "avg_without": 21.0,
+    "z": 3.79,
+    "avg_with": 11.7,
+    "hits_6x": 44,
+    "last_without": "2026-12-23"
+   },
+   "strength": 3.786,
+   "strong": true
+  },
+  {
+   "type": "surprise_start",
+   "player": "Keaton Wagler",
+   "team": "LAC",
+   "salary": 4900,
+   "proj": 23.7,
+   "own": 17.3,
+   "headline": "Keaton Wagler is starting (1 starts in his last 10)",
+   "detail": "Projected 28 minutes now. Historically 7.1% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.1
+   },
+   "strength": 1.5,
+   "strong": true
+  },
+  {
+   "type": "surprise_start",
+   "player": "Baba Miller",
+   "team": "LAC",
+   "salary": 4500,
+   "proj": 22.7,
+   "own": 19.1,
+   "headline": "Baba Miller is starting (2 starts in his last 10)",
+   "detail": "Projected 26 minutes now. Historically 7.1% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.2
+   },
+   "strength": 1.5,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Ryan Dunn",
+   "team": "PHX",
+   "salary": 3800,
+   "proj": 15.2,
+   "own": 4.9,
+   "headline": "Ryan Dunn without Dillon Brooks",
+   "detail": "Averaged 19.1 DK pts in 26 games without them (vs 12.9 with). Hit 6x tonight's salary (23+ pts) in 10 of 26.",
+   "evidence": {
+    "games_without": 26,
+    "avg_without": 19.1,
+    "z": 2.85,
+    "avg_with": 12.9,
+    "hits_6x": 10,
+    "last_without": "2026-12-23"
+   },
+   "strength": 2.851,
+   "strong": false
+  },
+  {
+   "type": "same_situation",
+   "player": "Ausar Thompson",
+   "team": "DET",
+   "salary": 7100,
+   "proj": 36.7,
+   "own": 53.3,
+   "headline": "Ausar Thompson without Jalen Duren",
+   "detail": "Averaged 33.0 DK pts in 36 games without them (vs 27.7 with). Hit 6x tonight's salary (43+ pts) in 5 of 36.",
+   "evidence": {
+    "games_without": 36,
+    "avg_without": 33.0,
+    "z": 2.59,
+    "avg_with": 27.7,
+    "hits_6x": 5,
+    "last_without": "2026-12-23"
+   },
+   "strength": 2.586,
+   "strong": false
+  },
+  {
+   "type": "same_situation",
+   "player": "Kevin Huerter",
+   "team": "DET",
+   "salary": 4500,
+   "proj": 16.7,
+   "own": 4.2,
+   "headline": "Kevin Huerter without Jalen Duren",
+   "detail": "Averaged 22.6 DK pts in 30 games without them (vs 16.2 with). Hit 6x tonight's salary (27+ pts) in 9 of 30.",
+   "evidence": {
+    "games_without": 30,
+    "avg_without": 22.6,
+    "z": 2.53,
+    "avg_with": 16.2,
+    "hits_6x": 9,
+    "last_without": "2026-12-23"
+   },
+   "strength": 2.533,
+   "strong": false
+  },
+  {
+   "type": "same_situation",
+   "player": "Naji Marshall",
+   "team": "DAL",
+   "salary": 4500,
+   "proj": 17.6,
+   "own": 5.3,
+   "headline": "Naji Marshall without Kyrie Irving",
+   "detail": "Averaged 27.2 DK pts in 82 games without them (vs 21.0 with). Hit 6x tonight's salary (27+ pts) in 39 of 82.",
+   "evidence": {
+    "games_without": 82,
+    "avg_without": 27.2,
+    "z": 2.52,
+    "avg_with": 21.0,
+    "hits_6x": 39,
+    "last_without": "2026-12-22"
+   },
+   "strength": 2.519,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Yanic Konan Niederhauser",
+   "team": "LAC",
+   "salary": 3900,
+   "proj": 20.6,
+   "own": 20.3,
+   "headline": "Yanic Konan Niederhauser fits the winning profile, and the field is light on him",
+   "detail": "On small slates (18 in the history), players ranked 1\u20133 in projected value appeared in 34% of the winning lineups. His projected ownership: 20%.",
+   "evidence": {
+    "suggested_exposure": 34.08,
+    "own": 20.3
+   },
+   "strength": 1.722,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Duop Reath",
+   "team": "PHX",
+   "salary": 3000,
+   "proj": 0.1,
+   "own": 0.2,
+   "headline": "Duop Reath fits the winning profile, and the field is light on him",
+   "detail": "On small slates (18 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 14% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 13.81,
+    "own": 0.2
+   },
+   "strength": 1.704,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Isaac Jones",
+   "team": "DET",
+   "salary": 3000,
+   "proj": 0.0,
+   "own": 0.2,
+   "headline": "Isaac Jones fits the winning profile, and the field is light on him",
+   "detail": "On small slates (18 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 14% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 13.81,
+    "own": 0.2
+   },
+   "strength": 1.704,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Dailyn Swain",
+   "team": "CHI",
+   "salary": 3000,
+   "proj": 0.4,
+   "own": 0.2,
+   "headline": "Dailyn Swain fits the winning profile, and the field is light on him",
+   "detail": "On small slates (18 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 14% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 13.81,
+    "own": 0.2
+   },
+   "strength": 1.703,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Tobe Awaka",
+   "team": "CHI",
+   "salary": 3000,
+   "proj": 0.5,
+   "own": 0.2,
+   "headline": "Tobe Awaka fits the winning profile, and the field is light on him",
+   "detail": "On small slates (18 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 14% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 13.81,
+    "own": 0.2
+   },
+   "strength": 1.703,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Drew Peterson",
+   "team": "CHI",
+   "salary": 3100,
+   "proj": 1.0,
+   "own": 0.2,
+   "headline": "Drew Peterson fits the winning profile, and the field is light on him",
+   "detail": "On small slates (18 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 14% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 13.81,
+    "own": 0.2
+   },
+   "strength": 1.702,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Pat Spencer",
+   "team": "PHX",
+   "salary": 3100,
+   "proj": 2.5,
+   "own": 0.2,
+   "headline": "Pat Spencer fits the winning profile, and the field is light on him",
+   "detail": "On small slates (18 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 14% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 13.81,
+    "own": 0.2
+   },
+   "strength": 1.696,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Tolu Smith",
+   "team": "DET",
+   "salary": 3100,
+   "proj": 2.8,
+   "own": 0.3,
+   "headline": "Tolu Smith fits the winning profile, and the field is light on him",
+   "detail": "On small slates (18 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 14% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 13.81,
+    "own": 0.3
+   },
+   "strength": 1.694,
+   "strong": false
+  }
+ ],
+ "size_bucket": "small",
+ "history_slates": 18
+}

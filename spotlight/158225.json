@@ -1,0 +1,228 @@
+{
+ "slate_id": 158225,
+ "updated_at": "2026-12-13T05:43:47.167423+00:00",
+ "kind": "showdown",
+ "games": 1,
+ "cards": [
+  {
+   "type": "same_situation",
+   "player": "AJ Green",
+   "team": "MIL",
+   "salary": 1800,
+   "proj": 5.3,
+   "own": 7.1,
+   "headline": "AJ Green without Kyle Kuzma, Myles Turner",
+   "detail": "Averaged 27.2 DK pts in 6 games without them (vs 16.6 with). Hit 6x tonight's salary (11+ pts) in 6 of 6.",
+   "evidence": {
+    "games_without": 6,
+    "avg_without": 27.2,
+    "z": 4.53,
+    "avg_with": 16.6,
+    "hits_6x": 6,
+    "last_without": "2026-04-12"
+   },
+   "strength": 4.529,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Jericho Sims",
+   "team": "MIL",
+   "salary": 1000,
+   "proj": 0.1,
+   "own": 2.9,
+   "headline": "Jericho Sims without Kyle Kuzma, Myles Turner",
+   "detail": "Averaged 27.6 DK pts in 7 games without them (vs 11.9 with). Hit 6x tonight's salary (6+ pts) in 6 of 7.",
+   "evidence": {
+    "games_without": 7,
+    "avg_without": 27.6,
+    "z": 3.04,
+    "avg_with": 11.9,
+    "hits_6x": 6,
+    "last_without": "2026-11-19"
+   },
+   "strength": 3.039,
+   "strong": true
+  },
+  {
+   "type": "surprise_start",
+   "player": "Pete Nance",
+   "team": "MIL",
+   "salary": 1600,
+   "proj": 20.0,
+   "own": 80.0,
+   "headline": "Pete Nance is starting (1 starts in his last 10)",
+   "detail": "Projected 26 minutes now. Historically 7.1% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.125
+   },
+   "strength": 1.5,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Zach Edey",
+   "team": "MEM",
+   "salary": 6200,
+   "proj": 24.8,
+   "own": 41.1,
+   "headline": "Zach Edey without Ty Jerome",
+   "detail": "Averaged 30.9 DK pts in 15 games without them (vs 20.2 with). Hit 6x tonight's salary (37+ pts) in 6 of 15.",
+   "evidence": {
+    "games_without": 15,
+    "avg_without": 30.9,
+    "z": 2.54,
+    "avg_with": 20.2,
+    "hits_6x": 6,
+    "last_without": "2026-12-08"
+   },
+   "strength": 2.544,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Caris LeVert",
+   "team": "MIL",
+   "salary": 1000,
+   "proj": 1.7,
+   "own": 3.9,
+   "headline": "Caris LeVert fits the winning profile, and the field is light on him",
+   "detail": "On small slates (12 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 4%.",
+   "evidence": {
+    "suggested_exposure": 18.62,
+    "own": 3.9
+   },
+   "strength": 1.84,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Jahmai Mashack",
+   "team": "MEM",
+   "salary": 2800,
+   "proj": 4.5,
+   "own": 4.1,
+   "headline": "Jahmai Mashack fits the winning profile, and the field is light on him",
+   "detail": "On small slates (12 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 4%.",
+   "evidence": {
+    "suggested_exposure": 18.62,
+    "own": 4.1
+   },
+   "strength": 1.817,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Olivier-Maxence Prosper",
+   "team": "MEM",
+   "salary": 2400,
+   "proj": 4.3,
+   "own": 4.3,
+   "headline": "Olivier-Maxence Prosper fits the winning profile, and the field is light on him",
+   "detail": "On small slates (12 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 4%.",
+   "evidence": {
+    "suggested_exposure": 18.62,
+    "own": 4.3
+   },
+   "strength": 1.788,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Quinten Post",
+   "team": "MEM",
+   "salary": 1000,
+   "proj": 2.1,
+   "own": 4.4,
+   "headline": "Quinten Post fits the winning profile, and the field is light on him",
+   "detail": "On small slates (12 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 4%.",
+   "evidence": {
+    "suggested_exposure": 18.62,
+    "own": 4.4
+   },
+   "strength": 1.776,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Bogoljub Markovic",
+   "team": "MIL",
+   "salary": 1000,
+   "proj": 0.0,
+   "own": 2.9,
+   "headline": "Bogoljub Markovic fits the winning profile, and the field is light on him",
+   "detail": "On small slates (12 in the history), players ranked 26\u201340 in projected value with a rotation teammate out appeared in 16% of the winning lineups. His projected ownership: 3%.",
+   "evidence": {
+    "suggested_exposure": 15.55,
+    "own": 2.9
+   },
+   "strength": 1.581,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Kam Jones",
+   "team": "MIL",
+   "salary": 1000,
+   "proj": 1.0,
+   "own": 3.3,
+   "headline": "Kam Jones fits the winning profile, and the field is light on him",
+   "detail": "On small slates (12 in the history), players ranked 26\u201340 in projected value with a rotation teammate out appeared in 16% of the winning lineups. His projected ownership: 3%.",
+   "evidence": {
+    "suggested_exposure": 15.55,
+    "own": 3.3
+   },
+   "strength": 1.53,
+   "strong": false
+  },
+  {
+   "type": "surprise_start",
+   "player": "Cam Spencer",
+   "team": "MEM",
+   "salary": 8000,
+   "proj": 29.6,
+   "own": 46.7,
+   "headline": "Cam Spencer is starting (2 starts in his last 10)",
+   "detail": "Projected 28 minutes now. Historically 7.1% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.2
+   },
+   "strength": 1.5,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Nate Ament",
+   "team": "MIL",
+   "salary": 3600,
+   "proj": 9.9,
+   "own": 7.9,
+   "headline": "Nate Ament fits the winning profile, and the field is light on him",
+   "detail": "On small slates (12 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 8%.",
+   "evidence": {
+    "suggested_exposure": 18.62,
+    "own": 7.9
+   },
+   "strength": 1.344,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Kasparas Jakucionis",
+   "team": "MIL",
+   "salary": 2600,
+   "proj": 7.9,
+   "own": 8.1,
+   "headline": "Kasparas Jakucionis fits the winning profile, and the field is light on him",
+   "detail": "On small slates (12 in the history), players ranked 11\u201315 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 8%.",
+   "evidence": {
+    "suggested_exposure": 18.8,
+    "own": 8.1
+   },
+   "strength": 1.334,
+   "strong": false
+  }
+ ],
+ "size_bucket": "small",
+ "history_slates": 12
+}

@@ -1,0 +1,73 @@
+﻿Position,Name + ID,Name,ID,Roster Position,Salary,Game Info,TeamAbbrev,AvgPointsPerGame,Status,Starting
+PF,Julius Randle (45499231) (LOCKED),Julius Randle,45499231,CPT,14700,Final,BKN,38.6,,Starter
+PF,Zion Williamson (45499263) (LOCKED),Zion Williamson,45499263,CPT,14400,Final,NOP,38.2,,Starter
+SF,Michael Porter Jr. (45499232) (LOCKED),Michael Porter Jr.,45499232,CPT,14100,Final,NOP,34.7,,Starter
+PG,Jeremiah Fears (45499233) (LOCKED),Jeremiah Fears,45499233,CPT,13500,Final,NOP,31.6,,Starter
+SG/SF,Trey Murphy III (45499234) (LOCKED),Trey Murphy III,45499234,CPT,12600,Final,BKN,31.3,,Starter
+C,Day'Ron Sharpe (45499235) (LOCKED),Day'Ron Sharpe,45499235,CPT,12000,Final,BKN,29.1,,Starter
+PG/SG,Jalen Green (45499236) (LOCKED),Jalen Green,45499236,CPT,11700,Final,NOP,25.2,,Starter
+PG,Mikel Brown Jr. (45499237) (LOCKED),Mikel Brown Jr.,45499237,CPT,11400,Final,BKN,26.1,,Starter
+PF/C,Derik Queen (45499238) (LOCKED),Derik Queen,45499238,CPT,11100,Final,NOP,26.3,,
+SG/SF,Saddiq Bey (45499239) (LOCKED),Saddiq Bey,45499239,CPT,10500,Final,NOP,26.5,,
+PF,Julius Randle (45499195) (LOCKED),Julius Randle,45499195,UTIL,9800,Final,BKN,38.6,,Starter
+PF,Zion Williamson (45499227) (LOCKED),Zion Williamson,45499227,UTIL,9600,Final,NOP,38.2,,Starter
+SF,Michael Porter Jr. (45499196) (LOCKED),Michael Porter Jr.,45499196,UTIL,9400,Final,NOP,34.7,,Starter
+PG,Jeremiah Fears (45499197) (LOCKED),Jeremiah Fears,45499197,UTIL,9000,Final,NOP,31.6,,Starter
+SF/PF,Danny Wolf (45499240) (LOCKED),Danny Wolf,45499240,CPT,9000,Final,BKN,21.1,,Starter
+PG/SG,Egor Demin (45499241) (LOCKED),Egor Demin,45499241,CPT,8700,Final,BKN,20.5,,
+SG/SF,Trey Murphy III (45499198) (LOCKED),Trey Murphy III,45499198,UTIL,8400,Final,BKN,31.3,,Starter
+PG/SG,Nolan Traore (45499264) (LOCKED),Nolan Traore,45499264,CPT,8400,Final,BKN,22.2,,
+C,Yves Missi (45499242) (LOCKED),Yves Missi,45499242,CPT,8100,Final,NOP,19.6,,
+C,Day'Ron Sharpe (45499199) (LOCKED),Day'Ron Sharpe,45499199,UTIL,8000,Final,BKN,29.1,,Starter
+PG/SG,Jalen Green (45499200) (LOCKED),Jalen Green,45499200,UTIL,7800,Final,NOP,25.2,,Starter
+PG,Mikel Brown Jr. (45499201) (LOCKED),Mikel Brown Jr.,45499201,UTIL,7600,Final,BKN,26.1,,Starter
+PF/C,Derik Queen (45499202) (LOCKED),Derik Queen,45499202,UTIL,7400,Final,NOP,26.3,,
+PG/SG,Jordan Poole (45499243) (LOCKED),Jordan Poole,45499243,CPT,7200,Final,BKN,18.2,,
+SG/SF,Saddiq Bey (45499203) (LOCKED),Saddiq Bey,45499203,UTIL,7000,Final,NOP,26.5,,
+PF/C,Trendon Watford (45499244) (LOCKED),Trendon Watford,45499244,CPT,6600,Final,NOP,13.1,,
+SF/PF,Danny Wolf (45499204) (LOCKED),Danny Wolf,45499204,UTIL,6000,Final,BKN,21.1,,Starter
+SF/PF,Noah Clowney (45499245) (LOCKED),Noah Clowney,45499245,CPT,6000,Final,BKN,16.4,,
+PG/SG,Egor Demin (45499205) (LOCKED),Egor Demin,45499205,UTIL,5800,Final,BKN,20.5,,
+PG/SG,Nolan Traore (45499228) (LOCKED),Nolan Traore,45499228,UTIL,5600,Final,BKN,22.2,,
+C,Yves Missi (45499206) (LOCKED),Yves Missi,45499206,UTIL,5400,Final,NOP,19.6,,
+C,Grant Nelson (45499246) (LOCKED),Grant Nelson,45499246,CPT,5400,Final,BKN,12.7,,
+SF,Herbert Jones (45499247) (LOCKED),Herbert Jones,45499247,CPT,5100,Final,NOP,13.7,,
+PG/SG,Jordan Poole (45499207) (LOCKED),Jordan Poole,45499207,UTIL,4800,Final,BKN,18.2,,
+PG/SG,Bryce McGowens (45499248) (LOCKED),Bryce McGowens,45499248,CPT,4800,Final,NOP,12.3,,
+C,Moritz Wagner (45499249) (LOCKED),Moritz Wagner,45499249,CPT,4500,Final,BKN,15.8,,
+PF/C,Trendon Watford (45499208) (LOCKED),Trendon Watford,45499208,UTIL,4400,Final,NOP,13.1,,
+SF/PF,Noah Clowney (45499209) (LOCKED),Noah Clowney,45499209,UTIL,4000,Final,BKN,16.4,,
+C,Grant Nelson (45499210) (LOCKED),Grant Nelson,45499210,UTIL,3600,Final,BKN,12.7,,
+PF,Tyler Bilodeau (45499250) (LOCKED),Tyler Bilodeau,45499250,CPT,3600,Final,BKN,12.8,,
+SF,Herbert Jones (45499211) (LOCKED),Herbert Jones,45499211,UTIL,3400,Final,NOP,13.7,,
+PG/SG,Bryce McGowens (45499212) (LOCKED),Bryce McGowens,45499212,UTIL,3200,Final,NOP,12.3,,
+C,Moritz Wagner (45499213) (LOCKED),Moritz Wagner,45499213,UTIL,3000,Final,BKN,15.8,,
+PF,Joshua Jefferson (45499251) (LOCKED),Joshua Jefferson,45499251,CPT,3000,Final,BKN,9.3,,
+PF,Tyler Bilodeau (45499214) (LOCKED),Tyler Bilodeau,45499214,UTIL,2400,Final,BKN,12.8,,
+PF,Joshua Jefferson (45499215) (LOCKED),Joshua Jefferson,45499215,UTIL,2000,Final,BKN,9.3,,
+SG/SF,Keon Ellis (45499252) (LOCKED),Keon Ellis,45499252,CPT,1500,Final,BKN,11.3,,
+SG/SF,Jaron Pierre Jr. (45499253) (LOCKED),Jaron Pierre Jr.,45499253,CPT,1500,Final,NOP,10.8,,
+PG,Ben Saraf (45499254) (LOCKED),Ben Saraf,45499254,CPT,1500,Final,BKN,7.1,,
+SF/PF,Josh Minott (45499255) (LOCKED),Josh Minott,45499255,CPT,1500,Final,BKN,5.7,,
+C,Malik Dia (45499256) (LOCKED),Malik Dia,45499256,CPT,1500,Final,NOP,4.4,,
+PG/SG,Terance Mann (45499257) (LOCKED),Terance Mann,45499257,CPT,1500,Final,NOP,4.1,,
+SG/SF,Drake Powell (45499258) (LOCKED),Drake Powell,45499258,CPT,1500,Final,BKN,4.6,,
+C,Julian Reese (45499259) (LOCKED),Julian Reese,45499259,CPT,1500,Final,NOP,3.4,,
+C,DeAndre Jordan (45499260) (LOCKED),DeAndre Jordan,45499260,CPT,1500,Final,NOP,12.2,,Starter
+SF/PF,Chaney Johnson (45499261) (LOCKED),Chaney Johnson,45499261,CPT,1500,Final,BKN,8.4,,
+PG,AJ Johnson (45499262) (LOCKED),AJ Johnson,45499262,CPT,1500,Final,NOP,2.8,,
+PF/C,Karlo Matkovic (45499265) (LOCKED),Karlo Matkovic,45499265,CPT,1500,Final,NOP,12.9,,
+SG,Bennedict Mathurin (45499266) (LOCKED),Bennedict Mathurin,45499266,CPT,1500,Final,NOP,9.1,,
+SG/SF,Keon Ellis (45499216) (LOCKED),Keon Ellis,45499216,UTIL,1000,Final,BKN,11.3,,
+SG/SF,Jaron Pierre Jr. (45499217) (LOCKED),Jaron Pierre Jr.,45499217,UTIL,1000,Final,NOP,10.8,,
+PG,Ben Saraf (45499218) (LOCKED),Ben Saraf,45499218,UTIL,1000,Final,BKN,7.1,,
+SF/PF,Josh Minott (45499219) (LOCKED),Josh Minott,45499219,UTIL,1000,Final,BKN,5.7,,
+C,Malik Dia (45499220) (LOCKED),Malik Dia,45499220,UTIL,1000,Final,NOP,4.4,,
+PG/SG,Terance Mann (45499221) (LOCKED),Terance Mann,45499221,UTIL,1000,Final,NOP,4.1,,
+SG/SF,Drake Powell (45499222) (LOCKED),Drake Powell,45499222,UTIL,1000,Final,BKN,4.6,,
+C,Julian Reese (45499223) (LOCKED),Julian Reese,45499223,UTIL,1000,Final,NOP,3.4,,
+C,DeAndre Jordan (45499224) (LOCKED),DeAndre Jordan,45499224,UTIL,1000,Final,NOP,12.2,,Starter
+SF/PF,Chaney Johnson (45499225) (LOCKED),Chaney Johnson,45499225,UTIL,1000,Final,BKN,8.4,,
+PG,AJ Johnson (45499226) (LOCKED),AJ Johnson,45499226,UTIL,1000,Final,NOP,2.8,,
+PF/C,Karlo Matkovic (45499229) (LOCKED),Karlo Matkovic,45499229,UTIL,1000,Final,NOP,12.9,,
+SG,Bennedict Mathurin (45499230) (LOCKED),Bennedict Mathurin,45499230,UTIL,1000,Final,NOP,9.1,,

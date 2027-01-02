@@ -1,0 +1,246 @@
+{
+ "updated_at": "2027-01-02T16:34:00.451125+00:00",
+ "date": "2027-01-02",
+ "sport": "NFL",
+ "week": "2026 W17",
+ "slates": [
+  {
+   "id": 155989,
+   "name": "Main",
+   "main": true
+  },
+  {
+   "id": 158867,
+   "name": "Afternoon Only",
+   "main": false
+  },
+  {
+   "id": 158903,
+   "name": "Sat",
+   "main": false
+  },
+  {
+   "id": 158864,
+   "name": "Thu-Mon",
+   "main": false
+  },
+  {
+   "id": 158904,
+   "name": "Sat-Sun",
+   "main": false
+  },
+  {
+   "id": 158866,
+   "name": "Sun-Mon",
+   "main": false
+  },
+  {
+   "id": 158865,
+   "name": "Early Only",
+   "main": false
+  },
+  {
+   "id": 158868,
+   "name": "Afternoon Turbo",
+   "main": false
+  },
+  {
+   "id": 158869,
+   "name": "Primetime",
+   "main": false
+  },
+  {
+   "id": 158872,
+   "name": "KC @ LAC",
+   "main": false
+  },
+  {
+   "id": 158877,
+   "name": "NYG @ DAL",
+   "main": false
+  },
+  {
+   "id": 158882,
+   "name": "DET @ CHI",
+   "main": false
+  },
+  {
+   "id": 158884,
+   "name": "DEN @ NE",
+   "main": false
+  },
+  {
+   "id": 158885,
+   "name": "HOU @ GB",
+   "main": false
+  },
+  {
+   "id": 158871,
+   "name": "WAS @ JAX",
+   "main": false
+  },
+  {
+   "id": 158873,
+   "name": "LAR @ TB",
+   "main": false
+  },
+  {
+   "id": 158874,
+   "name": "NO @ ATL",
+   "main": false
+  },
+  {
+   "id": 158875,
+   "name": "SEA @ CAR",
+   "main": false
+  },
+  {
+   "id": 158876,
+   "name": "BUF @ MIA",
+   "main": false
+  },
+  {
+   "id": 158878,
+   "name": "IND @ CLE",
+   "main": false
+  },
+  {
+   "id": 158879,
+   "name": "PIT @ TEN",
+   "main": false
+  },
+  {
+   "id": 158880,
+   "name": "MIN @ NYJ",
+   "main": false
+  },
+  {
+   "id": 158881,
+   "name": "LV @ ARI",
+   "main": false
+  },
+  {
+   "id": 158883,
+   "name": "PHI @ SF",
+   "main": false
+  }
+ ],
+ "players": 837,
+ "next_lock_utc": "2027-01-02T21:30:00+00:00",
+ "scoring": {
+  "id": "nfl-v2",
+  "verified": false,
+  "source": "RotoWire DFS 101 (2023-03); DK Network bonuses (2020-06-27)",
+  "as_of": "2026-11-26"
+ },
+ "correlation": {
+  "model": "factor",
+  "loadings": {
+   "DST": {
+    "team": 0.11603823112787358,
+    "rush": 0.23207646225574716,
+    "opp:team": -0.4641529245114943,
+    "opp:pass": -0.2900955778196839
+   },
+   "K": {
+    "game": 0.15,
+    "team": 0.35
+   },
+   "QB": {
+    "game": 0.3404674656715227,
+    "team": 0.22697831044768182,
+    "pass": 0.6241903537311251
+   },
+   "RB": {
+    "game": 0.08569631638192868,
+    "team": 0.1190226616415676,
+    "rush": 0.19043625862650818,
+    "pass": 0.047609064656627044
+   },
+   "TE": {
+    "game": 0.18269033441106797,
+    "team": 0.12456159164390997,
+    "pass": 0.31555603216457195
+   },
+   "WR": {
+    "game": 0.23074443460371086,
+    "team": 0.1384466607622265,
+    "pass": 0.41533998228667957
+   }
+  },
+  "implied": {
+   "QB-own WR": 0.3692,
+   "QB-own TE": 0.2874,
+   "QB-own RB": 0.0859,
+   "QB-opp WR": 0.0786,
+   "DST-opp QB": -0.2864,
+   "DST-own RB": 0.058,
+   "different games": 0.0
+  },
+  "fit": {
+   "used": true,
+   "n": 938,
+   "reason": "fit accepted"
+  }
+ },
+ "ownership_cal": {
+  "used": true,
+  "contests": 4,
+  "tau": {
+   "QB": 1.325,
+   "RB": 1.1,
+   "WR": 1.35,
+   "TE": 1.2,
+   "DST": 1.7
+  }
+ },
+ "excluded_players": {
+  "game_info": 52
+ },
+ "join_rate": 0.855,
+ "history_rows": 21340,
+ "rules": {
+  "max_per_team": 8,
+  "max_per_game": 9,
+  "min_salary": 48000,
+  "min_salary_showdown": 44000,
+  "stack_rules": {
+   "qb_stack_min": 1,
+   "no_dst_vs_qb": true,
+   "bring_back_min": 0
+  },
+  "field_min_salary": 48500
+ },
+ "changes_this_run": 0,
+ "attribution": "nflverse (CC-BY 4.0), ESPN",
+ "sources": {
+  "DraftKings player eligibility": {
+   "ok": false,
+   "detail": "group 158864: excluded 52 (game_info)",
+   "at": "2027-01-02T16:28:04.169357+00:00"
+  },
+  "DraftKings lobby": {
+   "ok": true,
+   "detail": "",
+   "at": "2027-01-02T16:28:03.508600+00:00"
+  },
+  "DraftKings salaries": {
+   "ok": true,
+   "detail": "106 players in group 158869",
+   "at": "2027-01-02T16:28:07.325556+00:00"
+  },
+  "ESPN NFL scoreboard": {
+   "ok": true,
+   "detail": "15 games, 15 with lines",
+   "at": "2027-01-02T16:24:40.496869+00:00"
+  },
+  "ESPN NFL injuries": {
+   "ok": true,
+   "detail": "233 players listed",
+   "at": "2027-01-02T16:24:40.723664+00:00"
+  }
+ },
+ "control": {
+  "auth": "hmac-v1"
+ }
+}

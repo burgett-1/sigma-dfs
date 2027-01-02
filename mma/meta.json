@@ -1,0 +1,21 @@
+{
+ "updated_at": "2027-01-02T14:53:57.727659+00:00",
+ "date": "2027-01-02",
+ "sport": "MMA",
+ "slates": [],
+ "message": "No UFC card open on DraftKings in the next 7 days",
+ "scoring": {
+  "id": "mma-v1",
+  "verified": false
+ },
+ "sources": {
+  "DraftKings lobby": {
+   "ok": true,
+   "detail": "",
+   "at": "2027-01-02T14:54:31.572154+00:00"
+  }
+ },
+ "control": {
+  "auth": "hmac-v1"
+ }
+}

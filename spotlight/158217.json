@@ -1,0 +1,227 @@
+{
+ "slate_id": 158217,
+ "updated_at": "2026-12-13T05:43:47.167423+00:00",
+ "kind": "classic",
+ "games": 6,
+ "cards": [
+  {
+   "type": "same_situation",
+   "player": "Jaxson Hayes",
+   "team": "UTA",
+   "salary": 4800,
+   "proj": 21.1,
+   "own": 3.2,
+   "headline": "Jaxson Hayes without Josh Green",
+   "detail": "Averaged 33.5 DK pts in 5 games without them (vs 21.3 with). Hit 6x tonight's salary (29+ pts) in 4 of 5.",
+   "evidence": {
+    "games_without": 5,
+    "avg_without": 33.5,
+    "z": 4.18,
+    "avg_with": 21.3,
+    "hits_6x": 4,
+    "last_without": "2026-12-10"
+   },
+   "strength": 4.175,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Isaiah Collier",
+   "team": "UTA",
+   "salary": 3000,
+   "proj": 5.9,
+   "own": 0.4,
+   "headline": "Isaiah Collier without Josh Green",
+   "detail": "Averaged 27.4 DK pts in 62 games without them (vs 16.1 with). Hit 6x tonight's salary (18+ pts) in 47 of 62.",
+   "evidence": {
+    "games_without": 62,
+    "avg_without": 27.4,
+    "z": 3.9,
+    "avg_with": 16.1,
+    "hits_6x": 47,
+    "last_without": "2026-12-06"
+   },
+   "strength": 3.905,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Kyle Filipowski",
+   "team": "UTA",
+   "salary": 3300,
+   "proj": 9.2,
+   "own": 0.6,
+   "headline": "Kyle Filipowski without Josh Green",
+   "detail": "Averaged 25.9 DK pts in 82 games without them (vs 12.3 with). Hit 6x tonight's salary (20+ pts) in 55 of 82.",
+   "evidence": {
+    "games_without": 82,
+    "avg_without": 25.9,
+    "z": 3.61,
+    "avg_with": 12.3,
+    "hits_6x": 55,
+    "last_without": "2026-12-10"
+   },
+   "strength": 3.612,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Jamaree Bouyea",
+   "team": "PHX",
+   "salary": 3000,
+   "proj": 0.1,
+   "own": 0.2,
+   "headline": "Jamaree Bouyea without Luke Kennard",
+   "detail": "Averaged 11.7 DK pts in 51 games without them (vs 4.3 with). Hit 6x tonight's salary (18+ pts) in 13 of 51.",
+   "evidence": {
+    "games_without": 51,
+    "avg_without": 11.7,
+    "z": 3.4,
+    "avg_with": 4.3,
+    "hits_6x": 13,
+    "last_without": "2026-12-10"
+   },
+   "strength": 3.4,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Trevon Brazile",
+   "team": "DEN",
+   "salary": 3200,
+   "proj": 9.8,
+   "own": 0.8,
+   "headline": "Trevon Brazile without Spencer Jones",
+   "detail": "Averaged 18.4 DK pts in 11 games without them (vs 9.1 with). Hit 6x tonight's salary (19+ pts) in 3 of 11.",
+   "evidence": {
+    "games_without": 11,
+    "avg_without": 18.4,
+    "z": 3.32,
+    "avg_with": 9.1,
+    "hits_6x": 3,
+    "last_without": "2026-12-10"
+   },
+   "strength": 3.321,
+   "strong": true
+  },
+  {
+   "type": "surprise_start",
+   "player": "Meleek Thomas",
+   "team": "CLE",
+   "salary": 4400,
+   "proj": 23.8,
+   "own": 6.3,
+   "headline": "Meleek Thomas is starting (1 starts in his last 10)",
+   "detail": "Projected 24 minutes now. Historically 7.1% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.1
+   },
+   "strength": 1.5,
+   "strong": true
+  },
+  {
+   "type": "surprise_start",
+   "player": "Myron Gardner",
+   "team": "MIA",
+   "salary": 3100,
+   "proj": 20.1,
+   "own": 10.7,
+   "headline": "Myron Gardner is starting (2 starts in his last 10)",
+   "detail": "Projected 20 minutes now. Historically 7.1% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.2
+   },
+   "strength": 1.5,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Jonathan Kuminga",
+   "team": "MIN",
+   "salary": 6700,
+   "proj": 33.9,
+   "own": 8.6,
+   "headline": "Jonathan Kuminga without Terrence Shannon Jr.",
+   "detail": "Averaged 35.2 DK pts in 3 games without them (vs 27.2 with). Hit 6x tonight's salary (40+ pts) in 0 of 3.",
+   "evidence": {
+    "games_without": 3,
+    "avg_without": 35.2,
+    "z": 2.75,
+    "avg_with": 27.2,
+    "hits_6x": 0,
+    "last_without": "2026-11-06"
+   },
+   "strength": 2.746,
+   "strong": false
+  },
+  {
+   "type": "same_situation",
+   "player": "Ryan Conwell",
+   "team": "MIA",
+   "salary": 3700,
+   "proj": 18.2,
+   "own": 3.7,
+   "headline": "Ryan Conwell without Pelle Larsson",
+   "detail": "Averaged 24.2 DK pts in 3 games without them (vs 13.5 with). Hit 6x tonight's salary (22+ pts) in 2 of 3.",
+   "evidence": {
+    "games_without": 3,
+    "avg_without": 24.2,
+    "z": 2.72,
+    "avg_with": 13.5,
+    "hits_6x": 2,
+    "last_without": "2026-11-16"
+   },
+   "strength": 2.724,
+   "strong": false
+  },
+  {
+   "type": "surprise_start",
+   "player": "Bones Hyland",
+   "team": "MIN",
+   "salary": 5900,
+   "proj": 42.5,
+   "own": 53.8,
+   "headline": "Bones Hyland is starting (0 starts in his last 10)",
+   "detail": "Projected 34 minutes now. Historically 7.1% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.0
+   },
+   "strength": 1.5,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Al Horford",
+   "team": "GSW",
+   "salary": 3400,
+   "proj": 17.0,
+   "own": 3.6,
+   "headline": "Al Horford fits the winning profile, and the field is light on him",
+   "detail": "On medium slates (9 in the history), players ranked 26\u201340 in projected value with a rotation teammate out appeared in 12% of the winning lineups. His projected ownership: 4%.",
+   "evidence": {
+    "suggested_exposure": 11.86,
+    "own": 3.6
+   },
+   "strength": 1.036,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Marvin Bagley III",
+   "team": "DEN",
+   "salary": 3100,
+   "proj": 16.2,
+   "own": 3.8,
+   "headline": "Marvin Bagley III fits the winning profile, and the field is light on him",
+   "detail": "On medium slates (9 in the history), players ranked 26\u201340 in projected value with a rotation teammate out appeared in 12% of the winning lineups. His projected ownership: 4%.",
+   "evidence": {
+    "suggested_exposure": 11.86,
+    "own": 3.8
+   },
+   "strength": 1.005,
+   "strong": false
+  }
+ ],
+ "size_bucket": "medium",
+ "history_slates": 9
+}

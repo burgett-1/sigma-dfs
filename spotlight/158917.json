@@ -1,0 +1,328 @@
+{
+ "slate_id": 158917,
+ "updated_at": "2026-12-28T06:52:36.971224+00:00",
+ "kind": "classic",
+ "games": 2,
+ "cards": [
+  {
+   "type": "same_situation",
+   "player": "Olivier-Maxence Prosper",
+   "team": "MEM",
+   "salary": 3000,
+   "proj": 2.9,
+   "own": 0.5,
+   "headline": "Olivier-Maxence Prosper without Kris Murray",
+   "detail": "Averaged 18.4 DK pts in 52 games without them (vs 7.9 with). Hit 6x tonight's salary (18+ pts) in 28 of 52.",
+   "evidence": {
+    "games_without": 52,
+    "avg_without": 18.4,
+    "z": 5.22,
+    "avg_with": 7.9,
+    "hits_6x": 28,
+    "last_without": "2026-04-06"
+   },
+   "strength": 5.22,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Justin Edwards",
+   "team": "PHI",
+   "salary": 3000,
+   "proj": 0.7,
+   "own": 0.3,
+   "headline": "Justin Edwards without LeBron James",
+   "detail": "Averaged 11.2 DK pts in 78 games without them (vs 3.8 with). Hit 6x tonight's salary (18+ pts) in 15 of 78.",
+   "evidence": {
+    "games_without": 78,
+    "avg_without": 11.2,
+    "z": 4.48,
+    "avg_with": 3.8,
+    "hits_6x": 15,
+    "last_without": "2026-12-23"
+   },
+   "strength": 4.484,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Tyrese Maxey",
+   "team": "PHI",
+   "salary": 7900,
+   "proj": 37.7,
+   "own": 28.3,
+   "headline": "Tyrese Maxey without LeBron James",
+   "detail": "Averaged 47.5 DK pts in 88 games without them (vs 38.6 with). Hit 6x tonight's salary (47+ pts) in 49 of 88.",
+   "evidence": {
+    "games_without": 88,
+    "avg_without": 47.5,
+    "z": 3.8,
+    "avg_with": 38.6,
+    "hits_6x": 49,
+    "last_without": "2026-12-23"
+   },
+   "strength": 3.802,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Jahmai Mashack",
+   "team": "MEM",
+   "salary": 3000,
+   "proj": 4.7,
+   "own": 0.6,
+   "headline": "Jahmai Mashack without Kris Murray",
+   "detail": "Averaged 16.3 DK pts in 30 games without them (vs 7.1 with). Hit 6x tonight's salary (18+ pts) in 13 of 30.",
+   "evidence": {
+    "games_without": 30,
+    "avg_without": 16.3,
+    "z": 3.58,
+    "avg_with": 7.1,
+    "hits_6x": 13,
+    "last_without": "2026-04-12"
+   },
+   "strength": 3.584,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Quentin Grimes",
+   "team": "LAL",
+   "salary": 6100,
+   "proj": 26.8,
+   "own": 12.2,
+   "headline": "Quentin Grimes without Luka Doncic",
+   "detail": "Averaged 34.5 DK pts in 6 games without them (vs 19.7 with). Hit 6x tonight's salary (37+ pts) in 3 of 6.",
+   "evidence": {
+    "games_without": 6,
+    "avg_without": 34.5,
+    "z": 3.45,
+    "avg_with": 19.7,
+    "hits_6x": 3,
+    "last_without": "2026-12-25"
+   },
+   "strength": 3.448,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Collin Sexton",
+   "team": "LAL",
+   "salary": 4300,
+   "proj": 20.7,
+   "own": 11.0,
+   "headline": "Collin Sexton without Luka Doncic",
+   "detail": "Averaged 24.0 DK pts in 6 games without them (vs 15.7 with). Hit 6x tonight's salary (26+ pts) in 2 of 6.",
+   "evidence": {
+    "games_without": 6,
+    "avg_without": 24.0,
+    "z": 3.45,
+    "avg_with": 15.7,
+    "hits_6x": 2,
+    "last_without": "2026-12-25"
+   },
+   "strength": 3.447,
+   "strong": true
+  },
+  {
+   "type": "surprise_start",
+   "player": "Max Strus",
+   "team": "LAC",
+   "salary": 5000,
+   "proj": 30.9,
+   "own": 49.0,
+   "headline": "Max Strus is starting (1 starts in his last 10)",
+   "detail": "Projected 35 minutes now. Historically 7.5% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.1
+   },
+   "strength": 1.5,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Chris Manon",
+   "team": "LAL",
+   "salary": 3000,
+   "proj": 0.1,
+   "own": 0.3,
+   "headline": "Chris Manon without Luka Doncic",
+   "detail": "Averaged 5.0 DK pts in 7 games without them (vs 1.4 with). Hit 6x tonight's salary (18+ pts) in 0 of 7.",
+   "evidence": {
+    "games_without": 7,
+    "avg_without": 5.0,
+    "z": 2.73,
+    "avg_with": 1.4,
+    "hits_6x": 0,
+    "last_without": "2026-04-12"
+   },
+   "strength": 2.727,
+   "strong": false
+  },
+  {
+   "type": "same_situation",
+   "player": "Jaylen Wells",
+   "team": "MEM",
+   "salary": 3700,
+   "proj": 18.9,
+   "own": 11.3,
+   "headline": "Jaylen Wells without Kris Murray",
+   "detail": "Averaged 21.7 DK pts in 73 games without them (vs 17.1 with). Hit 6x tonight's salary (22+ pts) in 35 of 73.",
+   "evidence": {
+    "games_without": 73,
+    "avg_without": 21.7,
+    "z": 2.7,
+    "avg_with": 17.1,
+    "hits_6x": 35,
+    "last_without": "2026-11-11"
+   },
+   "strength": 2.695,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Jarred Vanderbilt",
+   "team": "LAL",
+   "salary": 3100,
+   "proj": 3.5,
+   "own": 0.5,
+   "headline": "Jarred Vanderbilt fits the winning profile, and the field is light on him",
+   "detail": "On small slates (19 in the history), players ranked 26\u201340 in projected value with a rotation teammate out appeared in 16% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 15.83,
+    "own": 0.5
+   },
+   "strength": 1.916,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Cam Christie",
+   "team": "LAC",
+   "salary": 3300,
+   "proj": 4.8,
+   "own": 0.7,
+   "headline": "Cam Christie fits the winning profile, and the field is light on him",
+   "detail": "On small slates (19 in the history), players ranked 26\u201340 in projected value with a rotation teammate out appeared in 16% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 15.83,
+    "own": 0.7
+   },
+   "strength": 1.893,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Nick Martinelli",
+   "team": "LAC",
+   "salary": 3000,
+   "proj": 5.2,
+   "own": 0.8,
+   "headline": "Nick Martinelli fits the winning profile, and the field is light on him",
+   "detail": "On small slates (19 in the history), players ranked 26\u201340 in projected value with a rotation teammate out appeared in 16% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 15.83,
+    "own": 0.8
+   },
+   "strength": 1.877,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Kevon Looney",
+   "team": "LAL",
+   "salary": 3000,
+   "proj": 0.1,
+   "own": 0.3,
+   "headline": "Kevon Looney fits the winning profile, and the field is light on him",
+   "detail": "On small slates (19 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 14% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 13.88,
+    "own": 0.3
+   },
+   "strength": 1.698,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Arthur Kaluma",
+   "team": "LAL",
+   "salary": 3000,
+   "proj": 0.1,
+   "own": 0.3,
+   "headline": "Arthur Kaluma fits the winning profile, and the field is light on him",
+   "detail": "On small slates (19 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 14% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 13.88,
+    "own": 0.3
+   },
+   "strength": 1.698,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Carson Cooper",
+   "team": "LAL",
+   "salary": 3000,
+   "proj": 0.3,
+   "own": 0.3,
+   "headline": "Carson Cooper fits the winning profile, and the field is light on him",
+   "detail": "On small slates (19 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 14% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 13.88,
+    "own": 0.3
+   },
+   "strength": 1.697,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Zeke Nnaji",
+   "team": "LAC",
+   "salary": 3000,
+   "proj": 0.4,
+   "own": 0.3,
+   "headline": "Zeke Nnaji fits the winning profile, and the field is light on him",
+   "detail": "On small slates (19 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 14% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 13.88,
+    "own": 0.3
+   },
+   "strength": 1.695,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Tacko Fall",
+   "team": "PHI",
+   "salary": 3000,
+   "proj": 1.1,
+   "own": 0.3,
+   "headline": "Tacko Fall fits the winning profile, and the field is light on him",
+   "detail": "On small slates (19 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 14% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 13.88,
+    "own": 0.3
+   },
+   "strength": 1.693,
+   "strong": false
+  },
+  {
+   "type": "surprise_start",
+   "player": "Keaton Wagler",
+   "team": "LAC",
+   "salary": 5100,
+   "proj": 37.9,
+   "own": 80.0,
+   "headline": "Keaton Wagler is starting (2 starts in his last 10)",
+   "detail": "Projected 35 minutes now. Historically 7.5% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.2
+   },
+   "strength": 1.5,
+   "strong": false
+  }
+ ],
+ "size_bucket": "small",
+ "history_slates": 19
+}

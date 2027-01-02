@@ -1,0 +1,213 @@
+{
+ "slate_id": 157443,
+ "updated_at": "2026-11-30T07:13:43.466155+00:00",
+ "kind": "showdown",
+ "games": 1,
+ "cards": [
+  {
+   "type": "same_situation",
+   "player": "Daniss Jenkins",
+   "team": "DET",
+   "salary": 9200,
+   "proj": 33.4,
+   "own": 24.8,
+   "headline": "Daniss Jenkins without Cade Cunningham",
+   "detail": "Averaged 35.4 DK pts in 21 games without them (vs 17.3 with). Hit 6x tonight's salary (55+ pts) in 0 of 21.",
+   "evidence": {
+    "games_without": 21,
+    "avg_without": 35.4,
+    "z": 8.13,
+    "avg_with": 17.3,
+    "hits_6x": 0,
+    "last_without": "2026-11-27"
+   },
+   "strength": 8.131,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Paul Reed",
+   "team": "DET",
+   "salary": 7200,
+   "proj": 26.4,
+   "own": 16.9,
+   "headline": "Paul Reed without Cade Cunningham",
+   "detail": "Averaged 27.5 DK pts in 19 games without them (vs 17.9 with). Hit 6x tonight's salary (43+ pts) in 2 of 19.",
+   "evidence": {
+    "games_without": 19,
+    "avg_without": 27.5,
+    "z": 3.04,
+    "avg_with": 17.9,
+    "hits_6x": 2,
+    "last_without": "2026-11-27"
+   },
+   "strength": 3.036,
+   "strong": true
+  },
+  {
+   "type": "surprise_start",
+   "player": "Goga Bitadze",
+   "team": "ORL",
+   "salary": 2400,
+   "proj": 27.9,
+   "own": 80.0,
+   "headline": "Goga Bitadze is starting (1 starts in his last 10)",
+   "detail": "Projected 25 minutes now. Historically 4.8% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.1
+   },
+   "strength": 1.5,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Javonte Green",
+   "team": "DET",
+   "salary": 4200,
+   "proj": 20.5,
+   "own": 20.6,
+   "headline": "Javonte Green without Cade Cunningham",
+   "detail": "Averaged 20.1 DK pts in 21 games without them (vs 12.9 with). Hit 6x tonight's salary (25+ pts) in 7 of 21.",
+   "evidence": {
+    "games_without": 21,
+    "avg_without": 20.1,
+    "z": 2.75,
+    "avg_with": 12.9,
+    "hits_6x": 7,
+    "last_without": "2026-11-27"
+   },
+   "strength": 2.749,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Isaac Jones",
+   "team": "DET",
+   "salary": 1000,
+   "proj": 0.0,
+   "own": 1.0,
+   "headline": "Isaac Jones fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 18.69,
+    "own": 1.0
+   },
+   "strength": 2.217,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Chaz Lanier",
+   "team": "DET",
+   "salary": 1000,
+   "proj": 0.2,
+   "own": 1.0,
+   "headline": "Chaz Lanier fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 18.69,
+    "own": 1.0
+   },
+   "strength": 2.209,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Jamal Cain",
+   "team": "ORL",
+   "salary": 1000,
+   "proj": 4.1,
+   "own": 5.7,
+   "headline": "Jamal Cain fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 7\u201310 in projected value appeared in 19% of the winning lineups. His projected ownership: 6%.",
+   "evidence": {
+    "suggested_exposure": 19.16,
+    "own": 5.7
+   },
+   "strength": 1.683,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Ronald Holland II",
+   "team": "DET",
+   "salary": 3000,
+   "proj": 11.0,
+   "own": 7.0,
+   "headline": "Ronald Holland II fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 11\u201315 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 7%.",
+   "evidence": {
+    "suggested_exposure": 19.37,
+    "own": 7.0
+   },
+   "strength": 1.551,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Isaiah Joe",
+   "team": "DET",
+   "salary": 5800,
+   "proj": 16.4,
+   "own": 6.5,
+   "headline": "Isaiah Joe fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 7%.",
+   "evidence": {
+    "suggested_exposure": 18.69,
+    "own": 6.5
+   },
+   "strength": 1.522,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Jase Richardson",
+   "team": "ORL",
+   "salary": 1000,
+   "proj": 0.0,
+   "own": 0.9,
+   "headline": "Jase Richardson fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 16\u201325 in projected value appeared in 13% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 12.73,
+    "own": 0.9
+   },
+   "strength": 1.476,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Colin Castleton",
+   "team": "ORL",
+   "salary": 1000,
+   "proj": 0.1,
+   "own": 1.0,
+   "headline": "Colin Castleton fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 16\u201325 in projected value appeared in 13% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 12.73,
+    "own": 1.0
+   },
+   "strength": 1.472,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Alex Morales",
+   "team": "ORL",
+   "salary": 1000,
+   "proj": 0.3,
+   "own": 1.0,
+   "headline": "Alex Morales fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 16\u201325 in projected value appeared in 13% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 12.73,
+    "own": 1.0
+   },
+   "strength": 1.464,
+   "strong": false
+  }
+ ],
+ "size_bucket": "small",
+ "history_slates": 6
+}

@@ -1,0 +1,117 @@
+﻿Position,Name + ID,Name,ID,Roster Position,Salary,Game Info,TeamAbbrev,AvgPointsPerGame,Status
+WR,Jaxon Smith-Njigba (45279295) (LOCKED),Jaxon Smith-Njigba,45279295,CPT,18600,In-Progress,SEA,26.8,
+WR,Malik Nabers (45279296) (LOCKED),Malik Nabers,45279296,CPT,15000,In-Progress,NYG,15.4,
+QB,Sam Darnold (45279297) (LOCKED),Sam Darnold,45279297,CPT,14700,In-Progress,SEA,14.2,
+RB,Zach Charbonnet (45279298) (LOCKED),Zach Charbonnet,45279298,CPT,14100,In-Progress,SEA,12.9,
+QB,J.J. McCarthy (45279299) (LOCKED),J.J. McCarthy,45279299,CPT,13800,In-Progress,NYG,12.1,
+RB,Cam Skattebo (45279300) (LOCKED),Cam Skattebo,45279300,CPT,13500,In-Progress,NYG,11.6,
+TE,Isaiah Likely (45279301) (LOCKED),Isaiah Likely,45279301,CPT,13200,In-Progress,NYG,15.6,
+WR,Jaxon Smith-Njigba (45279237) (LOCKED),Jaxon Smith-Njigba,45279237,FLEX,12400,In-Progress,SEA,26.8,
+QB,Jameis Winston (45279302) (LOCKED),Jameis Winston,45279302,CPT,12300,In-Progress,NYG,9.2,
+RB,Devin Singletary (45279303) (LOCKED),Devin Singletary,45279303,CPT,11100,In-Progress,NYG,6.2,
+RB,Tyrone Tracy Jr. (45279304) (LOCKED),Tyrone Tracy Jr.,45279304,CPT,10500,In-Progress,NYG,4.7,
+WR,Malik Nabers (45279238) (LOCKED),Malik Nabers,45279238,FLEX,10000,In-Progress,NYG,15.4,
+WR,Malachi Fields (45279305) (LOCKED),Malachi Fields,45279305,CPT,9900,In-Progress,NYG,8.2,
+QB,Sam Darnold (45279239) (LOCKED),Sam Darnold,45279239,FLEX,9800,In-Progress,SEA,14.2,
+RB,Zach Charbonnet (45279240) (LOCKED),Zach Charbonnet,45279240,FLEX,9400,In-Progress,SEA,12.9,
+QB,J.J. McCarthy (45279241) (LOCKED),J.J. McCarthy,45279241,FLEX,9200,In-Progress,NYG,12.1,
+RB,Cam Skattebo (45279242) (LOCKED),Cam Skattebo,45279242,FLEX,9000,In-Progress,NYG,11.6,
+QB,Nick Mullens (45279306) (LOCKED),Nick Mullens,45279306,CPT,9000,In-Progress,SEA,-0.3,OUT
+QB,Drew Lock (45279307) (LOCKED),Drew Lock,45279307,CPT,9000,In-Progress,SEA,16.1,IR
+QB,Jaxson Dart (45279308) (LOCKED),Jaxson Dart,45279308,CPT,9000,In-Progress,NYG,13.7,IR
+QB,Jake Haener (45279309) (LOCKED),Jake Haener,45279309,CPT,9000,In-Progress,NYG,0,
+QB,Jalen Milroe (45279310) (LOCKED),Jalen Milroe,45279310,CPT,9000,In-Progress,SEA,0,
+TE,Isaiah Likely (45279243) (LOCKED),Isaiah Likely,45279243,FLEX,8800,In-Progress,NYG,15.6,
+WR,Cooper Kupp (45279311) (LOCKED),Cooper Kupp,45279311,CPT,8400,In-Progress,SEA,7,
+QB,Jameis Winston (45279244) (LOCKED),Jameis Winston,45279244,FLEX,8200,In-Progress,NYG,9.2,
+RB,Joe Mixon (45279312) (LOCKED),Joe Mixon,45279312,CPT,8100,In-Progress,SEA,0,
+K,Jason Myers (45279313) (LOCKED),Jason Myers,45279313,CPT,7800,In-Progress,SEA,8.3,
+K,Dominic Zvada (45279314) (LOCKED),Dominic Zvada,45279314,CPT,7500,In-Progress,NYG,9.4,
+RB,Devin Singletary (45279245) (LOCKED),Devin Singletary,45279245,FLEX,7400,In-Progress,NYG,6.2,
+TE,AJ Barner (45279315) (LOCKED),AJ Barner,45279315,CPT,7200,In-Progress,SEA,7.5,
+RB,Tyrone Tracy Jr. (45279246) (LOCKED),Tyrone Tracy Jr.,45279246,FLEX,7000,In-Progress,NYG,4.7,
+DST,Seahawks (45279316) (LOCKED),Seahawks,45279316,CPT,6900,In-Progress,SEA,7.9,
+WR,Malachi Fields (45279247) (LOCKED),Malachi Fields,45279247,FLEX,6600,In-Progress,NYG,8.2,
+RB,Emanuel Wilson (45279317) (LOCKED),Emanuel Wilson,45279317,CPT,6600,In-Progress,SEA,10,
+QB,Nick Mullens (45279248) (LOCKED),Nick Mullens,45279248,FLEX,6000,In-Progress,SEA,-0.3,OUT
+QB,Drew Lock (45279249) (LOCKED),Drew Lock,45279249,FLEX,6000,In-Progress,SEA,16.1,IR
+QB,Jaxson Dart (45279250) (LOCKED),Jaxson Dart,45279250,FLEX,6000,In-Progress,NYG,13.7,IR
+QB,Jake Haener (45279251) (LOCKED),Jake Haener,45279251,FLEX,6000,In-Progress,NYG,0,
+QB,Jalen Milroe (45279252) (LOCKED),Jalen Milroe,45279252,FLEX,6000,In-Progress,SEA,0,
+WR,Darnell Mooney (45279318) (LOCKED),Darnell Mooney,45279318,CPT,6000,In-Progress,NYG,4.3,
+WR,Cooper Kupp (45279253) (LOCKED),Cooper Kupp,45279253,FLEX,5600,In-Progress,SEA,7,
+RB,Joe Mixon (45279254) (LOCKED),Joe Mixon,45279254,FLEX,5400,In-Progress,SEA,0,
+WR,Rashid Shaheed (45279319) (LOCKED),Rashid Shaheed,45279319,CPT,5400,In-Progress,SEA,4.9,
+K,Jason Myers (45279255) (LOCKED),Jason Myers,45279255,FLEX,5200,In-Progress,SEA,8.3,
+K,Dominic Zvada (45279256) (LOCKED),Dominic Zvada,45279256,FLEX,5000,In-Progress,NYG,9.4,
+TE,AJ Barner (45279257) (LOCKED),AJ Barner,45279257,FLEX,4800,In-Progress,SEA,7.5,
+DST,Giants (45279320) (LOCKED),Giants,45279320,CPT,4800,In-Progress,NYG,6.1,
+DST,Seahawks (45279258) (LOCKED),Seahawks,45279258,FLEX,4600,In-Progress,SEA,7.9,
+WR,Xavier Gipson (45279321) (LOCKED),Xavier Gipson,45279321,CPT,4500,In-Progress,NYG,6.9,
+RB,Emanuel Wilson (45279259) (LOCKED),Emanuel Wilson,45279259,FLEX,4400,In-Progress,SEA,10,
+WR,Tory Horton (45279322) (LOCKED),Tory Horton,45279322,CPT,4200,In-Progress,SEA,2.7,
+WR,Darnell Mooney (45279260) (LOCKED),Darnell Mooney,45279260,FLEX,4000,In-Progress,NYG,4.3,
+WR,Rashid Shaheed (45279261) (LOCKED),Rashid Shaheed,45279261,FLEX,3600,In-Progress,SEA,4.9,
+RB,Phil Mafah (45279323) (LOCKED),Phil Mafah,45279323,CPT,3600,In-Progress,NYG,0.7,
+DST,Giants (45279262) (LOCKED),Giants,45279262,FLEX,3200,In-Progress,NYG,6.1,
+WR,Xavier Gipson (45279263) (LOCKED),Xavier Gipson,45279263,FLEX,3000,In-Progress,NYG,6.9,
+RB,Gregory Desrosiers (45279324) (LOCKED),Gregory Desrosiers,45279324,CPT,3000,In-Progress,NYG,0.9,
+WR,Tory Horton (45279264) (LOCKED),Tory Horton,45279264,FLEX,2800,In-Progress,SEA,2.7,
+RB,Phil Mafah (45279265) (LOCKED),Phil Mafah,45279265,FLEX,2400,In-Progress,NYG,0.7,
+TE,Eric Saubert (45279325) (LOCKED),Eric Saubert,45279325,CPT,2400,In-Progress,SEA,0.9,
+RB,Velus Jones Jr. (45279326) (LOCKED),Velus Jones Jr.,45279326,CPT,2100,In-Progress,SEA,0.7,
+RB,Gregory Desrosiers (45279266) (LOCKED),Gregory Desrosiers,45279266,FLEX,2000,In-Progress,NYG,0.9,
+TE,Theo Johnson (45279327) (LOCKED),Theo Johnson,45279327,CPT,1800,In-Progress,NYG,2.5,OUT
+TE,Eric Saubert (45279267) (LOCKED),Eric Saubert,45279267,FLEX,1600,In-Progress,SEA,0.9,
+WR,Jalin Hyatt (45279328) (LOCKED),Jalin Hyatt,45279328,CPT,1500,In-Progress,NYG,0.2,
+RB,Velus Jones Jr. (45279268) (LOCKED),Velus Jones Jr.,45279268,FLEX,1400,In-Progress,SEA,0.7,
+TE,Theo Johnson (45279269) (LOCKED),Theo Johnson,45279269,FLEX,1200,In-Progress,NYG,2.5,OUT
+WR,Charlie Jones (45279329) (LOCKED),Charlie Jones,45279329,CPT,1200,In-Progress,NYG,1.1,OUT
+WR,Jalin Hyatt (45279270) (LOCKED),Jalin Hyatt,45279270,FLEX,1000,In-Progress,NYG,0.2,
+TE,Chris Manhertz (45279330) (LOCKED),Chris Manhertz,45279330,CPT,900,In-Progress,NYG,0.2,
+WR,Charlie Jones (45279271) (LOCKED),Charlie Jones,45279271,FLEX,800,In-Progress,NYG,1.1,OUT
+TE,Chris Manhertz (45279272) (LOCKED),Chris Manhertz,45279272,FLEX,600,In-Progress,NYG,0.2,
+RB,Patrick Ricard (45279331) (LOCKED),Patrick Ricard,45279331,CPT,600,In-Progress,NYG,0.3,
+RB,Patrick Ricard (45279273) (LOCKED),Patrick Ricard,45279273,FLEX,400,In-Progress,NYG,0.3,
+RB,Robbie Ouzts (45279332) (LOCKED),Robbie Ouzts,45279332,CPT,300,In-Progress,SEA,0,IR
+RB,George Holani (45279333) (LOCKED),George Holani,45279333,CPT,300,In-Progress,SEA,3.8,IR
+RB,Brady Russell (45279334) (LOCKED),Brady Russell,45279334,CPT,300,In-Progress,SEA,0.6,
+RB,Jadarian Price (45279335) (LOCKED),Jadarian Price,45279335,CPT,300,In-Progress,SEA,7,IR
+RB,Grant Finley (45279336) (LOCKED),Grant Finley,45279336,CPT,300,In-Progress,NYG,0,
+WR,Dontae Fleming (45279337) (LOCKED),Dontae Fleming,45279337,CPT,300,In-Progress,NYG,0,
+WR,Montorie Foster Jr. (45279338) (LOCKED),Montorie Foster Jr.,45279338,CPT,300,In-Progress,SEA,0,
+WR,Ricky White III (45279339) (LOCKED),Ricky White III,45279339,CPT,300,In-Progress,SEA,0,
+WR,Emmanuel Henderson Jr. (45279340) (LOCKED),Emmanuel Henderson Jr.,45279340,CPT,300,In-Progress,SEA,0,
+WR,Dalen Cambre (45279341) (LOCKED),Dalen Cambre,45279341,CPT,300,In-Progress,NYG,0,
+WR,Gunner Olszewski (45279342) (LOCKED),Gunner Olszewski,45279342,CPT,300,In-Progress,NYG,0,IR
+WR,Braxton Berrios (45279343) (LOCKED),Braxton Berrios,45279343,CPT,300,In-Progress,NYG,0,IR
+WR,Jake Bobo (45279344) (LOCKED),Jake Bobo,45279344,CPT,300,In-Progress,SEA,0,IR
+WR,Calvin Austin III (45279345) (LOCKED),Calvin Austin III,45279345,CPT,300,In-Progress,NYG,0,IR
+WR,Irvin Charles (45279346) (LOCKED),Irvin Charles,45279346,CPT,300,In-Progress,SEA,0,Q
+WR,Jacob De Jesus (45279347) (LOCKED),Jacob De Jesus,45279347,CPT,300,In-Progress,SEA,0,
+TE,Ben Sims (45279348) (LOCKED),Ben Sims,45279348,CPT,300,In-Progress,SEA,0,
+TE,Thomas Fidone II (45279349) (LOCKED),Thomas Fidone II,45279349,CPT,300,In-Progress,NYG,1.1,
+TE,Elijah Arroyo (45279350) (LOCKED),Elijah Arroyo,45279350,CPT,300,In-Progress,SEA,0.5,IR
+TE,Ben Mann (45279351) (LOCKED),Ben Mann,45279351,CPT,300,In-Progress,NYG,0,
+TE,Nick Kallerup (45279352) (LOCKED),Nick Kallerup,45279352,CPT,300,In-Progress,SEA,0,
+RB,Robbie Ouzts (45279274) (LOCKED),Robbie Ouzts,45279274,FLEX,200,In-Progress,SEA,0,IR
+RB,George Holani (45279275) (LOCKED),George Holani,45279275,FLEX,200,In-Progress,SEA,3.8,IR
+RB,Brady Russell (45279276) (LOCKED),Brady Russell,45279276,FLEX,200,In-Progress,SEA,0.6,
+RB,Jadarian Price (45279277) (LOCKED),Jadarian Price,45279277,FLEX,200,In-Progress,SEA,7,IR
+RB,Grant Finley (45279278) (LOCKED),Grant Finley,45279278,FLEX,200,In-Progress,NYG,0,
+WR,Dontae Fleming (45279279) (LOCKED),Dontae Fleming,45279279,FLEX,200,In-Progress,NYG,0,
+WR,Montorie Foster Jr. (45279280) (LOCKED),Montorie Foster Jr.,45279280,FLEX,200,In-Progress,SEA,0,
+WR,Ricky White III (45279281) (LOCKED),Ricky White III,45279281,FLEX,200,In-Progress,SEA,0,
+WR,Emmanuel Henderson Jr. (45279282) (LOCKED),Emmanuel Henderson Jr.,45279282,FLEX,200,In-Progress,SEA,0,
+WR,Dalen Cambre (45279283) (LOCKED),Dalen Cambre,45279283,FLEX,200,In-Progress,NYG,0,
+WR,Gunner Olszewski (45279284) (LOCKED),Gunner Olszewski,45279284,FLEX,200,In-Progress,NYG,0,IR
+WR,Braxton Berrios (45279285) (LOCKED),Braxton Berrios,45279285,FLEX,200,In-Progress,NYG,0,IR
+WR,Jake Bobo (45279286) (LOCKED),Jake Bobo,45279286,FLEX,200,In-Progress,SEA,0,IR
+WR,Calvin Austin III (45279287) (LOCKED),Calvin Austin III,45279287,FLEX,200,In-Progress,NYG,0,IR
+WR,Irvin Charles (45279288) (LOCKED),Irvin Charles,45279288,FLEX,200,In-Progress,SEA,0,Q
+WR,Jacob De Jesus (45279289) (LOCKED),Jacob De Jesus,45279289,FLEX,200,In-Progress,SEA,0,
+TE,Ben Sims (45279290) (LOCKED),Ben Sims,45279290,FLEX,200,In-Progress,SEA,0,
+TE,Thomas Fidone II (45279291) (LOCKED),Thomas Fidone II,45279291,FLEX,200,In-Progress,NYG,1.1,
+TE,Elijah Arroyo (45279292) (LOCKED),Elijah Arroyo,45279292,FLEX,200,In-Progress,SEA,0.5,IR
+TE,Ben Mann (45279293) (LOCKED),Ben Mann,45279293,FLEX,200,In-Progress,NYG,0,
+TE,Nick Kallerup (45279294) (LOCKED),Nick Kallerup,45279294,FLEX,200,In-Progress,SEA,0,

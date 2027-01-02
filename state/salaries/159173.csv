@@ -1,0 +1,71 @@
+﻿Position,Name + ID,Name,ID,Roster Position,Salary,Game Info,TeamAbbrev,AvgPointsPerGame,Status,Starting
+PG/SF,Cooper Flagg (45581015) (LOCKED),Cooper Flagg,45581015,PG/SF/F/G/UTIL,12000,Final,DAL,55.5,,
+SF/PF,Jayson Tatum (45580856) (LOCKED),Jayson Tatum,45580856,SF/PF/F/UTIL,10500,Final,BOS,50.1,,
+PF/C,Alperen Sengun (45580936) (LOCKED),Alperen Sengun,45580936,PF/C/F/UTIL,10200,Final,HOU,48.4,,Starter
+SF,Kevin Durant (45580811) (LOCKED),Kevin Durant,45580811,SF/F/UTIL,8200,Final,HOU,35.1,,Starter
+PG,Keyonte George (45580980) (LOCKED),Keyonte George,45580980,PG/G/UTIL,7800,Final,UTA,37.6,,Starter
+PG/SG,Amen Thompson (45580999) (LOCKED),Amen Thompson,45580999,PG/SG/G/UTIL,7600,Final,HOU,33.1,,Starter
+PG,Kyrie Irving (45580818) (LOCKED),Kyrie Irving,45580818,PG/G/UTIL,7500,Final,DAL,34.9,,
+SF/PF,Paul George (45580814) (LOCKED),Paul George,45580814,SF/PF/F/UTIL,7300,Final,BOS,36,,Starter
+SF/PF,Lauri Markkanen (45580868) (LOCKED),Lauri Markkanen,45580868,SF/PF/F/UTIL,7000,Final,UTA,32.5,,Starter
+C,Daniel Gafford (45580878) (LOCKED),Daniel Gafford,45580878,C/UTIL,6500,Final,DAL,25.7,,
+SF/PF,Jabari Smith Jr. (45580959) (LOCKED),Jabari Smith Jr.,45580959,SF/PF/F/UTIL,6400,Final,HOU,29.6,,Starter
+SG,Darryn Peterson (45581032) (LOCKED),Darryn Peterson,45581032,SG/G/UTIL,6400,Final,UTA,30.5,,
+PG,Derrick White (45580830) (LOCKED),Derrick White,45580830,PG/G/UTIL,6000,Final,BOS,30.2,,Starter
+PG/SG,Payton Pritchard (45580864) (LOCKED),Payton Pritchard,45580864,PG/SG/G/UTIL,5800,Final,BOS,26.4,,
+PG,Fred VanVleet (45580827) (LOCKED),Fred VanVleet,45580827,PG/G/UTIL,5700,Final,HOU,27.2,,Starter
+PF/C,PJ Washington (45580880) (LOCKED),PJ Washington,45580880,PF/C/F/UTIL,5700,Final,DAL,27.9,,
+SF,Ace Bailey (45581020) (LOCKED),Ace Bailey,45581020,SF/F/UTIL,5700,Final,UTA,28.2,,
+SF/PF,Tari Eason (45580932) (LOCKED),Tari Eason,45580932,SF/PF/F/UTIL,5400,Final,HOU,24.8,,
+C,Neemias Queta (45580899) (LOCKED),Neemias Queta,45580899,C/UTIL,5300,Final,BOS,26,,Starter
+PF/C,Morez Johnson (45581023) (LOCKED),Morez Johnson,45581023,PF/C/F/UTIL,5300,Final,DAL,18.8,,Starter
+C,Jusuf Nurkic (45580833) (LOCKED),Jusuf Nurkic,45580833,C/UTIL,5200,Final,UTA,29.4,,
+PF/C,Jaren Jackson Jr. (45580888) (LOCKED),Jaren Jackson Jr.,45580888,PF/C/F/UTIL,5100,Final,UTA,23.6,,Starter
+SG/SF,Zaccharie Risacher (45581003) (LOCKED),Zaccharie Risacher,45581003,SG/SF/F/G/UTIL,5100,Final,DAL,20.9,,Starter
+SG,Caleb Martin (45580840) (LOCKED),Caleb Martin,45580840,SG/G/UTIL,5000,Final,DAL,19.5,,
+PF,Brice Sensabaugh (45580993) (LOCKED),Brice Sensabaugh,45580993,PF/F/UTIL,4900,Final,UTA,20.9,,
+PF/C,Santi Aldama (45580910) (LOCKED),Santi Aldama,45580910,PF/C/F/UTIL,4700,Final,DAL,17.6,,
+C,Jaxson Hayes (45580897) (LOCKED),Jaxson Hayes,45580897,C/UTIL,4600,Final,UTA,23.2,,
+SF/PF,Naji Marshall (45580872) (LOCKED),Naji Marshall,45580872,SF/PF/F/UTIL,4500,Final,DAL,20.5,,Starter
+SG/SF,Baylor Scheierman (45580914) (LOCKED),Baylor Scheierman,45580914,SG/SF/F/G/UTIL,4400,Final,BOS,17.4,,Starter
+PG/SG,Reed Sheppard (45581011) (LOCKED),Reed Sheppard,45581011,PG/SG/G/UTIL,4400,Final,HOU,18.6,,
+SG/SF,Svi Mykhailiuk (45580843) (LOCKED),Svi Mykhailiuk,45580843,SG/SF/F/G/UTIL,4200,Final,UTA,15,,Starter
+C,Dereck Lively II (45580969) (LOCKED),Dereck Lively II,45580969,C/UTIL,4200,Final,DAL,0,,
+PG/SG,Marcus Smart (45580823) (LOCKED),Marcus Smart,45580823,PG/SG/G/UTIL,4100,Final,HOU,17.2,,
+C,Mitchell Robinson (45580886) (LOCKED),Mitchell Robinson,45580886,C/UTIL,4100,Final,BOS,17.9,,
+C,Mo Bamba (45580884) (LOCKED),Mo Bamba,45580884,C/UTIL,4000,Final,UTA,18.2,,
+PG/SG,Cam Thomas (45580926) (LOCKED),Cam Thomas,45580926,PG/SG/G/UTIL,3900,Final,UTA,18.9,,
+SG/SF,Max Christie (45580951) (LOCKED),Max Christie,45580951,SG/SF/F/G/UTIL,3800,Final,DAL,12.4,,
+C,Clint Capela (45580835) (LOCKED),Clint Capela,45580835,C/UTIL,3600,Final,HOU,11.4,,
+C,Steven Adams (45580821) (LOCKED),Steven Adams,45580821,C/UTIL,3500,Final,HOU,11.6,,
+SF,Bogdan Bogdanovic (45580837) (LOCKED),Bogdan Bogdanovic,45580837,SF/F/UTIL,3500,Final,HOU,8.9,,
+SF/PF,Sam Hauser (45580852) (LOCKED),Sam Hauser,45580852,SF/PF/F/UTIL,3400,Final,BOS,15.1,,
+PG,Walter Clayton Jr. (45580948) (LOCKED),Walter Clayton Jr.,45580948,PG/G/UTIL,3400,Final,DAL,14.7,,Starter
+SG,Jordan Walsh (45580966) (LOCKED),Jordan Walsh,45580966,SG/G/UTIL,3300,Final,BOS,12.3,,Starter
+PG,Isaiah Collier (45581008) (LOCKED),Isaiah Collier,45581008,PG/G/UTIL,3300,Final,UTA,15.5,,
+SF/PF,Josh Okogie (45580860) (LOCKED),Josh Okogie,45580860,SF/PF/F/UTIL,3200,Final,UTA,10.7,,Starter
+C,Luka Garza (45580876) (LOCKED),Luka Garza,45580876,C/UTIL,3200,Final,BOS,12.5,,
+SF/PF,Jae'Sean Tate (45580848) (LOCKED),Jae'Sean Tate,45580848,SF/PF/F/UTIL,3100,Final,HOU,3.5,,
+SF/PF,Isaiah Crawford (45580906) (LOCKED),Isaiah Crawford,45580906,SF/PF/F/UTIL,3100,Final,HOU,4,,
+SG,Hugo Gonzalez (45581027) (LOCKED),Hugo Gonzalez,45581027,SG/G/UTIL,3100,Final,BOS,10,,
+PG/SG,Sergio de Larrea (45581035) (LOCKED),Sergio de Larrea,45581035,PG/SG/G/UTIL,3100,Final,DAL,10.2,,
+PG,Mike Conley (45580808) (LOCKED),Mike Conley,45580808,PG/G/UTIL,3000,Final,BOS,13.1,,
+SG/SF,Ron Harper Jr. (45580892) (LOCKED),Ron Harper Jr.,45580892,SG/SF/F/G/UTIL,3000,Final,BOS,5.3,,
+PG,Marcus Sasser (45580901) (LOCKED),Marcus Sasser,45580901,PG/G/UTIL,3000,Final,DAL,8.1,,
+C,Oscar Tshiebwe (45580904) (LOCKED),Oscar Tshiebwe,45580904,C/UTIL,3000,Final,HOU,7.8,,
+SG/SF,Josh Green (45580919) (LOCKED),Josh Green,45580919,SG/SF/F/G/UTIL,3000,Final,UTA,9.6,,
+C,Moussa Cisse (45580924) (LOCKED),Moussa Cisse,45580924,C/UTIL,3000,Final,DAL,5,,Starter
+C,Amari Williams (45580930) (LOCKED),Amari Williams,45580930,C/UTIL,3000,Final,BOS,-0.5,,
+SF,Harrison Ingram (45580940) (LOCKED),Harrison Ingram,45580940,SF/F/UTIL,3000,Final,UTA,0,,
+PG,Chucky Hepburn (45580943) (LOCKED),Chucky Hepburn,45580943,PG/G/UTIL,3000,Final,UTA,0,,
+C,Jonas Aidoo (45580946) (LOCKED),Jonas Aidoo,45580946,C/UTIL,3000,Final,UTA,1.6,,
+PG,Devin Carter (45580956) (LOCKED),Devin Carter,45580956,PG/G/UTIL,3000,Final,BOS,4,,
+SG,Tarik Biberovic (45580963) (LOCKED),Tarik Biberovic,45580963,SG/G/UTIL,3000,Final,DAL,1.3,,
+C,Kyle Filipowski (45580971) (LOCKED),Kyle Filipowski,45580971,C/UTIL,3000,Final,UTA,9.9,,
+SF/PF,Julian Phillips (45580973) (LOCKED),Julian Phillips,45580973,SF/PF/F/UTIL,3000,Final,HOU,3.5,,
+PG,Quadir Copeland (45580977) (LOCKED),Quadir Copeland,45580977,PG/G/UTIL,3000,Final,HOU,4,,
+SF,Dillon Mitchell (45580983) (LOCKED),Dillon Mitchell,45580983,SF/F/UTIL,3000,Final,BOS,3.8,,
+SG,Jett Howard (45580986) (LOCKED),Jett Howard,45580986,SG/G/UTIL,3000,Final,DAL,2.5,,
+PG/SG,Bruce Thornton (45580989) (LOCKED),Bruce Thornton,45580989,PG/SG/G/UTIL,3000,Final,HOU,3,,
+PF,Tobi Lawal (45580996) (LOCKED),Tobi Lawal,45580996,PF/F/UTIL,3000,Final,DAL,3.7,,
+C,Chris Cenac Jr. (45581030) (LOCKED),Chris Cenac Jr.,45581030,C/UTIL,3000,Final,BOS,7.5,,

@@ -1,0 +1,138 @@
+{
+ "slate_id": 158257,
+ "updated_at": "2026-12-15T05:38:40.350025+00:00",
+ "kind": "showdown",
+ "games": 1,
+ "cards": [
+  {
+   "type": "winning_profile",
+   "player": "Jaron Pierre Jr.",
+   "team": "NOP",
+   "salary": 1000,
+   "proj": 3.4,
+   "own": 5.2,
+   "headline": "Jaron Pierre Jr. fits the winning profile, and the field is light on him",
+   "detail": "On small slates (14 in the history), players ranked 11\u201315 in projected value appeared in 22% of the winning lineups. His projected ownership: 5%.",
+   "evidence": {
+    "suggested_exposure": 22.29,
+    "own": 5.2
+   },
+   "strength": 2.14,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Ziaire Williams",
+   "team": "LAL",
+   "salary": 3600,
+   "proj": 12.4,
+   "own": 8.3,
+   "headline": "Ziaire Williams fits the winning profile, and the field is light on him",
+   "detail": "On small slates (14 in the history), players ranked 11\u201315 in projected value appeared in 22% of the winning lineups. His projected ownership: 8%.",
+   "evidence": {
+    "suggested_exposure": 22.29,
+    "own": 8.3
+   },
+   "strength": 1.752,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "DeAndre Jordan",
+   "team": "NOP",
+   "salary": 1000,
+   "proj": 0.1,
+   "own": 0.4,
+   "headline": "DeAndre Jordan fits the winning profile, and the field is light on him",
+   "detail": "On small slates (14 in the history), players ranked 16\u201325 in projected value appeared in 14% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 14.25,
+    "own": 0.4
+   },
+   "strength": 1.73,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Carson Cooper",
+   "team": "LAL",
+   "salary": 2400,
+   "proj": 0.5,
+   "own": 0.4,
+   "headline": "Carson Cooper fits the winning profile, and the field is light on him",
+   "detail": "On small slates (14 in the history), players ranked 16\u201325 in projected value appeared in 14% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 14.25,
+    "own": 0.4
+   },
+   "strength": 1.726,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Malik Dia",
+   "team": "NOP",
+   "salary": 1000,
+   "proj": 0.3,
+   "own": 0.5,
+   "headline": "Malik Dia fits the winning profile, and the field is light on him",
+   "detail": "On small slates (14 in the history), players ranked 16\u201325 in projected value appeared in 14% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 14.25,
+    "own": 0.5
+   },
+   "strength": 1.724,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Julian Reese",
+   "team": "NOP",
+   "salary": 1000,
+   "proj": 0.6,
+   "own": 0.5,
+   "headline": "Julian Reese fits the winning profile, and the field is light on him",
+   "detail": "On small slates (14 in the history), players ranked 16\u201325 in projected value appeared in 14% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 14.25,
+    "own": 0.5
+   },
+   "strength": 1.714,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Jarred Vanderbilt",
+   "team": "LAL",
+   "salary": 1000,
+   "proj": 1.7,
+   "own": 1.2,
+   "headline": "Jarred Vanderbilt fits the winning profile, and the field is light on him",
+   "detail": "On small slates (14 in the history), players ranked 16\u201325 in projected value appeared in 14% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 14.25,
+    "own": 1.2
+   },
+   "strength": 1.626,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Adou Thiero",
+   "team": "LAL",
+   "salary": 1600,
+   "proj": 0.0,
+   "own": 0.4,
+   "headline": "Adou Thiero fits the winning profile, and the field is light on him",
+   "detail": "On small slates (14 in the history), players ranked 26\u201340 in projected value appeared in 12% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 12.16,
+    "own": 0.4
+   },
+   "strength": 1.472,
+   "strong": false
+  }
+ ],
+ "size_bucket": "small",
+ "history_slates": 14
+}

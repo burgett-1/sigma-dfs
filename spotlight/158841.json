@@ -1,0 +1,183 @@
+{
+ "slate_id": 158841,
+ "updated_at": "2026-12-27T06:08:50.317742+00:00",
+ "kind": "showdown",
+ "games": 1,
+ "cards": [
+  {
+   "type": "surprise_start",
+   "player": "Christian Anderson",
+   "team": "CHA",
+   "salary": 5000,
+   "proj": 18.6,
+   "own": 22.4,
+   "headline": "Christian Anderson is starting (0 starts in his last 10)",
+   "detail": "Projected 21 minutes now. Historically 7.1% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.0
+   },
+   "strength": 1.5,
+   "strong": true
+  },
+  {
+   "type": "winning_profile",
+   "player": "RayJ Dennis",
+   "team": "ATL",
+   "salary": 2800,
+   "proj": 1.5,
+   "own": 1.3,
+   "headline": "RayJ Dennis fits the winning profile, and the field is light on him",
+   "detail": "On small slates (18 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 18% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 18.35,
+    "own": 1.3
+   },
+   "strength": 2.128,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Jalen Wilson",
+   "team": "ATL",
+   "salary": 1000,
+   "proj": 1.2,
+   "own": 1.8,
+   "headline": "Jalen Wilson fits the winning profile, and the field is light on him",
+   "detail": "On small slates (18 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 18% of the winning lineups. His projected ownership: 2%.",
+   "evidence": {
+    "suggested_exposure": 18.35,
+    "own": 1.8
+   },
+   "strength": 2.066,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Kylan Boswell",
+   "team": "CHA",
+   "salary": 1000,
+   "proj": 5.0,
+   "own": 19.6,
+   "headline": "Kylan Boswell fits the winning profile, and the field is light on him",
+   "detail": "On small slates (18 in the history), players ranked 1\u20133 in projected value appeared in 34% of the winning lineups. His projected ownership: 20%.",
+   "evidence": {
+    "suggested_exposure": 34.08,
+    "own": 19.6
+   },
+   "strength": 1.806,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "PJ Hall",
+   "team": "CHA",
+   "salary": 1000,
+   "proj": 0.1,
+   "own": 1.2,
+   "headline": "PJ Hall fits the winning profile, and the field is light on him",
+   "detail": "On small slates (18 in the history), players ranked 16\u201325 in projected value appeared in 15% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 15.08,
+    "own": 1.2
+   },
+   "strength": 1.74,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Sion James",
+   "team": "CHA",
+   "salary": 2400,
+   "proj": 1.1,
+   "own": 1.3,
+   "headline": "Sion James fits the winning profile, and the field is light on him",
+   "detail": "On small slates (18 in the history), players ranked 16\u201325 in projected value appeared in 15% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 15.08,
+    "own": 1.3
+   },
+   "strength": 1.717,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Hannes Steinbach",
+   "team": "CHA",
+   "salary": 3200,
+   "proj": 1.9,
+   "own": 1.5,
+   "headline": "Hannes Steinbach fits the winning profile, and the field is light on him",
+   "detail": "On small slates (18 in the history), players ranked 16\u201325 in projected value appeared in 15% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 15.08,
+    "own": 1.5
+   },
+   "strength": 1.702,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Tidjane Salaun",
+   "team": "CHA",
+   "salary": 4000,
+   "proj": 3.3,
+   "own": 1.7,
+   "headline": "Tidjane Salaun fits the winning profile, and the field is light on him",
+   "detail": "On small slates (18 in the history), players ranked 16\u201325 in projected value appeared in 15% of the winning lineups. His projected ownership: 2%.",
+   "evidence": {
+    "suggested_exposure": 15.08,
+    "own": 1.7
+   },
+   "strength": 1.672,
+   "strong": false
+  },
+  {
+   "type": "surprise_start",
+   "player": "Ryan Kalkbrenner",
+   "team": "CHA",
+   "salary": 5400,
+   "proj": 21.0,
+   "own": 28.8,
+   "headline": "Ryan Kalkbrenner is starting (1 starts in his last 10)",
+   "detail": "Projected 23 minutes now. Historically 7.1% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.1
+   },
+   "strength": 1.5,
+   "strong": false
+  },
+  {
+   "type": "surprise_start",
+   "player": "Dennis Schroder",
+   "team": "CHA",
+   "salary": 5200,
+   "proj": 18.5,
+   "own": 20.1,
+   "headline": "Dennis Schroder is starting (1 starts in his last 10)",
+   "detail": "Projected 24 minutes now. Historically 7.1% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.1
+   },
+   "strength": 1.5,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Moussa Diabate",
+   "team": "CHA",
+   "salary": 7400,
+   "proj": 16.2,
+   "own": 4.8,
+   "headline": "Moussa Diabate fits the winning profile, and the field is light on him",
+   "detail": "On small slates (18 in the history), players ranked 16\u201325 in projected value appeared in 15% of the winning lineups. His projected ownership: 5%.",
+   "evidence": {
+    "suggested_exposure": 15.08,
+    "own": 4.8
+   },
+   "strength": 1.29,
+   "strong": false
+  }
+ ],
+ "size_bucket": "small",
+ "history_slates": 18
+}

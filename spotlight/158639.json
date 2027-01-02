@@ -1,0 +1,173 @@
+{
+ "slate_id": 158639,
+ "updated_at": "2026-12-22T06:33:32.294129+00:00",
+ "kind": "showdown",
+ "games": 1,
+ "cards": [
+  {
+   "type": "same_situation",
+   "player": "Andrew Nembhard",
+   "team": "IND",
+   "salary": 8000,
+   "proj": 33.6,
+   "own": 44.9,
+   "headline": "Andrew Nembhard without Tyrese Haliburton",
+   "detail": "Averaged 33.8 DK pts in 74 games without them (vs 22.6 with). Hit 6x tonight's salary (48+ pts) in 5 of 74.",
+   "evidence": {
+    "games_without": 74,
+    "avg_without": 33.8,
+    "z": 3.99,
+    "avg_with": 22.6,
+    "hits_6x": 5,
+    "last_without": "2026-12-20"
+   },
+   "strength": 3.985,
+   "strong": true
+  },
+  {
+   "type": "surprise_start",
+   "player": "Jalen Slawson",
+   "team": "IND",
+   "salary": 4000,
+   "proj": 25.1,
+   "own": 80.0,
+   "headline": "Jalen Slawson is starting (1 starts in his last 10)",
+   "detail": "Projected 24 minutes now. Historically 7.4% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.1
+   },
+   "strength": 1.5,
+   "strong": true
+  },
+  {
+   "type": "winning_profile",
+   "player": "Larry Nance Jr.",
+   "team": "IND",
+   "salary": 1000,
+   "proj": 3.3,
+   "own": 3.9,
+   "headline": "Larry Nance Jr. fits the winning profile, and the field is light on him",
+   "detail": "On small slates (16 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 4%.",
+   "evidence": {
+    "suggested_exposure": 19.29,
+    "own": 3.9
+   },
+   "strength": 1.919,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Jarace Walker",
+   "team": "IND",
+   "salary": 1000,
+   "proj": 3.4,
+   "own": 4.4,
+   "headline": "Jarace Walker fits the winning profile, and the field is light on him",
+   "detail": "On small slates (16 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 4%.",
+   "evidence": {
+    "suggested_exposure": 19.29,
+    "own": 4.4
+   },
+   "strength": 1.864,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Kobe Brown",
+   "team": "IND",
+   "salary": 1000,
+   "proj": 3.5,
+   "own": 4.9,
+   "headline": "Kobe Brown fits the winning profile, and the field is light on him",
+   "detail": "On small slates (16 in the history), players ranked 11\u201315 in projected value with a rotation teammate out appeared in 20% of the winning lineups. His projected ownership: 5%.",
+   "evidence": {
+    "suggested_exposure": 19.7,
+    "own": 4.9
+   },
+   "strength": 1.846,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Johnny Furphy",
+   "team": "IND",
+   "salary": 3000,
+   "proj": 9.4,
+   "own": 4.8,
+   "headline": "Johnny Furphy fits the winning profile, and the field is light on him",
+   "detail": "On small slates (16 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 5%.",
+   "evidence": {
+    "suggested_exposure": 19.29,
+    "own": 4.8
+   },
+   "strength": 1.808,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Jaden Hardy",
+   "team": "LAL",
+   "salary": 1000,
+   "proj": 0.1,
+   "own": 0.4,
+   "headline": "Jaden Hardy fits the winning profile, and the field is light on him",
+   "detail": "On small slates (16 in the history), players ranked 16\u201325 in projected value appeared in 14% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 13.94,
+    "own": 0.4
+   },
+   "strength": 1.695,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Chris Manon",
+   "team": "LAL",
+   "salary": 1000,
+   "proj": 0.1,
+   "own": 0.4,
+   "headline": "Chris Manon fits the winning profile, and the field is light on him",
+   "detail": "On small slates (16 in the history), players ranked 16\u201325 in projected value appeared in 14% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 13.94,
+    "own": 0.4
+   },
+   "strength": 1.695,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Carson Cooper",
+   "team": "LAL",
+   "salary": 1000,
+   "proj": 0.3,
+   "own": 0.4,
+   "headline": "Carson Cooper fits the winning profile, and the field is light on him",
+   "detail": "On small slates (16 in the history), players ranked 16\u201325 in projected value appeared in 14% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 13.94,
+    "own": 0.4
+   },
+   "strength": 1.69,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Jarred Vanderbilt",
+   "team": "LAL",
+   "salary": 2000,
+   "proj": 1.0,
+   "own": 0.5,
+   "headline": "Jarred Vanderbilt fits the winning profile, and the field is light on him",
+   "detail": "On small slates (16 in the history), players ranked 16\u201325 in projected value appeared in 14% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 13.94,
+    "own": 0.5
+   },
+   "strength": 1.681,
+   "strong": false
+  }
+ ],
+ "size_bucket": "small",
+ "history_slates": 16
+}

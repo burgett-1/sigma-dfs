@@ -1,0 +1,73 @@
+﻿Position,Name + ID,Name,ID,Roster Position,Salary,Game Info,TeamAbbrev,AvgPointsPerGame,Status,Starting
+SF/PF,Franz Wagner (45572295) (LOCKED),Franz Wagner,45572295,CPT,15900,Final,ORL,46.9,,
+PF,Paolo Banchero (45572323) (LOCKED),Paolo Banchero,45572323,CPT,14100,Final,ORL,45.4,,
+PG,Tyrese Haliburton (45572324) (LOCKED),Tyrese Haliburton,45572324,CPT,13800,Final,IND,39.7,,
+PF,Pascal Siakam (45572296) (LOCKED),Pascal Siakam,45572296,CPT,13500,Final,IND,35.6,,Starter
+PG,Jalen Suggs (45572297) (LOCKED),Jalen Suggs,45572297,CPT,12900,Final,ORL,30.5,,Starter
+SG/SF,Desmond Bane (45572298) (LOCKED),Desmond Bane,45572298,CPT,12300,Final,ORL,32.1,,Starter
+PG/SG,Andrew Nembhard (45572299) (LOCKED),Andrew Nembhard,45572299,CPT,11700,Final,IND,28.7,,Starter
+C,Ivica Zubac (45572300) (LOCKED),Ivica Zubac,45572300,CPT,11400,Final,IND,29,,Starter
+SG/SF,Anthony Black (45572301) (LOCKED),Anthony Black,45572301,CPT,11100,Final,ORL,31.6,,
+SF/PF,Franz Wagner (45572259) (LOCKED),Franz Wagner,45572259,UTIL,10600,Final,ORL,46.9,,
+PF/C,Wendell Carter Jr. (45572302) (LOCKED),Wendell Carter Jr.,45572302,CPT,10500,Final,ORL,27.9,,Starter
+SF/PF,Kelly Oubre Jr. (45572303) (LOCKED),Kelly Oubre Jr.,45572303,CPT,9900,Final,IND,23.5,,Starter
+SG/SF,Aaron Nesmith (45572304) (LOCKED),Aaron Nesmith,45572304,CPT,9600,Final,IND,24.3,,Starter
+PF,Paolo Banchero (45572287) (LOCKED),Paolo Banchero,45572287,UTIL,9400,Final,ORL,45.4,,
+PF/C,Nikola Vucevic (45572305) (LOCKED),Nikola Vucevic,45572305,CPT,9300,Final,ORL,15.9,,Starter
+PG,Tyrese Haliburton (45572288) (LOCKED),Tyrese Haliburton,45572288,UTIL,9200,Final,IND,39.7,,
+PF,Pascal Siakam (45572260) (LOCKED),Pascal Siakam,45572260,UTIL,9000,Final,IND,35.6,,Starter
+PG,Jalen Suggs (45572261) (LOCKED),Jalen Suggs,45572261,UTIL,8600,Final,ORL,30.5,,Starter
+SF/PF,Tristan da Silva (45572306) (LOCKED),Tristan da Silva,45572306,CPT,8400,Final,ORL,23.5,,Starter
+SG/SF,Desmond Bane (45572262) (LOCKED),Desmond Bane,45572262,UTIL,8200,Final,ORL,32.1,,Starter
+PG/SG,Andrew Nembhard (45572263) (LOCKED),Andrew Nembhard,45572263,UTIL,7800,Final,IND,28.7,,Starter
+PF/C,Obi Toppin (45572307) (LOCKED),Obi Toppin,45572307,CPT,7800,Final,IND,20.6,,
+C,Ivica Zubac (45572264) (LOCKED),Ivica Zubac,45572264,UTIL,7600,Final,IND,29,,Starter
+SG/SF,Anthony Black (45572265) (LOCKED),Anthony Black,45572265,UTIL,7400,Final,ORL,31.6,,
+PG/SG,Kevin Porter Jr. (45572308) (LOCKED),Kevin Porter Jr.,45572308,CPT,7200,Final,ORL,22.1,,
+PF/C,Wendell Carter Jr. (45572266) (LOCKED),Wendell Carter Jr.,45572266,UTIL,7000,Final,ORL,27.9,,Starter
+PG,T.J. McConnell (45572309) (LOCKED),T.J. McConnell,45572309,CPT,6900,Final,IND,19.2,,
+SF/PF,Kelly Oubre Jr. (45572267) (LOCKED),Kelly Oubre Jr.,45572267,UTIL,6600,Final,IND,23.5,,Starter
+SG/SF,Aaron Nesmith (45572268) (LOCKED),Aaron Nesmith,45572268,UTIL,6400,Final,IND,24.3,,Starter
+PF/C,Nikola Vucevic (45572269) (LOCKED),Nikola Vucevic,45572269,UTIL,6200,Final,ORL,15.9,,Starter
+SF,Jalen Slawson (45572310) (LOCKED),Jalen Slawson,45572310,CPT,5700,Final,IND,14,,
+SF/PF,Tristan da Silva (45572270) (LOCKED),Tristan da Silva,45572270,UTIL,5600,Final,ORL,23.5,,Starter
+PF/C,Obi Toppin (45572271) (LOCKED),Obi Toppin,45572271,UTIL,5200,Final,IND,20.6,,
+PG/SG,Kevin Porter Jr. (45572272) (LOCKED),Kevin Porter Jr.,45572272,UTIL,4800,Final,ORL,22.1,,
+PG/SG,Blake Wesley (45572311) (LOCKED),Blake Wesley,45572311,CPT,4800,Final,IND,12,,
+PG,T.J. McConnell (45572273) (LOCKED),T.J. McConnell,45572273,UTIL,4600,Final,IND,19.2,,
+SF/PF,Jamal Cain (45572312) (LOCKED),Jamal Cain,45572312,CPT,4500,Final,ORL,8.8,,
+PG,Braden Smith (45572313) (LOCKED),Braden Smith,45572313,CPT,4200,Final,IND,11.7,,
+SF,Jalen Slawson (45572274) (LOCKED),Jalen Slawson,45572274,UTIL,3800,Final,IND,14,,
+SF/PF,Jarace Walker (45572314) (LOCKED),Jarace Walker,45572314,CPT,3600,Final,IND,13.8,,
+C,Colin Castleton (45572315) (LOCKED),Colin Castleton,45572315,CPT,3300,Final,ORL,5.3,,
+PG/SG,Blake Wesley (45572275) (LOCKED),Blake Wesley,45572275,UTIL,3200,Final,IND,12,,
+SF/PF,Jamal Cain (45572276) (LOCKED),Jamal Cain,45572276,UTIL,3000,Final,ORL,8.8,,
+C,Jay Huff (45572316) (LOCKED),Jay Huff,45572316,CPT,3000,Final,IND,11.7,,
+PG,Braden Smith (45572277) (LOCKED),Braden Smith,45572277,UTIL,2800,Final,IND,11.7,,
+SF/PF,Jarace Walker (45572278) (LOCKED),Jarace Walker,45572278,UTIL,2400,Final,IND,13.8,,
+C,Colin Castleton (45572279) (LOCKED),Colin Castleton,45572279,UTIL,2200,Final,ORL,5.3,,
+SF,Kobe Brown (45572317) (LOCKED),Kobe Brown,45572317,CPT,2100,Final,IND,7,,
+C,Jay Huff (45572280) (LOCKED),Jay Huff,45572280,UTIL,2000,Final,IND,11.7,,
+SG/SF,Johnny Furphy (45572318) (LOCKED),Johnny Furphy,45572318,CPT,1500,Final,IND,7.8,,
+PG/SG,Jevon Carter (45572319) (LOCKED),Jevon Carter,45572319,CPT,1500,Final,ORL,9,,
+PG/SG,Jase Richardson (45572320) (LOCKED),Jase Richardson,45572320,CPT,1500,Final,ORL,10.5,,
+C,Larry Nance Jr. (45572321) (LOCKED),Larry Nance Jr.,45572321,CPT,1500,Final,IND,9.5,,
+PG/SG,Alex Morales (45572322) (LOCKED),Alex Morales,45572322,CPT,1500,Final,ORL,4.1,,
+PG,Quenton Jackson (45572325) (LOCKED),Quenton Jackson,45572325,CPT,1500,Final,IND,20.3,,
+C,Goga Bitadze (45572326) (LOCKED),Goga Bitadze,45572326,CPT,1500,Final,ORL,17,,
+PG/SG,Ben Sheppard (45572327) (LOCKED),Ben Sheppard,45572327,CPT,1500,Final,IND,4.8,,
+SF,Noah Penda (45572328) (LOCKED),Noah Penda,45572328,CPT,1500,Final,ORL,0,,
+PF,Jonathan Isaac (45572329) (LOCKED),Jonathan Isaac,45572329,CPT,1500,Final,ORL,0,,
+C,Izaiyah Nelson (45572330) (LOCKED),Izaiyah Nelson,45572330,CPT,1500,Final,ORL,0,,
+SF,Kobe Brown (45572281) (LOCKED),Kobe Brown,45572281,UTIL,1400,Final,IND,7,,
+SG/SF,Johnny Furphy (45572282) (LOCKED),Johnny Furphy,45572282,UTIL,1000,Final,IND,7.8,,
+PG/SG,Jevon Carter (45572283) (LOCKED),Jevon Carter,45572283,UTIL,1000,Final,ORL,9,,
+PG/SG,Jase Richardson (45572284) (LOCKED),Jase Richardson,45572284,UTIL,1000,Final,ORL,10.5,,
+C,Larry Nance Jr. (45572285) (LOCKED),Larry Nance Jr.,45572285,UTIL,1000,Final,IND,9.5,,
+PG/SG,Alex Morales (45572286) (LOCKED),Alex Morales,45572286,UTIL,1000,Final,ORL,4.1,,
+PG,Quenton Jackson (45572289) (LOCKED),Quenton Jackson,45572289,UTIL,1000,Final,IND,20.3,,
+C,Goga Bitadze (45572290) (LOCKED),Goga Bitadze,45572290,UTIL,1000,Final,ORL,17,,
+PG/SG,Ben Sheppard (45572291) (LOCKED),Ben Sheppard,45572291,UTIL,1000,Final,IND,4.8,,
+SF,Noah Penda (45572292) (LOCKED),Noah Penda,45572292,UTIL,1000,Final,ORL,0,,
+PF,Jonathan Isaac (45572293) (LOCKED),Jonathan Isaac,45572293,UTIL,1000,Final,ORL,0,,
+C,Izaiyah Nelson (45572294) (LOCKED),Izaiyah Nelson,45572294,UTIL,1000,Final,ORL,0,,

@@ -1,0 +1,173 @@
+{
+ "slate_id": 158254,
+ "updated_at": "2026-12-15T05:38:40.350025+00:00",
+ "kind": "showdown",
+ "games": 1,
+ "cards": [
+  {
+   "type": "same_situation",
+   "player": "Jevon Carter",
+   "team": "ORL",
+   "salary": 2000,
+   "proj": 5.4,
+   "own": 3.1,
+   "headline": "Jevon Carter without Franz Wagner",
+   "detail": "Averaged 16.1 DK pts in 25 games without them (vs 10.3 with). Hit 6x tonight's salary (12+ pts) in 18 of 25.",
+   "evidence": {
+    "games_without": 25,
+    "avg_without": 16.1,
+    "z": 2.6,
+    "avg_with": 10.3,
+    "hits_6x": 18,
+    "last_without": "2026-05-03"
+   },
+   "strength": 2.604,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Colin Castleton",
+   "team": "ORL",
+   "salary": 1000,
+   "proj": 0.2,
+   "own": 0.4,
+   "headline": "Colin Castleton fits the winning profile, and the field is light on him",
+   "detail": "On small slates (14 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 18.82,
+    "own": 0.4
+   },
+   "strength": 2.304,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Jamal Cain",
+   "team": "ORL",
+   "salary": 2400,
+   "proj": 2.4,
+   "own": 0.7,
+   "headline": "Jamal Cain fits the winning profile, and the field is light on him",
+   "detail": "On small slates (14 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 18.82,
+    "own": 0.7
+   },
+   "strength": 2.265,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Anfernee Simons",
+   "team": "PHI",
+   "salary": 4400,
+   "proj": 12.9,
+   "own": 5.1,
+   "headline": "Anfernee Simons fits the winning profile, and the field is light on him",
+   "detail": "On small slates (14 in the history), players ranked 11\u201315 in projected value appeared in 22% of the winning lineups. His projected ownership: 5%.",
+   "evidence": {
+    "suggested_exposure": 22.29,
+    "own": 5.1
+   },
+   "strength": 2.149,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Jase Richardson",
+   "team": "ORL",
+   "salary": 1600,
+   "proj": 0.0,
+   "own": 0.3,
+   "headline": "Jase Richardson fits the winning profile, and the field is light on him",
+   "detail": "On small slates (14 in the history), players ranked 26\u201340 in projected value with a rotation teammate out appeared in 16% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 15.76,
+    "own": 0.3
+   },
+   "strength": 1.927,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Justin Edwards",
+   "team": "PHI",
+   "salary": 1000,
+   "proj": 0.7,
+   "own": 0.5,
+   "headline": "Justin Edwards fits the winning profile, and the field is light on him",
+   "detail": "On small slates (14 in the history), players ranked 16\u201325 in projected value appeared in 14% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 14.25,
+    "own": 0.5
+   },
+   "strength": 1.72,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Caleb Love",
+   "team": "PHI",
+   "salary": 1000,
+   "proj": 1.0,
+   "own": 0.6,
+   "headline": "Caleb Love fits the winning profile, and the field is light on him",
+   "detail": "On small slates (14 in the history), players ranked 16\u201325 in projected value appeared in 14% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 14.25,
+    "own": 0.6
+   },
+   "strength": 1.701,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Jabari Walker",
+   "team": "PHI",
+   "salary": 4000,
+   "proj": 3.6,
+   "own": 0.6,
+   "headline": "Jabari Walker fits the winning profile, and the field is light on him",
+   "detail": "On small slates (14 in the history), players ranked 16\u201325 in projected value appeared in 14% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 14.25,
+    "own": 0.6
+   },
+   "strength": 1.7,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Rayan Rupert",
+   "team": "PHI",
+   "salary": 1000,
+   "proj": 1.1,
+   "own": 0.7,
+   "headline": "Rayan Rupert fits the winning profile, and the field is light on him",
+   "detail": "On small slates (14 in the history), players ranked 16\u201325 in projected value appeared in 14% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 14.25,
+    "own": 0.7
+   },
+   "strength": 1.7,
+   "strong": false
+  },
+  {
+   "type": "surprise_start",
+   "player": "Tristan da Silva",
+   "team": "ORL",
+   "salary": 6000,
+   "proj": 22.9,
+   "own": 18.8,
+   "headline": "Tristan da Silva is starting (0 starts in his last 10)",
+   "detail": "Projected 32 minutes now. Historically 7.0% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.0
+   },
+   "strength": 1.5,
+   "strong": false
+  }
+ ],
+ "size_bucket": "small",
+ "history_slates": 14
+}

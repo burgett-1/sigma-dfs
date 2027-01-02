@@ -1,0 +1,218 @@
+{
+ "slate_id": 157438,
+ "updated_at": "2026-11-30T07:13:43.466155+00:00",
+ "kind": "showdown",
+ "games": 1,
+ "cards": [
+  {
+   "type": "same_situation",
+   "player": "Brice Sensabaugh",
+   "team": "UTA",
+   "salary": 6400,
+   "proj": 20.9,
+   "own": 19.8,
+   "headline": "Brice Sensabaugh without Svi Mykhailiuk",
+   "detail": "Averaged 29.3 DK pts in 28 games without them (vs 20.2 with). Hit 6x tonight's salary (38+ pts) in 5 of 28.",
+   "evidence": {
+    "games_without": 28,
+    "avg_without": 29.3,
+    "z": 3.47,
+    "avg_with": 20.2,
+    "hits_6x": 5,
+    "last_without": "2026-04-12"
+   },
+   "strength": 3.466,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Isaiah Collier",
+   "team": "UTA",
+   "salary": 4600,
+   "proj": 12.1,
+   "own": 6.6,
+   "headline": "Isaiah Collier without Svi Mykhailiuk",
+   "detail": "Averaged 32.1 DK pts in 19 games without them (vs 23.0 with). Hit 6x tonight's salary (28+ pts) in 15 of 19.",
+   "evidence": {
+    "games_without": 19,
+    "avg_without": 32.1,
+    "z": 3.33,
+    "avg_with": 23.0,
+    "hits_6x": 15,
+    "last_without": "2026-03-18"
+   },
+   "strength": 3.329,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Kyle Filipowski",
+   "team": "UTA",
+   "salary": 3800,
+   "proj": 11.0,
+   "own": 8.2,
+   "headline": "Kyle Filipowski without Svi Mykhailiuk",
+   "detail": "Averaged 31.1 DK pts in 28 games without them (vs 21.8 with). Hit 6x tonight's salary (23+ pts) in 21 of 28.",
+   "evidence": {
+    "games_without": 28,
+    "avg_without": 31.1,
+    "z": 3.17,
+    "avg_with": 21.8,
+    "hits_6x": 21,
+    "last_without": "2026-04-07"
+   },
+   "strength": 3.169,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Ace Bailey",
+   "team": "UTA",
+   "salary": 8200,
+   "proj": 27.6,
+   "own": 31.9,
+   "headline": "Ace Bailey without Svi Mykhailiuk",
+   "detail": "Averaged 30.6 DK pts in 26 games without them (vs 23.6 with). Hit 6x tonight's salary (49+ pts) in 3 of 26.",
+   "evidence": {
+    "games_without": 26,
+    "avg_without": 30.6,
+    "z": 2.58,
+    "avg_with": 23.6,
+    "hits_6x": 3,
+    "last_without": "2026-04-12"
+   },
+   "strength": 2.582,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Kobe Bufkin",
+   "team": "UTA",
+   "salary": 1000,
+   "proj": 0.1,
+   "own": 0.5,
+   "headline": "Kobe Bufkin fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 18.69,
+    "own": 0.5
+   },
+   "strength": 2.271,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Jonas Aidoo",
+   "team": "UTA",
+   "salary": 1000,
+   "proj": 0.2,
+   "own": 0.5,
+   "headline": "Jonas Aidoo fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 18.69,
+    "own": 0.5
+   },
+   "strength": 2.269,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Tony Bradley",
+   "team": "UTA",
+   "salary": 1000,
+   "proj": 0.9,
+   "own": 0.9,
+   "headline": "Tony Bradley fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 18.69,
+    "own": 0.9
+   },
+   "strength": 2.23,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Josh Okogie",
+   "team": "UTA",
+   "salary": 3000,
+   "proj": 3.9,
+   "own": 1.3,
+   "headline": "Josh Okogie fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 18.69,
+    "own": 1.3
+   },
+   "strength": 2.179,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Josh Green",
+   "team": "UTA",
+   "salary": 4200,
+   "proj": 9.2,
+   "own": 3.6,
+   "headline": "Josh Green fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 4%.",
+   "evidence": {
+    "suggested_exposure": 18.69,
+    "own": 3.6
+   },
+   "strength": 1.889,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Mo Bamba",
+   "team": "UTA",
+   "salary": 7000,
+   "proj": 13.5,
+   "own": 3.6,
+   "headline": "Mo Bamba fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 4%.",
+   "evidence": {
+    "suggested_exposure": 18.69,
+    "own": 3.6
+   },
+   "strength": 1.881,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Koa Peat",
+   "team": "PHX",
+   "salary": 1000,
+   "proj": 0.0,
+   "own": 0.5,
+   "headline": "Koa Peat fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 26\u201340 in projected value appeared in 15% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 15.07,
+    "own": 0.5
+   },
+   "strength": 1.821,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Luke Kennard",
+   "team": "PHX",
+   "salary": 3400,
+   "proj": 10.4,
+   "own": 8.6,
+   "headline": "Luke Kennard fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 11\u201315 in projected value appeared in 21% of the winning lineups. His projected ownership: 9%.",
+   "evidence": {
+    "suggested_exposure": 20.97,
+    "own": 8.6
+   },
+   "strength": 1.545,
+   "strong": false
+  }
+ ],
+ "size_bucket": "small",
+ "history_slates": 6
+}

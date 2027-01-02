@@ -1,0 +1,122 @@
+{
+ "slate_id": 158940,
+ "updated_at": "2026-12-30T06:58:14.061326+00:00",
+ "kind": "classic",
+ "games": 1,
+ "cards": [
+  {
+   "type": "winning_profile",
+   "player": "Reed Sheppard",
+   "team": "HOU",
+   "salary": 3600,
+   "proj": 17.5,
+   "own": 10.9,
+   "headline": "Reed Sheppard fits the winning profile, and the field is light on him",
+   "detail": "On small slates (20 in the history), players ranked 7\u201310 in projected value appeared in 24% of the winning lineups. His projected ownership: 11%.",
+   "evidence": {
+    "suggested_exposure": 23.87,
+    "own": 10.9
+   },
+   "strength": 1.618,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Robert Williams",
+   "team": "POR",
+   "salary": 3800,
+   "proj": 19.5,
+   "own": 14.6,
+   "headline": "Robert Williams fits the winning profile, and the field is light on him",
+   "detail": "On small slates (20 in the history), players ranked 4\u20136 in projected value appeared in 26% of the winning lineups. His projected ownership: 15%.",
+   "evidence": {
+    "suggested_exposure": 26.16,
+    "own": 14.6
+   },
+   "strength": 1.443,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Sandro Mamukelashvili",
+   "team": "LAL",
+   "salary": 3600,
+   "proj": 12.8,
+   "own": 3.3,
+   "headline": "Sandro Mamukelashvili fits the winning profile, and the field is light on him",
+   "detail": "On small slates (20 in the history), players ranked 26\u201340 in projected value appeared in 13% of the winning lineups. His projected ownership: 3%.",
+   "evidence": {
+    "suggested_exposure": 13.05,
+    "own": 3.3
+   },
+   "strength": 1.215,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Malik Monk",
+   "team": "SAC",
+   "salary": 3600,
+   "proj": 12.9,
+   "own": 3.5,
+   "headline": "Malik Monk fits the winning profile, and the field is light on him",
+   "detail": "On small slates (20 in the history), players ranked 26\u201340 in projected value appeared in 13% of the winning lineups. His projected ownership: 3%.",
+   "evidence": {
+    "suggested_exposure": 13.05,
+    "own": 3.5
+   },
+   "strength": 1.198,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Tari Eason",
+   "team": "HOU",
+   "salary": 5300,
+   "proj": 21.3,
+   "own": 4.6,
+   "headline": "Tari Eason fits the winning profile, and the field is light on him",
+   "detail": "On small slates (20 in the history), players ranked 26\u201340 in projected value appeared in 13% of the winning lineups. His projected ownership: 5%.",
+   "evidence": {
+    "suggested_exposure": 13.05,
+    "own": 4.6
+   },
+   "strength": 1.054,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Scoot Henderson",
+   "team": "POR",
+   "salary": 5400,
+   "proj": 19.3,
+   "own": 4.7,
+   "headline": "Scoot Henderson fits the winning profile, and the field is light on him",
+   "detail": "On small slates (20 in the history), players ranked 26\u201340 in projected value appeared in 13% of the winning lineups. His projected ownership: 5%.",
+   "evidence": {
+    "suggested_exposure": 13.05,
+    "own": 4.7
+   },
+   "strength": 1.043,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Damian Lillard",
+   "team": "POR",
+   "salary": 6100,
+   "proj": 21.3,
+   "own": 4.9,
+   "headline": "Damian Lillard fits the winning profile, and the field is light on him",
+   "detail": "On small slates (20 in the history), players ranked 26\u201340 in projected value appeared in 13% of the winning lineups. His projected ownership: 5%.",
+   "evidence": {
+    "suggested_exposure": 13.05,
+    "own": 4.9
+   },
+   "strength": 1.013,
+   "strong": false
+  }
+ ],
+ "size_bucket": "small",
+ "history_slates": 20
+}

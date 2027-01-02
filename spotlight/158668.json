@@ -1,0 +1,281 @@
+{
+ "slate_id": 158668,
+ "updated_at": "2026-12-24T07:13:22.170319+00:00",
+ "kind": "classic",
+ "games": 5,
+ "cards": [
+  {
+   "type": "same_situation",
+   "player": "Adem Bona",
+   "team": "PHI",
+   "salary": 3800,
+   "proj": 17.5,
+   "own": 4.7,
+   "headline": "Adem Bona without Joel Embiid, LeBron James",
+   "detail": "Averaged 17.4 DK pts in 45 games without them (vs 7.3 with). Hit 6x tonight's salary (23+ pts) in 11 of 45.",
+   "evidence": {
+    "games_without": 45,
+    "avg_without": 17.4,
+    "z": 6.63,
+    "avg_with": 7.3,
+    "hits_6x": 11,
+    "last_without": "2026-12-02"
+   },
+   "strength": 6.626,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Kyle Filipowski",
+   "team": "UTA",
+   "salary": 3000,
+   "proj": 4.2,
+   "own": 0.3,
+   "headline": "Kyle Filipowski without Darryn Peterson",
+   "detail": "Averaged 26.7 DK pts in 78 games without them (vs 10.9 with). Hit 6x tonight's salary (18+ pts) in 56 of 78.",
+   "evidence": {
+    "games_without": 78,
+    "avg_without": 26.7,
+    "z": 5.47,
+    "avg_with": 10.9,
+    "hits_6x": 56,
+    "last_without": "2026-12-16"
+   },
+   "strength": 5.466,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Justin Edwards",
+   "team": "PHI",
+   "salary": 3000,
+   "proj": 1.2,
+   "own": 0.2,
+   "headline": "Justin Edwards without Joel Embiid, LeBron James",
+   "detail": "Averaged 15.3 DK pts in 45 games without them (vs 3.9 with). Hit 6x tonight's salary (18+ pts) in 15 of 45.",
+   "evidence": {
+    "games_without": 45,
+    "avg_without": 15.3,
+    "z": 5.31,
+    "avg_with": 3.9,
+    "hits_6x": 15,
+    "last_without": "2026-12-02"
+   },
+   "strength": 5.313,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Isaiah Collier",
+   "team": "UTA",
+   "salary": 3400,
+   "proj": 5.2,
+   "own": 0.4,
+   "headline": "Isaiah Collier without Darryn Peterson",
+   "detail": "Averaged 27.2 DK pts in 61 games without them (vs 16.7 with). Hit 6x tonight's salary (20+ pts) in 40 of 61.",
+   "evidence": {
+    "games_without": 61,
+    "avg_without": 27.2,
+    "z": 4.14,
+    "avg_with": 16.7,
+    "hits_6x": 40,
+    "last_without": "2026-12-18"
+   },
+   "strength": 4.138,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Josh Hart",
+   "team": "NYK",
+   "salary": 6000,
+   "proj": 31.1,
+   "own": 13.0,
+   "headline": "Josh Hart without Landry Shamet",
+   "detail": "Averaged 35.9 DK pts in 24 games without them (vs 28.9 with). Hit 6x tonight's salary (36+ pts) in 12 of 24.",
+   "evidence": {
+    "games_without": 24,
+    "avg_without": 35.9,
+    "z": 3.29,
+    "avg_with": 28.9,
+    "hits_6x": 12,
+    "last_without": "2026-12-21"
+   },
+   "strength": 3.287,
+   "strong": true
+  },
+  {
+   "type": "surprise_start",
+   "player": "Nic Claxton",
+   "team": "CHI",
+   "salary": 4900,
+   "proj": 26.1,
+   "own": 12.0,
+   "headline": "Nic Claxton is starting (2 starts in his last 10)",
+   "detail": "Projected 27 minutes now. Historically 7.1% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.2
+   },
+   "strength": 1.5,
+   "strong": true
+  },
+  {
+   "type": "surprise_start",
+   "player": "Marcus Smart",
+   "team": "HOU",
+   "salary": 3700,
+   "proj": 20.7,
+   "own": 10.5,
+   "headline": "Marcus Smart is starting (2 starts in his last 10)",
+   "detail": "Projected 30 minutes now. Historically 7.1% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.2
+   },
+   "strength": 1.5,
+   "strong": true
+  },
+  {
+   "type": "surprise_start",
+   "player": "Dean Wade",
+   "team": "PHI",
+   "salary": 3600,
+   "proj": 15.1,
+   "own": 3.2,
+   "headline": "Dean Wade is starting (2 starts in his last 10)",
+   "detail": "Projected 27 minutes now. Historically 7.1% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.2
+   },
+   "strength": 1.5,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Amen Thompson",
+   "team": "HOU",
+   "salary": 7400,
+   "proj": 34.8,
+   "own": 12.1,
+   "headline": "Amen Thompson without Jabari Smith Jr.",
+   "detail": "Averaged 45.6 DK pts in 4 games without them (vs 37.7 with). Hit 6x tonight's salary (44+ pts) in 2 of 4.",
+   "evidence": {
+    "games_without": 4,
+    "avg_without": 45.6,
+    "z": 3.19,
+    "avg_with": 37.7,
+    "hits_6x": 2,
+    "last_without": "2026-03-06"
+   },
+   "strength": 3.186,
+   "strong": false
+  },
+  {
+   "type": "same_situation",
+   "player": "Mikal Bridges",
+   "team": "NYK",
+   "salary": 5600,
+   "proj": 27.3,
+   "own": 8.7,
+   "headline": "Mikal Bridges without Landry Shamet",
+   "detail": "Averaged 31.1 DK pts in 33 games without them (vs 26.2 with). Hit 6x tonight's salary (34+ pts) in 12 of 33.",
+   "evidence": {
+    "games_without": 33,
+    "avg_without": 31.1,
+    "z": 2.78,
+    "avg_with": 26.2,
+    "hits_6x": 12,
+    "last_without": "2026-12-21"
+   },
+   "strength": 2.781,
+   "strong": false
+  },
+  {
+   "type": "same_situation",
+   "player": "Tyrese Maxey",
+   "team": "PHI",
+   "salary": 8200,
+   "proj": 38.1,
+   "own": 15.5,
+   "headline": "Tyrese Maxey without Joel Embiid, LeBron James",
+   "detail": "Averaged 46.0 DK pts in 42 games without them (vs 37.8 with). Hit 6x tonight's salary (49+ pts) in 18 of 42.",
+   "evidence": {
+    "games_without": 42,
+    "avg_without": 46.0,
+    "z": 2.73,
+    "avg_with": 37.8,
+    "hits_6x": 18,
+    "last_without": "2026-12-02"
+   },
+   "strength": 2.729,
+   "strong": false
+  },
+  {
+   "type": "same_situation",
+   "player": "Tyler Kolek",
+   "team": "NYK",
+   "salary": 4000,
+   "proj": 6.5,
+   "own": 0.4,
+   "headline": "Tyler Kolek without Landry Shamet",
+   "detail": "Averaged 15.8 DK pts in 30 games without them (vs 9.8 with). Hit 6x tonight's salary (24+ pts) in 4 of 30.",
+   "evidence": {
+    "games_without": 30,
+    "avg_without": 15.8,
+    "z": 2.6,
+    "avg_with": 9.8,
+    "hits_6x": 4,
+    "last_without": "2026-12-21"
+   },
+   "strength": 2.598,
+   "strong": false
+  },
+  {
+   "type": "surprise_start",
+   "player": "Scoot Henderson",
+   "team": "POR",
+   "salary": 5200,
+   "proj": 26.3,
+   "own": 10.1,
+   "headline": "Scoot Henderson is starting (0 starts in his last 10)",
+   "detail": "Projected 31 minutes now. Historically 7.1% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.0
+   },
+   "strength": 1.5,
+   "strong": false
+  },
+  {
+   "type": "surprise_start",
+   "player": "Brice Sensabaugh",
+   "team": "UTA",
+   "salary": 5100,
+   "proj": 27.8,
+   "own": 13.5,
+   "headline": "Brice Sensabaugh is starting (2 starts in his last 10)",
+   "detail": "Projected 30 minutes now. Historically 7.1% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.2
+   },
+   "strength": 1.5,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Reed Sheppard",
+   "team": "HOU",
+   "salary": 3500,
+   "proj": 16.7,
+   "own": 4.9,
+   "headline": "Reed Sheppard fits the winning profile, and the field is light on him",
+   "detail": "On medium slates (12 in the history), players ranked 26\u201340 in projected value with a rotation teammate out appeared in 14% of the winning lineups. His projected ownership: 5%.",
+   "evidence": {
+    "suggested_exposure": 14.36,
+    "own": 4.9
+   },
+   "strength": 1.187,
+   "strong": false
+  }
+ ],
+ "size_bucket": "medium",
+ "history_slates": 12
+}

@@ -1,0 +1,73 @@
+﻿Position,Name + ID,Name,ID,Roster Position,Salary,Game Info,TeamAbbrev,AvgPointsPerGame,Status,Starting
+PG,Cade Cunningham (45566741) (LOCKED),Cade Cunningham,45566741,CPT,17100,Final,DET,47,,
+PF,Zion Williamson (45566707) (LOCKED),Zion Williamson,45566707,CPT,14700,Final,NOP,37.1,,Starter
+SF/PF,Ausar Thompson (45566708) (LOCKED),Ausar Thompson,45566708,CPT,14100,Final,DET,35.5,,Starter
+SF,Michael Porter Jr. (45566709) (LOCKED),Michael Porter Jr.,45566709,CPT,12900,Final,NOP,34,,
+PG,Jeremiah Fears (45566710) (LOCKED),Jeremiah Fears,45566710,CPT,12300,Final,NOP,31.1,,Starter
+PG/SG,Daniss Jenkins (45566711) (LOCKED),Daniss Jenkins,45566711,CPT,11700,Final,DET,28.5,,Starter
+PG,Cade Cunningham (45566705) (LOCKED),Cade Cunningham,45566705,UTIL,11400,Final,DET,47,,
+C,Jalen Duren (45566712) (LOCKED),Jalen Duren,45566712,CPT,11400,Final,DET,28.3,,Starter
+SG/SF,Isaiah Joe (45566713) (LOCKED),Isaiah Joe,45566713,CPT,11100,Final,DET,26.5,,Starter
+PG/SG,Jalen Green (45566714) (LOCKED),Jalen Green,45566714,CPT,10800,Final,NOP,24.9,,Starter
+PF/C,John Collins (45566715) (LOCKED),John Collins,45566715,CPT,10200,Final,DET,23.6,,
+C,Paul Reed (45566716) (LOCKED),Paul Reed,45566716,CPT,9900,Final,DET,26.6,,
+PF,Zion Williamson (45566671) (LOCKED),Zion Williamson,45566671,UTIL,9800,Final,NOP,37.1,,Starter
+SF/PF,Ausar Thompson (45566672) (LOCKED),Ausar Thompson,45566672,UTIL,9400,Final,DET,35.5,,Starter
+SG/SF,Saddiq Bey (45566717) (LOCKED),Saddiq Bey,45566717,CPT,9300,Final,NOP,26.5,,
+SF,Michael Porter Jr. (45566673) (LOCKED),Michael Porter Jr.,45566673,UTIL,8600,Final,NOP,34,,
+PF/C,Derik Queen (45566718) (LOCKED),Derik Queen,45566718,CPT,8400,Final,NOP,26.7,,
+PG,Jeremiah Fears (45566674) (LOCKED),Jeremiah Fears,45566674,UTIL,8200,Final,NOP,31.1,,Starter
+PG/SG,Daniss Jenkins (45566675) (LOCKED),Daniss Jenkins,45566675,UTIL,7800,Final,DET,28.5,,Starter
+SG/SF,Duncan Robinson (45566719) (LOCKED),Duncan Robinson,45566719,CPT,7800,Final,DET,24.8,,Starter
+C,Jalen Duren (45566676) (LOCKED),Jalen Duren,45566676,UTIL,7600,Final,DET,28.3,,Starter
+SG,Kevin Huerter (45566720) (LOCKED),Kevin Huerter,45566720,CPT,7500,Final,DET,22.2,,
+SG/SF,Isaiah Joe (45566677) (LOCKED),Isaiah Joe,45566677,UTIL,7400,Final,DET,26.5,,Starter
+PG/SG,Jalen Green (45566678) (LOCKED),Jalen Green,45566678,UTIL,7200,Final,NOP,24.9,,Starter
+PF/C,John Collins (45566679) (LOCKED),John Collins,45566679,UTIL,6800,Final,DET,23.6,,
+C,Paul Reed (45566680) (LOCKED),Paul Reed,45566680,UTIL,6600,Final,DET,26.6,,
+SG/SF,Saddiq Bey (45566681) (LOCKED),Saddiq Bey,45566681,UTIL,6200,Final,NOP,26.5,,
+C,Yves Missi (45566721) (LOCKED),Yves Missi,45566721,CPT,6000,Final,NOP,18.5,,
+SF,Herbert Jones (45566722) (LOCKED),Herbert Jones,45566722,CPT,5700,Final,NOP,13.8,,
+PF/C,Derik Queen (45566682) (LOCKED),Derik Queen,45566682,UTIL,5600,Final,NOP,26.7,,
+SG/SF,Duncan Robinson (45566683) (LOCKED),Duncan Robinson,45566683,UTIL,5200,Final,DET,24.8,,Starter
+PF,Ronald Holland II (45566723) (LOCKED),Ronald Holland II,45566723,CPT,5100,Final,DET,16.7,,
+SG,Kevin Huerter (45566684) (LOCKED),Kevin Huerter,45566684,UTIL,5000,Final,DET,22.2,,
+PF/C,Trendon Watford (45566724) (LOCKED),Trendon Watford,45566724,CPT,4800,Final,NOP,12.8,,
+C,DeAndre Jordan (45566725) (LOCKED),DeAndre Jordan,45566725,CPT,4500,Final,NOP,12.5,,Starter
+C,Yves Missi (45566685) (LOCKED),Yves Missi,45566685,UTIL,4000,Final,NOP,18.5,,
+SG/SF,Bennedict Mathurin (45566726) (LOCKED),Bennedict Mathurin,45566726,CPT,3900,Final,NOP,10.5,,
+SF,Herbert Jones (45566686) (LOCKED),Herbert Jones,45566686,UTIL,3800,Final,NOP,13.8,,
+PG/SG,Terance Mann (45566727) (LOCKED),Terance Mann,45566727,CPT,3600,Final,NOP,4.3,,
+PF,Ronald Holland II (45566687) (LOCKED),Ronald Holland II,45566687,UTIL,3400,Final,DET,16.7,,
+SF/PF,Javonte Green (45566728) (LOCKED),Javonte Green,45566728,CPT,3300,Final,DET,12.3,,
+PF/C,Trendon Watford (45566688) (LOCKED),Trendon Watford,45566688,UTIL,3200,Final,NOP,12.8,,
+C,DeAndre Jordan (45566689) (LOCKED),DeAndre Jordan,45566689,UTIL,3000,Final,NOP,12.5,,Starter
+PG,Ebuka Okorie (45566729) (LOCKED),Ebuka Okorie,45566729,CPT,2700,Final,DET,11,,
+SG/SF,Bennedict Mathurin (45566690) (LOCKED),Bennedict Mathurin,45566690,UTIL,2600,Final,NOP,10.5,,
+PG/SG,Terance Mann (45566691) (LOCKED),Terance Mann,45566691,UTIL,2400,Final,NOP,4.3,,
+SF/PF,Javonte Green (45566692) (LOCKED),Javonte Green,45566692,UTIL,2200,Final,DET,12.3,,
+PG/SG,Bryce McGowens (45566730) (LOCKED),Bryce McGowens,45566730,CPT,2100,Final,NOP,11.7,,Starter
+PG,Ebuka Okorie (45566693) (LOCKED),Ebuka Okorie,45566693,UTIL,1800,Final,DET,11,,
+C,Tolu Smith (45566731) (LOCKED),Tolu Smith,45566731,CPT,1500,Final,DET,9.9,,
+SG/SF,Jaron Pierre Jr. (45566732) (LOCKED),Jaron Pierre Jr.,45566732,CPT,1500,Final,NOP,10.8,,
+PG,EJ Harkless (45566733) (LOCKED),EJ Harkless,45566733,CPT,1500,Final,DET,9.9,,
+PF/C,Isaac Jones (45566734) (LOCKED),Isaac Jones,45566734,CPT,1500,Final,DET,2.9,,
+C,Ugonna Onyenso (45566735) (LOCKED),Ugonna Onyenso,45566735,CPT,1500,Final,DET,0,,
+C,Malik Dia (45566736) (LOCKED),Malik Dia,45566736,CPT,1500,Final,NOP,4.4,,
+PF/C,Karlo Matkovic (45566737) (LOCKED),Karlo Matkovic,45566737,CPT,1500,Final,NOP,12.2,,
+SG,Chaz Lanier (45566738) (LOCKED),Chaz Lanier,45566738,CPT,1500,Final,DET,5.3,,
+C,Julian Reese (45566739) (LOCKED),Julian Reese,45566739,CPT,1500,Final,NOP,3.4,,
+PG,AJ Johnson (45566740) (LOCKED),AJ Johnson,45566740,CPT,1500,Final,NOP,2.8,,
+PF,Taurean Prince (45566742) (LOCKED),Taurean Prince,45566742,CPT,1500,Final,DET,4.8,,
+PG/SG,Bryce McGowens (45566694) (LOCKED),Bryce McGowens,45566694,UTIL,1400,Final,NOP,11.7,,Starter
+C,Tolu Smith (45566695) (LOCKED),Tolu Smith,45566695,UTIL,1000,Final,DET,9.9,,
+SG/SF,Jaron Pierre Jr. (45566696) (LOCKED),Jaron Pierre Jr.,45566696,UTIL,1000,Final,NOP,10.8,,
+PG,EJ Harkless (45566697) (LOCKED),EJ Harkless,45566697,UTIL,1000,Final,DET,9.9,,
+PF/C,Isaac Jones (45566698) (LOCKED),Isaac Jones,45566698,UTIL,1000,Final,DET,2.9,,
+C,Ugonna Onyenso (45566699) (LOCKED),Ugonna Onyenso,45566699,UTIL,1000,Final,DET,0,,
+C,Malik Dia (45566700) (LOCKED),Malik Dia,45566700,UTIL,1000,Final,NOP,4.4,,
+PF/C,Karlo Matkovic (45566701) (LOCKED),Karlo Matkovic,45566701,UTIL,1000,Final,NOP,12.2,,
+SG,Chaz Lanier (45566702) (LOCKED),Chaz Lanier,45566702,UTIL,1000,Final,DET,5.3,,
+C,Julian Reese (45566703) (LOCKED),Julian Reese,45566703,UTIL,1000,Final,NOP,3.4,,
+PG,AJ Johnson (45566704) (LOCKED),AJ Johnson,45566704,UTIL,1000,Final,NOP,2.8,,
+PF,Taurean Prince (45566706) (LOCKED),Taurean Prince,45566706,UTIL,1000,Final,DET,4.8,,

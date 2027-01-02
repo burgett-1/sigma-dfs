@@ -1,0 +1,213 @@
+{
+ "slate_id": 158833,
+ "updated_at": "2026-12-27T06:08:50.317742+00:00",
+ "kind": "classic",
+ "games": 1,
+ "cards": [
+  {
+   "type": "surprise_start",
+   "player": "Ryan Kalkbrenner",
+   "team": "CHA",
+   "salary": 4400,
+   "proj": 21.0,
+   "own": 22.9,
+   "headline": "Ryan Kalkbrenner is starting (1 starts in his last 10)",
+   "detail": "Projected 23 minutes now. Historically 7.1% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.1
+   },
+   "strength": 1.5,
+   "strong": true
+  },
+  {
+   "type": "surprise_start",
+   "player": "Dennis Schroder",
+   "team": "CHA",
+   "salary": 4300,
+   "proj": 18.5,
+   "own": 14.3,
+   "headline": "Dennis Schroder is starting (1 starts in his last 10)",
+   "detail": "Projected 24 minutes now. Historically 7.1% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.1
+   },
+   "strength": 1.5,
+   "strong": true
+  },
+  {
+   "type": "surprise_start",
+   "player": "Bilal Coulibaly",
+   "team": "WAS",
+   "salary": 4200,
+   "proj": 18.8,
+   "own": 16.3,
+   "headline": "Bilal Coulibaly is starting (1 starts in his last 10)",
+   "detail": "Projected 25 minutes now. Historically 7.1% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.1
+   },
+   "strength": 1.5,
+   "strong": true
+  },
+  {
+   "type": "surprise_start",
+   "player": "Christian Anderson",
+   "team": "CHA",
+   "salary": 4100,
+   "proj": 18.6,
+   "own": 17.0,
+   "headline": "Christian Anderson is starting (0 starts in his last 10)",
+   "detail": "Projected 21 minutes now. Historically 7.1% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.0
+   },
+   "strength": 1.5,
+   "strong": true
+  },
+  {
+   "type": "surprise_start",
+   "player": "Will Riley",
+   "team": "WAS",
+   "salary": 3500,
+   "proj": 20.3,
+   "own": 46.4,
+   "headline": "Will Riley is starting (1 starts in his last 10)",
+   "detail": "Projected 30 minutes now. Historically 7.1% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.1
+   },
+   "strength": 1.5,
+   "strong": true
+  },
+  {
+   "type": "winning_profile",
+   "player": "RayJ Dennis",
+   "team": "ATL",
+   "salary": 3300,
+   "proj": 1.5,
+   "own": 0.4,
+   "headline": "RayJ Dennis fits the winning profile, and the field is light on him",
+   "detail": "On small slates (18 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 14% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 13.81,
+    "own": 0.4
+   },
+   "strength": 1.682,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Jalen Wilson",
+   "team": "ATL",
+   "salary": 3000,
+   "proj": 1.2,
+   "own": 0.4,
+   "headline": "Jalen Wilson fits the winning profile, and the field is light on him",
+   "detail": "On small slates (18 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 14% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 13.81,
+    "own": 0.4
+   },
+   "strength": 1.68,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Deandre Ayton",
+   "team": "WAS",
+   "salary": 3400,
+   "proj": 2.6,
+   "own": 0.5,
+   "headline": "Deandre Ayton fits the winning profile, and the field is light on him",
+   "detail": "On small slates (18 in the history), players ranked 26\u201340 in projected value appeared in 13% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 12.79,
+    "own": 0.5
+   },
+   "strength": 1.539,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Tidjane Salaun",
+   "team": "CHA",
+   "salary": 3700,
+   "proj": 3.3,
+   "own": 0.5,
+   "headline": "Tidjane Salaun fits the winning profile, and the field is light on him",
+   "detail": "On small slates (18 in the history), players ranked 26\u201340 in projected value appeared in 13% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 12.79,
+    "own": 0.5
+   },
+   "strength": 1.532,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Micah Potter",
+   "team": "POR",
+   "salary": 3200,
+   "proj": 3.6,
+   "own": 0.6,
+   "headline": "Micah Potter fits the winning profile, and the field is light on him",
+   "detail": "On small slates (18 in the history), players ranked 26\u201340 in projected value appeared in 13% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 12.79,
+    "own": 0.6
+   },
+   "strength": 1.522,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Sidy Cissoko",
+   "team": "POR",
+   "salary": 3800,
+   "proj": 4.3,
+   "own": 0.6,
+   "headline": "Sidy Cissoko fits the winning profile, and the field is light on him",
+   "detail": "On small slates (18 in the history), players ranked 26\u201340 in projected value appeared in 13% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 12.79,
+    "own": 0.6
+   },
+   "strength": 1.519,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Khris Middleton",
+   "team": "WAS",
+   "salary": 3100,
+   "proj": 4.4,
+   "own": 0.8,
+   "headline": "Khris Middleton fits the winning profile, and the field is light on him",
+   "detail": "On small slates (18 in the history), players ranked 26\u201340 in projected value appeared in 13% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 12.79,
+    "own": 0.8
+   },
+   "strength": 1.501,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Kylan Boswell",
+   "team": "CHA",
+   "salary": 3000,
+   "proj": 5.0,
+   "own": 0.9,
+   "headline": "Kylan Boswell fits the winning profile, and the field is light on him",
+   "detail": "On small slates (18 in the history), players ranked 26\u201340 in projected value appeared in 13% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 12.79,
+    "own": 0.9
+   },
+   "strength": 1.481,
+   "strong": false
+  }
+ ],
+ "size_bucket": "small",
+ "history_slates": 18
+}

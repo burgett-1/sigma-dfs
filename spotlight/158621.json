@@ -1,0 +1,158 @@
+{
+ "slate_id": 158621,
+ "updated_at": "2026-12-21T06:54:17.810604+00:00",
+ "kind": "classic",
+ "games": 2,
+ "cards": [
+  {
+   "type": "same_situation",
+   "player": "Kenrich Williams",
+   "team": "OKC",
+   "salary": 4400,
+   "proj": 24.6,
+   "own": 26.1,
+   "headline": "Kenrich Williams without Ajay Mitchell, Alex Caruso",
+   "detail": "Averaged 23.9 DK pts in 11 games without them (vs 11.0 with). Hit 6x tonight's salary (26+ pts) in 4 of 11.",
+   "evidence": {
+    "games_without": 11,
+    "avg_without": 23.9,
+    "z": 3.61,
+    "avg_with": 11.0,
+    "hits_6x": 4,
+    "last_without": "2026-04-12"
+   },
+   "strength": 3.609,
+   "strong": true
+  },
+  {
+   "type": "winning_profile",
+   "player": "Tarris Reed Jr.",
+   "team": "SAS",
+   "salary": 3400,
+   "proj": 3.7,
+   "own": 0.5,
+   "headline": "Tarris Reed Jr. fits the winning profile, and the field is light on him",
+   "detail": "On small slates (16 in the history), players ranked 26\u201340 in projected value with a rotation teammate out appeared in 16% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 16.24,
+    "own": 0.5
+   },
+   "strength": 1.97,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Jalen Wilson",
+   "team": "ATL",
+   "salary": 3000,
+   "proj": 3.3,
+   "own": 0.5,
+   "headline": "Jalen Wilson fits the winning profile, and the field is light on him",
+   "detail": "On small slates (16 in the history), players ranked 26\u201340 in projected value with a rotation teammate out appeared in 16% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 16.24,
+    "own": 0.5
+   },
+   "strength": 1.967,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Nikola Topic",
+   "team": "OKC",
+   "salary": 3700,
+   "proj": 5.1,
+   "own": 0.6,
+   "headline": "Nikola Topic fits the winning profile, and the field is light on him",
+   "detail": "On small slates (16 in the history), players ranked 26\u201340 in projected value with a rotation teammate out appeared in 16% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 16.24,
+    "own": 0.6
+   },
+   "strength": 1.949,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Micah Peavy",
+   "team": "OKC",
+   "salary": 3000,
+   "proj": 5.2,
+   "own": 0.8,
+   "headline": "Micah Peavy fits the winning profile, and the field is light on him",
+   "detail": "On small slates (16 in the history), players ranked 26\u201340 in projected value with a rotation teammate out appeared in 16% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 16.24,
+    "own": 0.8
+   },
+   "strength": 1.93,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Luke Kornet",
+   "team": "SAS",
+   "salary": 3500,
+   "proj": 6.3,
+   "own": 0.8,
+   "headline": "Luke Kornet fits the winning profile, and the field is light on him",
+   "detail": "On small slates (16 in the history), players ranked 26\u201340 in projected value with a rotation teammate out appeared in 16% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 16.24,
+    "own": 0.8
+   },
+   "strength": 1.929,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Josh Dix",
+   "team": "OKC",
+   "salary": 3000,
+   "proj": 5.5,
+   "own": 0.9,
+   "headline": "Josh Dix fits the winning profile, and the field is light on him",
+   "detail": "On small slates (16 in the history), players ranked 26\u201340 in projected value with a rotation teammate out appeared in 16% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 16.24,
+    "own": 0.9
+   },
+   "strength": 1.922,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Carter Bryant",
+   "team": "SAS",
+   "salary": 3600,
+   "proj": 7.7,
+   "own": 1.1,
+   "headline": "Carter Bryant fits the winning profile, and the field is light on him",
+   "detail": "On small slates (16 in the history), players ranked 26\u201340 in projected value with a rotation teammate out appeared in 16% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 16.24,
+    "own": 1.1
+   },
+   "strength": 1.897,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "David Jones-Garcia",
+   "team": "SAS",
+   "salary": 3000,
+   "proj": 7.6,
+   "own": 1.3,
+   "headline": "David Jones-Garcia fits the winning profile, and the field is light on him",
+   "detail": "On small slates (16 in the history), players ranked 26\u201340 in projected value with a rotation teammate out appeared in 16% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 16.24,
+    "own": 1.3
+   },
+   "strength": 1.863,
+   "strong": false
+  }
+ ],
+ "size_bucket": "small",
+ "history_slates": 16
+}

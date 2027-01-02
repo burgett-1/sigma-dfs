@@ -1,0 +1,168 @@
+{
+ "slate_id": 158256,
+ "updated_at": "2026-12-15T05:38:40.350025+00:00",
+ "kind": "showdown",
+ "games": 1,
+ "cards": [
+  {
+   "type": "surprise_start",
+   "player": "Marcus Smart",
+   "team": "HOU",
+   "salary": 3600,
+   "proj": 20.6,
+   "own": 54.9,
+   "headline": "Marcus Smart is starting (1 starts in his last 10)",
+   "detail": "Projected 27 minutes now. Historically 7.0% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.1
+   },
+   "strength": 1.5,
+   "strong": true
+  },
+  {
+   "type": "winning_profile",
+   "player": "James Wiseman",
+   "team": "NYK",
+   "salary": 1000,
+   "proj": 3.3,
+   "own": 4.2,
+   "headline": "James Wiseman fits the winning profile, and the field is light on him",
+   "detail": "On small slates (14 in the history), players ranked 11\u201315 in projected value appeared in 22% of the winning lineups. His projected ownership: 4%.",
+   "evidence": {
+    "suggested_exposure": 22.29,
+    "own": 4.2
+   },
+   "strength": 2.255,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Reed Sheppard",
+   "team": "HOU",
+   "salary": 5200,
+   "proj": 16.4,
+   "own": 7.2,
+   "headline": "Reed Sheppard fits the winning profile, and the field is light on him",
+   "detail": "On small slates (14 in the history), players ranked 11\u201315 in projected value appeared in 22% of the winning lineups. His projected ownership: 7%.",
+   "evidence": {
+    "suggested_exposure": 22.29,
+    "own": 7.2
+   },
+   "strength": 1.886,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Mohamed Diawara",
+   "team": "NYK",
+   "salary": 1600,
+   "proj": 0.6,
+   "own": 0.4,
+   "headline": "Mohamed Diawara fits the winning profile, and the field is light on him",
+   "detail": "On small slates (14 in the history), players ranked 16\u201325 in projected value appeared in 14% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 14.25,
+    "own": 0.4
+   },
+   "strength": 1.731,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Jose Alvarado",
+   "team": "NYK",
+   "salary": 1000,
+   "proj": 4.5,
+   "own": 10.8,
+   "headline": "Jose Alvarado fits the winning profile, and the field is light on him",
+   "detail": "On small slates (14 in the history), players ranked 7\u201310 in projected value appeared in 24% of the winning lineups. His projected ownership: 11%.",
+   "evidence": {
+    "suggested_exposure": 24.5,
+    "own": 10.8
+   },
+   "strength": 1.708,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Tyler Nickel",
+   "team": "NYK",
+   "salary": 1000,
+   "proj": 0.5,
+   "own": 0.6,
+   "headline": "Tyler Nickel fits the winning profile, and the field is light on him",
+   "detail": "On small slates (14 in the history), players ranked 16\u201325 in projected value appeared in 14% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 14.25,
+    "own": 0.6
+   },
+   "strength": 1.708,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Clint Capela",
+   "team": "HOU",
+   "salary": 1000,
+   "proj": 0.8,
+   "own": 0.7,
+   "headline": "Clint Capela fits the winning profile, and the field is light on him",
+   "detail": "On small slates (14 in the history), players ranked 16\u201325 in projected value appeared in 14% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 14.25,
+    "own": 0.7
+   },
+   "strength": 1.696,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Tyler Kolek",
+   "team": "NYK",
+   "salary": 2800,
+   "proj": 2.3,
+   "own": 0.8,
+   "headline": "Tyler Kolek fits the winning profile, and the field is light on him",
+   "detail": "On small slates (14 in the history), players ranked 16\u201325 in projected value appeared in 14% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 14.25,
+    "own": 0.8
+   },
+   "strength": 1.686,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Miles McBride",
+   "team": "NYK",
+   "salary": 3200,
+   "proj": 7.6,
+   "own": 1.8,
+   "headline": "Miles McBride fits the winning profile, and the field is light on him",
+   "detail": "On small slates (14 in the history), players ranked 16\u201325 in projected value appeared in 14% of the winning lineups. His projected ownership: 2%.",
+   "evidence": {
+    "suggested_exposure": 14.25,
+    "own": 1.8
+   },
+   "strength": 1.56,
+   "strong": false
+  },
+  {
+   "type": "surprise_start",
+   "player": "Tari Eason",
+   "team": "HOU",
+   "salary": 5600,
+   "proj": 27.3,
+   "own": 40.9,
+   "headline": "Tari Eason is starting (0 starts in his last 10)",
+   "detail": "Projected 26 minutes now. Historically 7.0% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.0
+   },
+   "strength": 1.5,
+   "strong": false
+  }
+ ],
+ "size_bucket": "small",
+ "history_slates": 14
+}

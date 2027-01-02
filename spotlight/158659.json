@@ -1,0 +1,178 @@
+{
+ "slate_id": 158659,
+ "updated_at": "2026-12-23T06:50:53.898296+00:00",
+ "kind": "showdown",
+ "games": 1,
+ "cards": [
+  {
+   "type": "same_situation",
+   "player": "Alijah Martin",
+   "team": "TOR",
+   "salary": 2200,
+   "proj": 8.1,
+   "own": 8.3,
+   "headline": "Alijah Martin without Scottie Barnes, Jakob Poeltl",
+   "detail": "Averaged 15.2 DK pts in 2 games without them (vs 4.8 with). Hit 6x tonight's salary (13+ pts) in 2 of 2.",
+   "evidence": {
+    "games_without": 2,
+    "avg_without": 15.2,
+    "z": 9.98,
+    "avg_with": 4.8,
+    "hits_6x": 2,
+    "last_without": "2026-12-20"
+   },
+   "strength": 9.983,
+   "strong": false
+  },
+  {
+   "type": "same_situation",
+   "player": "Ja'Kobe Walter",
+   "team": "TOR",
+   "salary": 5800,
+   "proj": 19.9,
+   "own": 12.3,
+   "headline": "Ja'Kobe Walter without Scottie Barnes, Jakob Poeltl",
+   "detail": "Averaged 31.9 DK pts in 2 games without them (vs 17.8 with). Hit 6x tonight's salary (35+ pts) in 0 of 2.",
+   "evidence": {
+    "games_without": 2,
+    "avg_without": 31.9,
+    "z": 4.91,
+    "avg_with": 17.8,
+    "hits_6x": 0,
+    "last_without": "2026-12-20"
+   },
+   "strength": 4.913,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Kyle Anderson",
+   "team": "TOR",
+   "salary": 1000,
+   "proj": 0.0,
+   "own": 0.3,
+   "headline": "Kyle Anderson fits the winning profile, and the field is light on him",
+   "detail": "On small slates (17 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 19.28,
+    "own": 0.3
+   },
+   "strength": 2.367,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Tyreke Key",
+   "team": "TOR",
+   "salary": 1600,
+   "proj": 1.3,
+   "own": 0.6,
+   "headline": "Tyreke Key fits the winning profile, and the field is light on him",
+   "detail": "On small slates (17 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 19.28,
+    "own": 0.6
+   },
+   "strength": 2.336,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Nate Bittle",
+   "team": "TOR",
+   "salary": 2000,
+   "proj": 4.7,
+   "own": 2.3,
+   "headline": "Nate Bittle fits the winning profile, and the field is light on him",
+   "detail": "On small slates (17 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 2%.",
+   "evidence": {
+    "suggested_exposure": 19.28,
+    "own": 2.3
+   },
+   "strength": 2.122,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Khris Middleton",
+   "team": "WAS",
+   "salary": 1800,
+   "proj": 7.2,
+   "own": 9.3,
+   "headline": "Khris Middleton fits the winning profile, and the field is light on him",
+   "detail": "On small slates (17 in the history), players ranked 7\u201310 in projected value appeared in 24% of the winning lineups. His projected ownership: 9%.",
+   "evidence": {
+    "suggested_exposure": 24.23,
+    "own": 9.3
+   },
+   "strength": 1.869,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Jamison Battle",
+   "team": "TOR",
+   "salary": 5000,
+   "proj": 13.7,
+   "own": 5.0,
+   "headline": "Jamison Battle fits the winning profile, and the field is light on him",
+   "detail": "On small slates (17 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 5%.",
+   "evidence": {
+    "suggested_exposure": 19.28,
+    "own": 5.0
+   },
+   "strength": 1.788,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Tre Mann",
+   "team": "WAS",
+   "salary": 1000,
+   "proj": 0.0,
+   "own": 0.3,
+   "headline": "Tre Mann fits the winning profile, and the field is light on him",
+   "detail": "On small slates (17 in the history), players ranked 16\u201325 in projected value appeared in 14% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 14.46,
+    "own": 0.3
+   },
+   "strength": 1.767,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Felix Okpara",
+   "team": "WAS",
+   "salary": 1000,
+   "proj": 0.2,
+   "own": 0.4,
+   "headline": "Felix Okpara fits the winning profile, and the field is light on him",
+   "detail": "On small slates (17 in the history), players ranked 16\u201325 in projected value appeared in 14% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 14.46,
+    "own": 0.4
+   },
+   "strength": 1.763,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Deandre Ayton",
+   "team": "WAS",
+   "salary": 4000,
+   "proj": 3.2,
+   "own": 0.6,
+   "headline": "Deandre Ayton fits the winning profile, and the field is light on him",
+   "detail": "On small slates (17 in the history), players ranked 16\u201325 in projected value appeared in 14% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 14.46,
+    "own": 0.6
+   },
+   "strength": 1.735,
+   "strong": false
+  }
+ ],
+ "size_bucket": "small",
+ "history_slates": 17
+}

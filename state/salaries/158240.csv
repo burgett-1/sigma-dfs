@@ -1,0 +1,71 @@
+﻿Position,Name + ID,Name,ID,Roster Position,Salary,Game Info,TeamAbbrev,AvgPointsPerGame,Status,Starting
+SF/PF,Jayson Tatum (45316813) (LOCKED),Jayson Tatum,45316813,CPT,17400,Final,BOS,49.4,,Starter
+PF,Julius Randle (45316814) (LOCKED),Julius Randle,45316814,CPT,15300,Final,BKN,38.5,,Starter
+SF/PF,Paul George (45316815) (LOCKED),Paul George,45316815,CPT,14400,Final,BOS,36,,
+C,Day'Ron Sharpe (45316816) (LOCKED),Day'Ron Sharpe,45316816,CPT,12900,Final,BKN,29.4,,Starter
+SG/SF,Trey Murphy III (45316817) (LOCKED),Trey Murphy III,45316817,CPT,12600,Final,BKN,31,,Starter
+PG,Derrick White (45316818) (LOCKED),Derrick White,45316818,CPT,11700,Final,BOS,28.3,,Starter
+SF/PF,Jayson Tatum (45316778) (LOCKED),Jayson Tatum,45316778,UTIL,11600,Final,BOS,49.4,,Starter
+PG/SG,Mikel Brown Jr. (45316819) (LOCKED),Mikel Brown Jr.,45316819,CPT,11100,Final,BKN,23.8,,Starter
+PG/SG,Payton Pritchard (45316820) (LOCKED),Payton Pritchard,45316820,CPT,10800,Final,BOS,25.1,,
+PF,Julius Randle (45316779) (LOCKED),Julius Randle,45316779,UTIL,10200,Final,BKN,38.5,,Starter
+SF/PF,Danny Wolf (45316821) (LOCKED),Danny Wolf,45316821,CPT,9900,Final,BKN,22.9,,Starter
+SF/PF,Paul George (45316780) (LOCKED),Paul George,45316780,UTIL,9600,Final,BOS,36,,
+C,Neemias Queta (45316822) (LOCKED),Neemias Queta,45316822,CPT,9300,Final,BOS,24.3,,
+PG/SG,Nolan Traore (45316846) (LOCKED),Nolan Traore,45316846,CPT,8700,Final,BKN,22.2,,
+C,Day'Ron Sharpe (45316781) (LOCKED),Day'Ron Sharpe,45316781,UTIL,8600,Final,BKN,29.4,,Starter
+SG/SF,Trey Murphy III (45316782) (LOCKED),Trey Murphy III,45316782,UTIL,8400,Final,BKN,31,,Starter
+SF/PF,Noah Clowney (45316823) (LOCKED),Noah Clowney,45316823,CPT,8100,Final,BKN,17.3,,
+PG,Derrick White (45316783) (LOCKED),Derrick White,45316783,UTIL,7800,Final,BOS,28.3,,Starter
+PG,Jordan Poole (45316824) (LOCKED),Jordan Poole,45316824,CPT,7500,Final,BKN,20.6,,
+PG/SG,Mikel Brown Jr. (45316784) (LOCKED),Mikel Brown Jr.,45316784,UTIL,7400,Final,BKN,23.8,,Starter
+PG/SG,Payton Pritchard (45316785) (LOCKED),Payton Pritchard,45316785,UTIL,7200,Final,BOS,25.1,,
+SG/SF,Baylor Scheierman (45316825) (LOCKED),Baylor Scheierman,45316825,CPT,6900,Final,BOS,15.7,,
+SF/PF,Danny Wolf (45316786) (LOCKED),Danny Wolf,45316786,UTIL,6600,Final,BKN,22.9,,Starter
+PG/SG,Egor Demin (45316826) (LOCKED),Egor Demin,45316826,CPT,6600,Final,BKN,19,,
+C,Neemias Queta (45316787) (LOCKED),Neemias Queta,45316787,UTIL,6200,Final,BOS,24.3,,
+C,Moritz Wagner (45316847) (LOCKED),Moritz Wagner,45316847,CPT,6000,Final,BKN,17.1,,
+PG/SG,Nolan Traore (45316811) (LOCKED),Nolan Traore,45316811,UTIL,5800,Final,BKN,22.2,,
+C,Mitchell Robinson (45316827) (LOCKED),Mitchell Robinson,45316827,CPT,5700,Final,BOS,16.3,,Starter
+SF/PF,Noah Clowney (45316788) (LOCKED),Noah Clowney,45316788,UTIL,5400,Final,BKN,17.3,,
+SF/PF,Sam Hauser (45316828) (LOCKED),Sam Hauser,45316828,CPT,5100,Final,BOS,15.7,,
+PG,Jordan Poole (45316789) (LOCKED),Jordan Poole,45316789,UTIL,5000,Final,BKN,20.6,,
+SG/SF,Baylor Scheierman (45316790) (LOCKED),Baylor Scheierman,45316790,UTIL,4600,Final,BOS,15.7,,
+SG,Jordan Walsh (45316829) (LOCKED),Jordan Walsh,45316829,CPT,4500,Final,BOS,11,,Starter
+PG/SG,Egor Demin (45316791) (LOCKED),Egor Demin,45316791,UTIL,4400,Final,BKN,19,,
+C,Moritz Wagner (45316812) (LOCKED),Moritz Wagner,45316812,UTIL,4000,Final,BKN,17.1,,
+C,Mitchell Robinson (45316792) (LOCKED),Mitchell Robinson,45316792,UTIL,3800,Final,BOS,16.3,,Starter
+SG/SF,Keon Ellis (45316830) (LOCKED),Keon Ellis,45316830,CPT,3600,Final,BKN,11.6,,
+SF/PF,Sam Hauser (45316793) (LOCKED),Sam Hauser,45316793,UTIL,3400,Final,BOS,15.7,,
+SG,Jordan Walsh (45316794) (LOCKED),Jordan Walsh,45316794,UTIL,3000,Final,BOS,11,,Starter
+C,Grant Nelson (45316831) (LOCKED),Grant Nelson,45316831,CPT,3000,Final,BKN,12.1,,
+SG/SF,Keon Ellis (45316795) (LOCKED),Keon Ellis,45316795,UTIL,2400,Final,BKN,11.6,,
+SG,Hugo Gonzalez (45316832) (LOCKED),Hugo Gonzalez,45316832,CPT,2400,Final,BOS,10.1,,
+C,Luka Garza (45316833) (LOCKED),Luka Garza,45316833,CPT,2100,Final,BOS,11.2,,
+C,Grant Nelson (45316796) (LOCKED),Grant Nelson,45316796,UTIL,2000,Final,BKN,12.1,,
+SG,Hugo Gonzalez (45316797) (LOCKED),Hugo Gonzalez,45316797,UTIL,1600,Final,BOS,10.1,,
+SF/PF,Chaney Johnson (45316834) (LOCKED),Chaney Johnson,45316834,CPT,1500,Final,BKN,10,,
+PG,Ben Saraf (45316835) (LOCKED),Ben Saraf,45316835,CPT,1500,Final,BKN,7.1,,
+C,Amari Williams (45316836) (LOCKED),Amari Williams,45316836,CPT,1500,Final,BOS,-0.5,,
+C,Chris Cenac Jr. (45316837) (LOCKED),Chris Cenac Jr.,45316837,CPT,1500,Final,BOS,6.8,,
+PG,Mike Conley (45316838) (LOCKED),Mike Conley,45316838,CPT,1500,Final,BOS,12.4,,
+PG,Devin Carter (45316839) (LOCKED),Devin Carter,45316839,CPT,1500,Final,BOS,2.5,,
+SG/SF,Drake Powell (45316840) (LOCKED),Drake Powell,45316840,CPT,1500,Final,BKN,4.6,,
+SF/PF,Josh Minott (45316841) (LOCKED),Josh Minott,45316841,CPT,1500,Final,BKN,5.7,,
+SF,Dillon Mitchell (45316842) (LOCKED),Dillon Mitchell,45316842,CPT,1500,Final,BOS,0,,
+PF,Tyler Bilodeau (45316843) (LOCKED),Tyler Bilodeau,45316843,CPT,1500,Final,BKN,2.7,,
+SG/SF,Ron Harper Jr. (45316844) (LOCKED),Ron Harper Jr.,45316844,CPT,1500,Final,BOS,4.4,,Starter
+PF,Joshua Jefferson (45316845) (LOCKED),Joshua Jefferson,45316845,CPT,1500,Final,BKN,0,,
+C,Luka Garza (45316798) (LOCKED),Luka Garza,45316798,UTIL,1400,Final,BOS,11.2,,
+SF/PF,Chaney Johnson (45316799) (LOCKED),Chaney Johnson,45316799,UTIL,1000,Final,BKN,10,,
+PG,Ben Saraf (45316800) (LOCKED),Ben Saraf,45316800,UTIL,1000,Final,BKN,7.1,,
+C,Amari Williams (45316801) (LOCKED),Amari Williams,45316801,UTIL,1000,Final,BOS,-0.5,,
+C,Chris Cenac Jr. (45316802) (LOCKED),Chris Cenac Jr.,45316802,UTIL,1000,Final,BOS,6.8,,
+PG,Mike Conley (45316803) (LOCKED),Mike Conley,45316803,UTIL,1000,Final,BOS,12.4,,
+PG,Devin Carter (45316804) (LOCKED),Devin Carter,45316804,UTIL,1000,Final,BOS,2.5,,
+SG/SF,Drake Powell (45316805) (LOCKED),Drake Powell,45316805,UTIL,1000,Final,BKN,4.6,,
+SF/PF,Josh Minott (45316806) (LOCKED),Josh Minott,45316806,UTIL,1000,Final,BKN,5.7,,
+SF,Dillon Mitchell (45316807) (LOCKED),Dillon Mitchell,45316807,UTIL,1000,Final,BOS,0,,
+PF,Tyler Bilodeau (45316808) (LOCKED),Tyler Bilodeau,45316808,UTIL,1000,Final,BKN,2.7,,
+SG/SF,Ron Harper Jr. (45316809) (LOCKED),Ron Harper Jr.,45316809,UTIL,1000,Final,BOS,4.4,,Starter
+PF,Joshua Jefferson (45316810) (LOCKED),Joshua Jefferson,45316810,UTIL,1000,Final,BKN,0,,

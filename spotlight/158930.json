@@ -1,0 +1,153 @@
+{
+ "slate_id": 158930,
+ "updated_at": "2026-12-29T06:57:00.240438+00:00",
+ "kind": "showdown",
+ "games": 1,
+ "cards": [
+  {
+   "type": "winning_profile",
+   "player": "Bennedict Mathurin",
+   "team": "NOP",
+   "salary": 1000,
+   "proj": 4.0,
+   "own": 12.5,
+   "headline": "Bennedict Mathurin fits the winning profile, and the field is light on him",
+   "detail": "On small slates (19 in the history), players ranked 1\u20133 in projected value appeared in 33% of the winning lineups. His projected ownership: 12%.",
+   "evidence": {
+    "suggested_exposure": 32.98,
+    "own": 12.5
+   },
+   "strength": 2.56,
+   "strong": true
+  },
+  {
+   "type": "surprise_start",
+   "player": "DeAndre Jordan",
+   "team": "NOP",
+   "salary": 2400,
+   "proj": 13.4,
+   "own": 80.0,
+   "headline": "DeAndre Jordan is starting (1 starts in his last 10)",
+   "detail": "Projected 14 minutes now. Historically 7.5% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.1
+   },
+   "strength": 1.5,
+   "strong": true
+  },
+  {
+   "type": "winning_profile",
+   "player": "Jaron Pierre Jr.",
+   "team": "NOP",
+   "salary": 1000,
+   "proj": 1.2,
+   "own": 0.8,
+   "headline": "Jaron Pierre Jr. fits the winning profile, and the field is light on him",
+   "detail": "On small slates (19 in the history), players ranked 16\u201325 in projected value appeared in 16% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 15.84,
+    "own": 0.8
+   },
+   "strength": 1.884,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Herbert Jones",
+   "team": "NOP",
+   "salary": 3400,
+   "proj": 3.6,
+   "own": 0.8,
+   "headline": "Herbert Jones fits the winning profile, and the field is light on him",
+   "detail": "On small slates (19 in the history), players ranked 16\u201325 in projected value appeared in 16% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 15.84,
+    "own": 0.8
+   },
+   "strength": 1.88,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Karlo Matkovic",
+   "team": "NOP",
+   "salary": 1000,
+   "proj": 1.2,
+   "own": 0.8,
+   "headline": "Karlo Matkovic fits the winning profile, and the field is light on him",
+   "detail": "On small slates (19 in the history), players ranked 16\u201325 in projected value appeared in 16% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 15.84,
+    "own": 0.8
+   },
+   "strength": 1.88,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Tyreke Key",
+   "team": "TOR",
+   "salary": 1000,
+   "proj": 1.3,
+   "own": 0.9,
+   "headline": "Tyreke Key fits the winning profile, and the field is light on him",
+   "detail": "On small slates (19 in the history), players ranked 16\u201325 in projected value appeared in 16% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 15.84,
+    "own": 0.9
+   },
+   "strength": 1.87,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Bryce McGowens",
+   "team": "NOP",
+   "salary": 2800,
+   "proj": 4.6,
+   "own": 1.4,
+   "headline": "Bryce McGowens fits the winning profile, and the field is light on him",
+   "detail": "On small slates (19 in the history), players ranked 16\u201325 in projected value appeared in 16% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 15.84,
+    "own": 1.4
+   },
+   "strength": 1.804,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Nate Bittle",
+   "team": "TOR",
+   "salary": 3600,
+   "proj": 5.8,
+   "own": 1.5,
+   "headline": "Nate Bittle fits the winning profile, and the field is light on him",
+   "detail": "On small slates (19 in the history), players ranked 16\u201325 in projected value appeared in 16% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 15.84,
+    "own": 1.5
+   },
+   "strength": 1.797,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Alijah Martin",
+   "team": "TOR",
+   "salary": 3200,
+   "proj": 5.7,
+   "own": 1.7,
+   "headline": "Alijah Martin fits the winning profile, and the field is light on him",
+   "detail": "On small slates (19 in the history), players ranked 16\u201325 in projected value appeared in 16% of the winning lineups. His projected ownership: 2%.",
+   "evidence": {
+    "suggested_exposure": 15.84,
+    "own": 1.7
+   },
+   "strength": 1.766,
+   "strong": false
+  }
+ ],
+ "size_bucket": "small",
+ "history_slates": 19
+}

@@ -1,0 +1,178 @@
+{
+ "slate_id": 158092,
+ "updated_at": "2026-12-11T07:18:28.380229+00:00",
+ "kind": "classic",
+ "games": 1,
+ "cards": [
+  {
+   "type": "same_situation",
+   "player": "Pete Nance",
+   "team": "MIL",
+   "salary": 3200,
+   "proj": 6.2,
+   "own": 0.3,
+   "headline": "Pete Nance without Myles Turner",
+   "detail": "Averaged 17.4 DK pts in 15 games without them (vs 9.7 with). Hit 6x tonight's salary (19+ pts) in 6 of 15.",
+   "evidence": {
+    "games_without": 15,
+    "avg_without": 17.4,
+    "z": 2.9,
+    "avg_with": 9.7,
+    "hits_6x": 6,
+    "last_without": "2026-12-06"
+   },
+   "strength": 2.897,
+   "strong": false
+  },
+  {
+   "type": "same_situation",
+   "player": "Ousmane Dieng",
+   "team": "MIL",
+   "salary": 3900,
+   "proj": 8.8,
+   "own": 0.4,
+   "headline": "Ousmane Dieng without Myles Turner",
+   "detail": "Averaged 30.3 DK pts in 13 games without them (vs 17.3 with). Hit 6x tonight's salary (23+ pts) in 9 of 13.",
+   "evidence": {
+    "games_without": 13,
+    "avg_without": 30.3,
+    "z": 2.84,
+    "avg_with": 17.3,
+    "hits_6x": 9,
+    "last_without": "2026-12-06"
+   },
+   "strength": 2.839,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Goga Bitadze",
+   "team": "ORL",
+   "salary": 4000,
+   "proj": 22.4,
+   "own": 8.8,
+   "headline": "Goga Bitadze fits the winning profile, and the field is light on him",
+   "detail": "On small slates (12 in the history), players ranked 1\u20133 in projected value appeared in 28% of the winning lineups. His projected ownership: 9%.",
+   "evidence": {
+    "suggested_exposure": 28.02,
+    "own": 8.8
+   },
+   "strength": 2.407,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Robert Williams",
+   "team": "POR",
+   "salary": 3900,
+   "proj": 20.2,
+   "own": 5.8,
+   "headline": "Robert Williams fits the winning profile, and the field is light on him",
+   "detail": "On small slates (12 in the history), players ranked 7\u201310 in projected value appeared in 25% of the winning lineups. His projected ownership: 6%.",
+   "evidence": {
+    "suggested_exposure": 24.7,
+    "own": 5.8
+   },
+   "strength": 2.363,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Dominick Barlow",
+   "team": "PHI",
+   "salary": 3800,
+   "proj": 19.1,
+   "own": 4.9,
+   "headline": "Dominick Barlow fits the winning profile, and the field is light on him",
+   "detail": "On small slates (12 in the history), players ranked 11\u201315 in projected value appeared in 22% of the winning lineups. His projected ownership: 5%.",
+   "evidence": {
+    "suggested_exposure": 22.32,
+    "own": 4.9
+   },
+   "strength": 2.18,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Daniel Gafford",
+   "team": "DAL",
+   "salary": 4800,
+   "proj": 24.3,
+   "own": 6.6,
+   "headline": "Daniel Gafford fits the winning profile, and the field is light on him",
+   "detail": "On small slates (12 in the history), players ranked 11\u201315 in projected value appeared in 22% of the winning lineups. His projected ownership: 7%.",
+   "evidence": {
+    "suggested_exposure": 22.32,
+    "own": 6.6
+   },
+   "strength": 1.966,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "PJ Washington",
+   "team": "DAL",
+   "salary": 5400,
+   "proj": 27.4,
+   "own": 7.9,
+   "headline": "PJ Washington fits the winning profile, and the field is light on him",
+   "detail": "On small slates (12 in the history), players ranked 11\u201315 in projected value appeared in 22% of the winning lineups. His projected ownership: 8%.",
+   "evidence": {
+    "suggested_exposure": 22.32,
+    "own": 7.9
+   },
+   "strength": 1.803,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Bogoljub Markovic",
+   "team": "MIL",
+   "salary": 3000,
+   "proj": 0.0,
+   "own": 0.1,
+   "headline": "Bogoljub Markovic fits the winning profile, and the field is light on him",
+   "detail": "On small slates (12 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 14% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 14.43,
+    "own": 0.1
+   },
+   "strength": 1.785,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Kam Jones",
+   "team": "MIL",
+   "salary": 3000,
+   "proj": 0.3,
+   "own": 0.2,
+   "headline": "Kam Jones fits the winning profile, and the field is light on him",
+   "detail": "On small slates (12 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 14% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 14.43,
+    "own": 0.2
+   },
+   "strength": 1.785,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Larry Nance Jr.",
+   "team": "IND",
+   "salary": 3400,
+   "proj": 1.0,
+   "own": 0.2,
+   "headline": "Larry Nance Jr. fits the winning profile, and the field is light on him",
+   "detail": "On small slates (12 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 14% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 14.43,
+    "own": 0.2
+   },
+   "strength": 1.784,
+   "strong": false
+  }
+ ],
+ "size_bucket": "small",
+ "history_slates": 12
+}

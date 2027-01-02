@@ -1,0 +1,387 @@
+{
+ "version": 1,
+ "sport": "NFL",
+ "generated_at": "2026-12-26T16:47:10.329385+00:00",
+ "method": "walk-forward, data before each week only; nflverse closing lines; availability oracle (players who actually played)",
+ "scoring": {
+  "id": "nfl-v2",
+  "verified": false,
+  "source": "RotoWire DFS 101 (2023-03); DK Network bonuses (2020-06-27)"
+ },
+ "population": {
+  "rows": 5214,
+  "weeks": 26
+ },
+ "dk_points": {
+  "overall": {
+   "model": {
+    "n": 4470,
+    "mae": 5.829,
+    "bias": -0.08,
+    "corr": 0.527
+   },
+   "model_median": {
+    "n": 4470,
+    "mae": 5.767,
+    "bias": -1.833,
+    "corr": 0.526
+   },
+   "season_mean": {
+    "n": 4470,
+    "mae": 6.153,
+    "bias": 0.4,
+    "corr": 0.477
+   },
+   "last3": {
+    "n": 4470,
+    "mae": 6.551,
+    "bias": 0.608,
+    "corr": 0.426
+   }
+  },
+  "by_position": {
+   "DST": {
+    "model": {
+     "n": 744,
+     "mae": 4.026,
+     "bias": 0.343,
+     "corr": 0.281
+    },
+    "model_median": {
+     "n": 744,
+     "mae": 3.939,
+     "bias": -1.301,
+     "corr": 0.281
+    },
+    "season_mean": {
+     "n": 744,
+     "mae": 4.29,
+     "bias": -0.116,
+     "corr": 0.089
+    },
+    "last3": {
+     "n": 744,
+     "mae": 4.705,
+     "bias": -0.048,
+     "corr": 0.054
+    }
+   },
+   "QB": {
+    "model": {
+     "n": 728,
+     "mae": 6.659,
+     "bias": -0.209,
+     "corr": 0.385
+    },
+    "model_median": {
+     "n": 728,
+     "mae": 6.744,
+     "bias": -1.666,
+     "corr": 0.385
+    },
+    "season_mean": {
+     "n": 728,
+     "mae": 7.161,
+     "bias": 0.207,
+     "corr": 0.265
+    },
+    "last3": {
+     "n": 728,
+     "mae": 7.372,
+     "bias": 0.384,
+     "corr": 0.271
+    }
+   },
+   "RB": {
+    "model": {
+     "n": 1152,
+     "mae": 6.092,
+     "bias": -0.116,
+     "corr": 0.506
+    },
+    "model_median": {
+     "n": 1152,
+     "mae": 5.966,
+     "bias": -1.847,
+     "corr": 0.506
+    },
+    "season_mean": {
+     "n": 1152,
+     "mae": 6.316,
+     "bias": 0.048,
+     "corr": 0.469
+    },
+    "last3": {
+     "n": 1152,
+     "mae": 6.84,
+     "bias": 0.538,
+     "corr": 0.407
+    }
+   },
+   "TE": {
+    "model": {
+     "n": 804,
+     "mae": 4.788,
+     "bias": -0.196,
+     "corr": 0.427
+    },
+    "model_median": {
+     "n": 804,
+     "mae": 4.749,
+     "bias": -1.906,
+     "corr": 0.427
+    },
+    "season_mean": {
+     "n": 804,
+     "mae": 5.126,
+     "bias": 0.617,
+     "corr": 0.357
+    },
+    "last3": {
+     "n": 804,
+     "mae": 5.568,
+     "bias": 0.691,
+     "corr": 0.279
+    }
+   },
+   "WR": {
+    "model": {
+     "n": 1786,
+     "mae": 5.789,
+     "bias": 0.048,
+     "corr": 0.482
+    },
+    "model_median": {
+     "n": 1786,
+     "mae": 5.698,
+     "bias": -1.859,
+     "corr": 0.482
+    },
+    "season_mean": {
+     "n": 1786,
+     "mae": 6.1,
+     "bias": 0.61,
+     "corr": 0.44
+    },
+    "last3": {
+     "n": 1786,
+     "mae": 6.473,
+     "bias": 0.706,
+     "corr": 0.382
+    }
+   }
+  }
+ },
+ "bonus_calibration": {
+  "pass_yds": [
+   {
+    "decile": 0,
+    "pred": 0.0015,
+    "actual": 0.0411,
+    "n": 73
+   },
+   {
+    "decile": 1,
+    "pred": 0.016,
+    "actual": 0.0685,
+    "n": 73
+   },
+   {
+    "decile": 2,
+    "pred": 0.0406,
+    "actual": 0.1096,
+    "n": 73
+   },
+   {
+    "decile": 3,
+    "pred": 0.0703,
+    "actual": 0.0972,
+    "n": 72
+   },
+   {
+    "decile": 4,
+    "pred": 0.1038,
+    "actual": 0.137,
+    "n": 73
+   },
+   {
+    "decile": 5,
+    "pred": 0.1321,
+    "actual": 0.137,
+    "n": 73
+   },
+   {
+    "decile": 6,
+    "pred": 0.1704,
+    "actual": 0.1806,
+    "n": 72
+   },
+   {
+    "decile": 7,
+    "pred": 0.2303,
+    "actual": 0.137,
+    "n": 73
+   },
+   {
+    "decile": 8,
+    "pred": 0.2918,
+    "actual": 0.274,
+    "n": 73
+   },
+   {
+    "decile": 9,
+    "pred": 0.4234,
+    "actual": 0.2877,
+    "n": 73
+   }
+  ],
+  "rush_yds": [
+   {
+    "decile": 0,
+    "pred": 0.0,
+    "actual": 0.0,
+    "n": 188
+   },
+   {
+    "decile": 1,
+    "pred": 0.0,
+    "actual": 0.0,
+    "n": 188
+   },
+   {
+    "decile": 2,
+    "pred": 0.0,
+    "actual": 0.0053,
+    "n": 188
+   },
+   {
+    "decile": 3,
+    "pred": 0.0001,
+    "actual": 0.0,
+    "n": 188
+   },
+   {
+    "decile": 4,
+    "pred": 0.0013,
+    "actual": 0.0213,
+    "n": 188
+   },
+   {
+    "decile": 5,
+    "pred": 0.0091,
+    "actual": 0.0372,
+    "n": 188
+   },
+   {
+    "decile": 6,
+    "pred": 0.0372,
+    "actual": 0.1436,
+    "n": 188
+   },
+   {
+    "decile": 7,
+    "pred": 0.0964,
+    "actual": 0.117,
+    "n": 188
+   },
+   {
+    "decile": 8,
+    "pred": 0.2056,
+    "actual": 0.1383,
+    "n": 188
+   },
+   {
+    "decile": 9,
+    "pred": 0.432,
+    "actual": 0.2872,
+    "n": 188
+   }
+  ],
+  "rec_yds": [
+   {
+    "decile": 0,
+    "pred": 0.0,
+    "actual": 0.0,
+    "n": 375
+   },
+   {
+    "decile": 1,
+    "pred": 0.0,
+    "actual": 0.0,
+    "n": 374
+   },
+   {
+    "decile": 2,
+    "pred": 0.0001,
+    "actual": 0.0053,
+    "n": 374
+   },
+   {
+    "decile": 3,
+    "pred": 0.0008,
+    "actual": 0.0053,
+    "n": 374
+   },
+   {
+    "decile": 4,
+    "pred": 0.0036,
+    "actual": 0.0107,
+    "n": 374
+   },
+   {
+    "decile": 5,
+    "pred": 0.011,
+    "actual": 0.0348,
+    "n": 374
+   },
+   {
+    "decile": 6,
+    "pred": 0.0265,
+    "actual": 0.0321,
+    "n": 374
+   },
+   {
+    "decile": 7,
+    "pred": 0.0631,
+    "actual": 0.0695,
+    "n": 374
+   },
+   {
+    "decile": 8,
+    "pred": 0.1358,
+    "actual": 0.1283,
+    "n": 374
+   },
+   {
+    "decile": 9,
+    "pred": 0.3183,
+    "actual": 0.2533,
+    "n": 375
+   }
+  ]
+ },
+ "distribution": {
+  "held_out": {
+   "pinball": 1.9337,
+   "share_below": {
+    "0.1": 0.0972,
+    "0.25": 0.2564,
+    "0.5": 0.5017,
+    "0.75": 0.7465,
+    "0.9": 0.8886
+   },
+   "n": 5214
+  },
+  "held_out_def": "curves fitted on the other season, applied to this one"
+ },
+ "dst": {
+  "mae": 4.026,
+  "bucket_accuracy": 0.301,
+  "n": 744
+ },
+ "correlation_fit": {
+  "used": true,
+  "n": 938,
+  "reason": "fit accepted"
+ }
+}

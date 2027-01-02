@@ -1,0 +1,182 @@
+{
+ "slate_id": 158939,
+ "updated_at": "2026-12-30T06:58:14.061326+00:00",
+ "kind": "classic",
+ "games": 1,
+ "cards": [
+  {
+   "type": "same_situation",
+   "player": "Olivier-Maxence Prosper",
+   "team": "MEM",
+   "salary": 3000,
+   "proj": 1.2,
+   "own": 0.3,
+   "headline": "Olivier-Maxence Prosper without Kris Murray",
+   "detail": "Averaged 18.4 DK pts in 52 games without them (vs 7.9 with). Hit 6x tonight's salary (18+ pts) in 28 of 52.",
+   "evidence": {
+    "games_without": 52,
+    "avg_without": 18.4,
+    "z": 5.22,
+    "avg_with": 7.9,
+    "hits_6x": 28,
+    "last_without": "2026-04-06"
+   },
+   "strength": 5.22,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Jahmai Mashack",
+   "team": "MEM",
+   "salary": 3000,
+   "proj": 4.2,
+   "own": 0.5,
+   "headline": "Jahmai Mashack without Kris Murray",
+   "detail": "Averaged 15.8 DK pts in 31 games without them (vs 7.1 with). Hit 6x tonight's salary (18+ pts) in 13 of 31.",
+   "evidence": {
+    "games_without": 31,
+    "avg_without": 15.8,
+    "z": 3.41,
+    "avg_with": 7.1,
+    "hits_6x": 13,
+    "last_without": "2026-12-27"
+   },
+   "strength": 3.413,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Jaylen Wells",
+   "team": "MEM",
+   "salary": 3600,
+   "proj": 16.6,
+   "own": 8.6,
+   "headline": "Jaylen Wells without Kris Murray",
+   "detail": "Averaged 21.6 DK pts in 74 games without them (vs 17.1 with). Hit 6x tonight's salary (22+ pts) in 36 of 74.",
+   "evidence": {
+    "games_without": 74,
+    "avg_without": 21.6,
+    "z": 2.66,
+    "avg_with": 17.1,
+    "hits_6x": 36,
+    "last_without": "2026-12-27"
+   },
+   "strength": 2.664,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Bobby Portis",
+   "team": "MIA",
+   "salary": 3600,
+   "proj": 19.5,
+   "own": 18.1,
+   "headline": "Bobby Portis fits the winning profile, and the field is light on him",
+   "detail": "On small slates (20 in the history), players ranked 1\u20133 in projected value appeared in 32% of the winning lineups. His projected ownership: 18%.",
+   "evidence": {
+    "suggested_exposure": 31.72,
+    "own": 18.1
+   },
+   "strength": 1.701,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Gregory Jackson",
+   "team": "MEM",
+   "salary": 3000,
+   "proj": 8.7,
+   "own": 1.5,
+   "headline": "Gregory Jackson fits the winning profile, and the field is light on him",
+   "detail": "On small slates (20 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 13% of the winning lineups. His projected ownership: 2%.",
+   "evidence": {
+    "suggested_exposure": 12.66,
+    "own": 1.5
+   },
+   "strength": 1.392,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Santi Aldama",
+   "team": "DAL",
+   "salary": 4200,
+   "proj": 21.0,
+   "own": 14.2,
+   "headline": "Santi Aldama fits the winning profile, and the field is light on him",
+   "detail": "On small slates (20 in the history), players ranked 7\u201310 in projected value appeared in 24% of the winning lineups. His projected ownership: 14%.",
+   "evidence": {
+    "suggested_exposure": 23.87,
+    "own": 14.2
+   },
+   "strength": 1.21,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Taylor Hendricks",
+   "team": "MEM",
+   "salary": 3200,
+   "proj": 15.8,
+   "own": 10.5,
+   "headline": "Taylor Hendricks fits the winning profile, and the field is light on him",
+   "detail": "On small slates (20 in the history), players ranked 7\u201310 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 10%.",
+   "evidence": {
+    "suggested_exposure": 19.18,
+    "own": 10.5
+   },
+   "strength": 1.087,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Jerami Grant",
+   "team": "MEM",
+   "salary": 3900,
+   "proj": 18.3,
+   "own": 10.1,
+   "headline": "Jerami Grant fits the winning profile, and the field is light on him",
+   "detail": "On small slates (20 in the history), players ranked 11\u201315 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 10%.",
+   "evidence": {
+    "suggested_exposure": 18.69,
+    "own": 10.1
+   },
+   "strength": 1.069,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Morez Johnson",
+   "team": "DAL",
+   "salary": 5000,
+   "proj": 24.0,
+   "own": 14.5,
+   "headline": "Morez Johnson fits the winning profile, and the field is light on him",
+   "detail": "On small slates (20 in the history), players ranked 11\u201315 in projected value appeared in 23% of the winning lineups. His projected ownership: 15%.",
+   "evidence": {
+    "suggested_exposure": 22.95,
+    "own": 14.5
+   },
+   "strength": 1.054,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Isaiah Stewart",
+   "team": "MEM",
+   "salary": 4000,
+   "proj": 16.9,
+   "own": 6.5,
+   "headline": "Isaiah Stewart fits the winning profile, and the field is light on him",
+   "detail": "On small slates (20 in the history), players ranked 26\u201340 in projected value with a rotation teammate out appeared in 15% of the winning lineups. His projected ownership: 6%.",
+   "evidence": {
+    "suggested_exposure": 14.84,
+    "own": 6.5
+   },
+   "strength": 1.048,
+   "strong": false
+  }
+ ],
+ "size_bucket": "small",
+ "history_slates": 20
+}

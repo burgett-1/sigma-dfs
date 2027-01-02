@@ -1,0 +1,166 @@
+{
+ "slate_id": 158920,
+ "updated_at": "2026-12-28T06:52:36.971224+00:00",
+ "kind": "showdown",
+ "games": 1,
+ "cards": [
+  {
+   "type": "same_situation",
+   "player": "Luke Kornet",
+   "team": "SAS",
+   "salary": 2600,
+   "proj": 22.1,
+   "own": 72.0,
+   "headline": "Luke Kornet without Victor Wembanyama",
+   "detail": "Averaged 24.2 DK pts in 20 games without them (vs 14.4 with). Hit 6x tonight's salary (16+ pts) in 16 of 20.",
+   "evidence": {
+    "games_without": 20,
+    "avg_without": 24.2,
+    "z": 4.22,
+    "avg_with": 14.4,
+    "hits_6x": 16,
+    "last_without": "2026-12-21"
+   },
+   "strength": 4.224,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Devin Vassell",
+   "team": "SAS",
+   "salary": 6800,
+   "proj": 29.6,
+   "own": 26.7,
+   "headline": "Devin Vassell without Victor Wembanyama",
+   "detail": "Averaged 32.1 DK pts in 19 games without them (vs 25.3 with). Hit 6x tonight's salary (41+ pts) in 2 of 19.",
+   "evidence": {
+    "games_without": 19,
+    "avg_without": 32.1,
+    "z": 3.28,
+    "avg_with": 25.3,
+    "hits_6x": 2,
+    "last_without": "2026-11-30"
+   },
+   "strength": 3.281,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Harrison Barnes",
+   "team": "SAS",
+   "salary": 1000,
+   "proj": 0.8,
+   "own": 1.6,
+   "headline": "Harrison Barnes without Victor Wembanyama",
+   "detail": "Averaged 20.5 DK pts in 22 games without them (vs 12.3 with). Hit 6x tonight's salary (6+ pts) in 20 of 22.",
+   "evidence": {
+    "games_without": 22,
+    "avg_without": 20.5,
+    "z": 3.07,
+    "avg_with": 12.3,
+    "hits_6x": 20,
+    "last_without": "2026-12-21"
+   },
+   "strength": 3.073,
+   "strong": true
+  },
+  {
+   "type": "winning_profile",
+   "player": "Maliq Brown",
+   "team": "SAS",
+   "salary": 1000,
+   "proj": 0.1,
+   "own": 1.0,
+   "headline": "Maliq Brown fits the winning profile, and the field is light on him",
+   "detail": "On small slates (19 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 18% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 18.42,
+    "own": 1.0
+   },
+   "strength": 2.177,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "RayJ Dennis",
+   "team": "ATL",
+   "salary": 2200,
+   "proj": 4.4,
+   "own": 2.2,
+   "headline": "RayJ Dennis fits the winning profile, and the field is light on him",
+   "detail": "On small slates (19 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 18% of the winning lineups. His projected ownership: 2%.",
+   "evidence": {
+    "suggested_exposure": 18.42,
+    "own": 2.2
+   },
+   "strength": 2.025,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Jalen Wilson",
+   "team": "ATL",
+   "salary": 1000,
+   "proj": 3.2,
+   "own": 3.5,
+   "headline": "Jalen Wilson fits the winning profile, and the field is light on him",
+   "detail": "On small slates (19 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 18% of the winning lineups. His projected ownership: 3%.",
+   "evidence": {
+    "suggested_exposure": 18.42,
+    "own": 3.5
+   },
+   "strength": 1.866,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Tarris Reed Jr.",
+   "team": "SAS",
+   "salary": 3000,
+   "proj": 8.2,
+   "own": 4.1,
+   "headline": "Tarris Reed Jr. fits the winning profile, and the field is light on him",
+   "detail": "On small slates (19 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 18% of the winning lineups. His projected ownership: 4%.",
+   "evidence": {
+    "suggested_exposure": 18.42,
+    "own": 4.1
+   },
+   "strength": 1.785,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Ja'Kobi Gillespie",
+   "team": "SAS",
+   "salary": 1400,
+   "proj": 5.9,
+   "own": 6.0,
+   "headline": "Ja'Kobi Gillespie fits the winning profile, and the field is light on him",
+   "detail": "On small slates (19 in the history), players ranked 11\u201315 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 6%.",
+   "evidence": {
+    "suggested_exposure": 18.97,
+    "own": 6.0
+   },
+   "strength": 1.621,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Carter Bryant",
+   "team": "SAS",
+   "salary": 4200,
+   "proj": 15.1,
+   "own": 8.2,
+   "headline": "Carter Bryant fits the winning profile, and the field is light on him",
+   "detail": "On small slates (19 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 18% of the winning lineups. His projected ownership: 8%.",
+   "evidence": {
+    "suggested_exposure": 18.42,
+    "own": 8.2
+   },
+   "strength": 1.279,
+   "strong": false
+  }
+ ],
+ "size_bucket": "small",
+ "history_slates": 19
+}

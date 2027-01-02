@@ -1,0 +1,140 @@
+﻿Position,Name + ID,Name,ID,Roster Position,Salary,Game Info,TeamAbbrev,AvgPointsPerGame,Status,Starting
+C,Nikola Jokic (45568935) (LOCKED),Nikola Jokic,45568935,C/UTIL,11100,Final,DEN,54.1,,Starter
+SF/PF,Franz Wagner (45568940) (LOCKED),Franz Wagner,45568940,SF/PF/F/UTIL,9000,Final,ORL,46.9,,
+PG,Jamal Murray (45568937) (LOCKED),Jamal Murray,45568937,PG/G/UTIL,8900,Final,DEN,45.6,,Starter
+PF,Jalen Johnson (45568944) (LOCKED),Jalen Johnson,45568944,PF/F/UTIL,8800,Final,ATL,42.2,,
+SG,Anthony Edwards (45568947) (LOCKED),Anthony Edwards,45568947,SG/G/UTIL,8700,Final,MIN,50.8,,
+PG,LaMelo Ball (45568950) (LOCKED),LaMelo Ball,45568950,PG/G/UTIL,8600,Final,MIN,37.1,,Starter
+PF,Paolo Banchero (45568953) (LOCKED),Paolo Banchero,45568953,PF/F/UTIL,8500,Final,ORL,45.4,,
+SG,Donovan Mitchell (45568956) (LOCKED),Donovan Mitchell,45568956,SG/G/UTIL,8300,Final,CLE,42.9,,Starter
+PG,Tyrese Haliburton (45568959) (LOCKED),Tyrese Haliburton,45568959,PG/G/UTIL,8100,Final,IND,39.7,,
+PF,Jaden McDaniels (45568962) (LOCKED),Jaden McDaniels,45568962,PF/F/UTIL,8000,Final,MIN,35.1,,Starter
+SG/SF,Dyson Daniels (45568965) (LOCKED),Dyson Daniels,45568965,SG/SF/F/G/UTIL,8000,Final,ATL,36,,Starter
+SG/SF,Nickeil Alexander-Walker (45568970) (LOCKED),Nickeil Alexander-Walker,45568970,SG/SF/F/G/UTIL,7700,Final,ATL,33.7,,Starter
+PG,James Harden (45568975) (LOCKED),James Harden,45568975,PG/G/UTIL,7600,Final,CLE,38,,Starter
+C,Kel'el Ware (45568978) (LOCKED),Kel'el Ware,45568978,C/UTIL,7500,Final,MIL,29.4,,Starter
+PF,Pascal Siakam (45568980) (LOCKED),Pascal Siakam,45568980,PF/F/UTIL,7400,Final,IND,35.6,,Starter
+PG,Jalen Suggs (45568983) (LOCKED),Jalen Suggs,45568983,PG/G/UTIL,7300,Final,ORL,30.5,,Starter
+SG,Tyler Herro (45568986) (LOCKED),Tyler Herro,45568986,SG/G/UTIL,7200,Final,MIL,34.8,,Starter
+SG/SF,Brandon Ingram (45568989) (LOCKED),Brandon Ingram,45568989,SG/SF/F/G/UTIL,7100,Final,LAC,28.7,,Starter
+C,Onyeka Okongwu (45568994) (LOCKED),Onyeka Okongwu,45568994,C/UTIL,7000,Final,ATL,33.1,,Starter
+PG,Darius Garland (45568996) (LOCKED),Darius Garland,45568996,PG/G/UTIL,7000,Final,LAC,32.9,,Starter
+PF/C,Evan Mobley (45568999) (LOCKED),Evan Mobley,45568999,PF/C/F/UTIL,7000,Final,CLE,35.8,,Starter
+SG/SF,Desmond Bane (45569003) (LOCKED),Desmond Bane,45569003,SG/SF/F/G/UTIL,6900,Final,ORL,32.1,,Starter
+SG,Ayo Dosunmu (45569008) (LOCKED),Ayo Dosunmu,45569008,SG/G/UTIL,6800,Final,MIN,32.3,,Starter
+PG/SG,Andrew Nembhard (45569011) (LOCKED),Andrew Nembhard,45569011,PG/SG/G/UTIL,6700,Final,IND,28.7,,Starter
+PG,Ryan Rollins (45569015) (LOCKED),Ryan Rollins,45569015,PG/G/UTIL,6600,Final,MIL,27.3,,
+PG/SG,Brayden Burries (45569018) (LOCKED),Brayden Burries,45569018,PG/SG/G/UTIL,6500,Final,MIL,27,,Starter
+C,Rudy Gobert (45569022) (LOCKED),Rudy Gobert,45569022,C/UTIL,6500,Final,MIN,30.9,,Starter
+C,Ivica Zubac (45569024) (LOCKED),Ivica Zubac,45569024,C/UTIL,6500,Final,IND,29,,Starter
+SG/SF,Anthony Black (45569026) (LOCKED),Anthony Black,45569026,SG/SF/F/G/UTIL,6400,Final,ORL,31.6,,
+PG/SG,Bones Hyland (45569031) (LOCKED),Bones Hyland,45569031,PG/SG/G/UTIL,6300,Final,MIN,23.7,,
+SF/PF,Jonathan Kuminga (45569035) (LOCKED),Jonathan Kuminga,45569035,SF/PF/F/UTIL,6000,Final,MIN,28.1,,
+C,Jarrett Allen (45569039) (LOCKED),Jarrett Allen,45569039,C/UTIL,5800,Final,CLE,29.9,,Starter
+PF,Aaron Gordon (45569041) (LOCKED),Aaron Gordon,45569041,PF/F/UTIL,5800,Final,LAC,23.3,,Starter
+PG/SG,Aaron Wiggins (45569044) (LOCKED),Aaron Wiggins,45569044,PG/SG/G/UTIL,5800,Final,ATL,24,,
+PF/C,Wendell Carter Jr. (45569048) (LOCKED),Wendell Carter Jr.,45569048,PF/C/F/UTIL,5700,Final,ORL,27.9,,Starter
+PG,Kingston Flemings (45569052) (LOCKED),Kingston Flemings,45569052,PG/G/UTIL,5700,Final,ATL,22.8,,Starter
+SF/PF,Terrence Shannon Jr. (45569055) (LOCKED),Terrence Shannon Jr.,45569055,SF/PF/F/UTIL,5600,Final,MIN,22.9,,
+SF/PF,Kelly Oubre Jr. (45569059) (LOCKED),Kelly Oubre Jr.,45569059,SF/PF/F/UTIL,5500,Final,IND,23.5,,Starter
+PG/SG,Keaton Wagler (45569063) (LOCKED),Keaton Wagler,45569063,PG/SG/G/UTIL,5400,Final,LAC,21.2,,
+SG/SF,Aaron Nesmith (45569067) (LOCKED),Aaron Nesmith,45569067,SG/SF/F/G/UTIL,5400,Final,IND,24.3,,Starter
+PF/C,Nikola Vucevic (45569072) (LOCKED),Nikola Vucevic,45569072,PF/C/F/UTIL,5400,Final,ORL,15.9,,Starter
+SF,Jaime Jaquez Jr. (45569076) (LOCKED),Jaime Jaquez Jr.,45569076,SF/F/UTIL,5400,Final,MIL,27.1,,
+SF,Max Strus (45569079) (LOCKED),Max Strus,45569079,SF/F/UTIL,5300,Final,LAC,20.6,,
+C,Brook Lopez (45569082) (LOCKED),Brook Lopez,45569082,C/UTIL,5200,Final,LAC,25.4,,Starter
+PF,Rui Hachimura (45569084) (LOCKED),Rui Hachimura,45569084,PF/F/UTIL,5200,Final,DEN,26.8,,
+SG/SF,Cameron Johnson (45569087) (LOCKED),Cameron Johnson,45569087,SG/SF/F/G/UTIL,5000,Final,DEN,23.3,,Starter
+SF/PF,Tristan da Silva (45569092) (LOCKED),Tristan da Silva,45569092,SF/PF/F/UTIL,4900,Final,ORL,23.5,,Starter
+SG/SF,Christian Braun (45569096) (LOCKED),Christian Braun,45569096,SG/SF/F/G/UTIL,4900,Final,DEN,25.7,,Starter
+PF,Kyle Kuzma (45569101) (LOCKED),Kyle Kuzma,45569101,PF/F/UTIL,4900,Final,MIL,25.5,,
+SF/PF,Luguentz Dort (45569104) (LOCKED),Luguentz Dort,45569104,SF/PF/F/UTIL,4800,Final,ATL,19.8,,Starter
+C,Myles Turner (45569108) (LOCKED),Myles Turner,45569108,C/UTIL,4800,Final,MIL,25.1,,
+SF/PF,Derrick Jones Jr. (45569110) (LOCKED),Derrick Jones Jr.,45569110,SF/PF/F/UTIL,4700,Final,DEN,21.8,,
+PG,CJ McCollum (45569114) (LOCKED),CJ McCollum,45569114,PG/G/UTIL,4700,Final,ATL,26,,
+PF/C,Trey Lyles (45569117) (LOCKED),Trey Lyles,45569117,PF/C/F/UTIL,4600,Final,MIN,17.3,,
+PF/C,Obi Toppin (45569121) (LOCKED),Obi Toppin,45569121,PF/C/F/UTIL,4600,Final,IND,20.6,,
+PF/C,Baba Miller (45569125) (LOCKED),Baba Miller,45569125,PF/C/F/UTIL,4500,Final,LAC,13.1,,
+SG/SF,Kobe Sanders (45569129) (LOCKED),Kobe Sanders,45569129,SG/SF/F/G/UTIL,4400,Final,LAC,13.8,,Starter
+PG/SG,Kevin Porter Jr. (45569134) (LOCKED),Kevin Porter Jr.,45569134,PG/SG/G/UTIL,4400,Final,ORL,22.1,,
+PG/SG,Donte DiVincenzo (45569138) (LOCKED),Donte DiVincenzo,45569138,PG/SG/G/UTIL,4400,Final,MIN,19.5,,
+SF/PF,Peyton Watson (45569142) (LOCKED),Peyton Watson,45569142,SF/PF/F/UTIL,4300,Final,CLE,23.6,,
+PG,T.J. McConnell (45569146) (LOCKED),T.J. McConnell,45569146,PG/G/UTIL,4300,Final,IND,19.2,,
+PG/SG,Kasparas Jakucionis (45569149) (LOCKED),Kasparas Jakucionis,45569149,PG/SG/G/UTIL,4200,Final,MIL,17.6,,
+SG/SF,Julian Strawther (45569153) (LOCKED),Julian Strawther,45569153,SG/SF/F/G/UTIL,4200,Final,DEN,20.3,,
+SG/SF,Sam Merrill (45569158) (LOCKED),Sam Merrill,45569158,SG/SF/F/G/UTIL,4100,Final,CLE,19.7,,Starter
+C,Joan Beringer (45569163) (LOCKED),Joan Beringer,45569163,C/UTIL,4100,Final,MIN,17.7,,
+SG/SF,Corey Kispert (45569165) (LOCKED),Corey Kispert,45569165,SG/SF/F/G/UTIL,4100,Final,ATL,16.9,,
+SF/PF,Ousmane Dieng (45569170) (LOCKED),Ousmane Dieng,45569170,SF/PF/F/UTIL,4100,Final,MIL,16.1,,
+SG/SF,AJ Green (45569174) (LOCKED),AJ Green,45569174,SG/SF/F/G/UTIL,4000,Final,MIL,12.2,,Starter
+PG,Kris Dunn (45569179) (LOCKED),Kris Dunn,45569179,PG/G/UTIL,3900,Final,DEN,20.8,,Starter
+SF,Jalen Slawson (45569182) (LOCKED),Jalen Slawson,45569182,SF/F/UTIL,3800,Final,IND,14,,
+SF/PF,Nate Ament (45569185) (LOCKED),Nate Ament,45569185,SF/PF/F/UTIL,3800,Final,MIL,13.7,,
+C,Yanic Konan Niederhauser (45569189) (LOCKED),Yanic Konan Niederhauser,45569189,C/UTIL,3800,Final,LAC,15.3,,
+PF/C,Zuby Ejiofor (45569191) (LOCKED),Zuby Ejiofor,45569191,PF/C/F/UTIL,3700,Final,ATL,15.2,,
+C,Isaiah Jackson (45569195) (LOCKED),Isaiah Jackson,45569195,C/UTIL,3700,Final,LAC,17.9,,
+PG/SF,Zyon Pullin (45569197) (LOCKED),Zyon Pullin,45569197,PG/SF/F/G/UTIL,3700,Final,MIN,11.1,,
+C,Trevon Brazile (45569202) (LOCKED),Trevon Brazile,45569202,C/UTIL,3600,Final,DEN,14.5,,
+SF/PF,Gradey Dick (45569204) (LOCKED),Gradey Dick,45569204,SF/PF/F/UTIL,3600,Final,LAC,13.2,,
+SF,Cody Williams (45569208) (LOCKED),Cody Williams,45569208,SF/F/UTIL,3600,Final,MIN,4.9,,Starter
+PG,Bradley Beal (45569211) (LOCKED),Bradley Beal,45569211,PG/G/UTIL,3600,Final,LAC,0,,
+SF,Jaylen Clark (45569214) (LOCKED),Jaylen Clark,45569214,SF/F/UTIL,3500,Final,MIN,10.2,,
+PG/SG,Blake Wesley (45569217) (LOCKED),Blake Wesley,45569217,PG/SG/G/UTIL,3500,Final,IND,12,,
+PF/C,Marvin Bagley III (45569221) (LOCKED),Marvin Bagley III,45569221,PF/C/F/UTIL,3400,Final,DEN,13.4,,
+SF/PF,Jamal Cain (45569225) (LOCKED),Jamal Cain,45569225,SF/PF/F/UTIL,3400,Final,ORL,8.8,,
+PG,Craig Porter Jr. (45569229) (LOCKED),Craig Porter Jr.,45569229,PG/G/UTIL,3400,Final,CLE,11,,
+C,Jock Landale (45569232) (LOCKED),Jock Landale,45569232,C/UTIL,3400,Final,ATL,17.1,,
+PG,Braden Smith (45569234) (LOCKED),Braden Smith,45569234,PG/G/UTIL,3400,Final,IND,11.7,,
+PF/C,Pete Nance (45569237) (LOCKED),Pete Nance,45569237,PF/C/F/UTIL,3400,Final,MIL,12.2,,Starter
+PG,Jalen Pickett (45569241) (LOCKED),Jalen Pickett,45569241,PG/G/UTIL,3400,Final,LAC,11.1,,
+SF/PF,Jarace Walker (45569244) (LOCKED),Jarace Walker,45569244,SF/PF/F/UTIL,3300,Final,IND,13.8,,
+C,Thomas Bryant (45569248) (LOCKED),Thomas Bryant,45569248,C/UTIL,3300,Final,CLE,13.7,,
+SG/SF,Cam Christie (45569250) (LOCKED),Cam Christie,45569250,SG/SF/F/G/UTIL,3300,Final,LAC,5.7,,
+PG,Tyrese Proctor (45569255) (LOCKED),Tyrese Proctor,45569255,PG/G/UTIL,3200,Final,CLE,13.4,,
+C,Jericho Sims (45569258) (LOCKED),Jericho Sims,45569258,C/UTIL,3200,Final,MIL,5.6,,
+PG,RayJ Dennis (45569260) (LOCKED),RayJ Dennis,45569260,PG/G/UTIL,3200,Final,ATL,10.9,,
+C,Colin Castleton (45569263) (LOCKED),Colin Castleton,45569263,C/UTIL,3200,Final,ORL,5.3,,
+PF/C,Johni Broome (45569265) (LOCKED),Johni Broome,45569265,PF/C/F/UTIL,3200,Final,MIN,7.2,,
+SG/SF,Meleek Thomas (45569269) (LOCKED),Meleek Thomas,45569269,SG/SF/F/G/UTIL,3100,Final,CLE,19.4,,
+C,Jay Huff (45569274) (LOCKED),Jay Huff,45569274,C/UTIL,3100,Final,IND,11.7,,
+SF/PF,Bryce Hopkins (45569276) (LOCKED),Bryce Hopkins,45569276,SF/PF/F/UTIL,3100,Final,DEN,8.5,,
+PG/SF,Isaiah Evans (45569280) (LOCKED),Isaiah Evans,45569280,PG/SF/F/G/UTIL,3100,Final,MIN,3,,
+PG/SG,Cormac Ryan (45569285) (LOCKED),Cormac Ryan,45569285,PG/SG/G/UTIL,3100,Final,MIL,5.3,,
+SG/SF,Jalen Wilson (45569289) (LOCKED),Jalen Wilson,45569289,SG/SF/F/G/UTIL,3100,Final,ATL,9.7,,
+C,Larry Nance Jr. (45569294) (LOCKED),Larry Nance Jr.,45569294,C/UTIL,3000,Final,IND,9.5,,
+PG/SG,Jevon Carter (45569296) (LOCKED),Jevon Carter,45569296,PG/SG/G/UTIL,3000,Final,ORL,9,,
+C,Goga Bitadze (45569300) (LOCKED),Goga Bitadze,45569300,C/UTIL,3000,Final,ORL,17,,
+SF/PF,Mario Hezonja (45569302) (LOCKED),Mario Hezonja,45569302,SF/PF/F/UTIL,3000,Final,CLE,16.6,,
+PG,Tyus Jones (45569306) (LOCKED),Tyus Jones,45569306,PG/G/UTIL,3000,Final,DEN,5.4,,
+PG,Quenton Jackson (45569309) (LOCKED),Quenton Jackson,45569309,PG/G/UTIL,3000,Final,IND,20.3,,
+PG/SG,Jase Richardson (45569312) (LOCKED),Jase Richardson,45569312,PG/SG/G/UTIL,3000,Final,ORL,10.5,,
+PF,Jaylon Tyson (45569316) (LOCKED),Jaylon Tyson,45569316,PF/F/UTIL,3000,Final,CLE,15.2,,
+PG/SG,Alex Morales (45569319) (LOCKED),Alex Morales,45569319,PG/SG/G/UTIL,3000,Final,ORL,4.1,,
+PG,Ryan Nembhard (45569323) (LOCKED),Ryan Nembhard,45569323,PG/G/UTIL,3000,Final,DEN,8.4,,
+SF/PF,Alpha Diallo (45569326) (LOCKED),Alpha Diallo,45569326,SF/PF/F/UTIL,3000,Final,DEN,3.9,,
+SG,Spencer Jones (45569330) (LOCKED),Spencer Jones,45569330,SG/G/UTIL,3000,Final,DEN,8.1,,
+SF/PF,Norchad Omier (45569333) (LOCKED),Norchad Omier,45569333,SF/PF/F/UTIL,3000,Final,CLE,11.3,,
+PG/SG,Caris LeVert (45569337) (LOCKED),Caris LeVert,45569337,PG/SG/G/UTIL,3000,Final,MIL,6.9,,
+SF,Kobe Brown (45569341) (LOCKED),Kobe Brown,45569341,SF/F/UTIL,3000,Final,IND,7,,
+SF/PF,Nick Martinelli (45569344) (LOCKED),Nick Martinelli,45569344,SF/PF/F/UTIL,3000,Final,LAC,6,,
+C,Dorian Finney-Smith (45569348) (LOCKED),Dorian Finney-Smith,45569348,C/UTIL,3000,Final,ATL,2.7,,
+C,DaRon Holmes II (45569350) (LOCKED),DaRon Holmes II,45569350,C/UTIL,3000,Final,DEN,2.3,,
+C,Zeke Nnaji (45569352) (LOCKED),Zeke Nnaji,45569352,C/UTIL,3000,Final,LAC,4.3,,
+C,Bogoljub Markovic (45569354) (LOCKED),Bogoljub Markovic,45569354,C/UTIL,3000,Final,MIL,2.8,,
+SG/SF,Johnny Furphy (45569356) (LOCKED),Johnny Furphy,45569356,SG/SF/F/G/UTIL,3000,Final,IND,7.8,,
+C,Asa Newell (45569361) (LOCKED),Asa Newell,45569361,C/UTIL,3000,Final,ATL,9,,
+SF,Cam Whitmore (45569363) (LOCKED),Cam Whitmore,45569363,SF/F/UTIL,3000,Final,DEN,6.2,,
+PF,Zack Austin (45569366) (LOCKED),Zack Austin,45569366,PF/F/UTIL,3000,Final,CLE,4.4,,
+C,Khalifa Diop (45569369) (LOCKED),Khalifa Diop,45569369,C/UTIL,3000,Final,CLE,1,,
+C,Rocco Zikarsky (45569371) (LOCKED),Rocco Zikarsky,45569371,C/UTIL,3000,Final,MIN,0.4,,
+C,Ernest Udeh Jr. (45569373) (LOCKED),Ernest Udeh Jr.,45569373,C/UTIL,3000,Final,CLE,2.8,,
+C,Rafael Castro (45569375) (LOCKED),Rafael Castro,45569375,C/UTIL,3000,Final,ATL,4.3,,
+PG/SG,Ben Sheppard (45569377) (LOCKED),Ben Sheppard,45569377,PG/SG/G/UTIL,3000,Final,IND,4.8,,
+PG/SG,Kam Jones (45569381) (LOCKED),Kam Jones,45569381,PG/SG/G/UTIL,3000,Final,MIL,3.5,,
+SF/PF,Nae'Qwan Tomlin (45569385) (LOCKED),Nae'Qwan Tomlin,45569385,SF/PF/F/UTIL,3000,Final,CLE,0,,
+C,Mouhamed Gueye (45569389) (LOCKED),Mouhamed Gueye,45569389,C/UTIL,3000,Final,ATL,0,,
+C,Henri Veesaar (45569391) (LOCKED),Henri Veesaar,45569391,C/UTIL,3000,Final,ATL,0,,
+PG,Jordan Miller (45569393) (LOCKED),Jordan Miller,45569393,PG/G/UTIL,3000,Final,LAC,0,,
+SF,Noah Penda (45569396) (LOCKED),Noah Penda,45569396,SF/F/UTIL,3000,Final,ORL,0,,
+C,Izaiyah Nelson (45569399) (LOCKED),Izaiyah Nelson,45569399,C/UTIL,3000,Final,ORL,0,,
+PF,Jonathan Isaac (45569401) (LOCKED),Jonathan Isaac,45569401,PF/F/UTIL,3000,Final,ORL,0,,

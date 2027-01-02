@@ -1,0 +1,213 @@
+{
+ "slate_id": 158416,
+ "updated_at": "2026-12-20T06:28:16.246385+00:00",
+ "kind": "showdown",
+ "games": 1,
+ "cards": [
+  {
+   "type": "same_situation",
+   "player": "DaRon Holmes II",
+   "team": "DEN",
+   "salary": 1000,
+   "proj": 0.0,
+   "own": 0.6,
+   "headline": "DaRon Holmes II without Trevon Brazile",
+   "detail": "Averaged 7.0 DK pts in 26 games without them (vs 1.9 with). Hit 6x tonight's salary (6+ pts) in 14 of 26.",
+   "evidence": {
+    "games_without": 26,
+    "avg_without": 7.0,
+    "z": 3.64,
+    "avg_with": 1.9,
+    "hits_6x": 14,
+    "last_without": "2026-04-23"
+   },
+   "strength": 3.643,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Jarred Vanderbilt",
+   "team": "LAL",
+   "salary": 1000,
+   "proj": 4.8,
+   "own": 9.1,
+   "headline": "Jarred Vanderbilt without Luka Doncic, Matisse Thybulle",
+   "detail": "Averaged 14.3 DK pts in 23 games without them (vs 7.5 with). Hit 6x tonight's salary (6+ pts) in 20 of 23.",
+   "evidence": {
+    "games_without": 23,
+    "avg_without": 14.3,
+    "z": 3.49,
+    "avg_with": 7.5,
+    "hits_6x": 20,
+    "last_without": "2026-05-11"
+   },
+   "strength": 3.485,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Nikola Jokic",
+   "team": "DEN",
+   "salary": 12400,
+   "proj": 57.7,
+   "own": 80.0,
+   "headline": "Nikola Jokic without Trevon Brazile",
+   "detail": "Averaged 65.9 DK pts in 70 games without them (vs 55.8 with). Hit 6x tonight's salary (74+ pts) in 16 of 70.",
+   "evidence": {
+    "games_without": 70,
+    "avg_without": 65.9,
+    "z": 3.34,
+    "avg_with": 55.8,
+    "hits_6x": 16,
+    "last_without": "2026-04-27"
+   },
+   "strength": 3.345,
+   "strong": true
+  },
+  {
+   "type": "surprise_start",
+   "player": "Ziaire Williams",
+   "team": "LAL",
+   "salary": 2400,
+   "proj": 22.7,
+   "own": 80.0,
+   "headline": "Ziaire Williams is starting (0 starts in his last 10)",
+   "detail": "Projected 29 minutes now. Historically 7.0% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.0
+   },
+   "strength": 1.5,
+   "strong": true
+  },
+  {
+   "type": "winning_profile",
+   "player": "Arthur Kaluma",
+   "team": "LAL",
+   "salary": 1000,
+   "proj": 0.2,
+   "own": 0.7,
+   "headline": "Arthur Kaluma fits the winning profile, and the field is light on him",
+   "detail": "On small slates (15 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 19.23,
+    "own": 0.7
+   },
+   "strength": 2.322,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Chris Manon",
+   "team": "LAL",
+   "salary": 1000,
+   "proj": 0.2,
+   "own": 0.7,
+   "headline": "Chris Manon fits the winning profile, and the field is light on him",
+   "detail": "On small slates (15 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 19.23,
+    "own": 0.7
+   },
+   "strength": 2.322,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Carson Cooper",
+   "team": "LAL",
+   "salary": 1000,
+   "proj": 0.8,
+   "own": 0.9,
+   "headline": "Carson Cooper fits the winning profile, and the field is light on him",
+   "detail": "On small slates (15 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 19.23,
+    "own": 0.9
+   },
+   "strength": 2.293,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Spencer Jones",
+   "team": "DEN",
+   "salary": 1000,
+   "proj": 1.2,
+   "own": 1.0,
+   "headline": "Spencer Jones fits the winning profile, and the field is light on him",
+   "detail": "On small slates (15 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 19.23,
+    "own": 1.0
+   },
+   "strength": 2.283,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Cam Whitmore",
+   "team": "DEN",
+   "salary": 1000,
+   "proj": 1.3,
+   "own": 1.1,
+   "headline": "Cam Whitmore fits the winning profile, and the field is light on him",
+   "detail": "On small slates (15 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 19.23,
+    "own": 1.1
+   },
+   "strength": 2.271,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Julian Strawther",
+   "team": "DEN",
+   "salary": 3400,
+   "proj": 6.2,
+   "own": 1.6,
+   "headline": "Julian Strawther fits the winning profile, and the field is light on him",
+   "detail": "On small slates (15 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 2%.",
+   "evidence": {
+    "suggested_exposure": 19.23,
+    "own": 1.6
+   },
+   "strength": 2.204,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Derrick Jones Jr.",
+   "team": "DEN",
+   "salary": 5200,
+   "proj": 9.3,
+   "own": 1.9,
+   "headline": "Derrick Jones Jr. fits the winning profile, and the field is light on him",
+   "detail": "On small slates (15 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 2%.",
+   "evidence": {
+    "suggested_exposure": 19.23,
+    "own": 1.9
+   },
+   "strength": 2.168,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Ryan Nembhard",
+   "team": "DEN",
+   "salary": 1400,
+   "proj": 4.1,
+   "own": 2.8,
+   "headline": "Ryan Nembhard fits the winning profile, and the field is light on him",
+   "detail": "On small slates (15 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 3%.",
+   "evidence": {
+    "suggested_exposure": 19.23,
+    "own": 2.8
+   },
+   "strength": 2.054,
+   "strong": false
+  }
+ ],
+ "size_bucket": "small",
+ "history_slates": 15
+}

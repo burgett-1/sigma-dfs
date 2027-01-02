@@ -1,0 +1,385 @@
+{
+ "date": "2027-01-02",
+ "teams": {
+  "CHA": {
+   "status": "confirmed",
+   "starters": [
+    "Brandon Miller",
+    "Grayson Allen",
+    "Dennis Schr\u00f6der",
+    "Naz Reid",
+    "Moussa Diabat\u00e9"
+   ],
+   "positions": [
+    "SG",
+    "SF",
+    "PG",
+    "PF",
+    "C"
+   ],
+   "game_id": "0022600492",
+   "source": "NBA.com"
+  },
+  "CLE": {
+   "status": "confirmed",
+   "starters": [
+    "Donovan Mitchell",
+    "Sam Merrill",
+    "James Harden",
+    "Peyton Watson",
+    "Evan Mobley"
+   ],
+   "positions": [
+    "SG",
+    "SF",
+    "PG",
+    "PF",
+    "C"
+   ],
+   "game_id": "0022600492",
+   "source": "NBA.com"
+  },
+  "DEN": {
+   "status": "expected",
+   "starters": [
+    "Julian Strawther",
+    "Christian Braun",
+    "Jamal Murray",
+    "Cameron Johnson",
+    "Nikola Joki\u0107"
+   ],
+   "positions": [
+    "SG",
+    "SF",
+    "PG",
+    "PF",
+    "C"
+   ],
+   "game_id": "0022600493",
+   "source": "NBA.com"
+  },
+  "NYK": {
+   "status": "expected",
+   "starters": [
+    "Josh Hart",
+    "Mikal Bridges",
+    "Jalen Brunson",
+    "OG Anunoby",
+    "Karl-Anthony Towns"
+   ],
+   "positions": [
+    "SG",
+    "SF",
+    "PG",
+    "PF",
+    "C"
+   ],
+   "game_id": "0022600493",
+   "source": "NBA.com"
+  },
+  "IND": {
+   "status": "expected",
+   "starters": [
+    "Aaron Nesmith",
+    "Kelly Oubre Jr.",
+    "Andrew Nembhard",
+    "Pascal Siakam",
+    "Ivica Zubac"
+   ],
+   "positions": [
+    "SG",
+    "SF",
+    "PG",
+    "PF",
+    "C"
+   ],
+   "game_id": "0022600494",
+   "source": "NBA.com"
+  },
+  "MIN": {
+   "status": "expected",
+   "starters": [
+    "Ayo Dosunmu",
+    "Cody Williams",
+    "LaMelo Ball",
+    "Jaden McDaniels",
+    "Rudy Gobert"
+   ],
+   "positions": [
+    "SG",
+    "SF",
+    "PG",
+    "PF",
+    "C"
+   ],
+   "game_id": "0022600494",
+   "source": "NBA.com"
+  },
+  "NOP": {
+   "status": "expected",
+   "starters": [
+    "Jalen Green",
+    "Michael Porter Jr.",
+    "Jeremiah Fears",
+    "Zion Williamson",
+    "DeAndre Jordan"
+   ],
+   "positions": [
+    "SG",
+    "SF",
+    "PG",
+    "PF",
+    "C"
+   ],
+   "game_id": "0022600495",
+   "source": "NBA.com"
+  },
+  "MIA": {
+   "status": "expected",
+   "starters": [
+    "Klay Thompson",
+    "Pelle Larsson",
+    "Davion Mitchell",
+    "Giannis Antetokounmpo",
+    "Bam Adebayo"
+   ],
+   "positions": [
+    "SG",
+    "SF",
+    "PG",
+    "PF",
+    "C"
+   ],
+   "game_id": "0022600495",
+   "source": "NBA.com"
+  },
+  "ATL": {
+   "status": "expected",
+   "starters": [
+    "Nickeil Alexander-Walker",
+    "Dyson Daniels",
+    "Kingston Flemings",
+    "Luguentz Dort",
+    "Onyeka Okongwu"
+   ],
+   "positions": [
+    "SG",
+    "SF",
+    "PG",
+    "PF",
+    "C"
+   ],
+   "game_id": "0022600496",
+   "source": "NBA.com"
+  },
+  "DAL": {
+   "status": "expected",
+   "starters": [
+    "Caleb Martin",
+    "Zaccharie Risacher",
+    "Walter Clayton Jr.",
+    "Morez Johnson Jr.",
+    "Daniel Gafford"
+   ],
+   "positions": [
+    "SG",
+    "SF",
+    "PG",
+    "PF",
+    "C"
+   ],
+   "game_id": "0022600496",
+   "source": "NBA.com"
+  },
+  "CHI": {
+   "status": "expected",
+   "starters": [
+    "Norman Powell",
+    "Isaac Okoro",
+    "Tre Jones",
+    "Matas Buzelis",
+    "Nic Claxton"
+   ],
+   "positions": [
+    "SG",
+    "SF",
+    "PG",
+    "PF",
+    "C"
+   ],
+   "game_id": "0022600497",
+   "source": "NBA.com"
+  },
+  "LAL": {
+   "status": "expected",
+   "starters": [
+    "Austin Reaves",
+    "Matisse Thybulle",
+    "Luka Don\u010di\u0107",
+    "Jake LaRavia",
+    "Walker Kessler"
+   ],
+   "positions": [
+    "SG",
+    "SF",
+    "PG",
+    "PF",
+    "C"
+   ],
+   "game_id": "0022600497",
+   "source": "NBA.com"
+  },
+  "OKC": {
+   "status": "expected",
+   "starters": [
+    "Jared McCain",
+    "Kenrich Williams",
+    "Shai Gilgeous-Alexander",
+    "Alex Caruso",
+    "Isaiah Hartenstein"
+   ],
+   "positions": [
+    "SG",
+    "SF",
+    "PG",
+    "PF",
+    "C"
+   ],
+   "game_id": "0022600498",
+   "source": "NBA.com"
+  },
+  "UTA": {
+   "status": "expected",
+   "starters": [
+    "Ace Bailey",
+    "Lauri Markkanen",
+    "Keyonte George",
+    "Jaren Jackson Jr.",
+    "Jusuf Nurki\u0107"
+   ],
+   "positions": [
+    "SG",
+    "SF",
+    "PG",
+    "PF",
+    "C"
+   ],
+   "game_id": "0022600498",
+   "source": "NBA.com"
+  },
+  "GSW": {
+   "status": "expected",
+   "starters": [
+    "Will Richard",
+    "Gui Santos",
+    "Stephen Curry",
+    "Yaxel Lendeborg",
+    "Anthony Davis"
+   ],
+   "positions": [
+    "SG",
+    "SF",
+    "PG",
+    "PF",
+    "C"
+   ],
+   "game_id": "0022600499",
+   "source": "NBA.com"
+  },
+  "BKN": {
+   "status": "expected",
+   "starters": [
+    "Trey Murphy III",
+    "Danny Wolf",
+    "Mikel Brown Jr.",
+    "Julius Randle",
+    "Day'Ron Sharpe"
+   ],
+   "positions": [
+    "SG",
+    "SF",
+    "PG",
+    "PF",
+    "C"
+   ],
+   "game_id": "0022600499",
+   "source": "NBA.com"
+  },
+  "PHX": {
+   "status": "expected",
+   "starters": [
+    "Devin Booker",
+    "Ryan Dunn",
+    "Dejounte Murray",
+    "Miles Bridges",
+    "Khaman Maluach"
+   ],
+   "positions": [
+    "SG",
+    "SF",
+    "PG",
+    "PF",
+    "C"
+   ],
+   "game_id": "0022600500",
+   "source": "NBA.com"
+  },
+  "SAC": {
+   "status": "expected",
+   "starters": [
+    "Zach LaVine",
+    "De'Andre Hunter",
+    "Darius Acuff Jr.",
+    "Precious Achiuwa",
+    "Domantas Sabonis"
+   ],
+   "positions": [
+    "SG",
+    "SF",
+    "PG",
+    "PF",
+    "C"
+   ],
+   "game_id": "0022600500",
+   "source": "NBA.com"
+  },
+  "POR": {
+   "status": "expected",
+   "starters": [
+    "Jayson Kent",
+    "Toumani Camara",
+    "Ja Morant",
+    "Deni Avdija",
+    "Donovan Clingan"
+   ],
+   "positions": [
+    "SG",
+    "SF",
+    "PG",
+    "PF",
+    "C"
+   ],
+   "game_id": "0022600501",
+   "source": "NBA.com"
+  },
+  "BOS": {
+   "status": "expected",
+   "starters": [
+    "Jordan Walsh",
+    "Jayson Tatum",
+    "Derrick White",
+    "Paul George",
+    "Neemias Queta"
+   ],
+   "positions": [
+    "SG",
+    "SF",
+    "PG",
+    "PF",
+    "C"
+   ],
+   "game_id": "0022600501",
+   "source": "NBA.com"
+  }
+ }
+}

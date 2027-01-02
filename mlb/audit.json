@@ -1,0 +1,11 @@
+{
+ "version": 1,
+ "sport": "MLB",
+ "note": "MLB model, first season: read with care. Tested walk-forward on 2025\u201326 (83,250 hitter games, 9,250 starts). It beats a trailing-average baseline by about 1% on hitter and pitcher DK-points error, 2.5% on strikeouts and 1% on team runs, short of its targets. Hitters project about 0.2 pts high. Its outcome ranges are well calibrated and its postponement risk beats the base rate. No market data was used in the test.",
+ "scoring": {
+  "id": "mlb-v1",
+  "verified": false,
+  "source": "DraftKings MLB classic rules (W4.14.2; Stokastic 2026-08-03 for the 5-hitter rule); bonuses unverified",
+  "as_of": "2026-12-24"
+ }
+}

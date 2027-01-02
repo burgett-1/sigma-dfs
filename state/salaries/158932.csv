@@ -1,0 +1,71 @@
+﻿Position,Name + ID,Name,ID,Roster Position,Salary,Game Info,TeamAbbrev,AvgPointsPerGame,Status,Starting
+C,Nikola Jokic (45514094) (LOCKED),Nikola Jokic,45514094,CPT,18900,Final,DEN,54.8,,Starter
+SG,Anthony Edwards (45514123) (LOCKED),Anthony Edwards,45514123,CPT,14700,Final,MIN,50.8,,
+PG,LaMelo Ball (45514095) (LOCKED),LaMelo Ball,45514095,CPT,14400,Final,MIN,37.3,,Starter
+PG,Jamal Murray (45514096) (LOCKED),Jamal Murray,45514096,CPT,14100,Final,DEN,45.5,,Starter
+SF/PF,Jaden McDaniels (45514097) (LOCKED),Jaden McDaniels,45514097,CPT,13200,Final,MIN,35.2,,Starter
+C,Nikola Jokic (45514059) (LOCKED),Nikola Jokic,45514059,UTIL,12600,Final,DEN,54.8,,Starter
+SG,Ayo Dosunmu (45514098) (LOCKED),Ayo Dosunmu,45514098,CPT,12000,Final,MIN,31.9,,Starter
+C,Rudy Gobert (45514099) (LOCKED),Rudy Gobert,45514099,CPT,11400,Final,MIN,29.4,,Starter
+PG/SG,Bones Hyland (45514124) (LOCKED),Bones Hyland,45514124,CPT,11100,Final,MIN,23.7,,
+SF/PF,Jonathan Kuminga (45514100) (LOCKED),Jonathan Kuminga,45514100,CPT,10500,Final,MIN,28.1,,
+PG/SG,Terrence Shannon Jr. (45514101) (LOCKED),Terrence Shannon Jr.,45514101,CPT,9900,Final,MIN,22.9,,
+SG,Anthony Edwards (45514088) (LOCKED),Anthony Edwards,45514088,UTIL,9800,Final,MIN,50.8,,
+PG,LaMelo Ball (45514060) (LOCKED),LaMelo Ball,45514060,UTIL,9600,Final,MIN,37.3,,Starter
+PG,Jamal Murray (45514061) (LOCKED),Jamal Murray,45514061,UTIL,9400,Final,DEN,45.5,,Starter
+PF,Rui Hachimura (45514102) (LOCKED),Rui Hachimura,45514102,CPT,9300,Final,DEN,26.8,,
+SG/SF,Christian Braun (45514103) (LOCKED),Christian Braun,45514103,CPT,9000,Final,DEN,25.1,,Starter
+SF/PF,Jaden McDaniels (45514062) (LOCKED),Jaden McDaniels,45514062,UTIL,8800,Final,MIN,35.2,,Starter
+SG/SF,Cameron Johnson (45514104) (LOCKED),Cameron Johnson,45514104,CPT,8400,Final,DEN,23.1,,Starter
+PF/C,Trey Lyles (45514105) (LOCKED),Trey Lyles,45514105,CPT,8100,Final,MIN,17.4,,
+SG,Ayo Dosunmu (45514063) (LOCKED),Ayo Dosunmu,45514063,UTIL,8000,Final,MIN,31.9,,Starter
+C,Rudy Gobert (45514064) (LOCKED),Rudy Gobert,45514064,UTIL,7600,Final,MIN,29.4,,Starter
+PG/SG,Bones Hyland (45514089) (LOCKED),Bones Hyland,45514089,UTIL,7400,Final,MIN,23.7,,
+PF,Derrick Jones Jr. (45514106) (LOCKED),Derrick Jones Jr.,45514106,CPT,7200,Final,DEN,22.3,,Starter
+SF/PF,Jonathan Kuminga (45514065) (LOCKED),Jonathan Kuminga,45514065,UTIL,7000,Final,MIN,28.1,,
+C,Joan Beringer (45514125) (LOCKED),Joan Beringer,45514125,CPT,6900,Final,MIN,17.7,,
+PG/SG,Terrence Shannon Jr. (45514066) (LOCKED),Terrence Shannon Jr.,45514066,UTIL,6600,Final,MIN,22.9,,
+SG/SF,Donte DiVincenzo (45514107) (LOCKED),Donte DiVincenzo,45514107,CPT,6600,Final,MIN,23,,
+PF,Rui Hachimura (45514067) (LOCKED),Rui Hachimura,45514067,UTIL,6200,Final,DEN,26.8,,
+SG/SF,Christian Braun (45514068) (LOCKED),Christian Braun,45514068,UTIL,6000,Final,DEN,25.1,,Starter
+SG/SF,Julian Strawther (45514108) (LOCKED),Julian Strawther,45514108,CPT,6000,Final,DEN,20.1,,
+SF,Zyon Pullin (45514109) (LOCKED),Zyon Pullin,45514109,CPT,5700,Final,MIN,10.5,,
+SG/SF,Cameron Johnson (45514069) (LOCKED),Cameron Johnson,45514069,UTIL,5600,Final,DEN,23.1,,Starter
+PF/C,Trey Lyles (45514070) (LOCKED),Trey Lyles,45514070,UTIL,5400,Final,MIN,17.4,,
+SG,DeMar DeRozan (45514126) (LOCKED),DeMar DeRozan,45514126,CPT,5400,Final,DEN,17.1,,
+PG,Kris Dunn (45514110) (LOCKED),Kris Dunn,45514110,CPT,5100,Final,DEN,20.5,,
+PF,Derrick Jones Jr. (45514071) (LOCKED),Derrick Jones Jr.,45514071,UTIL,4800,Final,DEN,22.3,,Starter
+PF/C,Trevon Brazile (45514127) (LOCKED),Trevon Brazile,45514127,CPT,4800,Final,DEN,14.5,,
+C,Joan Beringer (45514090) (LOCKED),Joan Beringer,45514090,UTIL,4600,Final,MIN,17.7,,
+C,Marvin Bagley III (45514111) (LOCKED),Marvin Bagley III,45514111,CPT,4500,Final,DEN,12.9,,
+SG/SF,Donte DiVincenzo (45514072) (LOCKED),Donte DiVincenzo,45514072,UTIL,4400,Final,MIN,23,,
+SG,Jaylen Clark (45514128) (LOCKED),Jaylen Clark,45514128,CPT,4200,Final,MIN,10.2,,
+SG/SF,Julian Strawther (45514073) (LOCKED),Julian Strawther,45514073,UTIL,4000,Final,DEN,20.1,,
+SF,Zyon Pullin (45514074) (LOCKED),Zyon Pullin,45514074,UTIL,3800,Final,MIN,10.5,,
+SG,DeMar DeRozan (45514091) (LOCKED),DeMar DeRozan,45514091,UTIL,3600,Final,DEN,17.1,,
+PF/C,Johni Broome (45514112) (LOCKED),Johni Broome,45514112,CPT,3600,Final,MIN,5.3,,
+PG,Kris Dunn (45514075) (LOCKED),Kris Dunn,45514075,UTIL,3400,Final,DEN,20.5,,
+PF/C,Trevon Brazile (45514092) (LOCKED),Trevon Brazile,45514092,UTIL,3200,Final,DEN,14.5,,
+C,Marvin Bagley III (45514076) (LOCKED),Marvin Bagley III,45514076,UTIL,3000,Final,DEN,12.9,,
+SG,Cody Williams (45514113) (LOCKED),Cody Williams,45514113,CPT,3000,Final,MIN,2.2,,Starter
+SG,Jaylen Clark (45514093) (LOCKED),Jaylen Clark,45514093,UTIL,2800,Final,MIN,10.2,,
+PF/C,Johni Broome (45514077) (LOCKED),Johni Broome,45514077,UTIL,2400,Final,MIN,5.3,,
+SF,Bryce Hopkins (45514114) (LOCKED),Bryce Hopkins,45514114,CPT,2400,Final,DEN,8.3,,
+SG,Cody Williams (45514078) (LOCKED),Cody Williams,45514078,UTIL,2000,Final,MIN,2.2,,Starter
+PG,Isaiah Evans (45514115) (LOCKED),Isaiah Evans,45514115,CPT,1800,Final,MIN,2.9,,
+SF,Bryce Hopkins (45514079) (LOCKED),Bryce Hopkins,45514079,UTIL,1600,Final,DEN,8.3,,
+SF,Cam Whitmore (45514116) (LOCKED),Cam Whitmore,45514116,CPT,1500,Final,DEN,7.7,,
+SF,Alpha Diallo (45514117) (LOCKED),Alpha Diallo,45514117,CPT,1500,Final,DEN,4,,
+C,DaRon Holmes II (45514118) (LOCKED),DaRon Holmes II,45514118,CPT,1500,Final,DEN,2.1,,
+SG/SF,Spencer Jones (45514119) (LOCKED),Spencer Jones,45514119,CPT,1500,Final,DEN,8.1,,
+PG,Ryan Nembhard (45514120) (LOCKED),Ryan Nembhard,45514120,CPT,1500,Final,DEN,9.2,,
+PG,Tyus Jones (45514121) (LOCKED),Tyus Jones,45514121,CPT,1500,Final,DEN,5.6,,
+C,Rocco Zikarsky (45514122) (LOCKED),Rocco Zikarsky,45514122,CPT,1500,Final,MIN,0.4,,
+PG,Isaiah Evans (45514080) (LOCKED),Isaiah Evans,45514080,UTIL,1200,Final,MIN,2.9,,
+SF,Cam Whitmore (45514081) (LOCKED),Cam Whitmore,45514081,UTIL,1000,Final,DEN,7.7,,
+SF,Alpha Diallo (45514082) (LOCKED),Alpha Diallo,45514082,UTIL,1000,Final,DEN,4,,
+C,DaRon Holmes II (45514083) (LOCKED),DaRon Holmes II,45514083,UTIL,1000,Final,DEN,2.1,,
+SG/SF,Spencer Jones (45514084) (LOCKED),Spencer Jones,45514084,UTIL,1000,Final,DEN,8.1,,
+PG,Ryan Nembhard (45514085) (LOCKED),Ryan Nembhard,45514085,UTIL,1000,Final,DEN,9.2,,
+PG,Tyus Jones (45514086) (LOCKED),Tyus Jones,45514086,UTIL,1000,Final,DEN,5.6,,
+C,Rocco Zikarsky (45514087) (LOCKED),Rocco Zikarsky,45514087,UTIL,1000,Final,MIN,0.4,,

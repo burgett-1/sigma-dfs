@@ -1,0 +1,71 @@
+﻿Position,Name + ID,Name,ID,Roster Position,Salary,Game Info,TeamAbbrev,AvgPointsPerGame,Status,Starting
+PG/SF,Cooper Flagg (45532977) (LOCKED),Cooper Flagg,45532977,CPT,18900,Final,DAL,55.5,,Starter
+PF,Giannis Antetokounmpo (45532978) (LOCKED),Giannis Antetokounmpo,45532978,CPT,18000,Final,MIA,54.3,,Starter
+C,Bam Adebayo (45532979) (LOCKED),Bam Adebayo,45532979,CPT,12900,Final,MIA,39.9,,Starter
+PG/SF,Cooper Flagg (45532942) (LOCKED),Cooper Flagg,45532942,UTIL,12600,Final,DAL,55.5,,Starter
+PG,Kyrie Irving (45532980) (LOCKED),Kyrie Irving,45532980,CPT,12300,Final,DAL,34.9,,
+PF,Giannis Antetokounmpo (45532943) (LOCKED),Giannis Antetokounmpo,45532943,UTIL,12000,Final,MIA,54.3,,Starter
+C,Daniel Gafford (45532981) (LOCKED),Daniel Gafford,45532981,CPT,11400,Final,DAL,25.7,,Starter
+PG,Davion Mitchell (45532982) (LOCKED),Davion Mitchell,45532982,CPT,10500,Final,MIA,34,,Starter
+C,PJ Washington (45532983) (LOCKED),PJ Washington,45532983,CPT,10200,Final,DAL,27.9,,
+SG/SF,Zaccharie Risacher (45532984) (LOCKED),Zaccharie Risacher,45532984,CPT,9300,Final,DAL,20.6,,Starter
+PF/C,Morez Johnson (45532985) (LOCKED),Morez Johnson,45532985,CPT,9000,Final,DAL,18.3,,Starter
+SG,Caleb Martin (45532986) (LOCKED),Caleb Martin,45532986,CPT,8700,Final,DAL,19.5,,Starter
+C,Bam Adebayo (45532944) (LOCKED),Bam Adebayo,45532944,UTIL,8600,Final,MIA,39.9,,Starter
+SG/SF,Klay Thompson (45532987) (LOCKED),Klay Thompson,45532987,CPT,8400,Final,MIA,23.3,,Starter
+PG,Kyrie Irving (45532945) (LOCKED),Kyrie Irving,45532945,UTIL,8200,Final,DAL,34.9,,
+SF/PF,Naji Marshall (45532988) (LOCKED),Naji Marshall,45532988,CPT,8100,Final,DAL,20.5,,
+C,Daniel Gafford (45532946) (LOCKED),Daniel Gafford,45532946,UTIL,7600,Final,DAL,25.7,,Starter
+PF/C,Santi Aldama (45532989) (LOCKED),Santi Aldama,45532989,CPT,7200,Final,DAL,16.5,,
+PG,Davion Mitchell (45532947) (LOCKED),Davion Mitchell,45532947,UTIL,7000,Final,MIA,34,,Starter
+C,PJ Washington (45532948) (LOCKED),PJ Washington,45532948,UTIL,6800,Final,DAL,27.9,,
+SG/SF,Pelle Larsson (45532990) (LOCKED),Pelle Larsson,45532990,CPT,6600,Final,MIA,21.1,,Starter
+SG/SF,Zaccharie Risacher (45532949) (LOCKED),Zaccharie Risacher,45532949,UTIL,6200,Final,DAL,20.6,,Starter
+PF/C,Morez Johnson (45532950) (LOCKED),Morez Johnson,45532950,UTIL,6000,Final,DAL,18.3,,Starter
+C,Dereck Lively II (45532991) (LOCKED),Dereck Lively II,45532991,CPT,6000,Final,DAL,0,,
+SG,Caleb Martin (45532951) (LOCKED),Caleb Martin,45532951,UTIL,5800,Final,DAL,19.5,,Starter
+PG/SG,Ryan Conwell (45532992) (LOCKED),Ryan Conwell,45532992,CPT,5700,Final,MIA,14.4,,
+SG/SF,Klay Thompson (45532952) (LOCKED),Klay Thompson,45532952,UTIL,5600,Final,MIA,23.3,,Starter
+SF/PF,Naji Marshall (45532953) (LOCKED),Naji Marshall,45532953,UTIL,5400,Final,DAL,20.5,,
+SG/SF,Max Christie (45532993) (LOCKED),Max Christie,45532993,CPT,5400,Final,DAL,12.5,,
+PF/C,Bobby Portis (45532994) (LOCKED),Bobby Portis,45532994,CPT,5100,Final,MIA,17.6,,
+PF/C,Santi Aldama (45532954) (LOCKED),Santi Aldama,45532954,UTIL,4800,Final,DAL,16.5,,
+SF/PF,Andrew Wiggins (45532995) (LOCKED),Andrew Wiggins,45532995,CPT,4800,Final,MIA,15.9,,
+PG,Walter Clayton Jr. (45532996) (LOCKED),Walter Clayton Jr.,45532996,CPT,4500,Final,DAL,14.3,,
+SG/SF,Pelle Larsson (45532955) (LOCKED),Pelle Larsson,45532955,UTIL,4400,Final,MIA,21.1,,Starter
+PF/C,Nikola Jovic (45532997) (LOCKED),Nikola Jovic,45532997,CPT,4200,Final,MIA,13.5,,
+C,Dereck Lively II (45532956) (LOCKED),Dereck Lively II,45532956,UTIL,4000,Final,DAL,0,,
+PG/SG,Ryan Conwell (45532957) (LOCKED),Ryan Conwell,45532957,UTIL,3800,Final,MIA,14.4,,
+SG/SF,Max Christie (45532958) (LOCKED),Max Christie,45532958,UTIL,3600,Final,DAL,12.5,,
+PG/SG,Sergio de Larrea (45532998) (LOCKED),Sergio de Larrea,45532998,CPT,3600,Final,DAL,8.4,,
+PF/C,Bobby Portis (45532959) (LOCKED),Bobby Portis,45532959,UTIL,3400,Final,MIA,17.6,,
+SF/PF,Andrew Wiggins (45532960) (LOCKED),Andrew Wiggins,45532960,UTIL,3200,Final,MIA,15.9,,
+PG,Walter Clayton Jr. (45532961) (LOCKED),Walter Clayton Jr.,45532961,UTIL,3000,Final,DAL,14.3,,
+PG,Dru Smith (45532999) (LOCKED),Dru Smith,45532999,CPT,3000,Final,MIA,9,,
+PF/C,Nikola Jovic (45532962) (LOCKED),Nikola Jovic,45532962,UTIL,2800,Final,MIA,13.5,,
+PG/SG,Sergio de Larrea (45532963) (LOCKED),Sergio de Larrea,45532963,UTIL,2400,Final,DAL,8.4,,
+PG,Dru Smith (45532964) (LOCKED),Dru Smith,45532964,UTIL,2000,Final,MIA,9,,
+SG,Tarik Biberovic (45533000) (LOCKED),Tarik Biberovic,45533000,CPT,1500,Final,DAL,0,,
+SG/SF,Myron Gardner (45533001) (LOCKED),Myron Gardner,45533001,CPT,1500,Final,MIA,9,,
+SG/SF,Tim Hardaway Jr. (45533002) (LOCKED),Tim Hardaway Jr.,45533002,CPT,1500,Final,MIA,9.6,,
+C,Vladislav Goldin (45533003) (LOCKED),Vladislav Goldin,45533003,CPT,1500,Final,MIA,0,,
+PF,Tobi Lawal (45533004) (LOCKED),Tobi Lawal,45533004,CPT,1500,Final,DAL,3.7,,
+SF,Keshad Johnson (45533005) (LOCKED),Keshad Johnson,45533005,CPT,1500,Final,MIA,1.5,,
+C,Moussa Cisse (45533006) (LOCKED),Moussa Cisse,45533006,CPT,1500,Final,DAL,3.6,,
+SF/PF,Simone Fontecchio (45533007) (LOCKED),Simone Fontecchio,45533007,CPT,1500,Final,MIA,7,,
+C,Nick Richards (45533008) (LOCKED),Nick Richards,45533008,CPT,1500,Final,MIA,3.2,,
+PG,Tre Donaldson (45533009) (LOCKED),Tre Donaldson,45533009,CPT,1500,Final,MIA,0.3,,
+PG,Marcus Sasser (45533010) (LOCKED),Marcus Sasser,45533010,CPT,1500,Final,DAL,6.8,,
+SG,Jett Howard (45533011) (LOCKED),Jett Howard,45533011,CPT,1500,Final,DAL,2.5,,
+SG,Tarik Biberovic (45532965) (LOCKED),Tarik Biberovic,45532965,UTIL,1000,Final,DAL,0,,
+SG/SF,Myron Gardner (45532966) (LOCKED),Myron Gardner,45532966,UTIL,1000,Final,MIA,9,,
+SG/SF,Tim Hardaway Jr. (45532967) (LOCKED),Tim Hardaway Jr.,45532967,UTIL,1000,Final,MIA,9.6,,
+C,Vladislav Goldin (45532968) (LOCKED),Vladislav Goldin,45532968,UTIL,1000,Final,MIA,0,,
+PF,Tobi Lawal (45532969) (LOCKED),Tobi Lawal,45532969,UTIL,1000,Final,DAL,3.7,,
+SF,Keshad Johnson (45532970) (LOCKED),Keshad Johnson,45532970,UTIL,1000,Final,MIA,1.5,,
+C,Moussa Cisse (45532971) (LOCKED),Moussa Cisse,45532971,UTIL,1000,Final,DAL,3.6,,
+SF/PF,Simone Fontecchio (45532972) (LOCKED),Simone Fontecchio,45532972,UTIL,1000,Final,MIA,7,,
+C,Nick Richards (45532973) (LOCKED),Nick Richards,45532973,UTIL,1000,Final,MIA,3.2,,
+PG,Tre Donaldson (45532974) (LOCKED),Tre Donaldson,45532974,UTIL,1000,Final,MIA,0.3,,
+PG,Marcus Sasser (45532975) (LOCKED),Marcus Sasser,45532975,UTIL,1000,Final,DAL,6.8,,
+SG,Jett Howard (45532976) (LOCKED),Jett Howard,45532976,UTIL,1000,Final,DAL,2.5,,

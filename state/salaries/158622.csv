@@ -1,0 +1,107 @@
+﻿Position,Name + ID,Name,ID,Roster Position,Salary,Game Info,TeamAbbrev,AvgPointsPerGame,Status,Starting
+SF/PF,Jayson Tatum (45417309) (LOCKED),Jayson Tatum,45417309,SF/PF/F/UTIL,10600,Final,BOS,50.5,,Starter
+PG,Cade Cunningham (45417313) (LOCKED),Cade Cunningham,45417313,PG/G/UTIL,9600,Final,DET,47,,
+PG,Stephen Curry (45417316) (LOCKED),Stephen Curry,45417316,PG/G/UTIL,8500,Final,GSW,42.8,,Starter
+PG,Tyrese Haliburton (45417319) (LOCKED),Tyrese Haliburton,45417319,PG/G/UTIL,8000,Final,IND,39.7,,
+PF,Yaxel Lendeborg (45417322) (LOCKED),Yaxel Lendeborg,45417322,PF/F/UTIL,7900,Final,GSW,36.8,,Starter
+PF,Pascal Siakam (45417325) (LOCKED),Pascal Siakam,45417325,PF/F/UTIL,7800,Final,IND,36.3,,Starter
+SF/PF,Paul George (45417328) (LOCKED),Paul George,45417328,SF/PF/F/UTIL,7700,Final,BOS,35.6,,Starter
+SG,Tyler Herro (45417332) (LOCKED),Tyler Herro,45417332,SG/G/UTIL,7500,Final,MIL,35.3,,
+SF/PF,Ausar Thompson (45417340) (LOCKED),Ausar Thompson,45417340,SF/PF/F/UTIL,7400,Final,DET,35.4,,Starter
+SG/SF,Brandon Ingram (45417335) (LOCKED),Brandon Ingram,45417335,SG/SF/F/G/UTIL,7300,Final,LAC,32,,Starter
+PF/C,Kel'el Ware (45417344) (LOCKED),Kel'el Ware,45417344,PF/C/F/UTIL,7200,Final,MIL,27,,Starter
+PG,Darius Garland (45417348) (LOCKED),Darius Garland,45417348,PG/G/UTIL,7100,Final,LAC,33.5,,Starter
+C,Ivica Zubac (45417351) (LOCKED),Ivica Zubac,45417351,C/UTIL,7000,Final,IND,28.8,,Starter
+PG/SG,Brandin Podziemski (45417353) (LOCKED),Brandin Podziemski,45417353,PG/SG/G/UTIL,6900,Final,GSW,31.6,,Starter
+PG/SG,Andrew Nembhard (45417357) (LOCKED),Andrew Nembhard,45417357,PG/SG/G/UTIL,6700,Final,IND,29.3,,Starter
+PG,Derrick White (45417361) (LOCKED),Derrick White,45417361,PG/G/UTIL,6400,Final,BOS,29.3,,Starter
+PG,Ryan Rollins (45417364) (LOCKED),Ryan Rollins,45417364,PG/G/UTIL,6300,Final,MIL,26.9,,Starter
+PG/SG,Daniss Jenkins (45417367) (LOCKED),Daniss Jenkins,45417367,PG/SG/G/UTIL,6200,Final,DET,28.4,,Starter
+SG/SF,Isaiah Joe (45417371) (LOCKED),Isaiah Joe,45417371,SG/SF/F/G/UTIL,6000,Final,DET,25.1,,Starter
+PG/SG,Brayden Burries (45417376) (LOCKED),Brayden Burries,45417376,PG/SG/G/UTIL,5900,Final,MIL,25.9,,Starter
+PG/SG,Payton Pritchard (45417380) (LOCKED),Payton Pritchard,45417380,PG/SG/G/UTIL,5800,Final,BOS,25.3,,
+C,Neemias Queta (45417386) (LOCKED),Neemias Queta,45417386,C/UTIL,5700,Final,BOS,25.3,,
+C,Jalen Duren (45417384) (LOCKED),Jalen Duren,45417384,C/UTIL,5600,Final,DET,27.6,,
+SF,Jimmy Butler (45417388) (LOCKED),Jimmy Butler,45417388,SF/F/UTIL,5500,Final,GSW,0,,
+SF,Jaime Jaquez Jr. (45417391) (LOCKED),Jaime Jaquez Jr.,45417391,SF/F/UTIL,5400,Final,MIL,27.1,,
+SG/SF,Kelly Oubre Jr. (45417394) (LOCKED),Kelly Oubre Jr.,45417394,SG/SF/F/G/UTIL,5300,Final,IND,23.6,,
+PF/C,John Collins (45417399) (LOCKED),John Collins,45417399,PF/C/F/UTIL,5200,Final,DET,24.5,,Starter
+PG/SG,De'Anthony Melton (45417403) (LOCKED),De'Anthony Melton,45417403,PG/SG/G/UTIL,5200,Final,GSW,23.9,,
+SG/SF,Aaron Nesmith (45417407) (LOCKED),Aaron Nesmith,45417407,SG/SF/F/G/UTIL,5200,Final,IND,22.8,,Starter
+C,Paul Reed (45417412) (LOCKED),Paul Reed,45417412,C/UTIL,5100,Final,DET,26.5,,
+PF,Aaron Gordon (45417414) (LOCKED),Aaron Gordon,45417414,PF/F/UTIL,5100,Final,LAC,22.4,,
+SG,Duncan Robinson (45417419) (LOCKED),Duncan Robinson,45417419,SG/G/UTIL,5000,Final,DET,25,,Starter
+C,Charles Bassey (45417417) (LOCKED),Charles Bassey,45417417,C/UTIL,4900,Final,GSW,21.8,,Starter
+C,Myles Turner (45417422) (LOCKED),Myles Turner,45417422,C/UTIL,4900,Final,MIL,25.1,,
+PF,Kyle Kuzma (45417424) (LOCKED),Kyle Kuzma,45417424,PF/F/UTIL,4800,Final,MIL,25,,Starter
+C,Brook Lopez (45417427) (LOCKED),Brook Lopez,45417427,C/UTIL,4800,Final,LAC,24.7,,Starter
+SG/SF,Baylor Scheierman (45417429) (LOCKED),Baylor Scheierman,45417429,SG/SF/F/G/UTIL,4700,Final,BOS,17.4,,
+PF/C,Draymond Green (45417434) (LOCKED),Draymond Green,45417434,PF/C/F/UTIL,4600,Final,GSW,21,,
+SG/SF,Kevin Huerter (45417438) (LOCKED),Kevin Huerter,45417438,SG/SF/F/G/UTIL,4400,Final,DET,21.9,,
+SF/PF,Ousmane Dieng (45417443) (LOCKED),Ousmane Dieng,45417443,SF/PF/F/UTIL,4400,Final,MIL,15.5,,
+PG,T.J. McConnell (45417447) (LOCKED),T.J. McConnell,45417447,PG/G/UTIL,4400,Final,IND,18.6,,
+PG/SG,Keaton Wagler (45417450) (LOCKED),Keaton Wagler,45417450,PG/SG/G/UTIL,4300,Final,LAC,20.7,,
+SF,Gui Santos (45417454) (LOCKED),Gui Santos,45417454,SF/F/UTIL,4200,Final,GSW,17.5,,Starter
+SF/PF,Sam Hauser (45417457) (LOCKED),Sam Hauser,45417457,SF/PF/F/UTIL,4200,Final,BOS,16.2,,
+SF,Max Strus (45417461) (LOCKED),Max Strus,45417461,SF/F/UTIL,4100,Final,LAC,18.3,,
+SF/PF,Nate Ament (45417464) (LOCKED),Nate Ament,45417464,SF/PF/F/UTIL,4100,Final,MIL,13.1,,
+C,Mitchell Robinson (45417468) (LOCKED),Mitchell Robinson,45417468,C/UTIL,4100,Final,BOS,17.9,,
+PF/C,Obi Toppin (45417470) (LOCKED),Obi Toppin,45417470,PF/C/F/UTIL,4100,Final,IND,19.6,,
+C,Isaiah Jackson (45417474) (LOCKED),Isaiah Jackson,45417474,C/UTIL,4000,Final,LAC,18.6,,
+PF,Javonte Green (45417476) (LOCKED),Javonte Green,45417476,PF/F/UTIL,4000,Final,DET,13.6,,
+SG/SF,Gary Payton II (45417479) (LOCKED),Gary Payton II,45417479,SG/SF/F/G/UTIL,3900,Final,GSW,11.5,,
+PG/SG,Braden Smith (45417484) (LOCKED),Braden Smith,45417484,PG/SG/G/UTIL,3800,Final,IND,12.1,,
+PF/C,Al Horford (45417488) (LOCKED),Al Horford,45417488,PF/C/F/UTIL,3800,Final,GSW,14.5,,
+C,Pete Nance (45417492) (LOCKED),Pete Nance,45417492,C/UTIL,3700,Final,MIL,13.1,,
+PG,Brandon Williams (45417494) (LOCKED),Brandon Williams,45417494,PG/G/UTIL,3700,Final,GSW,18.3,,
+SF/PF,Kobe Sanders (45417497) (LOCKED),Kobe Sanders,45417497,SF/PF/F/UTIL,3600,Final,LAC,13.6,,Starter
+PG/SF,Caris LeVert (45417501) (LOCKED),Caris LeVert,45417501,PG/SF/F/G/UTIL,3600,Final,MIL,6.9,,
+SG,AJ Green (45417506) (LOCKED),AJ Green,45417506,SG/G/UTIL,3500,Final,MIL,11.2,,Starter
+PG,Mike Conley (45417509) (LOCKED),Mike Conley,45417509,PG/G/UTIL,3500,Final,BOS,13.9,,
+C,Tolu Smith (45417512) (LOCKED),Tolu Smith,45417512,C/UTIL,3500,Final,DET,9.8,,
+SG/SF,Will Richard (45417514) (LOCKED),Will Richard,45417514,SG/SF/F/G/UTIL,3500,Final,GSW,12.6,,
+SF,Jalen Slawson (45417519) (LOCKED),Jalen Slawson,45417519,SF/F/UTIL,3500,Final,IND,14.7,,Starter
+SG,Jordan Walsh (45417522) (LOCKED),Jordan Walsh,45417522,SG/G/UTIL,3400,Final,BOS,11.4,,Starter
+SF/PF,Georges Niang (45417525) (LOCKED),Georges Niang,45417525,SF/PF/F/UTIL,3400,Final,GSW,12.4,,
+SF/PF,Ronald Holland II (45417529) (LOCKED),Ronald Holland II,45417529,SF/PF/F/UTIL,3400,Final,DET,15.9,,
+PF/C,Baba Miller (45417533) (LOCKED),Baba Miller,45417533,PF/C/F/UTIL,3400,Final,LAC,9.7,,Starter
+C,Jericho Sims (45417537) (LOCKED),Jericho Sims,45417537,C/UTIL,3300,Final,MIL,4.7,,
+C,Jay Huff (45417539) (LOCKED),Jay Huff,45417539,C/UTIL,3300,Final,IND,12.1,,
+C,Luka Garza (45417541) (LOCKED),Luka Garza,45417541,C/UTIL,3300,Final,BOS,12.6,,Starter
+PG,Ebuka Okorie (45417543) (LOCKED),Ebuka Okorie,45417543,PG/G/UTIL,3300,Final,DET,9.1,,
+SF/PF,Gradey Dick (45417546) (LOCKED),Gradey Dick,45417546,SF/PF/F/UTIL,3200,Final,LAC,11.9,,
+SG,Hugo Gonzalez (45417550) (LOCKED),Hugo Gonzalez,45417550,SG/G/UTIL,3200,Final,BOS,10.7,,
+PG/SG,Kasparas Jakucionis (45417553) (LOCKED),Kasparas Jakucionis,45417553,PG/SG/G/UTIL,3200,Final,MIL,16.5,,
+SG/SF,Ron Harper Jr. (45417557) (LOCKED),Ron Harper Jr.,45417557,SG/SF/F/G/UTIL,3200,Final,BOS,5.6,,
+SG,Chaz Lanier (45417562) (LOCKED),Chaz Lanier,45417562,SG/G/UTIL,3200,Final,DET,6,,
+PG,Cormac Ryan (45417565) (LOCKED),Cormac Ryan,45417565,PG/G/UTIL,3100,Final,MIL,10.5,,
+SG/SF,Gary Trent Jr. (45417568) (LOCKED),Gary Trent Jr.,45417568,SG/SF/F/G/UTIL,3100,Final,MIL,11.2,,
+SG/SF,Johnny Furphy (45417573) (LOCKED),Johnny Furphy,45417573,SG/SF/F/G/UTIL,3000,Final,IND,0,,
+PG,Bradley Beal (45417578) (LOCKED),Bradley Beal,45417578,PG/G/UTIL,3000,Final,LAC,0,,
+C,Zeke Nnaji (45417581) (LOCKED),Zeke Nnaji,45417581,C/UTIL,3000,Final,LAC,3.8,,
+C,Larry Nance Jr. (45417583) (LOCKED),Larry Nance Jr.,45417583,C/UTIL,3000,Final,IND,10,,
+PG,Kam Jones (45417585) (LOCKED),Kam Jones,45417585,PG/G/UTIL,3000,Final,MIL,0,,
+C,Bogoljub Markovic (45417588) (LOCKED),Bogoljub Markovic,45417588,C/UTIL,3000,Final,MIL,2.4,,
+C,Chris Cenac Jr. (45417590) (LOCKED),Chris Cenac Jr.,45417590,C/UTIL,3000,Final,BOS,6.8,,
+C,Amari Williams (45417592) (LOCKED),Amari Williams,45417592,C/UTIL,3000,Final,BOS,-0.5,,
+SF,Dillon Mitchell (45417594) (LOCKED),Dillon Mitchell,45417594,SF/F/UTIL,3000,Final,BOS,1.8,,
+PG,Devin Carter (45417597) (LOCKED),Devin Carter,45417597,PG/G/UTIL,3000,Final,BOS,4,,
+PG,Blake Wesley (45417600) (LOCKED),Blake Wesley,45417600,PG/G/UTIL,3000,Final,LAC,3.5,,
+PG,Jalen Pickett (45417603) (LOCKED),Jalen Pickett,45417603,PG/G/UTIL,3000,Final,LAC,5.9,,
+SF/PF,Nick Martinelli (45417606) (LOCKED),Nick Martinelli,45417606,SF/PF/F/UTIL,3000,Final,LAC,5.7,,
+SG/SF,Cam Christie (45417610) (LOCKED),Cam Christie,45417610,SG/SF/F/G/UTIL,3000,Final,LAC,3.7,,
+C,Yanic Konan Niederhauser (45417615) (LOCKED),Yanic Konan Niederhauser,45417615,C/UTIL,3000,Final,LAC,11,,
+PG/SF,Jordan Miller (45417617) (LOCKED),Jordan Miller,45417617,PG/SF/F/G/UTIL,3000,Final,LAC,0,,
+SF/PF,Malevy Leons (45417622) (LOCKED),Malevy Leons,45417622,SF/PF/F/UTIL,3000,Final,GSW,4.2,,
+C,Graham Ike (45417626) (LOCKED),Graham Ike,45417626,C/UTIL,3000,Final,GSW,9.1,,
+PG,L.J. Cryer (45417628) (LOCKED),L.J. Cryer,45417628,PG/G/UTIL,3000,Final,GSW,10,,
+C,Kristaps Porzingis (45417631) (LOCKED),Kristaps Porzingis,45417631,C/UTIL,3000,Final,GSW,0,,
+SG,Moses Moody (45417633) (LOCKED),Moses Moody,45417633,SG/G/UTIL,3000,Final,GSW,0,,
+C,Ugonna Onyenso (45417636) (LOCKED),Ugonna Onyenso,45417636,C/UTIL,3000,Final,DET,0,,
+PG,EJ Harkless (45417638) (LOCKED),EJ Harkless,45417638,PG/G/UTIL,3000,Final,DET,9.8,,
+PF/C,Isaac Jones (45417641) (LOCKED),Isaac Jones,45417641,PF/C/F/UTIL,3000,Final,DET,2.4,,
+PF,Taurean Prince (45417645) (LOCKED),Taurean Prince,45417645,PF/F/UTIL,3000,Final,DET,4.8,,
+SF/PF,Jarace Walker (45417648) (LOCKED),Jarace Walker,45417648,SF/PF/F/UTIL,3000,Final,IND,14.1,,
+SF,Kobe Brown (45417652) (LOCKED),Kobe Brown,45417652,SF/F/UTIL,3000,Final,IND,6.5,,
+PG,Quenton Jackson (45417655) (LOCKED),Quenton Jackson,45417655,PG/G/UTIL,3000,Final,IND,20.3,,
+PG/SG,Ben Sheppard (45417658) (LOCKED),Ben Sheppard,45417658,PG/SG/G/UTIL,3000,Final,IND,4.8,,

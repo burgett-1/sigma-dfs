@@ -1,0 +1,223 @@
+{
+ "slate_id": 157433,
+ "updated_at": "2026-11-30T07:13:43.466155+00:00",
+ "kind": "classic",
+ "games": 2,
+ "cards": [
+  {
+   "type": "same_situation",
+   "player": "Olivier-Maxence Prosper",
+   "team": "MEM",
+   "salary": 3500,
+   "proj": 9.7,
+   "own": 1.8,
+   "headline": "Olivier-Maxence Prosper without Cameron Boozer, Zach Edey, Jerami Grant",
+   "detail": "Averaged 19.1 DK pts in 48 games without them (vs 6.5 with). Hit 6x tonight's salary (21+ pts) in 21 of 48.",
+   "evidence": {
+    "games_without": 48,
+    "avg_without": 19.1,
+    "z": 5.68,
+    "avg_with": 6.5,
+    "hits_6x": 21,
+    "last_without": "2026-04-06"
+   },
+   "strength": 5.682,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Jahmai Mashack",
+   "team": "MEM",
+   "salary": 3000,
+   "proj": 1.8,
+   "own": 0.3,
+   "headline": "Jahmai Mashack without Cameron Boozer, Zach Edey, Jerami Grant",
+   "detail": "Averaged 17.2 DK pts in 28 games without them (vs 4.4 with). Hit 6x tonight's salary (18+ pts) in 13 of 28.",
+   "evidence": {
+    "games_without": 28,
+    "avg_without": 17.2,
+    "z": 3.98,
+    "avg_with": 4.4,
+    "hits_6x": 13,
+    "last_without": "2026-04-12"
+   },
+   "strength": 3.98,
+   "strong": true
+  },
+  {
+   "type": "surprise_start",
+   "player": "Bobby Portis",
+   "team": "MIA",
+   "salary": 4300,
+   "proj": 21.3,
+   "own": 10.3,
+   "headline": "Bobby Portis is starting (1 starts in his last 10)",
+   "detail": "Projected 22 minutes now. Historically 4.8% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.1
+   },
+   "strength": 1.5,
+   "strong": true
+  },
+  {
+   "type": "surprise_start",
+   "player": "Jaylon Tyson",
+   "team": "CLE",
+   "salary": 4100,
+   "proj": 18.0,
+   "own": 6.1,
+   "headline": "Jaylon Tyson is starting (2 starts in his last 10)",
+   "detail": "Projected 26 minutes now. Historically 4.8% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.2
+   },
+   "strength": 1.5,
+   "strong": true
+  },
+  {
+   "type": "surprise_start",
+   "player": "Lawson Lovering",
+   "team": "MEM",
+   "salary": 3000,
+   "proj": 24.6,
+   "own": 80.0,
+   "headline": "Lawson Lovering is starting (0 starts in his last 10)",
+   "detail": "Projected 22 minutes now. Historically 4.8% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.0
+   },
+   "strength": 1.5,
+   "strong": true
+  },
+  {
+   "type": "winning_profile",
+   "player": "Karim Lopez",
+   "team": "MEM",
+   "salary": 3000,
+   "proj": 0.1,
+   "own": 0.3,
+   "headline": "Karim Lopez fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 16% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 15.66,
+    "own": 0.3
+   },
+   "strength": 1.925,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Quinten Post",
+   "team": "MEM",
+   "salary": 3000,
+   "proj": 5.6,
+   "own": 0.7,
+   "headline": "Quinten Post fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 16% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 15.66,
+    "own": 0.7
+   },
+   "strength": 1.871,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Gregory Jackson",
+   "team": "MEM",
+   "salary": 3000,
+   "proj": 8.6,
+   "own": 1.5,
+   "headline": "Gregory Jackson fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 16% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 15.66,
+    "own": 1.5
+   },
+   "strength": 1.774,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Sandro Mamukelashvili",
+   "team": "LAL",
+   "salary": 4400,
+   "proj": 15.4,
+   "own": 2.9,
+   "headline": "Sandro Mamukelashvili fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 26\u201340 in projected value appeared in 15% of the winning lineups. His projected ownership: 3%.",
+   "evidence": {
+    "suggested_exposure": 15.07,
+    "own": 2.9
+   },
+   "strength": 1.522,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Matisse Thybulle",
+   "team": "LAL",
+   "salary": 4500,
+   "proj": 16.8,
+   "own": 3.7,
+   "headline": "Matisse Thybulle fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 26\u201340 in projected value appeared in 15% of the winning lineups. His projected ownership: 4%.",
+   "evidence": {
+    "suggested_exposure": 15.07,
+    "own": 3.7
+   },
+   "strength": 1.427,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Ryan Conwell",
+   "team": "MIA",
+   "salary": 3600,
+   "proj": 14.8,
+   "own": 4.2,
+   "headline": "Ryan Conwell fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 26\u201340 in projected value appeared in 15% of the winning lineups. His projected ownership: 4%.",
+   "evidence": {
+    "suggested_exposure": 15.07,
+    "own": 4.2
+   },
+   "strength": 1.355,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Javon Small",
+   "team": "MEM",
+   "salary": 4500,
+   "proj": 20.5,
+   "own": 8.0,
+   "headline": "Javon Small fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 8%.",
+   "evidence": {
+    "suggested_exposure": 18.69,
+    "own": 8.0
+   },
+   "strength": 1.341,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Andrew Wiggins",
+   "team": "MIA",
+   "salary": 4000,
+   "proj": 16.2,
+   "own": 4.3,
+   "headline": "Andrew Wiggins fits the winning profile, and the field is light on him",
+   "detail": "On small slates (6 in the history), players ranked 26\u201340 in projected value appeared in 15% of the winning lineups. His projected ownership: 4%.",
+   "evidence": {
+    "suggested_exposure": 15.07,
+    "own": 4.3
+   },
+   "strength": 1.341,
+   "strong": false
+  }
+ ],
+ "size_bucket": "small",
+ "history_slates": 6
+}

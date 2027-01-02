@@ -1,0 +1,353 @@
+{
+ "slate_id": 158401,
+ "updated_at": "2026-12-19T03:53:34.048072+00:00",
+ "kind": "classic",
+ "games": 6,
+ "cards": [
+  {
+   "type": "same_situation",
+   "player": "Ryan Rollins",
+   "team": "MIL",
+   "salary": 5900,
+   "proj": 33.8,
+   "own": 13.8,
+   "headline": "Ryan Rollins without Tyler Herro, Jaime Jaquez Jr., Nate Ament",
+   "detail": "Averaged 35.2 DK pts in 74 games without them (vs 22.6 with). Hit 6x tonight's salary (35+ pts) in 38 of 74.",
+   "evidence": {
+    "games_without": 74,
+    "avg_without": 35.2,
+    "z": 5.63,
+    "avg_with": 22.6,
+    "hits_6x": 38,
+    "last_without": "2026-04-08"
+   },
+   "strength": 5.629,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Jericho Sims",
+   "team": "MIL",
+   "salary": 3500,
+   "proj": 3.9,
+   "own": 0.3,
+   "headline": "Jericho Sims without Tyler Herro, Jaime Jaquez Jr., Nate Ament",
+   "detail": "Averaged 15.1 DK pts in 66 games without them (vs 4.9 with). Hit 6x tonight's salary (21+ pts) in 19 of 66.",
+   "evidence": {
+    "games_without": 66,
+    "avg_without": 15.1,
+    "z": 5.47,
+    "avg_with": 4.9,
+    "hits_6x": 19,
+    "last_without": "2026-04-12"
+   },
+   "strength": 5.473,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "AJ Green",
+   "team": "MIL",
+   "salary": 3700,
+   "proj": 9.0,
+   "own": 0.5,
+   "headline": "AJ Green without Tyler Herro, Jaime Jaquez Jr., Nate Ament",
+   "detail": "Averaged 18.9 DK pts in 78 games without them (vs 10.9 with). Hit 6x tonight's salary (22+ pts) in 26 of 78.",
+   "evidence": {
+    "games_without": 78,
+    "avg_without": 18.9,
+    "z": 4.21,
+    "avg_with": 10.9,
+    "hits_6x": 26,
+    "last_without": "2026-04-12"
+   },
+   "strength": 4.215,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Ousmane Dieng",
+   "team": "MIL",
+   "salary": 4200,
+   "proj": 25.7,
+   "own": 11.7,
+   "headline": "Ousmane Dieng without Tyler Herro, Jaime Jaquez Jr., Nate Ament",
+   "detail": "Averaged 24.3 DK pts in 30 games without them (vs 9.5 with). Hit 6x tonight's salary (25+ pts) in 13 of 30.",
+   "evidence": {
+    "games_without": 30,
+    "avg_without": 24.3,
+    "z": 3.98,
+    "avg_with": 9.5,
+    "hits_6x": 13,
+    "last_without": "2026-04-12"
+   },
+   "strength": 3.979,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Daeqwon Plowden",
+   "team": "SAC",
+   "salary": 3000,
+   "proj": 2.7,
+   "own": 0.2,
+   "headline": "Daeqwon Plowden without Keegan Murray",
+   "detail": "Averaged 17.3 DK pts in 33 games without them (vs 8.3 with). Hit 6x tonight's salary (18+ pts) in 17 of 33.",
+   "evidence": {
+    "games_without": 33,
+    "avg_without": 17.3,
+    "z": 3.47,
+    "avg_with": 8.3,
+    "hits_6x": 17,
+    "last_without": "2026-12-13"
+   },
+   "strength": 3.471,
+   "strong": true
+  },
+  {
+   "type": "surprise_start",
+   "player": "Precious Achiuwa",
+   "team": "SAC",
+   "salary": 4400,
+   "proj": 25.8,
+   "own": 9.7,
+   "headline": "Precious Achiuwa is starting (2 starts in his last 10)",
+   "detail": "Projected 27 minutes now. Historically 6.8% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.2
+   },
+   "strength": 1.5,
+   "strong": true
+  },
+  {
+   "type": "surprise_start",
+   "player": "Isaiah Jackson",
+   "team": "LAC",
+   "salary": 3900,
+   "proj": 29.8,
+   "own": 22.6,
+   "headline": "Isaiah Jackson is starting (0 starts in his last 10)",
+   "detail": "Projected 26 minutes now. Historically 6.8% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.0
+   },
+   "strength": 1.5,
+   "strong": true
+  },
+  {
+   "type": "surprise_start",
+   "player": "Kobe Sanders",
+   "team": "LAC",
+   "salary": 3700,
+   "proj": 18.8,
+   "own": 3.9,
+   "headline": "Kobe Sanders is starting (1 starts in his last 10)",
+   "detail": "Projected 28 minutes now. Historically 6.8% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.1
+   },
+   "strength": 1.5,
+   "strong": true
+  },
+  {
+   "type": "surprise_start",
+   "player": "Dru Smith",
+   "team": "MIA",
+   "salary": 3100,
+   "proj": 20.7,
+   "own": 13.2,
+   "headline": "Dru Smith is starting (0 starts in his last 10)",
+   "detail": "Projected 22 minutes now. Historically 6.8% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.0
+   },
+   "strength": 1.5,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Dillon Brooks",
+   "team": "PHX",
+   "salary": 5600,
+   "proj": 32.6,
+   "own": 8.7,
+   "headline": "Dillon Brooks without Collin Gillespie, Luke Kennard",
+   "detail": "Averaged 36.8 DK pts in 2 games without them (vs 26.2 with). Hit 6x tonight's salary (34+ pts) in 2 of 2.",
+   "evidence": {
+    "games_without": 2,
+    "avg_without": 36.8,
+    "z": 4.55,
+    "avg_with": 26.2,
+    "hits_6x": 2,
+    "last_without": "2026-12-16"
+   },
+   "strength": 4.552,
+   "strong": false
+  },
+  {
+   "type": "same_situation",
+   "player": "Carter Bryant",
+   "team": "SAS",
+   "salary": 3800,
+   "proj": 8.9,
+   "own": 0.5,
+   "headline": "Carter Bryant without De'Aaron Fox, Keldon Johnson",
+   "detail": "Averaged 16.2 DK pts in 3 games without them (vs 9.2 with). Hit 6x tonight's salary (23+ pts) in 0 of 3.",
+   "evidence": {
+    "games_without": 3,
+    "avg_without": 16.2,
+    "z": 4.44,
+    "avg_with": 9.2,
+    "hits_6x": 0,
+    "last_without": "2026-12-16"
+   },
+   "strength": 4.439,
+   "strong": false
+  },
+  {
+   "type": "same_situation",
+   "player": "Dylan Cardwell",
+   "team": "SAC",
+   "salary": 3000,
+   "proj": 9.0,
+   "own": 0.7,
+   "headline": "Dylan Cardwell without Keegan Murray",
+   "detail": "Averaged 20.5 DK pts in 43 games without them (vs 13.4 with). Hit 6x tonight's salary (18+ pts) in 29 of 43.",
+   "evidence": {
+    "games_without": 43,
+    "avg_without": 20.5,
+    "z": 2.75,
+    "avg_with": 13.4,
+    "hits_6x": 29,
+    "last_without": "2026-12-13"
+   },
+   "strength": 2.753,
+   "strong": false
+  },
+  {
+   "type": "same_situation",
+   "player": "LaMelo Ball",
+   "team": "MIN",
+   "salary": 8200,
+   "proj": 45.5,
+   "own": 21.4,
+   "headline": "LaMelo Ball without Terrence Shannon Jr.",
+   "detail": "Averaged 46.0 DK pts in 5 games without them (vs 33.8 with). Hit 6x tonight's salary (49+ pts) in 2 of 5.",
+   "evidence": {
+    "games_without": 5,
+    "avg_without": 46.0,
+    "z": 2.65,
+    "avg_with": 33.8,
+    "hits_6x": 2,
+    "last_without": "2026-12-16"
+   },
+   "strength": 2.647,
+   "strong": false
+  },
+  {
+   "type": "same_situation",
+   "player": "Zach Edey",
+   "team": "MEM",
+   "salary": 4700,
+   "proj": 25.7,
+   "own": 7.3,
+   "headline": "Zach Edey without Ty Jerome",
+   "detail": "Averaged 29.6 DK pts in 18 games without them (vs 20.2 with). Hit 6x tonight's salary (28+ pts) in 8 of 18.",
+   "evidence": {
+    "games_without": 18,
+    "avg_without": 29.6,
+    "z": 2.52,
+    "avg_with": 20.2,
+    "hits_6x": 8,
+    "last_without": "2026-12-16"
+   },
+   "strength": 2.524,
+   "strong": false
+  },
+  {
+   "type": "same_situation",
+   "player": "Jamaree Bouyea",
+   "team": "PHX",
+   "salary": 3400,
+   "proj": 2.1,
+   "own": 0.2,
+   "headline": "Jamaree Bouyea without Collin Gillespie, Luke Kennard",
+   "detail": "Averaged 31.2 DK pts in 3 games without them (vs 4.3 with). Hit 6x tonight's salary (20+ pts) in 2 of 3.",
+   "evidence": {
+    "games_without": 3,
+    "avg_without": 31.2,
+    "z": 2.51,
+    "avg_with": 4.3,
+    "hits_6x": 2,
+    "last_without": "2026-12-16"
+   },
+   "strength": 2.511,
+   "strong": false
+  },
+  {
+   "type": "surprise_start",
+   "player": "Brayden Burries",
+   "team": "MIL",
+   "salary": 5700,
+   "proj": 33.7,
+   "own": 15.9,
+   "headline": "Brayden Burries is starting (1 starts in his last 10)",
+   "detail": "Projected 30 minutes now. Historically 6.8% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.1
+   },
+   "strength": 1.5,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Tobias Harris",
+   "team": "SAS",
+   "salary": 4100,
+   "proj": 20.3,
+   "own": 4.0,
+   "headline": "Tobias Harris fits the winning profile, and the field is light on him",
+   "detail": "On medium slates (10 in the history), players ranked 26\u201340 in projected value with a rotation teammate out appeared in 13% of the winning lineups. His projected ownership: 4%.",
+   "evidence": {
+    "suggested_exposure": 13.33,
+    "own": 4.0
+   },
+   "strength": 1.161,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Maxime Raynaud",
+   "team": "SAC",
+   "salary": 3900,
+   "proj": 19.6,
+   "own": 4.1,
+   "headline": "Maxime Raynaud fits the winning profile, and the field is light on him",
+   "detail": "On medium slates (10 in the history), players ranked 26\u201340 in projected value with a rotation teammate out appeared in 13% of the winning lineups. His projected ownership: 4%.",
+   "evidence": {
+    "suggested_exposure": 13.33,
+    "own": 4.1
+   },
+   "strength": 1.152,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Pelle Larsson",
+   "team": "MIA",
+   "salary": 4300,
+   "proj": 23.2,
+   "own": 6.5,
+   "headline": "Pelle Larsson fits the winning profile, and the field is light on him",
+   "detail": "On medium slates (10 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 15% of the winning lineups. His projected ownership: 7%.",
+   "evidence": {
+    "suggested_exposure": 14.79,
+    "own": 6.5
+   },
+   "strength": 1.036,
+   "strong": false
+  }
+ ],
+ "size_bucket": "medium",
+ "history_slates": 10
+}

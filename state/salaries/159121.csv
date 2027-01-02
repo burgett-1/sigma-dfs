@@ -1,0 +1,71 @@
+﻿Position,Name + ID,Name,ID,Roster Position,Salary,Game Info,TeamAbbrev,AvgPointsPerGame,Status,Starting
+PG/SG,Darius Acuff Jr. (45572436) (LOCKED),Darius Acuff Jr.,45572436,CPT,16800,Final,SAC,41.7,,Starter
+C,Domantas Sabonis (45572437) (LOCKED),Domantas Sabonis,45572437,CPT,15300,Final,SAC,37.4,,Starter
+PF,Julius Randle (45572438) (LOCKED),Julius Randle,45572438,CPT,14400,Final,BKN,38.6,,Starter
+C,Day'Ron Sharpe (45572439) (LOCKED),Day'Ron Sharpe,45572439,CPT,12300,Final,BKN,29.2,,Starter
+SG,Zach LaVine (45572440) (LOCKED),Zach LaVine,45572440,CPT,12000,Final,SAC,31.3,,Starter
+SG/SF,Trey Murphy III (45572441) (LOCKED),Trey Murphy III,45572441,CPT,11700,Final,BKN,30.3,,Starter
+PG/SG,Darius Acuff Jr. (45572401) (LOCKED),Darius Acuff Jr.,45572401,UTIL,11200,Final,SAC,41.7,,Starter
+PG,Mikel Brown Jr. (45572442) (LOCKED),Mikel Brown Jr.,45572442,CPT,11100,Final,BKN,25.8,,Starter
+C,Domantas Sabonis (45572402) (LOCKED),Domantas Sabonis,45572402,UTIL,10200,Final,SAC,37.4,,Starter
+PF/C,Precious Achiuwa (45572443) (LOCKED),Precious Achiuwa,45572443,CPT,10200,Final,SAC,21.5,,Starter
+PF,Julius Randle (45572403) (LOCKED),Julius Randle,45572403,UTIL,9600,Final,BKN,38.6,,Starter
+SF/PF,De'Andre Hunter (45572444) (LOCKED),De'Andre Hunter,45572444,CPT,9600,Final,SAC,24.8,,
+SF/PF,Keegan Murray (45572445) (LOCKED),Keegan Murray,45572445,CPT,9000,Final,SAC,21.6,,Starter
+PG/SG,Nolan Traore (45572469) (LOCKED),Nolan Traore,45572469,CPT,8400,Final,BKN,22.2,,
+C,Day'Ron Sharpe (45572404) (LOCKED),Day'Ron Sharpe,45572404,UTIL,8200,Final,BKN,29.2,,Starter
+SF/PF,Danny Wolf (45572446) (LOCKED),Danny Wolf,45572446,CPT,8100,Final,BKN,21.6,,Starter
+SG,Zach LaVine (45572405) (LOCKED),Zach LaVine,45572405,UTIL,8000,Final,SAC,31.3,,Starter
+SG/SF,Trey Murphy III (45572406) (LOCKED),Trey Murphy III,45572406,UTIL,7800,Final,BKN,30.3,,Starter
+PG,Mikel Brown Jr. (45572407) (LOCKED),Mikel Brown Jr.,45572407,UTIL,7400,Final,BKN,25.8,,Starter
+PG/SG,Egor Demin (45572447) (LOCKED),Egor Demin,45572447,CPT,7200,Final,BKN,20.2,,
+PG/SG,Jordan Poole (45572448) (LOCKED),Jordan Poole,45572448,CPT,6900,Final,BKN,17.7,,
+PF/C,Precious Achiuwa (45572408) (LOCKED),Precious Achiuwa,45572408,UTIL,6800,Final,SAC,21.5,,Starter
+C,Maxime Raynaud (45572449) (LOCKED),Maxime Raynaud,45572449,CPT,6600,Final,SAC,17.6,,
+SF/PF,De'Andre Hunter (45572409) (LOCKED),De'Andre Hunter,45572409,UTIL,6400,Final,SAC,24.8,,
+SF/PF,Keegan Murray (45572410) (LOCKED),Keegan Murray,45572410,UTIL,6000,Final,SAC,21.6,,Starter
+PG/SF,Malik Monk (45572450) (LOCKED),Malik Monk,45572450,CPT,6000,Final,SAC,15.5,,
+PG/SG,Nolan Traore (45572434) (LOCKED),Nolan Traore,45572434,UTIL,5600,Final,BKN,22.2,,
+SF/PF,Danny Wolf (45572411) (LOCKED),Danny Wolf,45572411,UTIL,5400,Final,BKN,21.6,,Starter
+SF/PF,Noah Clowney (45572451) (LOCKED),Noah Clowney,45572451,CPT,5400,Final,BKN,15.9,,
+PG/SG,Egor Demin (45572412) (LOCKED),Egor Demin,45572412,UTIL,4800,Final,BKN,20.2,,
+C,Grant Nelson (45572452) (LOCKED),Grant Nelson,45572452,CPT,4800,Final,BKN,12.5,,
+PG/SG,Jordan Poole (45572413) (LOCKED),Jordan Poole,45572413,UTIL,4600,Final,BKN,17.7,,
+PF,Tyler Bilodeau (45572453) (LOCKED),Tyler Bilodeau,45572453,CPT,4500,Final,BKN,11.9,,
+C,Maxime Raynaud (45572414) (LOCKED),Maxime Raynaud,45572414,UTIL,4400,Final,SAC,17.6,,
+C,Dylan Cardwell (45572454) (LOCKED),Dylan Cardwell,45572454,CPT,4200,Final,SAC,11.6,,
+PG/SF,Malik Monk (45572415) (LOCKED),Malik Monk,45572415,UTIL,4000,Final,SAC,15.5,,
+SF/PF,Noah Clowney (45572416) (LOCKED),Noah Clowney,45572416,UTIL,3600,Final,BKN,15.9,,
+C,Moritz Wagner (45572455) (LOCKED),Moritz Wagner,45572455,CPT,3600,Final,BKN,15,,
+C,Grant Nelson (45572417) (LOCKED),Grant Nelson,45572417,UTIL,3200,Final,BKN,12.5,,
+PF,Tyler Bilodeau (45572418) (LOCKED),Tyler Bilodeau,45572418,UTIL,3000,Final,BKN,11.9,,
+SF,Alex Karaban (45572456) (LOCKED),Alex Karaban,45572456,CPT,3000,Final,SAC,5.5,,
+C,Dylan Cardwell (45572419) (LOCKED),Dylan Cardwell,45572419,UTIL,2800,Final,SAC,11.6,,
+C,Moritz Wagner (45572420) (LOCKED),Moritz Wagner,45572420,UTIL,2400,Final,BKN,15,,
+SF/PF,Daeqwon Plowden (45572457) (LOCKED),Daeqwon Plowden,45572457,CPT,2400,Final,SAC,6.6,,
+PF,Joshua Jefferson (45572458) (LOCKED),Joshua Jefferson,45572458,CPT,2100,Final,BKN,9.3,,
+SF,Alex Karaban (45572421) (LOCKED),Alex Karaban,45572421,UTIL,2000,Final,SAC,5.5,,
+PG/SG,Emanuel Sharp (45572459) (LOCKED),Emanuel Sharp,45572459,CPT,1800,Final,SAC,9.9,,
+SF/PF,Daeqwon Plowden (45572422) (LOCKED),Daeqwon Plowden,45572422,UTIL,1600,Final,SAC,6.6,,
+SG/SF,Keon Ellis (45572460) (LOCKED),Keon Ellis,45572460,CPT,1500,Final,BKN,10.8,,
+PG/SG,Gabe Vincent (45572461) (LOCKED),Gabe Vincent,45572461,CPT,1500,Final,SAC,8,,
+PG,Ben Saraf (45572462) (LOCKED),Ben Saraf,45572462,CPT,1500,Final,BKN,7.1,,
+PG,Sean Pedulla (45572463) (LOCKED),Sean Pedulla,45572463,CPT,1500,Final,SAC,2,,
+SF/PF,Chaney Johnson (45572464) (LOCKED),Chaney Johnson,45572464,CPT,1500,Final,BKN,8.4,,
+SG/SF,Drake Powell (45572465) (LOCKED),Drake Powell,45572465,CPT,1500,Final,BKN,4.6,,
+SF/PF,Josh Minott (45572466) (LOCKED),Josh Minott,45572466,CPT,1500,Final,BKN,5.3,,
+SF/PF,Leaky Black (45572467) (LOCKED),Leaky Black,45572467,CPT,1500,Final,SAC,12.9,,
+C,Jonathan Mogbo (45572468) (LOCKED),Jonathan Mogbo,45572468,CPT,1500,Final,SAC,8.2,,
+PG,Ben Simmons (45572470) (LOCKED),Ben Simmons,45572470,CPT,1500,Final,SAC,0,,
+PF,Joshua Jefferson (45572423) (LOCKED),Joshua Jefferson,45572423,UTIL,1400,Final,BKN,9.3,,
+PG/SG,Emanuel Sharp (45572424) (LOCKED),Emanuel Sharp,45572424,UTIL,1200,Final,SAC,9.9,,
+SG/SF,Keon Ellis (45572425) (LOCKED),Keon Ellis,45572425,UTIL,1000,Final,BKN,10.8,,
+PG/SG,Gabe Vincent (45572426) (LOCKED),Gabe Vincent,45572426,UTIL,1000,Final,SAC,8,,
+PG,Ben Saraf (45572427) (LOCKED),Ben Saraf,45572427,UTIL,1000,Final,BKN,7.1,,
+PG,Sean Pedulla (45572428) (LOCKED),Sean Pedulla,45572428,UTIL,1000,Final,SAC,2,,
+SF/PF,Chaney Johnson (45572429) (LOCKED),Chaney Johnson,45572429,UTIL,1000,Final,BKN,8.4,,
+SG/SF,Drake Powell (45572430) (LOCKED),Drake Powell,45572430,UTIL,1000,Final,BKN,4.6,,
+SF/PF,Josh Minott (45572431) (LOCKED),Josh Minott,45572431,UTIL,1000,Final,BKN,5.3,,
+SF/PF,Leaky Black (45572432) (LOCKED),Leaky Black,45572432,UTIL,1000,Final,SAC,12.9,,
+C,Jonathan Mogbo (45572433) (LOCKED),Jonathan Mogbo,45572433,UTIL,1000,Final,SAC,8.2,,
+PG,Ben Simmons (45572435) (LOCKED),Ben Simmons,45572435,UTIL,1000,Final,SAC,0,,

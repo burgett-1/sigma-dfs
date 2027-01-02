@@ -1,0 +1,73 @@
+﻿Position,Name + ID,Name,ID,Roster Position,Salary,Game Info,TeamAbbrev,AvgPointsPerGame,Status,Starting
+PF,Pascal Siakam (45497755) (LOCKED),Pascal Siakam,45497755,CPT,15000,Final,IND,36.2,,Starter
+PG,Keyonte George (45497756) (LOCKED),Keyonte George,45497756,CPT,14400,Final,UTA,37.5,,Starter
+PG,Tyrese Haliburton (45497785) (LOCKED),Tyrese Haliburton,45497785,CPT,14100,Final,IND,39.7,,
+SF/PF,Lauri Markkanen (45497757) (LOCKED),Lauri Markkanen,45497757,CPT,13500,Final,UTA,32.1,,Starter
+C,Ivica Zubac (45497758) (LOCKED),Ivica Zubac,45497758,CPT,12900,Final,IND,28.9,,Starter
+PG/SG,Andrew Nembhard (45497759) (LOCKED),Andrew Nembhard,45497759,CPT,12600,Final,IND,29.8,,Starter
+PG/SG,Darryn Peterson (45497786) (LOCKED),Darryn Peterson,45497786,CPT,12300,Final,UTA,30.5,,
+SF,Ace Bailey (45497760) (LOCKED),Ace Bailey,45497760,CPT,11400,Final,UTA,28.3,,Starter
+SG/SF,Aaron Nesmith (45497761) (LOCKED),Aaron Nesmith,45497761,CPT,10800,Final,IND,23.9,,Starter
+C,Jusuf Nurkic (45497762) (LOCKED),Jusuf Nurkic,45497762,CPT,10500,Final,UTA,29.4,,
+PF,Pascal Siakam (45497719) (LOCKED),Pascal Siakam,45497719,UTIL,10000,Final,IND,36.2,,Starter
+SG/SF,Kelly Oubre Jr. (45497763) (LOCKED),Kelly Oubre Jr.,45497763,CPT,9900,Final,IND,23.6,,Starter
+PG,Keyonte George (45497720) (LOCKED),Keyonte George,45497720,UTIL,9600,Final,UTA,37.5,,Starter
+PF,Brice Sensabaugh (45497764) (LOCKED),Brice Sensabaugh,45497764,CPT,9600,Final,UTA,21.4,,Starter
+PG,Tyrese Haliburton (45497749) (LOCKED),Tyrese Haliburton,45497749,UTIL,9400,Final,IND,39.7,,
+SF/PF,Lauri Markkanen (45497721) (LOCKED),Lauri Markkanen,45497721,UTIL,9000,Final,UTA,32.1,,Starter
+PF/C,Jaren Jackson Jr. (45497765) (LOCKED),Jaren Jackson Jr.,45497765,CPT,9000,Final,UTA,24.4,,Starter
+C,Ivica Zubac (45497722) (LOCKED),Ivica Zubac,45497722,UTIL,8600,Final,IND,28.9,,Starter
+PG/SG,Andrew Nembhard (45497723) (LOCKED),Andrew Nembhard,45497723,UTIL,8400,Final,IND,29.8,,Starter
+PG/SG,Darryn Peterson (45497750) (LOCKED),Darryn Peterson,45497750,UTIL,8200,Final,UTA,30.5,,
+PF/C,Obi Toppin (45497766) (LOCKED),Obi Toppin,45497766,CPT,8100,Final,IND,20.4,,
+SF,Ace Bailey (45497724) (LOCKED),Ace Bailey,45497724,UTIL,7600,Final,UTA,28.3,,Starter
+PG,T.J. McConnell (45497767) (LOCKED),T.J. McConnell,45497767,CPT,7500,Final,IND,19.7,,
+SG/SF,Aaron Nesmith (45497725) (LOCKED),Aaron Nesmith,45497725,UTIL,7200,Final,IND,23.9,,Starter
+PG/SG,Braden Smith (45497787) (LOCKED),Braden Smith,45497787,CPT,7200,Final,IND,12.1,,
+C,Jusuf Nurkic (45497726) (LOCKED),Jusuf Nurkic,45497726,UTIL,7000,Final,UTA,29.4,,
+SG/SF,Kelly Oubre Jr. (45497727) (LOCKED),Kelly Oubre Jr.,45497727,UTIL,6600,Final,IND,23.6,,Starter
+SF,Jalen Slawson (45497768) (LOCKED),Jalen Slawson,45497768,CPT,6600,Final,IND,13.5,,
+PF,Brice Sensabaugh (45497728) (LOCKED),Brice Sensabaugh,45497728,UTIL,6400,Final,UTA,21.4,,Starter
+PF/C,Jaren Jackson Jr. (45497729) (LOCKED),Jaren Jackson Jr.,45497729,UTIL,6000,Final,UTA,24.4,,Starter
+C,Jaxson Hayes (45497769) (LOCKED),Jaxson Hayes,45497769,CPT,6000,Final,UTA,23.1,,
+PF/C,Obi Toppin (45497730) (LOCKED),Obi Toppin,45497730,UTIL,5400,Final,IND,20.4,,
+PG/SG,Cam Thomas (45497770) (LOCKED),Cam Thomas,45497770,CPT,5400,Final,UTA,18.5,,
+PG,T.J. McConnell (45497731) (LOCKED),T.J. McConnell,45497731,UTIL,5000,Final,IND,19.7,,
+PG/SG,Braden Smith (45497751) (LOCKED),Braden Smith,45497751,UTIL,4800,Final,IND,12.1,,
+SG/SF,Svi Mykhailiuk (45497771) (LOCKED),Svi Mykhailiuk,45497771,CPT,4800,Final,UTA,13.4,,
+SG/SF,Johnny Furphy (45497772) (LOCKED),Johnny Furphy,45497772,CPT,4500,Final,IND,8.7,,
+SF,Jalen Slawson (45497732) (LOCKED),Jalen Slawson,45497732,UTIL,4400,Final,IND,13.5,,
+PG/SG,Blake Wesley (45497773) (LOCKED),Blake Wesley,45497773,CPT,4200,Final,IND,10.4,,
+C,Jaxson Hayes (45497733) (LOCKED),Jaxson Hayes,45497733,UTIL,4000,Final,UTA,23.1,,
+PG/SG,Cam Thomas (45497734) (LOCKED),Cam Thomas,45497734,UTIL,3600,Final,UTA,18.5,,
+PG,Isaiah Collier (45497774) (LOCKED),Isaiah Collier,45497774,CPT,3600,Final,UTA,15.7,,
+SG/SF,Svi Mykhailiuk (45497735) (LOCKED),Svi Mykhailiuk,45497735,UTIL,3200,Final,UTA,13.4,,
+SG/SF,Johnny Furphy (45497736) (LOCKED),Johnny Furphy,45497736,UTIL,3000,Final,IND,8.7,,
+C,Jay Huff (45497775) (LOCKED),Jay Huff,45497775,CPT,3000,Final,IND,11.4,,
+PG/SG,Blake Wesley (45497737) (LOCKED),Blake Wesley,45497737,UTIL,2800,Final,IND,10.4,,
+PG,Isaiah Collier (45497738) (LOCKED),Isaiah Collier,45497738,UTIL,2400,Final,UTA,15.7,,
+SF/PF,Josh Okogie (45497776) (LOCKED),Josh Okogie,45497776,CPT,2400,Final,UTA,10.5,,
+C,Jay Huff (45497739) (LOCKED),Jay Huff,45497739,UTIL,2000,Final,IND,11.4,,
+SF/PF,Josh Okogie (45497740) (LOCKED),Josh Okogie,45497740,UTIL,1600,Final,UTA,10.5,,
+C,Jonas Aidoo (45497777) (LOCKED),Jonas Aidoo,45497777,CPT,1500,Final,UTA,1.3,,
+C,Larry Nance Jr. (45497778) (LOCKED),Larry Nance Jr.,45497778,CPT,1500,Final,IND,10.2,,
+SF/PF,Jarace Walker (45497779) (LOCKED),Jarace Walker,45497779,CPT,1500,Final,IND,13.7,,
+C,Mo Bamba (45497780) (LOCKED),Mo Bamba,45497780,CPT,1500,Final,UTA,17.5,,
+PG,Kobe Bufkin (45497781) (LOCKED),Kobe Bufkin,45497781,CPT,1500,Final,UTA,0,,
+SF,Kobe Brown (45497782) (LOCKED),Kobe Brown,45497782,CPT,1500,Final,IND,6.5,,
+PF/C,Kyle Filipowski (45497783) (LOCKED),Kyle Filipowski,45497783,CPT,1500,Final,UTA,10.4,,
+SF,Harrison Ingram (45497784) (LOCKED),Harrison Ingram,45497784,CPT,1500,Final,UTA,0,,
+PG,Quenton Jackson (45497788) (LOCKED),Quenton Jackson,45497788,CPT,1500,Final,IND,20.3,,
+SG/SF,Josh Green (45497789) (LOCKED),Josh Green,45497789,CPT,1500,Final,UTA,9.6,,
+SG,Ben Sheppard (45497790) (LOCKED),Ben Sheppard,45497790,CPT,1500,Final,IND,4.8,,
+C,Jonas Aidoo (45497741) (LOCKED),Jonas Aidoo,45497741,UTIL,1000,Final,UTA,1.3,,
+C,Larry Nance Jr. (45497742) (LOCKED),Larry Nance Jr.,45497742,UTIL,1000,Final,IND,10.2,,
+SF/PF,Jarace Walker (45497743) (LOCKED),Jarace Walker,45497743,UTIL,1000,Final,IND,13.7,,
+C,Mo Bamba (45497744) (LOCKED),Mo Bamba,45497744,UTIL,1000,Final,UTA,17.5,,
+PG,Kobe Bufkin (45497745) (LOCKED),Kobe Bufkin,45497745,UTIL,1000,Final,UTA,0,,
+SF,Kobe Brown (45497746) (LOCKED),Kobe Brown,45497746,UTIL,1000,Final,IND,6.5,,
+PF/C,Kyle Filipowski (45497747) (LOCKED),Kyle Filipowski,45497747,UTIL,1000,Final,UTA,10.4,,
+SF,Harrison Ingram (45497748) (LOCKED),Harrison Ingram,45497748,UTIL,1000,Final,UTA,0,,
+PG,Quenton Jackson (45497752) (LOCKED),Quenton Jackson,45497752,UTIL,1000,Final,IND,20.3,,
+SG/SF,Josh Green (45497753) (LOCKED),Josh Green,45497753,UTIL,1000,Final,UTA,9.6,,
+SG,Ben Sheppard (45497754) (LOCKED),Ben Sheppard,45497754,UTIL,1000,Final,IND,4.8,,

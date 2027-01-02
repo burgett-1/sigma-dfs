@@ -1,0 +1,168 @@
+{
+ "slate_id": 159106,
+ "updated_at": "2026-12-31T07:16:31.399781+00:00",
+ "kind": "showdown",
+ "games": 1,
+ "cards": [
+  {
+   "type": "surprise_start",
+   "player": "Marcus Smart",
+   "team": "HOU",
+   "salary": 3400,
+   "proj": 24.1,
+   "own": 80.0,
+   "headline": "Marcus Smart is starting (2 starts in his last 10)",
+   "detail": "Projected 28 minutes now. Historically 7.4% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.2
+   },
+   "strength": 1.5,
+   "strong": true
+  },
+  {
+   "type": "surprise_start",
+   "player": "Reed Sheppard",
+   "team": "HOU",
+   "salary": 3200,
+   "proj": 27.1,
+   "own": 80.0,
+   "headline": "Reed Sheppard is starting (0 starts in his last 10)",
+   "detail": "Projected 26 minutes now. Historically 7.4% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.0
+   },
+   "strength": 1.5,
+   "strong": true
+  },
+  {
+   "type": "winning_profile",
+   "player": "Quadir Copeland",
+   "team": "HOU",
+   "salary": 1000,
+   "proj": 5.2,
+   "own": 8.3,
+   "headline": "Quadir Copeland fits the winning profile, and the field is light on him",
+   "detail": "On small slates (20 in the history), players ranked 4\u20136 in projected value appeared in 26% of the winning lineups. His projected ownership: 8%.",
+   "evidence": {
+    "suggested_exposure": 26.16,
+    "own": 8.3
+   },
+   "strength": 2.229,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Clint Capela",
+   "team": "HOU",
+   "salary": 1600,
+   "proj": 8.1,
+   "own": 9.3,
+   "headline": "Clint Capela fits the winning profile, and the field is light on him",
+   "detail": "On small slates (20 in the history), players ranked 7\u201310 in projected value appeared in 24% of the winning lineups. His projected ownership: 9%.",
+   "evidence": {
+    "suggested_exposure": 23.87,
+    "own": 9.3
+   },
+   "strength": 1.817,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Bruce Thornton",
+   "team": "HOU",
+   "salary": 1000,
+   "proj": 5.6,
+   "own": 12.0,
+   "headline": "Bruce Thornton fits the winning profile, and the field is light on him",
+   "detail": "On small slates (20 in the history), players ranked 4\u20136 in projected value appeared in 26% of the winning lineups. His projected ownership: 12%.",
+   "evidence": {
+    "suggested_exposure": 26.16,
+    "own": 12.0
+   },
+   "strength": 1.774,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Fred VanVleet",
+   "team": "HOU",
+   "salary": 6600,
+   "proj": 17.7,
+   "own": 2.1,
+   "headline": "Fred VanVleet fits the winning profile, and the field is light on him",
+   "detail": "On small slates (20 in the history), players ranked 16\u201325 in projected value appeared in 16% of the winning lineups. His projected ownership: 2%.",
+   "evidence": {
+    "suggested_exposure": 15.54,
+    "own": 2.1
+   },
+   "strength": 1.677,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Malevy Leons",
+   "team": "GSW",
+   "salary": 3000,
+   "proj": 8.9,
+   "own": 2.4,
+   "headline": "Malevy Leons fits the winning profile, and the field is light on him",
+   "detail": "On small slates (20 in the history), players ranked 16\u201325 in projected value appeared in 16% of the winning lineups. His projected ownership: 2%.",
+   "evidence": {
+    "suggested_exposure": 15.54,
+    "own": 2.4
+   },
+   "strength": 1.645,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Julian Phillips",
+   "team": "HOU",
+   "salary": 1000,
+   "proj": 0.0,
+   "own": 0.3,
+   "headline": "Julian Phillips fits the winning profile, and the field is light on him",
+   "detail": "On small slates (20 in the history), players ranked 26\u201340 in projected value appeared in 13% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 13.05,
+    "own": 0.3
+   },
+   "strength": 1.594,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Jae'Sean Tate",
+   "team": "HOU",
+   "salary": 1000,
+   "proj": 0.2,
+   "own": 0.4,
+   "headline": "Jae'Sean Tate fits the winning profile, and the field is light on him",
+   "detail": "On small slates (20 in the history), players ranked 26\u201340 in projected value appeared in 13% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 13.05,
+    "own": 0.4
+   },
+   "strength": 1.585,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Gary Payton II",
+   "team": "GSW",
+   "salary": 4000,
+   "proj": 4.3,
+   "own": 0.5,
+   "headline": "Gary Payton II fits the winning profile, and the field is light on him",
+   "detail": "On small slates (20 in the history), players ranked 26\u201340 in projected value appeared in 13% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 13.05,
+    "own": 0.5
+   },
+   "strength": 1.573,
+   "strong": false
+  }
+ ],
+ "size_bucket": "small",
+ "history_slates": 20
+}

@@ -1,0 +1,153 @@
+{
+ "slate_id": 158625,
+ "updated_at": "2026-12-21T06:54:17.810604+00:00",
+ "kind": "showdown",
+ "games": 1,
+ "cards": [
+  {
+   "type": "surprise_start",
+   "player": "Ryan Dunn",
+   "team": "PHX",
+   "salary": 2400,
+   "proj": 19.4,
+   "own": 80.0,
+   "headline": "Ryan Dunn is starting (0 starts in his last 10)",
+   "detail": "Projected 26 minutes now. Historically 7.6% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.0
+   },
+   "strength": 1.5,
+   "strong": true
+  },
+  {
+   "type": "winning_profile",
+   "player": "Drew Timme",
+   "team": "PHX",
+   "salary": 1000,
+   "proj": 0.5,
+   "own": 0.4,
+   "headline": "Drew Timme fits the winning profile, and the field is light on him",
+   "detail": "On small slates (16 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 19.29,
+    "own": 0.4
+   },
+   "strength": 2.356,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Rasheer Fleming",
+   "team": "PHX",
+   "salary": 1000,
+   "proj": 1.3,
+   "own": 0.7,
+   "headline": "Rasheer Fleming fits the winning profile, and the field is light on him",
+   "detail": "On small slates (16 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 19.29,
+    "own": 0.7
+   },
+   "strength": 2.325,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Jamaree Bouyea",
+   "team": "PHX",
+   "salary": 1800,
+   "proj": 3.2,
+   "own": 1.0,
+   "headline": "Jamaree Bouyea fits the winning profile, and the field is light on him",
+   "detail": "On small slates (16 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 19.29,
+    "own": 1.0
+   },
+   "strength": 2.29,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Jahmai Mashack",
+   "team": "MEM",
+   "salary": 1400,
+   "proj": 5.4,
+   "own": 5.1,
+   "headline": "Jahmai Mashack fits the winning profile, and the field is light on him",
+   "detail": "On small slates (16 in the history), players ranked 11\u201315 in projected value appeared in 22% of the winning lineups. His projected ownership: 5%.",
+   "evidence": {
+    "suggested_exposure": 21.76,
+    "own": 5.1
+   },
+   "strength": 2.079,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Pat Spencer",
+   "team": "PHX",
+   "salary": 1000,
+   "proj": 3.8,
+   "own": 4.9,
+   "headline": "Pat Spencer fits the winning profile, and the field is light on him",
+   "detail": "On small slates (16 in the history), players ranked 11\u201315 in projected value with a rotation teammate out appeared in 20% of the winning lineups. His projected ownership: 5%.",
+   "evidence": {
+    "suggested_exposure": 19.7,
+    "own": 4.9
+   },
+   "strength": 1.851,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Luke Kennard",
+   "team": "PHX",
+   "salary": 3000,
+   "proj": 11.1,
+   "own": 6.9,
+   "headline": "Luke Kennard fits the winning profile, and the field is light on him",
+   "detail": "On small slates (16 in the history), players ranked 11\u201315 in projected value with a rotation teammate out appeared in 20% of the winning lineups. His projected ownership: 7%.",
+   "evidence": {
+    "suggested_exposure": 19.7,
+    "own": 6.9
+   },
+   "strength": 1.595,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Olivier-Maxence Prosper",
+   "team": "MEM",
+   "salary": 1000,
+   "proj": 2.2,
+   "own": 1.2,
+   "headline": "Olivier-Maxence Prosper fits the winning profile, and the field is light on him",
+   "detail": "On small slates (16 in the history), players ranked 16\u201325 in projected value appeared in 14% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 13.94,
+    "own": 1.2
+   },
+   "strength": 1.586,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Jaylen Wells",
+   "team": "MEM",
+   "salary": 4000,
+   "proj": 16.9,
+   "own": 14.7,
+   "headline": "Jaylen Wells fits the winning profile, and the field is light on him",
+   "detail": "On small slates (16 in the history), players ranked 7\u201310 in projected value appeared in 25% of the winning lineups. His projected ownership: 15%.",
+   "evidence": {
+    "suggested_exposure": 25.09,
+    "own": 14.7
+   },
+   "strength": 1.301,
+   "strong": false
+  }
+ ],
+ "size_bucket": "small",
+ "history_slates": 16
+}

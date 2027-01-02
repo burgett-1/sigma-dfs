@@ -1,0 +1,299 @@
+[
+ {
+  "id": 159184,
+  "name": "Main",
+  "main": true,
+  "kind": "classic",
+  "contest_locked": false,
+  "start_utc": "2027-01-03T00:00:00+00:00",
+  "game_count": 6,
+  "file": "slates/159184.csv",
+  "lineups_file": null,
+  "spotlight_file": "spotlight/159184.json",
+  "size_bucket": "medium",
+  "lineups_phase": null,
+  "inputs": "d71386257cd69f1f",
+  "games": [
+   {
+    "name": "MIA @ NOP",
+    "home": "NOP",
+    "away": "MIA",
+    "start_utc": "2027-01-03T00:00:00+00:00",
+    "start_et": "7:00 PM",
+    "start_minutes": 1140,
+    "locked": false
+   },
+   {
+    "name": "MIN @ IND",
+    "home": "IND",
+    "away": "MIN",
+    "start_utc": "2027-01-03T00:00:00+00:00",
+    "start_et": "7:00 PM",
+    "start_minutes": 1140,
+    "locked": false
+   },
+   {
+    "name": "DAL @ ATL",
+    "home": "ATL",
+    "away": "DAL",
+    "start_utc": "2027-01-03T00:30:00+00:00",
+    "start_et": "7:30 PM",
+    "start_minutes": 1170,
+    "locked": false
+   },
+   {
+    "name": "LAL @ CHI",
+    "home": "CHI",
+    "away": "LAL",
+    "start_utc": "2027-01-03T01:00:00+00:00",
+    "start_et": "8:00 PM",
+    "start_minutes": 1200,
+    "locked": false
+   },
+   {
+    "name": "UTA @ OKC",
+    "home": "OKC",
+    "away": "UTA",
+    "start_utc": "2027-01-03T01:00:00+00:00",
+    "start_et": "8:00 PM",
+    "start_minutes": 1200,
+    "locked": false
+   },
+   {
+    "name": "BKN @ GSW",
+    "home": "GSW",
+    "away": "BKN",
+    "start_utc": "2027-01-03T01:30:00+00:00",
+    "start_et": "8:30 PM",
+    "start_minutes": 1230,
+    "locked": false
+   }
+  ],
+  "locked": false
+ },
+ {
+  "id": 159182,
+  "name": "Early",
+  "main": false,
+  "kind": "classic",
+  "contest_locked": false,
+  "start_utc": "2027-01-02T18:00:00+00:00",
+  "game_count": 2,
+  "file": "slates/159182.csv",
+  "lineups_file": null,
+  "spotlight_file": "spotlight/159182.json",
+  "size_bucket": "small",
+  "lineups_phase": null,
+  "inputs": "bd9445b96a1f2a54",
+  "games": [
+   {
+    "name": "CLE @ CHA",
+    "home": "CHA",
+    "away": "CLE",
+    "start_utc": "2027-01-02T18:00:00+00:00",
+    "start_et": "1:00 PM",
+    "start_minutes": 780,
+    "locked": false
+   },
+   {
+    "name": "NYK @ DEN",
+    "home": "DEN",
+    "away": "NYK",
+    "start_utc": "2027-01-02T22:00:00+00:00",
+    "start_et": "5:00 PM",
+    "start_minutes": 1020,
+    "locked": false
+   }
+  ],
+  "locked": false
+ },
+ {
+  "id": 159189,
+  "name": "Night",
+  "main": false,
+  "kind": "classic",
+  "contest_locked": false,
+  "start_utc": "2027-01-03T02:00:00+00:00",
+  "game_count": 2,
+  "file": "slates/159189.csv",
+  "lineups_file": null,
+  "spotlight_file": "spotlight/159189.json",
+  "size_bucket": "small",
+  "lineups_phase": null,
+  "inputs": "3b73b46576e3d9d3",
+  "games": [
+   {
+    "name": "SAC @ PHX",
+    "home": "PHX",
+    "away": "SAC",
+    "start_utc": "2027-01-03T02:00:00+00:00",
+    "start_et": "9:00 PM",
+    "start_minutes": 1260,
+    "locked": false
+   },
+   {
+    "name": "BOS @ POR",
+    "home": "POR",
+    "away": "BOS",
+    "start_utc": "2027-01-03T03:00:00+00:00",
+    "start_et": "10:00 PM",
+    "start_minutes": 1320,
+    "locked": false
+   }
+  ],
+  "locked": false
+ },
+ {
+  "id": 159188,
+  "name": "Turbo",
+  "main": false,
+  "kind": "classic",
+  "contest_locked": false,
+  "start_utc": "2027-01-03T01:00:00+00:00",
+  "game_count": 3,
+  "file": "slates/159188.csv",
+  "lineups_file": null,
+  "spotlight_file": "spotlight/159188.json",
+  "size_bucket": "small",
+  "lineups_phase": null,
+  "inputs": "669566891ca9ee79",
+  "games": [
+   {
+    "name": "LAL @ CHI",
+    "home": "CHI",
+    "away": "LAL",
+    "start_utc": "2027-01-03T01:00:00+00:00",
+    "start_et": "8:00 PM",
+    "start_minutes": 1200,
+    "locked": false
+   },
+   {
+    "name": "UTA @ OKC",
+    "home": "OKC",
+    "away": "UTA",
+    "start_utc": "2027-01-03T01:00:00+00:00",
+    "start_et": "8:00 PM",
+    "start_minutes": 1200,
+    "locked": false
+   },
+   {
+    "name": "BKN @ GSW",
+    "home": "GSW",
+    "away": "BKN",
+    "start_utc": "2027-01-03T01:30:00+00:00",
+    "start_et": "8:30 PM",
+    "start_minutes": 1230,
+    "locked": false
+   }
+  ],
+  "locked": false
+ },
+ {
+  "id": 159194,
+  "name": "BOS @ POR",
+  "main": false,
+  "kind": "showdown",
+  "contest_locked": false,
+  "start_utc": "2027-01-03T03:00:00+00:00",
+  "game_count": 1,
+  "file": "slates/159194.csv",
+  "lineups_file": null,
+  "spotlight_file": "spotlight/159194.json",
+  "size_bucket": "small",
+  "lineups_phase": null,
+  "inputs": "3476f1950e035264",
+  "games": [
+   {
+    "name": "BOS @ POR",
+    "home": "POR",
+    "away": "BOS",
+    "start_utc": "2027-01-03T03:00:00+00:00",
+    "start_et": "10:00 PM",
+    "start_minutes": 1320,
+    "locked": false
+   }
+  ],
+  "locked": false
+ },
+ {
+  "id": 159191,
+  "name": "NYK @ DEN",
+  "main": false,
+  "kind": "showdown",
+  "contest_locked": false,
+  "start_utc": "2027-01-02T22:00:00+00:00",
+  "game_count": 1,
+  "file": "slates/159191.csv",
+  "lineups_file": null,
+  "spotlight_file": "spotlight/159191.json",
+  "size_bucket": "small",
+  "lineups_phase": null,
+  "inputs": "b32ae7d8ebebc42e",
+  "games": [
+   {
+    "name": "NYK @ DEN",
+    "home": "DEN",
+    "away": "NYK",
+    "start_utc": "2027-01-02T22:00:00+00:00",
+    "start_et": "5:00 PM",
+    "start_minutes": 1020,
+    "locked": false
+   }
+  ],
+  "locked": false
+ },
+ {
+  "id": 159192,
+  "name": "MIN @ IND",
+  "main": false,
+  "kind": "showdown",
+  "contest_locked": false,
+  "start_utc": "2027-01-03T00:00:00+00:00",
+  "game_count": 1,
+  "file": "slates/159192.csv",
+  "lineups_file": null,
+  "spotlight_file": "spotlight/159192.json",
+  "size_bucket": "small",
+  "lineups_phase": null,
+  "inputs": "c8daa160185a4d4f",
+  "games": [
+   {
+    "name": "MIN @ IND",
+    "home": "IND",
+    "away": "MIN",
+    "start_utc": "2027-01-03T00:00:00+00:00",
+    "start_et": "7:00 PM",
+    "start_minutes": 1140,
+    "locked": false
+   }
+  ],
+  "locked": false
+ },
+ {
+  "id": 159193,
+  "name": "DAL @ ATL",
+  "main": false,
+  "kind": "showdown",
+  "contest_locked": false,
+  "start_utc": "2027-01-03T00:30:00+00:00",
+  "game_count": 1,
+  "file": "slates/159193.csv",
+  "lineups_file": null,
+  "spotlight_file": "spotlight/159193.json",
+  "size_bucket": "small",
+  "lineups_phase": null,
+  "inputs": "c7a99380407062ec",
+  "games": [
+   {
+    "name": "DAL @ ATL",
+    "home": "ATL",
+    "away": "DAL",
+    "start_utc": "2027-01-03T00:30:00+00:00",
+    "start_et": "7:30 PM",
+    "start_minutes": 1170,
+    "locked": false
+   }
+  ],
+  "locked": false
+ }
+]

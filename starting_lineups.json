@@ -1,0 +1,1058 @@
+{
+ "date": "2027-01-02",
+ "updated_at": "2027-01-02T17:42:08.015126+00:00",
+ "source": "NBA.com Today's Lineups (confirmed/expected); otherwise Sigma projection",
+ "feed_ok_at": "2027-01-02T17:42:08.015126+00:00",
+ "teams": [
+  {
+   "team": "CHA",
+   "opp": "CLE",
+   "home": true,
+   "start_utc": "2027-01-02T18:00:00+00:00",
+   "status": "confirmed",
+   "starters": [
+    {
+     "name": "Brandon Miller",
+     "position": "SG/SF",
+     "proj": 35.5,
+     "unexpected": ""
+    },
+    {
+     "name": "Naz Reid",
+     "position": "PF/C",
+     "proj": 38.0,
+     "unexpected": ""
+    },
+    {
+     "name": "Moussa Diabate",
+     "position": "C",
+     "proj": 27.8,
+     "unexpected": ""
+    },
+    {
+     "name": "Grayson Allen",
+     "position": "SG/SF",
+     "proj": 26.2,
+     "unexpected": ""
+    },
+    {
+     "name": "Dennis Schroder",
+     "position": "PG/SG",
+     "proj": 21.8,
+     "unexpected": ""
+    }
+   ],
+   "out": [
+    "Kon Knueppel",
+    "Coby White",
+    "Ryan Kalkbrenner"
+   ],
+   "questionable": [],
+   "referees": [
+    "Kevin Scott",
+    "Sean Corbin",
+    "Evan Scott"
+   ]
+  },
+  {
+   "team": "CLE",
+   "opp": "CHA",
+   "home": false,
+   "start_utc": "2027-01-02T18:00:00+00:00",
+   "status": "confirmed",
+   "starters": [
+    {
+     "name": "Donovan Mitchell",
+     "position": "SG",
+     "proj": 40.9,
+     "unexpected": ""
+    },
+    {
+     "name": "James Harden",
+     "position": "PG",
+     "proj": 37.9,
+     "unexpected": ""
+    },
+    {
+     "name": "Evan Mobley",
+     "position": "PF/C",
+     "proj": 36.2,
+     "unexpected": ""
+    },
+    {
+     "name": "Peyton Watson",
+     "position": "SF/PF",
+     "proj": 26.1,
+     "unexpected": "starting"
+    },
+    {
+     "name": "Sam Merrill",
+     "position": "SG/SF",
+     "proj": 23.0,
+     "unexpected": ""
+    }
+   ],
+   "out": [
+    "Jarrett Allen",
+    "Craig Porter Jr.",
+    "Nae'Qwan Tomlin"
+   ],
+   "questionable": [
+    "Ernest Udeh Jr."
+   ],
+   "referees": [
+    "Ajay Gonnelli",
+    "Genesis Perrymond",
+    "Paulina Gajdosz"
+   ]
+  },
+  {
+   "team": "DEN",
+   "opp": "NYK",
+   "home": true,
+   "start_utc": "2027-01-02T22:00:00+00:00",
+   "status": "expected",
+   "starters": [
+    {
+     "name": "Nikola Jokic",
+     "position": "C",
+     "proj": 48.7,
+     "unexpected": ""
+    },
+    {
+     "name": "Jamal Murray",
+     "position": "PG",
+     "proj": 41.7,
+     "unexpected": ""
+    },
+    {
+     "name": "Christian Braun",
+     "position": "SG/SF",
+     "proj": 24.2,
+     "unexpected": ""
+    },
+    {
+     "name": "Cameron Johnson",
+     "position": "SG/SF",
+     "proj": 24.3,
+     "unexpected": ""
+    },
+    {
+     "name": "Julian Strawther",
+     "position": "SG/SF",
+     "proj": 26.8,
+     "unexpected": "starting"
+    }
+   ],
+   "out": [
+    "Rui Hachimura",
+    "Derrick Jones Jr.",
+    "Kris Dunn",
+    "Spencer Jones"
+   ],
+   "questionable": [],
+   "referees": [
+    "Josh Tiven",
+    "Brian Forte",
+    "Jenna Schroeder"
+   ]
+  },
+  {
+   "team": "NYK",
+   "opp": "DEN",
+   "home": false,
+   "start_utc": "2027-01-02T22:00:00+00:00",
+   "status": "expected",
+   "starters": [
+    {
+     "name": "Karl-Anthony Towns",
+     "position": "C",
+     "proj": 43.3,
+     "unexpected": ""
+    },
+    {
+     "name": "Jalen Brunson",
+     "position": "PG",
+     "proj": 37.9,
+     "unexpected": ""
+    },
+    {
+     "name": "Josh Hart",
+     "position": "SG/SF",
+     "proj": 31.1,
+     "unexpected": ""
+    },
+    {
+     "name": "OG Anunoby",
+     "position": "PF",
+     "proj": 34.2,
+     "unexpected": ""
+    },
+    {
+     "name": "Mikal Bridges",
+     "position": "SF",
+     "proj": 27.6,
+     "unexpected": ""
+    }
+   ],
+   "out": [
+    "Miles McBride",
+    "Landry Shamet",
+    "Jordan Clarkson",
+    "Mohamed Diawara"
+   ],
+   "questionable": [
+    "OG Anunoby",
+    "Tyler Nickel"
+   ],
+   "referees": [
+    "Josh Tiven",
+    "Brian Forte",
+    "Jenna Schroeder"
+   ]
+  },
+  {
+   "team": "IND",
+   "opp": "MIN",
+   "home": true,
+   "start_utc": "2027-01-03T00:00:00+00:00",
+   "status": "expected",
+   "starters": [
+    {
+     "name": "Pascal Siakam",
+     "position": "PF",
+     "proj": 35.5,
+     "unexpected": ""
+    },
+    {
+     "name": "Andrew Nembhard",
+     "position": "PG/SG",
+     "proj": 28.9,
+     "unexpected": ""
+    },
+    {
+     "name": "Ivica Zubac",
+     "position": "C",
+     "proj": 31.4,
+     "unexpected": ""
+    },
+    {
+     "name": "Kelly Oubre Jr.",
+     "position": "SF/PF",
+     "proj": 23.3,
+     "unexpected": ""
+    },
+    {
+     "name": "Aaron Nesmith",
+     "position": "SG/SF",
+     "proj": 25.5,
+     "unexpected": ""
+    }
+   ],
+   "out": [
+    "Tyrese Haliburton",
+    "Quenton Jackson",
+    "Ben Sheppard"
+   ],
+   "questionable": [],
+   "referees": [
+    "Courtney Kirkland",
+    "Dedric Taylor",
+    "Matt Kallio"
+   ]
+  },
+  {
+   "team": "MIA",
+   "opp": "NOP",
+   "home": false,
+   "start_utc": "2027-01-03T00:00:00+00:00",
+   "status": "expected",
+   "starters": [
+    {
+     "name": "Giannis Antetokounmpo",
+     "position": "PF",
+     "proj": 53.9,
+     "unexpected": ""
+    },
+    {
+     "name": "Bam Adebayo",
+     "position": "C",
+     "proj": 40.1,
+     "unexpected": ""
+    },
+    {
+     "name": "Davion Mitchell",
+     "position": "PG",
+     "proj": 27.7,
+     "unexpected": ""
+    },
+    {
+     "name": "Klay Thompson",
+     "position": "SG/SF",
+     "proj": 20.7,
+     "unexpected": ""
+    },
+    {
+     "name": "Pelle Larsson",
+     "position": "SF",
+     "proj": 21.3,
+     "unexpected": ""
+    }
+   ],
+   "out": [],
+   "questionable": [
+    "Tim Hardaway Jr."
+   ],
+   "referees": [
+    "Zach Zarba",
+    "Kevin Cutler",
+    "Brent Haskill"
+   ]
+  },
+  {
+   "team": "MIN",
+   "opp": "IND",
+   "home": false,
+   "start_utc": "2027-01-03T00:00:00+00:00",
+   "status": "expected",
+   "starters": [
+    {
+     "name": "LaMelo Ball",
+     "position": "PG",
+     "proj": 42.9,
+     "unexpected": ""
+    },
+    {
+     "name": "Jaden McDaniels",
+     "position": "PF",
+     "proj": 34.5,
+     "unexpected": ""
+    },
+    {
+     "name": "Ayo Dosunmu",
+     "position": "SG",
+     "proj": 33.7,
+     "unexpected": ""
+    },
+    {
+     "name": "Rudy Gobert",
+     "position": "C",
+     "proj": 36.9,
+     "unexpected": ""
+    },
+    {
+     "name": "Cody Williams",
+     "position": "SF",
+     "proj": 20.7,
+     "unexpected": "starting"
+    }
+   ],
+   "out": [
+    "Anthony Edwards",
+    "Bones Hyland",
+    "Jonathan Kuminga",
+    "Terrence Shannon Jr.",
+    "Joan Beringer",
+    "Jaylen Clark"
+   ],
+   "questionable": [],
+   "referees": [
+    "Courtney Kirkland",
+    "Dedric Taylor",
+    "Matt Kallio"
+   ]
+  },
+  {
+   "team": "NOP",
+   "opp": "MIA",
+   "home": true,
+   "start_utc": "2027-01-03T00:00:00+00:00",
+   "status": "expected",
+   "starters": [
+    {
+     "name": "Zion Williamson",
+     "position": "PF",
+     "proj": 34.2,
+     "unexpected": ""
+    },
+    {
+     "name": "Jeremiah Fears",
+     "position": "PG",
+     "proj": 31.8,
+     "unexpected": ""
+    },
+    {
+     "name": "Michael Porter Jr.",
+     "position": "SF",
+     "proj": 31.2,
+     "unexpected": ""
+    },
+    {
+     "name": "Jalen Green",
+     "position": "PG/SG",
+     "proj": 26.8,
+     "unexpected": ""
+    },
+    {
+     "name": "DeAndre Jordan",
+     "position": "C",
+     "proj": 13.1,
+     "unexpected": ""
+    }
+   ],
+   "out": [],
+   "questionable": [],
+   "referees": [
+    "Zach Zarba",
+    "Kevin Cutler",
+    "Brent Haskill"
+   ],
+   "benched": [
+    "Yves Missi"
+   ]
+  },
+  {
+   "team": "ATL",
+   "opp": "DAL",
+   "home": true,
+   "start_utc": "2027-01-03T00:30:00+00:00",
+   "status": "expected",
+   "starters": [
+    {
+     "name": "Dyson Daniels",
+     "position": "SG/SF",
+     "proj": 36.9,
+     "unexpected": ""
+    },
+    {
+     "name": "Nickeil Alexander-Walker",
+     "position": "SG/SF",
+     "proj": 37.4,
+     "unexpected": ""
+    },
+    {
+     "name": "Onyeka Okongwu",
+     "position": "C",
+     "proj": 35.5,
+     "unexpected": ""
+    },
+    {
+     "name": "Kingston Flemings",
+     "position": "PG",
+     "proj": 31.4,
+     "unexpected": ""
+    },
+    {
+     "name": "Luguentz Dort",
+     "position": "SF/PF",
+     "proj": 19.4,
+     "unexpected": ""
+    }
+   ],
+   "out": [
+    "Jalen Johnson",
+    "Aaron Wiggins",
+    "Corey Kispert",
+    "Jock Landale",
+    "Asa Newell",
+    "Mouhamed Gueye",
+    "Henri Veesaar"
+   ],
+   "questionable": [],
+   "referees": [
+    "Brent Barnaky",
+    "Eric Dalen",
+    "Brandon Adair"
+   ]
+  },
+  {
+   "team": "DAL",
+   "opp": "ATL",
+   "home": false,
+   "start_utc": "2027-01-03T00:30:00+00:00",
+   "status": "expected",
+   "starters": [
+    {
+     "name": "Daniel Gafford",
+     "position": "C",
+     "proj": 31.1,
+     "unexpected": ""
+    },
+    {
+     "name": "Zaccharie Risacher",
+     "position": "SG/SF",
+     "proj": 21.0,
+     "unexpected": ""
+    },
+    {
+     "name": "Morez Johnson",
+     "position": "PF/C",
+     "proj": 28.2,
+     "unexpected": ""
+    },
+    {
+     "name": "Caleb Martin",
+     "position": "SG",
+     "proj": 20.5,
+     "unexpected": ""
+    },
+    {
+     "name": "Walter Clayton Jr.",
+     "position": "PG",
+     "proj": 19.7,
+     "unexpected": "starting"
+    }
+   ],
+   "out": [
+    "Kyrie Irving",
+    "PJ Washington",
+    "Dereck Lively II",
+    "Tobi Lawal",
+    "Jett Howard"
+   ],
+   "questionable": [
+    "Cooper Flagg",
+    "Daniel Gafford",
+    "Caleb Martin"
+   ],
+   "benched": [
+    "Cooper Flagg"
+   ],
+   "referees": [
+    "Brent Barnaky",
+    "Eric Dalen",
+    "Brandon Adair"
+   ]
+  },
+  {
+   "team": "CHI",
+   "opp": "LAL",
+   "home": true,
+   "start_utc": "2027-01-03T01:00:00+00:00",
+   "status": "expected",
+   "starters": [
+    {
+     "name": "Norman Powell",
+     "position": "SG/SF",
+     "proj": 28.4,
+     "unexpected": ""
+    },
+    {
+     "name": "Matas Buzelis",
+     "position": "PF",
+     "proj": 29.4,
+     "unexpected": ""
+    },
+    {
+     "name": "Tre Jones",
+     "position": "PG/SG",
+     "proj": 28.7,
+     "unexpected": "starting"
+    },
+    {
+     "name": "Nic Claxton",
+     "position": "C",
+     "proj": 20.9,
+     "unexpected": ""
+    },
+    {
+     "name": "Isaac Okoro",
+     "position": "SG/SF",
+     "proj": 14.1,
+     "unexpected": ""
+    }
+   ],
+   "out": [
+    "Jalen Smith",
+    "Dailyn Swain"
+   ],
+   "questionable": [
+    "Josh Giddey",
+    "Tobe Awaka"
+   ],
+   "benched": [
+    "Josh Giddey",
+    "Caleb Wilson"
+   ],
+   "referees": [
+    "Sean Wright",
+    "Jason Goldenberg",
+    "John Conley"
+   ]
+  },
+  {
+   "team": "LAL",
+   "opp": "CHI",
+   "home": false,
+   "start_utc": "2027-01-03T01:00:00+00:00",
+   "status": "expected",
+   "starters": [
+    {
+     "name": "Luka Doncic",
+     "position": "PG",
+     "proj": 58.2,
+     "unexpected": ""
+    },
+    {
+     "name": "Austin Reaves",
+     "position": "PG/SG",
+     "proj": 39.9,
+     "unexpected": ""
+    },
+    {
+     "name": "Walker Kessler",
+     "position": "C",
+     "proj": 36.2,
+     "unexpected": ""
+    },
+    {
+     "name": "Jake LaRavia",
+     "position": "SF/PF",
+     "proj": 17.8,
+     "unexpected": ""
+    },
+    {
+     "name": "Matisse Thybulle",
+     "position": "SF",
+     "proj": 17.2,
+     "unexpected": ""
+    }
+   ],
+   "out": [],
+   "questionable": [
+    "Walker Kessler",
+    "Chris Manon"
+   ],
+   "referees": [
+    "Sean Wright",
+    "Jason Goldenberg",
+    "John Conley"
+   ]
+  },
+  {
+   "team": "OKC",
+   "opp": "UTA",
+   "home": true,
+   "start_utc": "2027-01-03T01:00:00+00:00",
+   "status": "expected",
+   "starters": [
+    {
+     "name": "Shai Gilgeous-Alexander",
+     "position": "PG",
+     "proj": 50.1,
+     "unexpected": ""
+    },
+    {
+     "name": "Isaiah Hartenstein",
+     "position": "C",
+     "proj": 33.1,
+     "unexpected": ""
+    },
+    {
+     "name": "Jared McCain",
+     "position": "PG/SG",
+     "proj": 28.4,
+     "unexpected": ""
+    },
+    {
+     "name": "Alex Caruso",
+     "position": "SF/PF",
+     "proj": 21.6,
+     "unexpected": ""
+    },
+    {
+     "name": "Kenrich Williams",
+     "position": "SF/PF",
+     "proj": 21.6,
+     "unexpected": ""
+    }
+   ],
+   "out": [
+    "Chet Holmgren",
+    "Ajay Mitchell",
+    "Jalen Williams",
+    "Cason Wallace",
+    "Thomas Sorber"
+   ],
+   "questionable": [],
+   "referees": [
+    "James Capers",
+    "Che Flores",
+    "Derrick Collins"
+   ]
+  },
+  {
+   "team": "UTA",
+   "opp": "OKC",
+   "home": false,
+   "start_utc": "2027-01-03T01:00:00+00:00",
+   "status": "expected",
+   "starters": [
+    {
+     "name": "Keyonte George",
+     "position": "PG",
+     "proj": 37.7,
+     "unexpected": ""
+    },
+    {
+     "name": "Lauri Markkanen",
+     "position": "SF/PF",
+     "proj": 36.6,
+     "unexpected": ""
+    },
+    {
+     "name": "Ace Bailey",
+     "position": "SF",
+     "proj": 30.2,
+     "unexpected": ""
+    },
+    {
+     "name": "Jusuf Nurkic",
+     "position": "C",
+     "proj": 0.0,
+     "unexpected": ""
+    },
+    {
+     "name": "Jaren Jackson Jr.",
+     "position": "PF/C",
+     "proj": 33.0,
+     "unexpected": ""
+    }
+   ],
+   "out": [
+    "Darryn Peterson",
+    "Jusuf Nurkic",
+    "Josh Green"
+   ],
+   "questionable": [
+    "Ace Bailey",
+    "Jaxson Hayes",
+    "Harrison Ingram",
+    "Chucky Hepburn"
+   ],
+   "referees": [
+    "James Capers",
+    "Che Flores",
+    "Derrick Collins"
+   ]
+  },
+  {
+   "team": "BKN",
+   "opp": "GSW",
+   "home": false,
+   "start_utc": "2027-01-03T01:30:00+00:00",
+   "status": "expected",
+   "starters": [
+    {
+     "name": "Julius Randle",
+     "position": "PF",
+     "proj": 37.4,
+     "unexpected": ""
+    },
+    {
+     "name": "Trey Murphy III",
+     "position": "SG/SF",
+     "proj": 32.0,
+     "unexpected": ""
+    },
+    {
+     "name": "Day'Ron Sharpe",
+     "position": "C",
+     "proj": 30.4,
+     "unexpected": ""
+    },
+    {
+     "name": "Mikel Brown Jr.",
+     "position": "PG",
+     "proj": 27.3,
+     "unexpected": ""
+    },
+    {
+     "name": "Danny Wolf",
+     "position": "SF",
+     "proj": 20.8,
+     "unexpected": ""
+    }
+   ],
+   "out": [
+    "Nolan Traore"
+   ],
+   "questionable": [],
+   "referees": [
+    "Scott Foster",
+    "Eric Lewis",
+    "Agon Abazi"
+   ]
+  },
+  {
+   "team": "GSW",
+   "opp": "BKN",
+   "home": true,
+   "start_utc": "2027-01-03T01:30:00+00:00",
+   "status": "expected",
+   "starters": [
+    {
+     "name": "Anthony Davis",
+     "position": "C",
+     "proj": 42.4,
+     "unexpected": ""
+    },
+    {
+     "name": "Stephen Curry",
+     "position": "PG",
+     "proj": 41.1,
+     "unexpected": ""
+    },
+    {
+     "name": "Yaxel Lendeborg",
+     "position": "PF",
+     "proj": 35.8,
+     "unexpected": ""
+    },
+    {
+     "name": "Gui Santos",
+     "position": "SF/PF",
+     "proj": 27.7,
+     "unexpected": ""
+    },
+    {
+     "name": "Will Richard",
+     "position": "SG/SF",
+     "proj": 15.4,
+     "unexpected": "starting"
+    }
+   ],
+   "out": [
+    "Brandin Podziemski",
+    "Jimmy Butler",
+    "De'Anthony Melton",
+    "Gary Payton II"
+   ],
+   "questionable": [
+    "Stephen Curry"
+   ],
+   "referees": [
+    "Scott Foster",
+    "Eric Lewis",
+    "Agon Abazi"
+   ],
+   "benched": [
+    "Charles Bassey"
+   ]
+  },
+  {
+   "team": "PHX",
+   "opp": "SAC",
+   "home": true,
+   "start_utc": "2027-01-03T02:00:00+00:00",
+   "status": "expected",
+   "starters": [
+    {
+     "name": "Devin Booker",
+     "position": "SG",
+     "proj": 40.1,
+     "unexpected": ""
+    },
+    {
+     "name": "Miles Bridges",
+     "position": "PF",
+     "proj": 32.2,
+     "unexpected": ""
+    },
+    {
+     "name": "Dejounte Murray",
+     "position": "PG",
+     "proj": 28.4,
+     "unexpected": ""
+    },
+    {
+     "name": "Khaman Maluach",
+     "position": "C",
+     "proj": 20.9,
+     "unexpected": ""
+    },
+    {
+     "name": "Ryan Dunn",
+     "position": "SF/PF",
+     "proj": 17.8,
+     "unexpected": ""
+    }
+   ],
+   "out": [
+    "Dillon Brooks",
+    "Koa Peat",
+    "Mark Williams"
+   ],
+   "questionable": [],
+   "referees": [
+    "Curtis Blair",
+    "Mousa Dagher",
+    "Pat O'Connell"
+   ],
+   "benched": [
+    "Collin Gillespie"
+   ]
+  },
+  {
+   "team": "SAC",
+   "opp": "PHX",
+   "home": false,
+   "start_utc": "2027-01-03T02:00:00+00:00",
+   "status": "expected",
+   "starters": [
+    {
+     "name": "Darius Acuff Jr.",
+     "position": "PG/SG",
+     "proj": 36.1,
+     "unexpected": ""
+    },
+    {
+     "name": "Domantas Sabonis",
+     "position": "C",
+     "proj": 33.8,
+     "unexpected": ""
+    },
+    {
+     "name": "Zach LaVine",
+     "position": "SG",
+     "proj": 25.8,
+     "unexpected": ""
+    },
+    {
+     "name": "Precious Achiuwa",
+     "position": "PF/C",
+     "proj": 22.1,
+     "unexpected": ""
+    },
+    {
+     "name": "De'Andre Hunter",
+     "position": "SF",
+     "proj": 20.9,
+     "unexpected": ""
+    }
+   ],
+   "out": [
+    "Leaky Black",
+    "Gabe Vincent",
+    "Ben Simmons"
+   ],
+   "questionable": [
+    "De'Andre Hunter"
+   ],
+   "referees": [
+    "Curtis Blair",
+    "Mousa Dagher",
+    "Pat O'Connell"
+   ],
+   "benched": [
+    "Keegan Murray"
+   ]
+  },
+  {
+   "team": "BOS",
+   "opp": "POR",
+   "home": false,
+   "start_utc": "2027-01-03T03:00:00+00:00",
+   "status": "expected",
+   "starters": [
+    {
+     "name": "Jayson Tatum",
+     "position": "SF/PF",
+     "proj": 45.9,
+     "unexpected": ""
+    },
+    {
+     "name": "Paul George",
+     "position": "SF/PF",
+     "proj": 37.5,
+     "unexpected": ""
+    },
+    {
+     "name": "Derrick White",
+     "position": "PG",
+     "proj": 34.8,
+     "unexpected": ""
+    },
+    {
+     "name": "Neemias Queta",
+     "position": "C",
+     "proj": 30.6,
+     "unexpected": ""
+    },
+    {
+     "name": "Jordan Walsh",
+     "position": "SG",
+     "proj": 14.4,
+     "unexpected": ""
+    }
+   ],
+   "out": [],
+   "questionable": [
+    "Jayson Tatum",
+    "Paul George",
+    "Mitchell Robinson",
+    "Devin Carter"
+   ],
+   "referees": [
+    "Tyler Ford",
+    "Brandon Schwab",
+    "Dannica Baroody"
+   ]
+  },
+  {
+   "team": "POR",
+   "opp": "BOS",
+   "home": true,
+   "start_utc": "2027-01-03T03:00:00+00:00",
+   "status": "expected",
+   "starters": [
+    {
+     "name": "Deni Avdija",
+     "position": "SF/PF",
+     "proj": 40.6,
+     "unexpected": ""
+    },
+    {
+     "name": "Ja Morant",
+     "position": "PG",
+     "proj": 33.2,
+     "unexpected": ""
+    },
+    {
+     "name": "Donovan Clingan",
+     "position": "C",
+     "proj": 32.2,
+     "unexpected": ""
+    },
+    {
+     "name": "Toumani Camara",
+     "position": "SF",
+     "proj": 25.0,
+     "unexpected": ""
+    },
+    {
+     "name": "Jayson Kent",
+     "position": "SG",
+     "proj": 11.8,
+     "unexpected": ""
+    }
+   ],
+   "out": [
+    "Vit Krejci",
+    "Shaedon Sharpe"
+   ],
+   "questionable": [
+    "Ja Morant",
+    "Chris Youngblood"
+   ],
+   "referees": [
+    "Tyler Ford",
+    "Brandon Schwab",
+    "Dannica Baroody"
+   ],
+   "benched": [
+    "Damian Lillard"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,253 @@
+{
+ "slate_id": 158223,
+ "updated_at": "2026-12-13T05:43:47.167423+00:00",
+ "kind": "classic",
+ "games": 2,
+ "cards": [
+  {
+   "type": "same_situation",
+   "player": "Jaxson Hayes",
+   "team": "UTA",
+   "salary": 4800,
+   "proj": 21.1,
+   "own": 9.2,
+   "headline": "Jaxson Hayes without Josh Green",
+   "detail": "Averaged 33.5 DK pts in 5 games without them (vs 21.3 with). Hit 6x tonight's salary (29+ pts) in 4 of 5.",
+   "evidence": {
+    "games_without": 5,
+    "avg_without": 33.5,
+    "z": 4.18,
+    "avg_with": 21.3,
+    "hits_6x": 4,
+    "last_without": "2026-12-10"
+   },
+   "strength": 4.175,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Isaiah Collier",
+   "team": "UTA",
+   "salary": 3000,
+   "proj": 5.9,
+   "own": 0.9,
+   "headline": "Isaiah Collier without Josh Green",
+   "detail": "Averaged 27.4 DK pts in 62 games without them (vs 16.1 with). Hit 6x tonight's salary (18+ pts) in 47 of 62.",
+   "evidence": {
+    "games_without": 62,
+    "avg_without": 27.4,
+    "z": 3.9,
+    "avg_with": 16.1,
+    "hits_6x": 47,
+    "last_without": "2026-12-06"
+   },
+   "strength": 3.905,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Kyle Filipowski",
+   "team": "UTA",
+   "salary": 3300,
+   "proj": 9.2,
+   "own": 1.7,
+   "headline": "Kyle Filipowski without Josh Green",
+   "detail": "Averaged 25.9 DK pts in 82 games without them (vs 12.3 with). Hit 6x tonight's salary (20+ pts) in 55 of 82.",
+   "evidence": {
+    "games_without": 82,
+    "avg_without": 25.9,
+    "z": 3.61,
+    "avg_with": 12.3,
+    "hits_6x": 55,
+    "last_without": "2026-12-10"
+   },
+   "strength": 3.612,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Trevon Brazile",
+   "team": "DEN",
+   "salary": 3200,
+   "proj": 9.8,
+   "own": 2.1,
+   "headline": "Trevon Brazile without Spencer Jones",
+   "detail": "Averaged 18.4 DK pts in 11 games without them (vs 9.1 with). Hit 6x tonight's salary (19+ pts) in 3 of 11.",
+   "evidence": {
+    "games_without": 11,
+    "avg_without": 18.4,
+    "z": 3.32,
+    "avg_with": 9.1,
+    "hits_6x": 3,
+    "last_without": "2026-12-10"
+   },
+   "strength": 3.321,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Deni Avdija",
+   "team": "POR",
+   "salary": 9100,
+   "proj": 50.2,
+   "own": 74.8,
+   "headline": "Deni Avdija without Jrue Holiday",
+   "detail": "Averaged 50.1 DK pts in 30 games without them (vs 42.2 with). Hit 6x tonight's salary (55+ pts) in 9 of 30.",
+   "evidence": {
+    "games_without": 30,
+    "avg_without": 50.1,
+    "z": 3.08,
+    "avg_with": 42.2,
+    "hits_6x": 9,
+    "last_without": "2026-12-10"
+   },
+   "strength": 3.083,
+   "strong": true
+  },
+  {
+   "type": "surprise_start",
+   "player": "Jayson Kent",
+   "team": "POR",
+   "salary": 3000,
+   "proj": 16.8,
+   "own": 15.5,
+   "headline": "Jayson Kent is starting (1 starts in his last 10)",
+   "detail": "Projected 20 minutes now. Historically 7.1% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.1
+   },
+   "strength": 1.5,
+   "strong": true
+  },
+  {
+   "type": "winning_profile",
+   "player": "Svi Mykhailiuk",
+   "team": "UTA",
+   "salary": 4100,
+   "proj": 4.9,
+   "own": 0.6,
+   "headline": "Svi Mykhailiuk fits the winning profile, and the field is light on him",
+   "detail": "On small slates (12 in the history), players ranked 26\u201340 in projected value with a rotation teammate out appeared in 16% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 15.55,
+    "own": 0.6
+   },
+   "strength": 1.875,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Cam Whitmore",
+   "team": "DEN",
+   "salary": 3000,
+   "proj": 3.8,
+   "own": 0.5,
+   "headline": "Cam Whitmore fits the winning profile, and the field is light on him",
+   "detail": "On small slates (12 in the history), players ranked 26\u201340 in projected value with a rotation teammate out appeared in 16% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 15.55,
+    "own": 0.5
+   },
+   "strength": 1.875,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Ryan Nembhard",
+   "team": "DEN",
+   "salary": 3400,
+   "proj": 5.1,
+   "own": 0.6,
+   "headline": "Ryan Nembhard fits the winning profile, and the field is light on him",
+   "detail": "On small slates (12 in the history), players ranked 26\u201340 in projected value with a rotation teammate out appeared in 16% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 15.55,
+    "own": 0.6
+   },
+   "strength": 1.863,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Sidy Cissoko",
+   "team": "POR",
+   "salary": 4000,
+   "proj": 6.6,
+   "own": 0.8,
+   "headline": "Sidy Cissoko fits the winning profile, and the field is light on him",
+   "detail": "On small slates (12 in the history), players ranked 26\u201340 in projected value with a rotation teammate out appeared in 16% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 15.55,
+    "own": 0.8
+   },
+   "strength": 1.847,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Julian Strawther",
+   "team": "DEN",
+   "salary": 3300,
+   "proj": 7.5,
+   "own": 1.1,
+   "headline": "Julian Strawther fits the winning profile, and the field is light on him",
+   "detail": "On small slates (12 in the history), players ranked 26\u201340 in projected value with a rotation teammate out appeared in 16% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 15.55,
+    "own": 1.1
+   },
+   "strength": 1.802,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Harrison Ingram",
+   "team": "UTA",
+   "salary": 3000,
+   "proj": 0.0,
+   "own": 0.3,
+   "headline": "Harrison Ingram fits the winning profile, and the field is light on him",
+   "detail": "On small slates (12 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 14% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 14.43,
+    "own": 0.3
+   },
+   "strength": 1.769,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Kobe Bufkin",
+   "team": "UTA",
+   "salary": 3000,
+   "proj": 0.0,
+   "own": 0.3,
+   "headline": "Kobe Bufkin fits the winning profile, and the field is light on him",
+   "detail": "On small slates (12 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 14% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 14.43,
+    "own": 0.3
+   },
+   "strength": 1.769,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Zeke Nnaji",
+   "team": "DEN",
+   "salary": 3000,
+   "proj": 0.0,
+   "own": 0.3,
+   "headline": "Zeke Nnaji fits the winning profile, and the field is light on him",
+   "detail": "On small slates (12 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 14% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 14.43,
+    "own": 0.3
+   },
+   "strength": 1.769,
+   "strong": false
+  }
+ ],
+ "size_bucket": "small",
+ "history_slates": 12
+}

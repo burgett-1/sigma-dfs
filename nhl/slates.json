@@ -1,0 +1,296 @@
+[
+ {
+  "id": 159026,
+  "name": "Main",
+  "main": true,
+  "kind": "classic",
+  "contest_locked": false,
+  "start_utc": "2027-01-03T00:00:00+00:00",
+  "game_count": 12,
+  "file": "slates/159026.csv",
+  "lineups_file": null,
+  "spotlight_file": null,
+  "size_bucket": "large",
+  "lineups_phase": null,
+  "inputs": "ac7c3720dfd0",
+  "games": [
+   {
+    "name": "TOR @ SJS",
+    "home": "SJS",
+    "away": "TOR",
+    "start_utc": "2027-01-03T00:00:00+00:00",
+    "start_et": "Sat 7:00 PM",
+    "start_minutes": 1140,
+    "locked": false
+   },
+   {
+    "name": "STL @ MIN",
+    "home": "MIN",
+    "away": "STL",
+    "start_utc": "2027-01-03T00:00:00+00:00",
+    "start_et": "Sat 7:00 PM",
+    "start_minutes": 1140,
+    "locked": false
+   },
+   {
+    "name": "BUF @ TBL",
+    "home": "TBL",
+    "away": "BUF",
+    "start_utc": "2027-01-03T00:00:00+00:00",
+    "start_et": "Sat 7:00 PM",
+    "start_minutes": 1140,
+    "locked": false
+   },
+   {
+    "name": "NSH @ CAR",
+    "home": "CAR",
+    "away": "NSH",
+    "start_utc": "2027-01-03T00:00:00+00:00",
+    "start_et": "Sat 7:00 PM",
+    "start_minutes": 1140,
+    "locked": false
+   },
+   {
+    "name": "CGY @ WPG",
+    "home": "WPG",
+    "away": "CGY",
+    "start_utc": "2027-01-03T00:00:00+00:00",
+    "start_et": "Sat 7:00 PM",
+    "start_minutes": 1140,
+    "locked": false
+   },
+   {
+    "name": "OTT @ WSH",
+    "home": "WSH",
+    "away": "OTT",
+    "start_utc": "2027-01-03T00:00:00+00:00",
+    "start_et": "Sat 7:00 PM",
+    "start_minutes": 1140,
+    "locked": false
+   },
+   {
+    "name": "BOS @ CBJ",
+    "home": "CBJ",
+    "away": "BOS",
+    "start_utc": "2027-01-03T00:00:00+00:00",
+    "start_et": "Sat 7:00 PM",
+    "start_minutes": 1140,
+    "locked": false
+   },
+   {
+    "name": "CHI @ DAL",
+    "home": "DAL",
+    "away": "CHI",
+    "start_utc": "2027-01-03T01:00:00+00:00",
+    "start_et": "Sat 8:00 PM",
+    "start_minutes": 1200,
+    "locked": false
+   },
+   {
+    "name": "NJD @ LAK",
+    "home": "LAK",
+    "away": "NJD",
+    "start_utc": "2027-01-03T02:00:00+00:00",
+    "start_et": "Sat 9:00 PM",
+    "start_minutes": 1260,
+    "locked": false
+   },
+   {
+    "name": "COL @ VGK",
+    "home": "VGK",
+    "away": "COL",
+    "start_utc": "2027-01-03T03:00:00+00:00",
+    "start_et": "Sat 10:00 PM",
+    "start_minutes": 1320,
+    "locked": false
+   },
+   {
+    "name": "VAN @ UTA",
+    "home": "UTA",
+    "away": "VAN",
+    "start_utc": "2027-01-03T03:00:00+00:00",
+    "start_et": "Sat 10:00 PM",
+    "start_minutes": 1320,
+    "locked": false
+   },
+   {
+    "name": "NYI @ SEA",
+    "home": "SEA",
+    "away": "NYI",
+    "start_utc": "2027-01-03T03:00:00+00:00",
+    "start_et": "Sat 10:00 PM",
+    "start_minutes": 1320,
+    "locked": false
+   }
+  ],
+  "locked": false,
+  "sport": "NHL"
+ },
+ {
+  "id": 159032,
+  "name": "Late",
+  "main": false,
+  "kind": "classic",
+  "contest_locked": false,
+  "start_utc": "2027-01-03T03:00:00+00:00",
+  "game_count": 3,
+  "file": "slates/159032.csv",
+  "lineups_file": null,
+  "spotlight_file": null,
+  "size_bucket": "small",
+  "lineups_phase": null,
+  "inputs": "903ed0ffa5af",
+  "games": [
+   {
+    "name": "COL @ VGK",
+    "home": "VGK",
+    "away": "COL",
+    "start_utc": "2027-01-03T03:00:00+00:00",
+    "start_et": "Sat 10:00 PM",
+    "start_minutes": 1320,
+    "locked": false
+   },
+   {
+    "name": "VAN @ UTA",
+    "home": "UTA",
+    "away": "VAN",
+    "start_utc": "2027-01-03T03:00:00+00:00",
+    "start_et": "Sat 10:00 PM",
+    "start_minutes": 1320,
+    "locked": false
+   },
+   {
+    "name": "NYI @ SEA",
+    "home": "SEA",
+    "away": "NYI",
+    "start_utc": "2027-01-03T03:00:00+00:00",
+    "start_et": "Sat 10:00 PM",
+    "start_minutes": 1320,
+    "locked": false
+   }
+  ],
+  "locked": false,
+  "sport": "NHL"
+ },
+ {
+  "id": 159024,
+  "name": "Early",
+  "main": false,
+  "kind": "classic",
+  "contest_locked": false,
+  "start_utc": "2027-01-02T18:00:00+00:00",
+  "game_count": 2,
+  "file": "slates/159024.csv",
+  "lineups_file": null,
+  "spotlight_file": null,
+  "size_bucket": "small",
+  "lineups_phase": null,
+  "inputs": "84d1a21cd2cd",
+  "games": [
+   {
+    "name": "MTL @ FLA",
+    "home": "FLA",
+    "away": "MTL",
+    "start_utc": "2027-01-02T18:00:00+00:00",
+    "start_et": "Sat 1:00 PM",
+    "start_minutes": 780,
+    "locked": false
+   },
+   {
+    "name": "EDM @ DET",
+    "home": "DET",
+    "away": "EDM",
+    "start_utc": "2027-01-02T20:30:00+00:00",
+    "start_et": "Sat 3:30 PM",
+    "start_minutes": 930,
+    "locked": false
+   }
+  ],
+  "locked": false,
+  "sport": "NHL"
+ },
+ {
+  "id": 159025,
+  "name": "EDM @ DET",
+  "main": false,
+  "kind": "showdown",
+  "contest_locked": false,
+  "start_utc": "2027-01-02T20:30:00+00:00",
+  "game_count": 1,
+  "file": "slates/159025.csv",
+  "lineups_file": null,
+  "spotlight_file": null,
+  "size_bucket": "small",
+  "lineups_phase": null,
+  "inputs": "044273fd77c5",
+  "games": [
+   {
+    "name": "EDM @ DET",
+    "home": "DET",
+    "away": "EDM",
+    "start_utc": "2027-01-02T20:30:00+00:00",
+    "start_et": "Sat 3:30 PM",
+    "start_minutes": 930,
+    "locked": false
+   }
+  ],
+  "locked": false,
+  "sport": "NHL"
+ },
+ {
+  "id": 159030,
+  "name": "NJD @ LAK",
+  "main": false,
+  "kind": "showdown",
+  "contest_locked": false,
+  "start_utc": "2027-01-03T02:00:00+00:00",
+  "game_count": 1,
+  "file": "slates/159030.csv",
+  "lineups_file": null,
+  "spotlight_file": null,
+  "size_bucket": "small",
+  "lineups_phase": null,
+  "inputs": "eb8b959b0fbc",
+  "games": [
+   {
+    "name": "NJD @ LAK",
+    "home": "LAK",
+    "away": "NJD",
+    "start_utc": "2027-01-03T02:00:00+00:00",
+    "start_et": "Sat 9:00 PM",
+    "start_minutes": 1260,
+    "locked": false
+   }
+  ],
+  "locked": false,
+  "sport": "NHL"
+ },
+ {
+  "id": 159033,
+  "name": "EDM @ PIT",
+  "main": false,
+  "kind": "showdown",
+  "contest_locked": false,
+  "start_utc": "2027-01-03T20:00:00+00:00",
+  "game_count": 1,
+  "file": "slates/159033.csv",
+  "lineups_file": null,
+  "spotlight_file": null,
+  "size_bucket": "small",
+  "lineups_phase": null,
+  "inputs": "7f62373e1f7f",
+  "games": [
+   {
+    "name": "EDM @ PIT",
+    "home": "PIT",
+    "away": "EDM",
+    "start_utc": "2027-01-03T20:00:00+00:00",
+    "start_et": "Sun 3:00 PM",
+    "start_minutes": 900,
+    "locked": false
+   }
+  ],
+  "locked": false,
+  "sport": "NHL"
+ }
+]

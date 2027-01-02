@@ -1,0 +1,73 @@
+﻿Position,Name + ID,Name,ID,Roster Position,Salary,Game Info,TeamAbbrev,AvgPointsPerGame,Status,Starting
+C,Nikola Jokic (45429515) (LOCKED),Nikola Jokic,45429515,CPT,20400,Final,DEN,55,,Starter
+PG,Jamal Murray (45429516) (LOCKED),Jamal Murray,45429516,CPT,15900,Final,DEN,45.1,,Starter
+PG,Darius Garland (45429517) (LOCKED),Darius Garland,45429517,CPT,14400,Final,LAC,33.8,,
+C,Nikola Jokic (45429479) (LOCKED),Nikola Jokic,45429479,UTIL,13600,Final,DEN,55,,Starter
+SG/SF,Brandon Ingram (45429518) (LOCKED),Brandon Ingram,45429518,CPT,13500,Final,LAC,32.2,,Starter
+PF,Rui Hachimura (45429519) (LOCKED),Rui Hachimura,45429519,CPT,10800,Final,DEN,26.7,,Starter
+PG,Jamal Murray (45429480) (LOCKED),Jamal Murray,45429480,UTIL,10600,Final,DEN,45.1,,Starter
+SG/SF,Christian Braun (45429520) (LOCKED),Christian Braun,45429520,CPT,10500,Final,DEN,26.4,,Starter
+C,Brook Lopez (45429521) (LOCKED),Brook Lopez,45429521,CPT,10200,Final,LAC,25.1,,Starter
+PF,Aaron Gordon (45429547) (LOCKED),Aaron Gordon,45429547,CPT,9900,Final,LAC,22.4,,Starter
+PG,Darius Garland (45429481) (LOCKED),Darius Garland,45429481,UTIL,9600,Final,LAC,33.8,,
+SG/SF,Cameron Johnson (45429522) (LOCKED),Cameron Johnson,45429522,CPT,9600,Final,DEN,23.3,,Starter
+SG/SF,Brandon Ingram (45429482) (LOCKED),Brandon Ingram,45429482,UTIL,9000,Final,LAC,32.2,,Starter
+PG/SG,Keaton Wagler (45429523) (LOCKED),Keaton Wagler,45429523,CPT,9000,Final,LAC,20.6,,Starter
+PF,Derrick Jones Jr. (45429524) (LOCKED),Derrick Jones Jr.,45429524,CPT,8700,Final,DEN,21.9,,
+SF,Max Strus (45429525) (LOCKED),Max Strus,45429525,CPT,8100,Final,LAC,19.2,,
+SF/PF,Kobe Sanders (45429526) (LOCKED),Kobe Sanders,45429526,CPT,7500,Final,LAC,13.6,,Starter
+PF,Rui Hachimura (45429483) (LOCKED),Rui Hachimura,45429483,UTIL,7200,Final,DEN,26.7,,Starter
+PF/C,Baba Miller (45429527) (LOCKED),Baba Miller,45429527,CPT,7200,Final,LAC,10.7,,
+SG/SF,Christian Braun (45429484) (LOCKED),Christian Braun,45429484,UTIL,7000,Final,DEN,26.4,,Starter
+PF/C,Trevon Brazile (45429548) (LOCKED),Trevon Brazile,45429548,CPT,6900,Final,DEN,14.5,,
+C,Brook Lopez (45429485) (LOCKED),Brook Lopez,45429485,UTIL,6800,Final,LAC,25.1,,Starter
+PF,Aaron Gordon (45429511) (LOCKED),Aaron Gordon,45429511,UTIL,6600,Final,LAC,22.4,,Starter
+SG/SF,DeMar DeRozan (45429528) (LOCKED),DeMar DeRozan,45429528,CPT,6600,Final,DEN,17.6,,
+SG/SF,Cameron Johnson (45429486) (LOCKED),Cameron Johnson,45429486,UTIL,6400,Final,DEN,23.3,,Starter
+PG/SG,Keaton Wagler (45429487) (LOCKED),Keaton Wagler,45429487,UTIL,6000,Final,LAC,20.6,,Starter
+C,Isaiah Jackson (45429529) (LOCKED),Isaiah Jackson,45429529,CPT,6000,Final,LAC,18.2,,
+PF,Derrick Jones Jr. (45429488) (LOCKED),Derrick Jones Jr.,45429488,UTIL,5800,Final,DEN,21.9,,
+SG/SF,Julian Strawther (45429530) (LOCKED),Julian Strawther,45429530,CPT,5700,Final,DEN,17.7,,
+SF,Max Strus (45429489) (LOCKED),Max Strus,45429489,UTIL,5400,Final,LAC,19.2,,
+SF/PF,Gradey Dick (45429531) (LOCKED),Gradey Dick,45429531,CPT,5400,Final,LAC,12.1,,
+C,Yanic Konan Niederhauser (45429532) (LOCKED),Yanic Konan Niederhauser,45429532,CPT,5100,Final,LAC,11,,
+SF/PF,Kobe Sanders (45429490) (LOCKED),Kobe Sanders,45429490,UTIL,5000,Final,LAC,13.6,,Starter
+PF/C,Baba Miller (45429491) (LOCKED),Baba Miller,45429491,UTIL,4800,Final,LAC,10.7,,
+C,Marvin Bagley III (45429533) (LOCKED),Marvin Bagley III,45429533,CPT,4800,Final,DEN,12.6,,
+PF/C,Trevon Brazile (45429512) (LOCKED),Trevon Brazile,45429512,UTIL,4600,Final,DEN,14.5,,
+PG,Jalen Pickett (45429534) (LOCKED),Jalen Pickett,45429534,CPT,4500,Final,LAC,5.9,,
+SG/SF,DeMar DeRozan (45429492) (LOCKED),DeMar DeRozan,45429492,UTIL,4400,Final,DEN,17.6,,
+PG,Kris Dunn (45429535) (LOCKED),Kris Dunn,45429535,CPT,4200,Final,DEN,19.7,,
+C,Isaiah Jackson (45429493) (LOCKED),Isaiah Jackson,45429493,UTIL,4000,Final,LAC,18.2,,
+PG,Bradley Beal (45429549) (LOCKED),Bradley Beal,45429549,CPT,3900,Final,LAC,0,,
+SG/SF,Julian Strawther (45429494) (LOCKED),Julian Strawther,45429494,UTIL,3800,Final,DEN,17.7,,
+SF/PF,Gradey Dick (45429495) (LOCKED),Gradey Dick,45429495,UTIL,3600,Final,LAC,12.1,,
+C,Zeke Nnaji (45429536) (LOCKED),Zeke Nnaji,45429536,CPT,3600,Final,LAC,3.8,,
+C,Yanic Konan Niederhauser (45429496) (LOCKED),Yanic Konan Niederhauser,45429496,UTIL,3400,Final,LAC,11,,
+C,Marvin Bagley III (45429497) (LOCKED),Marvin Bagley III,45429497,UTIL,3200,Final,DEN,12.6,,
+PG,Jalen Pickett (45429498) (LOCKED),Jalen Pickett,45429498,UTIL,3000,Final,LAC,5.9,,
+SF/PF,Nick Martinelli (45429537) (LOCKED),Nick Martinelli,45429537,CPT,3000,Final,LAC,5.7,,
+PG,Kris Dunn (45429499) (LOCKED),Kris Dunn,45429499,UTIL,2800,Final,DEN,19.7,,
+PG,Bradley Beal (45429513) (LOCKED),Bradley Beal,45429513,UTIL,2600,Final,LAC,0,,
+C,Zeke Nnaji (45429500) (LOCKED),Zeke Nnaji,45429500,UTIL,2400,Final,LAC,3.8,,
+SG/SF,Cam Christie (45429538) (LOCKED),Cam Christie,45429538,CPT,2400,Final,LAC,3.7,,
+SF/PF,Nick Martinelli (45429501) (LOCKED),Nick Martinelli,45429501,UTIL,2000,Final,LAC,5.7,,
+SG/SF,Cam Christie (45429502) (LOCKED),Cam Christie,45429502,UTIL,1600,Final,LAC,3.7,,
+SF,Cam Whitmore (45429539) (LOCKED),Cam Whitmore,45429539,CPT,1500,Final,DEN,8.7,,
+PG,Ryan Nembhard (45429540) (LOCKED),Ryan Nembhard,45429540,CPT,1500,Final,DEN,9.8,,
+SF,Bryce Hopkins (45429541) (LOCKED),Bryce Hopkins,45429541,CPT,1500,Final,DEN,7.7,,
+PG/SG,Blake Wesley (45429542) (LOCKED),Blake Wesley,45429542,CPT,1500,Final,LAC,6.4,,
+SG,Spencer Jones (45429543) (LOCKED),Spencer Jones,45429543,CPT,1500,Final,DEN,8.7,,
+SF,Alpha Diallo (45429544) (LOCKED),Alpha Diallo,45429544,CPT,1500,Final,DEN,3.7,,
+PG,Tyus Jones (45429545) (LOCKED),Tyus Jones,45429545,CPT,1500,Final,DEN,6.2,,
+C,DaRon Holmes II (45429546) (LOCKED),DaRon Holmes II,45429546,CPT,1500,Final,DEN,1.9,,
+PG,Jordan Miller (45429550) (LOCKED),Jordan Miller,45429550,CPT,1500,Final,LAC,0,,
+SF,Cam Whitmore (45429503) (LOCKED),Cam Whitmore,45429503,UTIL,1000,Final,DEN,8.7,,
+PG,Ryan Nembhard (45429504) (LOCKED),Ryan Nembhard,45429504,UTIL,1000,Final,DEN,9.8,,
+SF,Bryce Hopkins (45429505) (LOCKED),Bryce Hopkins,45429505,UTIL,1000,Final,DEN,7.7,,
+PG/SG,Blake Wesley (45429506) (LOCKED),Blake Wesley,45429506,UTIL,1000,Final,LAC,6.4,,
+SG,Spencer Jones (45429507) (LOCKED),Spencer Jones,45429507,UTIL,1000,Final,DEN,8.7,,
+SF,Alpha Diallo (45429508) (LOCKED),Alpha Diallo,45429508,UTIL,1000,Final,DEN,3.7,,
+PG,Tyus Jones (45429509) (LOCKED),Tyus Jones,45429509,UTIL,1000,Final,DEN,6.2,,
+C,DaRon Holmes II (45429510) (LOCKED),DaRon Holmes II,45429510,UTIL,1000,Final,DEN,1.9,,
+PG,Jordan Miller (45429514) (LOCKED),Jordan Miller,45429514,UTIL,1000,Final,LAC,0,,

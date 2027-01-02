@@ -1,0 +1,228 @@
+{
+ "slate_id": 158924,
+ "updated_at": "2026-12-29T06:57:00.240438+00:00",
+ "kind": "classic",
+ "games": 1,
+ "cards": [
+  {
+   "type": "same_situation",
+   "player": "Nikola Jokic",
+   "team": "DEN",
+   "salary": 10700,
+   "proj": 57.4,
+   "own": 56.5,
+   "headline": "Nikola Jokic without Rui Hachimura",
+   "detail": "Averaged 63.2 DK pts in 97 games without them (vs 40.8 with). Hit 6x tonight's salary (64+ pts) in 41 of 97.",
+   "evidence": {
+    "games_without": 97,
+    "avg_without": 63.2,
+    "z": 5.7,
+    "avg_with": 40.8,
+    "hits_6x": 41,
+    "last_without": "2026-12-27"
+   },
+   "strength": 5.698,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Rasheer Fleming",
+   "team": "PHX",
+   "salary": 3200,
+   "proj": 1.5,
+   "own": 0.2,
+   "headline": "Rasheer Fleming without Dillon Brooks",
+   "detail": "Averaged 13.1 DK pts in 27 games without them (vs 5.4 with). Hit 6x tonight's salary (19+ pts) in 6 of 27.",
+   "evidence": {
+    "games_without": 27,
+    "avg_without": 13.1,
+    "z": 4.55,
+    "avg_with": 5.4,
+    "hits_6x": 6,
+    "last_without": "2026-12-26"
+   },
+   "strength": 4.548,
+   "strong": true
+  },
+  {
+   "type": "surprise_start",
+   "player": "Cody Williams",
+   "team": "MIN",
+   "salary": 3200,
+   "proj": 12.9,
+   "own": 2.2,
+   "headline": "Cody Williams is starting (0 starts in his last 10)",
+   "detail": "Projected 32 minutes now. Historically 7.5% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.0
+   },
+   "strength": 1.5,
+   "strong": true
+  },
+  {
+   "type": "surprise_start",
+   "player": "DeAndre Jordan",
+   "team": "NOP",
+   "salary": 3200,
+   "proj": 13.4,
+   "own": 2.3,
+   "headline": "DeAndre Jordan is starting (1 starts in his last 10)",
+   "detail": "Projected 14 minutes now. Historically 7.5% of players in winning lineups were surprise starters.",
+   "evidence": {
+    "start_rate": 0.1
+   },
+   "strength": 1.5,
+   "strong": true
+  },
+  {
+   "type": "same_situation",
+   "player": "Ryan Dunn",
+   "team": "PHX",
+   "salary": 3800,
+   "proj": 15.6,
+   "own": 2.6,
+   "headline": "Ryan Dunn without Dillon Brooks",
+   "detail": "Averaged 19.2 DK pts in 27 games without them (vs 12.9 with). Hit 6x tonight's salary (23+ pts) in 10 of 27.",
+   "evidence": {
+    "games_without": 27,
+    "avg_without": 19.2,
+    "z": 2.97,
+    "avg_with": 12.9,
+    "hits_6x": 10,
+    "last_without": "2026-12-26"
+   },
+   "strength": 2.965,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Meleek Thomas",
+   "team": "CLE",
+   "salary": 3600,
+   "proj": 18.5,
+   "own": 5.7,
+   "headline": "Meleek Thomas fits the winning profile, and the field is light on him",
+   "detail": "On small slates (19 in the history), players ranked 11\u201315 in projected value appeared in 23% of the winning lineups. His projected ownership: 6%.",
+   "evidence": {
+    "suggested_exposure": 23.01,
+    "own": 5.7
+   },
+   "strength": 2.166,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Sam Merrill",
+   "team": "CLE",
+   "salary": 4000,
+   "proj": 21.7,
+   "own": 8.0,
+   "headline": "Sam Merrill fits the winning profile, and the field is light on him",
+   "detail": "On small slates (19 in the history), players ranked 7\u201310 in projected value appeared in 25% of the winning lineups. His projected ownership: 8%.",
+   "evidence": {
+    "suggested_exposure": 24.64,
+    "own": 8.0
+   },
+   "strength": 2.077,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Derrick Jones Jr.",
+   "team": "DEN",
+   "salary": 4500,
+   "proj": 23.0,
+   "own": 4.6,
+   "headline": "Derrick Jones Jr. fits the winning profile, and the field is light on him",
+   "detail": "On small slates (19 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 18% of the winning lineups. His projected ownership: 5%.",
+   "evidence": {
+    "suggested_exposure": 18.42,
+    "own": 4.6
+   },
+   "strength": 1.726,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Duop Reath",
+   "team": "PHX",
+   "salary": 3000,
+   "proj": 0.0,
+   "own": 0.2,
+   "headline": "Duop Reath fits the winning profile, and the field is light on him",
+   "detail": "On small slates (19 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 14% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 13.88,
+    "own": 0.2
+   },
+   "strength": 1.711,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "DaRon Holmes II",
+   "team": "DEN",
+   "salary": 3000,
+   "proj": 0.8,
+   "own": 0.2,
+   "headline": "DaRon Holmes II fits the winning profile, and the field is light on him",
+   "detail": "On small slates (19 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 14% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 13.88,
+    "own": 0.2
+   },
+   "strength": 1.709,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Rocco Zikarsky",
+   "team": "MIN",
+   "salary": 3000,
+   "proj": 0.7,
+   "own": 0.2,
+   "headline": "Rocco Zikarsky fits the winning profile, and the field is light on him",
+   "detail": "On small slates (19 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 14% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 13.88,
+    "own": 0.2
+   },
+   "strength": 1.709,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Alpha Diallo",
+   "team": "DEN",
+   "salary": 3000,
+   "proj": 1.9,
+   "own": 0.2,
+   "headline": "Alpha Diallo fits the winning profile, and the field is light on him",
+   "detail": "On small slates (19 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 14% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 13.88,
+    "own": 0.2
+   },
+   "strength": 1.706,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Pat Spencer",
+   "team": "PHX",
+   "salary": 3000,
+   "proj": 2.1,
+   "own": 0.2,
+   "headline": "Pat Spencer fits the winning profile, and the field is light on him",
+   "detail": "On small slates (19 in the history), players ranked 41+ in projected value with a rotation teammate out appeared in 14% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 13.88,
+    "own": 0.2
+   },
+   "strength": 1.705,
+   "strong": false
+  }
+ ],
+ "size_bucket": "small",
+ "history_slates": 19
+}

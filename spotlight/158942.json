@@ -1,0 +1,138 @@
+{
+ "slate_id": 158942,
+ "updated_at": "2026-12-30T06:58:14.061326+00:00",
+ "kind": "showdown",
+ "games": 1,
+ "cards": [
+  {
+   "type": "winning_profile",
+   "player": "Buddy Hield",
+   "team": "CHI",
+   "salary": 5800,
+   "proj": 7.1,
+   "own": 0.7,
+   "headline": "Buddy Hield fits the winning profile, and the field is light on him",
+   "detail": "On small slates (20 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 18.9,
+    "own": 0.7
+   },
+   "strength": 2.269,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Noa Essengue",
+   "team": "CHI",
+   "salary": 2400,
+   "proj": 4.0,
+   "own": 0.9,
+   "headline": "Noa Essengue fits the winning profile, and the field is light on him",
+   "detail": "On small slates (20 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 18.9,
+    "own": 0.9
+   },
+   "strength": 2.253,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Zach Collins",
+   "team": "CHI",
+   "salary": 2000,
+   "proj": 5.6,
+   "own": 2.5,
+   "headline": "Zach Collins fits the winning profile, and the field is light on him",
+   "detail": "On small slates (20 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 2%.",
+   "evidence": {
+    "suggested_exposure": 18.9,
+    "own": 2.5
+   },
+   "strength": 2.054,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "RayJ Dennis",
+   "team": "ATL",
+   "salary": 3000,
+   "proj": 3.1,
+   "own": 0.5,
+   "headline": "RayJ Dennis fits the winning profile, and the field is light on him",
+   "detail": "On small slates (20 in the history), players ranked 16\u201325 in projected value appeared in 16% of the winning lineups. His projected ownership: 1%.",
+   "evidence": {
+    "suggested_exposure": 15.54,
+    "own": 0.5
+   },
+   "strength": 1.876,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Patrick Williams",
+   "team": "CHI",
+   "salary": 4000,
+   "proj": 11.7,
+   "own": 4.2,
+   "headline": "Patrick Williams fits the winning profile, and the field is light on him",
+   "detail": "On small slates (20 in the history), players ranked 16\u201325 in projected value with a rotation teammate out appeared in 19% of the winning lineups. His projected ownership: 4%.",
+   "evidence": {
+    "suggested_exposure": 18.9,
+    "own": 4.2
+   },
+   "strength": 1.84,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Dailyn Swain",
+   "team": "CHI",
+   "salary": 1000,
+   "proj": 0.1,
+   "own": 0.3,
+   "headline": "Dailyn Swain fits the winning profile, and the field is light on him",
+   "detail": "On small slates (20 in the history), players ranked 26\u201340 in projected value with a rotation teammate out appeared in 15% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 14.84,
+    "own": 0.3
+   },
+   "strength": 1.819,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Rafael Castro",
+   "team": "ATL",
+   "salary": 1000,
+   "proj": 4.6,
+   "own": 11.6,
+   "headline": "Rafael Castro fits the winning profile, and the field is light on him",
+   "detail": "On small slates (20 in the history), players ranked 4\u20136 in projected value appeared in 26% of the winning lineups. His projected ownership: 12%.",
+   "evidence": {
+    "suggested_exposure": 26.16,
+    "own": 11.6
+   },
+   "strength": 1.819,
+   "strong": false
+  },
+  {
+   "type": "winning_profile",
+   "player": "Tobe Awaka",
+   "team": "CHI",
+   "salary": 1000,
+   "proj": 0.6,
+   "own": 0.4,
+   "headline": "Tobe Awaka fits the winning profile, and the field is light on him",
+   "detail": "On small slates (20 in the history), players ranked 26\u201340 in projected value with a rotation teammate out appeared in 15% of the winning lineups. His projected ownership: 0%.",
+   "evidence": {
+    "suggested_exposure": 14.84,
+    "own": 0.4
+   },
+   "strength": 1.81,
+   "strong": false
+  }
+ ],
+ "size_bucket": "small",
+ "history_slates": 20
+}

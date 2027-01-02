@@ -1,0 +1,139 @@
+{
+ "updated_at": "2027-01-02T17:42:08.015126+00:00",
+ "date": "2027-01-02",
+ "slates": [
+  {
+   "id": 159184,
+   "name": "Main",
+   "main": true
+  },
+  {
+   "id": 159182,
+   "name": "Early",
+   "main": false
+  },
+  {
+   "id": 159189,
+   "name": "Night",
+   "main": false
+  },
+  {
+   "id": 159188,
+   "name": "Turbo",
+   "main": false
+  },
+  {
+   "id": 159194,
+   "name": "BOS @ POR",
+   "main": false
+  },
+  {
+   "id": 159191,
+   "name": "NYK @ DEN",
+   "main": false
+  },
+  {
+   "id": 159192,
+   "name": "MIN @ IND",
+   "main": false
+  },
+  {
+   "id": 159193,
+   "name": "DAL @ ATL",
+   "main": false
+  }
+ ],
+ "players": 349,
+ "frozen_players": 0,
+ "next_lock_utc": "2027-01-02T18:00:00+00:00",
+ "injury_report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-02_12_30PM.pdf",
+ "injury_report_fetched": "2027-01-02T17:42:08.015126+00:00",
+ "espn_injuries_fetched": "2027-01-02T17:42:08.015126+00:00",
+ "lineups_feed_ok_at": "2027-01-02T17:42:08.015126+00:00",
+ "teams_confirmed": [
+  "CHA",
+  "CLE"
+ ],
+ "referee_crews": 18,
+ "odds_games": 10,
+ "history_games": 1828,
+ "factors": {
+  "used": true,
+  "backtest": {
+   "test_games": 6657,
+   "mae_baseline": 7.573,
+   "mae_with_factors": 7.56
+  },
+  "coef": {
+   "b2b": 0.0568441859018092,
+   "rest3": -0.027367710380842656,
+   "travel": 0.0046504758524107195,
+   "tz_east": -0.0043691289096796015,
+   "tz_west": -0.003233197617067478,
+   "altitude": -0.019178625184460465,
+   "home": 0.010661861700375969,
+   "ref": 1.538546649779908,
+   "opp_def": 1.4625928277389078
+  },
+  "note": null
+ },
+ "correlation": {
+  "team": 0.0413,
+  "opp": 0.0195,
+  "team_games": 3506
+ },
+ "calibration": {
+  "used": true,
+  "date": "2027-01-02",
+  "n": 11961,
+  "note": null
+ },
+ "rules": {
+  "min_salary": 47300,
+  "max_per_team": 5,
+  "max_per_game": 8
+ },
+ "changes_this_run": 5,
+ "lineup_events_this_run": 3,
+ "sims_this_run": [],
+ "sources": {
+  "ESPN box scores": {
+   "ok": true,
+   "detail": "1828 games stored",
+   "at": "2027-01-02T17:42:09.112930+00:00"
+  },
+  "DraftKings lobby": {
+   "ok": true,
+   "detail": "",
+   "at": "2027-01-02T17:42:09.908529+00:00"
+  },
+  "DraftKings salaries": {
+   "ok": true,
+   "detail": "36 players in group 159193",
+   "at": "2027-01-02T17:42:11.234261+00:00"
+  },
+  "NBA injury report": {
+   "ok": true,
+   "detail": "Injury-Report_2027-01-02_12_30PM.pdf",
+   "at": "2027-01-02T17:42:12.120468+00:00"
+  },
+  "ESPN injuries": {
+   "ok": true,
+   "detail": "131 listed",
+   "at": "2027-01-02T17:42:12.185961+00:00"
+  },
+  "ESPN odds": {
+   "ok": true,
+   "detail": "10 games",
+   "at": "2027-01-02T17:42:12.258082+00:00"
+  },
+  "NBA.com starting lineups": {
+   "ok": true,
+   "detail": "20 teams posted",
+   "at": "2027-01-02T17:42:12.467526+00:00"
+  }
+ },
+ "control": {
+  "auth": "hmac-v1"
+ }
+}
